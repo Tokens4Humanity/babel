@@ -1,0 +1,84 @@
+{
+  "minister": [
+    "The Lord be with you.",
+    "The word of the Lord.",
+    "The Gospel of the Lord.",
+    "Lift up your hearts.",
+    "Let us give thanks to the Lord our God.",
+    "The Body of Christ.",
+    "Go in peace.",
+    "Let us pray."
+  ],
+  "response": [
+    "And with your spirit.",
+    "Thanks be to God.",
+    "Praise to you, Lord Jesus Christ.",
+    "We lift them up to the Lord.",
+    "It is right and just.",
+    "Amen.",
+    "Glory to you, O Lord."
+  ],
+  "scenes": {
+    "greeting": [
+      "m0",
+      "r0"
+    ],
+    "reading": [
+      "m1",
+      "r1"
+    ],
+    "gospel": [
+      "m2",
+      "r2"
+    ],
+    "hearts": [
+      "m0",
+      "r0",
+      "m3",
+      "r3",
+      "m4",
+      "r4"
+    ],
+    "communion": [
+      "m5",
+      "s5"
+    ],
+    "dismissal": [
+      "m6",
+      "r1"
+    ],
+    "invitation": [
+      "m7"
+    ],
+    "amen": [
+      "r5"
+    ],
+    "glory": [
+      "r6"
+    ],
+    "thanks": [
+      "r1"
+    ],
+    "spirit": [
+      "r0"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Order of Mass · Greeting and readings",
+      "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf"
+    },
+    {
+      "title": "Order of Mass · Gospel, invitation and dismissal",
+      "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf"
+    },
+    {
+      "title": "Eucharistic Prayer II · Preface dialogue",
+      "url": "https://www.liturgyoffice.org.uk/Missal/Text/EP2-A4.pdf"
+    },
+    {
+      "title": "USCCB · GIRM §161 · Communion",
+      "url": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-4"
+    }
+  ]
+}

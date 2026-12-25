@@ -162,4 +162,21 @@ single=[(x,y) for x,ends in links.items() if x<boundary for y,z in ends if y==z 
 assert len(single)==31116
 assert sum((x,x) in links[y] for x,y in single)==4021
 assert sum(not any(a<=x<=b for a,b in links[y]) for x,y in single)==25280
+
+
+assert len(db["authors"])==73
+assert len(db["mass-order"])==52
+assert {row['part'] for row in db["mass-order"]}=={1,2,3,4}
+assert len(db["interpretations"]["cases"])==5
+assert len(references["ratings"])==51
+for i,r in references["ratings"].items():
+    a,b,end,_=records[i]
+    assert b==end and {a,b}=={coord(r['a']),coord(r['b'])}
+    assert r['level'] in 'ABCDE' and r['url'].startswith("https://")
+    assert r['en'] and r['pt']
+    if r['level']=='A':
+        assert i in references['citations']
+assert json.loads(Path("public/verse-index.js").read_text().split("=",1)[1][:-2])=={
+    k:references[k] for k in ("order","starts","chapters","bookStart","lengths")}
+
 print("Offline checks passed")

@@ -1,0 +1,2554 @@
+{
+  "gen": {
+    "name": {
+      "en": "Moses",
+      "pt": "Moisés"
+    },
+    "tradition": {
+      "en": "Jewish and Christian tradition credits Moses with the Torah, including Genesis.",
+      "pt": "A tradição judaica e a cristã atribuem a Moisés a Torá, que inclui Gênesis."
+    },
+    "text": {
+      "en": "Genesis 2:4 introduces a new account of creation without naming a writer.",
+      "pt": "Gênesis 2:4 introduz um novo relato da criação sem identificar quem o escreveu."
+    },
+    "assessment": {
+      "en": "Repeated family headings and parallel stories in chapters 12, 20 and 26 suggest that several writers and editors shaped the book.",
+      "pt": "As genealogias recorrentes e os relatos paralelos dos capítulos 12, 20 e 26 sugerem a participação de vários autores e editores."
+    },
+    "sources": [
+      {
+        "title": "NABRE · The Pentateuch, composition",
+        "url": "https://bible.usccb.org/bible/thepentateuch/0"
+      },
+      {
+        "title": "NABRE · Genesis 2:4",
+        "url": "https://bible.usccb.org/bible/genesis/2"
+      },
+      {
+        "title": "NABRE · Genesis introduction",
+        "url": "https://bible.usccb.org/bible/genesis/0"
+      },
+      {
+        "title": "Enter the Bible · Genesis, authorship",
+        "url": "https://enterthebible.org/courses/genesis/lessons/summary-of-genesis/"
+      }
+    ]
+  },
+  "exod": {
+    "name": {
+      "en": "Moses",
+      "pt": "Moisés"
+    },
+    "tradition": {
+      "en": "Jewish and Christian readers traditionally regarded Moses as the author of the entire book.",
+      "pt": "Leitores judeus e cristãos tradicionalmente consideravam Moisés o autor do livro inteiro."
+    },
+    "text": {
+      "en": "Exodus 24:4–7 describes Moses recording the covenant terms and reading them aloud. It makes no claim about who wrote the surrounding story.",
+      "pt": "Êxodo 24:4–7 conta que Moisés registrou os termos da aliança e os leu em voz alta. A passagem deixa em aberto quem narrou a cena."
+    },
+    "assessment": {
+      "en": "The narrative, laws and detailed sanctuary instructions point to several traditions. Scholars disagree on how editors brought them together.",
+      "pt": "A narrativa, as leis e as instruções detalhadas sobre o santuário apontam para várias tradições. Há debate sobre como os editores as reuniram."
+    },
+    "sources": [
+      {
+        "title": "NABRE · The Pentateuch, composition",
+        "url": "https://bible.usccb.org/bible/thepentateuch/0"
+      },
+      {
+        "title": "NABRE · Exodus 24:4–7",
+        "url": "https://bible.usccb.org/bible/exodus/24"
+      },
+      {
+        "title": "Enter the Bible · Exodus, authorship",
+        "url": "https://enterthebible.org/courses/exodus/lessons/summary-of-exodus/"
+      },
+      {
+        "title": "NABRE · Exodus introduction",
+        "url": "https://bible.usccb.org/bible/exodus/0"
+      }
+    ]
+  },
+  "lev": {
+    "name": {
+      "en": "Moses",
+      "pt": "Moisés"
+    },
+    "tradition": {
+      "en": "The traditional attribution to Moses extends to Leviticus as the third book of the Torah.",
+      "pt": "A atribuição tradicional da Torá a Moisés inclui seu terceiro livro, Levítico."
+    },
+    "text": {
+      "en": "In Leviticus 1:1–2, God speaks to Moses and asks him to instruct Israel. The narrator remains unnamed.",
+      "pt": "Em Levítico 1:1–2, Deus fala a Moisés e pede que ele instrua Israel. O narrador permanece anônimo."
+    },
+    "assessment": {
+      "en": "Scholars distinguish the ritual instructions in chapters 1–16 from the holiness laws in 17–26. Both reflect priestly circles, though their order of composition is disputed.",
+      "pt": "Estudiosos distinguem as instruções rituais dos capítulos 1–16 das leis de santidade dos capítulos 17–26. Ambas as partes refletem tradições sacerdotais, mas há debate sobre qual veio primeiro."
+    },
+    "sources": [
+      {
+        "title": "NABRE · The Pentateuch, composition",
+        "url": "https://bible.usccb.org/bible/thepentateuch/0"
+      },
+      {
+        "title": "NABRE · Leviticus 1:1–2",
+        "url": "https://bible.usccb.org/bible/leviticus/1"
+      },
+      {
+        "title": "Enter the Bible · Leviticus, authorship",
+        "url": "https://enterthebible.org/courses/leviticus/lessons/summary-of-leviticus/"
+      }
+    ]
+  },
+  "num": {
+    "name": {
+      "en": "Moses",
+      "pt": "Moisés"
+    },
+    "tradition": {
+      "en": "Rabbinic tradition credits Moses with the Torah and singles out the story of Balaam.",
+      "pt": "A tradição rabínica atribui a Torá a Moisés e destaca a história de Balaão."
+    },
+    "text": {
+      "en": "Numbers 33:2 credits Moses with recording the stages of Israel’s journey. The statement concerns the itinerary.",
+      "pt": "Números 33:2 atribui a Moisés o registro das etapas da viagem de Israel. A afirmação se refere ao itinerário."
+    },
+    "assessment": {
+      "en": "Shifts in style among travel accounts, censuses and ritual instructions suggest that editors gathered material from several periods.",
+      "pt": "As diferenças de estilo entre relatos de viagem, censos e instruções rituais sugerem que editores reuniram material de várias épocas."
+    },
+    "sources": [
+      {
+        "title": "Babylonian Talmud · Bava Batra 14b.12",
+        "url": "https://www.sefaria.org/Bava_Batra.14b?no_applink=1"
+      },
+      {
+        "title": "NABRE · Numbers 33:1–3",
+        "url": "https://bible.usccb.org/bible/numbers/33"
+      },
+      {
+        "title": "Enter the Bible · Numbers, authorship",
+        "url": "https://enterthebible.org/courses/numbers/lessons/summary-of-numbers/"
+      },
+      {
+        "title": "NABRE · Numbers introduction",
+        "url": "https://bible.usccb.org/bible/numbers/0"
+      }
+    ]
+  },
+  "deut": {
+    "name": {
+      "en": "Moses",
+      "pt": "Moisés"
+    },
+    "tradition": {
+      "en": "The Talmud preserves a debate over whether Moses or Joshua wrote the last eight verses.",
+      "pt": "O Talmude registra um debate sobre quem escreveu os oito últimos versículos, Moisés ou Josué."
+    },
+    "text": {
+      "en": "Deuteronomy 31:22–26 describes Moses writing a song and the law. A narrator recounts his death in 34:5–12.",
+      "pt": "Deuteronômio 31:22–26 relata que Moisés escreveu um cântico e a lei. Um narrador conta sua morte em 34:5–12."
+    },
+    "assessment": {
+      "en": "Many scholars see older laws framed by speeches. Passages addressing exile suggest later expansion by unnamed editors.",
+      "pt": "Muitos pesquisadores veem leis antigas emolduradas por discursos. Trechos sobre o exílio sugerem ampliações posteriores de editores anônimos."
+    },
+    "sources": [
+      {
+        "title": "Babylonian Talmud · Bava Batra 14b.12",
+        "url": "https://www.sefaria.org/Bava_Batra.14b?no_applink=1"
+      },
+      {
+        "title": "Babylonian Talmud · Bava Batra 15a.2–5",
+        "url": "https://www.sefaria.org/Bava_Batra.15a?with=Talmud"
+      },
+      {
+        "title": "NABRE · Deuteronomy 31:22–26",
+        "url": "https://bible.usccb.org/bible/deuteronomy/31"
+      },
+      {
+        "title": "NABRE · Deuteronomy 34:5–12",
+        "url": "https://bible.usccb.org/bible/deuteronomy/34"
+      },
+      {
+        "title": "Christine Hayes · Yale RLST 145, lecture 11, stages of composition",
+        "url": "https://oyc.yale.edu/religious-studies/rlst-145/lecture-11"
+      },
+      {
+        "title": "Enter the Bible · Deuteronomy, authorship",
+        "url": "https://enterthebible.org/courses/deuteronomy/lessons/summary-of-deuteronomy/"
+      }
+    ]
+  },
+  "josh": {
+    "name": {
+      "en": "Joshua",
+      "pt": "Josué"
+    },
+    "tradition": {
+      "en": "One rabbinic tradition credits Joshua with his own book and the closing verses of Deuteronomy.",
+      "pt": "Uma tradição rabínica atribui a Josué o livro que leva seu nome e os últimos versículos de Deuteronômio."
+    },
+    "text": {
+      "en": "Joshua 24:25–26 describes Joshua recording a covenant at Shechem. Verses 29–30 recount his death and burial.",
+      "pt": "Josué 24:25–26 relata que Josué registrou uma aliança em Siquém. Os versículos 29–30 narram sua morte e seu sepultamento."
+    },
+    "assessment": {
+      "en": "Repeated references to customs surviving to the narrator’s day suggest later writers working with older traditions.",
+      "pt": "Referências a costumes ainda em vigor na época do narrador sugerem que autores posteriores reuniram tradições antigas."
+    },
+    "sources": [
+      {
+        "title": "Babylonian Talmud · Bava Batra 14b.12",
+        "url": "https://www.sefaria.org/Bava_Batra.14b?no_applink=1"
+      },
+      {
+        "title": "NABRE · Joshua 24:25–33",
+        "url": "https://bible.usccb.org/bible/joshua/24"
+      },
+      {
+        "title": "Enter the Bible · Joshua, authorship",
+        "url": "https://enterthebible.org/courses/joshua/lessons/summary-of-joshua/"
+      },
+      {
+        "title": "NABRE · Joshua introduction",
+        "url": "https://bible.usccb.org/bible/joshua/0"
+      }
+    ]
+  },
+  "judg": {
+    "name": {
+      "en": "Samuel",
+      "pt": "Samuel"
+    },
+    "tradition": {
+      "en": "The Babylonian Talmud groups Judges with the books it attributes to Samuel.",
+      "pt": "O Talmude Babilônico inclui Juízes entre as obras que atribui a Samuel."
+    },
+    "text": {
+      "en": "Judges 21:25 looks back on a time when Israel had no king. The narrator gives no name.",
+      "pt": "Juízes 21:25 relembra uma época em que Israel não tinha rei. O narrador não se identifica."
+    },
+    "assessment": {
+      "en": "The repeated pattern of oppression and rescue links diverse local stories. Scholars see an editorial framework and find no independent evidence for Samuel’s authorship.",
+      "pt": "O ciclo de opressão e libertação une histórias locais diversas. Pesquisadores veem aí um trabalho editorial e não encontram confirmação independente da autoria de Samuel."
+    },
+    "sources": [
+      {
+        "title": "Babylonian Talmud · Bava Batra 14b.12",
+        "url": "https://www.sefaria.org/Bava_Batra.14b?no_applink=1"
+      },
+      {
+        "title": "NABRE · Judges 21:25",
+        "url": "https://bible.usccb.org/bible/judges/21"
+      },
+      {
+        "title": "Enter the Bible · Judges, authorship",
+        "url": "https://enterthebible.org/courses/judges/lessons/summary-of-judges/"
+      },
+      {
+        "title": "NABRE · Judges introduction",
+        "url": "https://bible.usccb.org/bible/judges/0"
+      }
+    ]
+  },
+  "ruth": {
+    "name": {
+      "en": "Samuel",
+      "pt": "Samuel"
+    },
+    "tradition": {
+      "en": "A rabbinic list assigns Ruth to Samuel alongside Judges.",
+      "pt": "Uma lista rabínica atribui a Samuel os livros de Rute e Juízes."
+    },
+    "text": {
+      "en": "Ruth 4:17–22 ends with a genealogy leading to David. It leaves the storyteller unnamed.",
+      "pt": "Rute 4:17–22 encerra a narrativa com uma genealogia que chega a Davi. Quem conta a história permanece anônimo."
+    },
+    "assessment": {
+      "en": "Ruth’s Moabite origins may speak to later debates about marriage with foreigners. Other readings allow an earlier setting for composition, and the author is unknown.",
+      "pt": "A origem moabita de Rute pode aludir a debates posteriores sobre casamentos com estrangeiros. Outras leituras admitem uma composição mais antiga, e a autoria é desconhecida."
+    },
+    "sources": [
+      {
+        "title": "Babylonian Talmud · Bava Batra 14b.12",
+        "url": "https://www.sefaria.org/Bava_Batra.14b?no_applink=1"
+      },
+      {
+        "title": "NABRE · Ruth 4:17–22",
+        "url": "https://bible.usccb.org/bible/ruth/4"
+      },
+      {
+        "title": "NABRE · Ruth introduction",
+        "url": "https://bible.usccb.org/bible/ruth/0"
+      },
+      {
+        "title": "Elsie R. Stern · Kinship over Covenant, n. 3",
+        "url": "https://thetorah.com/article/kinship-over-covenant-the-book-of-ruths-traditional-challenge-to-deuteronomy"
+      }
+    ]
+  },
+  "1sam": {
+    "name": {
+      "en": "Samuel, Nathan and Gad",
+      "pt": "Samuel, Natã e Gad"
+    },
+    "tradition": {
+      "en": "Rabbinic tradition credits Samuel with starting the work and Nathan and Gad with finishing it.",
+      "pt": "A tradição rabínica atribui o início da obra a Samuel e sua conclusão a Natã e Gad."
+    },
+    "text": {
+      "en": "The narrator reports Samuel’s death in 1 Samuel 25:1 and continues the story of Saul and David.",
+      "pt": "O narrador relata a morte de Samuel em 1 Samuel 25:1 e prossegue com a história de Saul e Davi."
+    },
+    "assessment": {
+      "en": "The stories of the ark and Saul’s rise have distinct plots. Many scholars trace their arrangement to anonymous editors during the exile.",
+      "pt": "Os relatos sobre a arca e a ascensão de Saul têm enredos próprios. Muitos estudiosos atribuem sua organização a editores anônimos do tempo do exílio."
+    },
+    "sources": [
+      {
+        "title": "Babylonian Talmud · Bava Batra 14b.12",
+        "url": "https://www.sefaria.org/Bava_Batra.14b?no_applink=1"
+      },
+      {
+        "title": "Babylonian Talmud · Bava Batra 15a.7–8",
+        "url": "https://www.sefaria.org/Bava_Batra.15a.7?with=Joshua"
+      },
+      {
+        "title": "NABRE · 1 Samuel 25:1",
+        "url": "https://bible.usccb.org/bible/1samuel/25"
+      },
+      {
+        "title": "NABRE · 1–2 Samuel introduction",
+        "url": "https://bible.usccb.org/bible/1samuel/0"
+      },
+      {
+        "title": "Enter the Bible · 1 Samuel, authorship",
+        "url": "https://enterthebible.org/courses/1-samuel/lessons/summary-of-1-samuel/"
+      }
+    ]
+  },
+  "2sam": {
+    "name": {
+      "en": "Nathan and Gad",
+      "pt": "Natã e Gad"
+    },
+    "tradition": {
+      "en": "One Jewish tradition credits Nathan and Gad with continuing Samuel’s work after his death.",
+      "pt": "Uma tradição judaica atribui a Natã e Gad a continuação da obra de Samuel após sua morte."
+    },
+    "text": {
+      "en": "In 2 Samuel 1:17–18, the narrator credits David with a lament and refers readers to the Book of Jashar.",
+      "pt": "Em 2 Samuel 1:17–18, o narrador atribui um lamento a Davi e remete o leitor ao Livro do Justo."
+    },
+    "assessment": {
+      "en": "The court stories and prophetic speeches offer different perspectives on David. Scholars generally treat both books of Samuel as one edited history.",
+      "pt": "Relatos da corte e discursos proféticos oferecem perspectivas diferentes sobre Davi. Em geral, os pesquisadores estudam os dois livros de Samuel como uma narrativa histórica editada em conjunto."
+    },
+    "sources": [
+      {
+        "title": "Babylonian Talmud · Bava Batra 15a.7–8",
+        "url": "https://www.sefaria.org/Bava_Batra.15a.7?with=Joshua"
+      },
+      {
+        "title": "NABRE · 2 Samuel 1:17–18",
+        "url": "https://bible.usccb.org/bible/2samuel/1"
+      },
+      {
+        "title": "NABRE · 1–2 Samuel introduction",
+        "url": "https://bible.usccb.org/bible/1samuel/0"
+      },
+      {
+        "title": "Enter the Bible · 2 Samuel, authorship",
+        "url": "https://enterthebible.org/courses/2-samuel/lessons/summary-of-2-samuel/"
+      }
+    ]
+  },
+  "1kgs": {
+    "name": {
+      "en": "Jeremiah",
+      "pt": "Jeremias"
+    },
+    "tradition": {
+      "en": "The Babylonian Talmud credits Jeremiah with Kings, treating it as one work.",
+      "pt": "O Talmude Babilônico atribui a Jeremias o livro de Reis, tratado como uma só obra."
+    },
+    "text": {
+      "en": "In 1 Kings 11:41, the narrator directs readers to a separate record of Solomon’s deeds.",
+      "pt": "Em 1 Reis 11:41, o narrador remete os leitores a outro registro dos feitos de Salomão."
+    },
+    "assessment": {
+      "en": "Royal records and prophetic stories share a recurring test of loyalty to the Jerusalem sanctuary. Scholars infer editorial work but cannot identify Jeremiah as the editor.",
+      "pt": "Relatos de reis e profetas avaliam a fidelidade dos governantes ao santuário de Jerusalém. Os estudiosos reconhecem um trabalho editorial, mas não conseguem identificar Jeremias como editor."
+    },
+    "sources": [
+      {
+        "title": "Babylonian Talmud · Bava Batra 15a.2–5",
+        "url": "https://www.sefaria.org/Bava_Batra.15a?with=Talmud"
+      },
+      {
+        "title": "NABRE · 1 Kings 11:41",
+        "url": "https://bible.usccb.org/bible/1kings/11"
+      },
+      {
+        "title": "NABRE · 1–2 Kings introduction",
+        "url": "https://bible.usccb.org/bible/1kings/0"
+      },
+      {
+        "title": "Enter the Bible · 1 Kings, authorship",
+        "url": "https://enterthebible.org/courses/1-kings/lessons/summary-of-1-kings/"
+      }
+    ]
+  },
+  "2kgs": {
+    "name": {
+      "en": "Jeremiah",
+      "pt": "Jeremias"
+    },
+    "tradition": {
+      "en": "The attribution to Jeremiah covers both parts of Kings in Jewish tradition.",
+      "pt": "A atribuição a Jeremias na tradição judaica abrange as duas partes de Reis."
+    },
+    "text": {
+      "en": "The unnamed narrator closes with Jehoiachin’s release from prison in Babylon in 2 Kings 25:27–30.",
+      "pt": "Em 2 Reis 25:27–30, o narrador anônimo encerra o relato com a libertação de Jeconias na Babilônia."
+    },
+    "assessment": {
+      "en": "This ending places an edition in the exile or later. Repeated judgments on successive kings suggest editors working with earlier records.",
+      "pt": "O desfecho situa uma edição no exílio ou depois dele. Avaliações recorrentes de sucessivos reis sugerem que editores trabalharam com registros anteriores."
+    },
+    "sources": [
+      {
+        "title": "Babylonian Talmud · Bava Batra 15a.2–5",
+        "url": "https://www.sefaria.org/Bava_Batra.15a?with=Talmud"
+      },
+      {
+        "title": "NABRE · 2 Kings 25:27–30",
+        "url": "https://bible.usccb.org/bible/2kings/25"
+      },
+      {
+        "title": "NABRE · 1–2 Kings introduction",
+        "url": "https://bible.usccb.org/bible/1kings/0"
+      },
+      {
+        "title": "Enter the Bible · 2 Kings, authorship",
+        "url": "https://enterthebible.org/courses/2-kings/lessons/summary-of-2-kings/"
+      }
+    ]
+  },
+  "1chr": {
+    "name": {
+      "en": "Ezra and Nehemiah",
+      "pt": "Esdras e Neemias"
+    },
+    "tradition": {
+      "en": "The Talmud credits Ezra with genealogies up to his own time and Nehemiah with completing the work.",
+      "pt": "O Talmude atribui a Esdras as genealogias até sua época e a Neemias a conclusão da obra."
+    },
+    "text": {
+      "en": "In 1 Chronicles 29:29, the narrator cites accounts linked to Samuel, Nathan and Gad as sources for David’s reign.",
+      "pt": "Em 1 Crônicas 29:29, o narrador cita relatos ligados a Samuel, Natã e Gad como fontes sobre o reinado de Davi."
+    },
+    "assessment": {
+      "en": "The emphasis on Levites in the retelling of David’s story suggests a distinct editorial purpose. Scholars call the anonymous writer or group the Chronicler.",
+      "pt": "O destaque dado aos levitas ao recontar a história de Davi sugere uma intenção editorial própria. Estudiosos chamam esse autor ou grupo anônimo de Cronista."
+    },
+    "sources": [
+      {
+        "title": "Babylonian Talmud · Bava Batra 15a.2–3",
+        "url": "https://www.sefaria.org/Bava_Batra.15a.2?no_applink=1"
+      },
+      {
+        "title": "NABRE · 1 Chronicles 29:29",
+        "url": "https://bible.usccb.org/bible/1chronicles/29"
+      },
+      {
+        "title": "Enter the Bible · 1 Chronicles, authorship",
+        "url": "https://enterthebible.org/courses/1-chronicles/lessons/summary-of-1-chronicles/"
+      },
+      {
+        "title": "John J. Collins · A Short Introduction to the Hebrew Bible, ch. 22, p. 301",
+        "url": "https://palimpsest.stmarytx.edu/thanneken/th3310/Collins-2018-ShortIntroHebrewBible/Collins-Chronicles.pdf#page=2"
+      }
+    ]
+  },
+  "2chr": {
+    "name": {
+      "en": "Ezra and Nehemiah",
+      "pt": "Esdras e Neemias"
+    },
+    "tradition": {
+      "en": "Jewish traditions differ on whether Ezra alone wrote Chronicles or Nehemiah finished it.",
+      "pt": "Tradições judaicas divergem sobre se Esdras escreveu Crônicas sozinho ou se Neemias concluiu a obra."
+    },
+    "text": {
+      "en": "The decree of Cyrus at the end of 2 Chronicles 36:22–23 reappears at the start of Ezra 1:1–3.",
+      "pt": "O decreto de Ciro no fim de 2 Crônicas 36:22–23 reaparece na abertura de Esdras 1:1–3."
+    },
+    "assessment": {
+      "en": "The shared passage once supported common authorship. Many scholars now distinguish the editors of Chronicles from those of Ezra and Nehemiah.",
+      "pt": "O trecho em comum já serviu de argumento para uma autoria única. Hoje, muitos pesquisadores distinguem os editores de Crônicas dos de Esdras e Neemias."
+    },
+    "sources": [
+      {
+        "title": "Enter the Bible · 2 Chronicles, authorship",
+        "url": "https://enterthebible.org/courses/2-chronicles/lessons/summary-of-2-chronicles/"
+      },
+      {
+        "title": "NABRE · 2 Chronicles 36:22–23",
+        "url": "https://bible.usccb.org/bible/2chronicles/36"
+      },
+      {
+        "title": "NABRE · Ezra 1:1–3",
+        "url": "https://bible.usccb.org/bible/ezra/1"
+      },
+      {
+        "title": "NABRE · Ezra introduction",
+        "url": "https://bible.usccb.org/bible/ezra/0"
+      },
+      {
+        "title": "John J. Collins · A Short Introduction to the Hebrew Bible, ch. 22, p. 301",
+        "url": "https://palimpsest.stmarytx.edu/thanneken/th3310/Collins-2018-ShortIntroHebrewBible/Collins-Chronicles.pdf#page=2"
+      }
+    ]
+  },
+  "ezra": {
+    "name": {
+      "en": "Ezra",
+      "pt": "Esdras"
+    },
+    "tradition": {
+      "en": "The Talmud credits Ezra with his own book. Ezra and Nehemiah once circulated as a single work.",
+      "pt": "O Talmude atribui a Esdras o livro que leva seu nome. Esdras e Neemias já circularam como uma só obra."
+    },
+    "text": {
+      "en": "Ezra 7:27–28 shifts from a royal letter to a first-person account of the king’s support.",
+      "pt": "Esdras 7:27–28 passa de uma carta real a um relato em primeira pessoa sobre o apoio do rei."
+    },
+    "assessment": {
+      "en": "These passages may preserve Ezra’s memoirs. The combination of letters, lists and personal recollections suggests later editorial work.",
+      "pt": "Esses trechos podem preservar memórias de Esdras. A combinação de cartas, listas e lembranças pessoais sugere um trabalho editorial posterior."
+    },
+    "sources": [
+      {
+        "title": "Babylonian Talmud · Bava Batra 15a.2–5",
+        "url": "https://www.sefaria.org/Bava_Batra.15a?with=Talmud"
+      },
+      {
+        "title": "NABRE · Ezra 7:27–28",
+        "url": "https://bible.usccb.org/bible/ezra/7"
+      },
+      {
+        "title": "NABRE · Ezra introduction",
+        "url": "https://bible.usccb.org/bible/ezra/0"
+      },
+      {
+        "title": "Enter the Bible · Ezra, authorship",
+        "url": "https://enterthebible.org/courses/ezra/lessons/summary-of-ezra/"
+      }
+    ]
+  },
+  "neh": {
+    "name": {
+      "en": "Nehemiah and Ezra",
+      "pt": "Neemias e Esdras"
+    },
+    "tradition": {
+      "en": "The title points to Nehemiah, while one Jewish tradition credits Ezra with the combined work.",
+      "pt": "O título remete a Neemias, enquanto uma tradição judaica atribui a Esdras a obra conjunta."
+    },
+    "text": {
+      "en": "Nehemiah 1:1–5 introduces Nehemiah by name and moves into his first-person recollection of news from Jerusalem.",
+      "pt": "Neemias 1:1–5 apresenta Neemias pelo nome e passa à sua lembrança em primeira pessoa das notícias de Jerusalém."
+    },
+    "assessment": {
+      "en": "Many scholars accept a core of Nehemiah’s memoirs. Editors appear to have combined those passages with other records.",
+      "pt": "Muitos pesquisadores aceitam que parte do livro preserva memórias de Neemias. Editores parecem ter reunido esses trechos com outros registros."
+    },
+    "sources": [
+      {
+        "title": "Enter the Bible · Nehemiah, authorship",
+        "url": "https://enterthebible.org/courses/nehemiah/lessons/summary-of-nehemiah/"
+      },
+      {
+        "title": "NABRE · Nehemiah 1:1–5",
+        "url": "https://bible.usccb.org/bible/nehemiah/1"
+      },
+      {
+        "title": "NABRE · Nehemiah introduction",
+        "url": "https://bible.usccb.org/bible/nehemiah/0"
+      },
+      {
+        "title": "NABRE · Ezra introduction",
+        "url": "https://bible.usccb.org/bible/ezra/0"
+      }
+    ]
+  },
+  "esth": {
+    "name": {
+      "en": "Members of the Great Assembly",
+      "pt": "Membros da Grande Assembleia"
+    },
+    "tradition": {
+      "en": "One rabbinic list assigns the scroll to the Great Assembly without naming a single author.",
+      "pt": "Uma lista rabínica atribui o rolo à Grande Assembleia sem indicar um autor individual."
+    },
+    "text": {
+      "en": "Esther 9:20–23 credits Mordecai with recording events and sending letters about Purim. The narrator remains unnamed.",
+      "pt": "Ester 9:20–23 atribui a Mardoqueu o registro dos acontecimentos e o envio de cartas sobre Purim. O narrador não se identifica."
+    },
+    "assessment": {
+      "en": "Knowledge of Persian customs offers clues to the writer’s background. Additions in the Greek version show that others continued to develop the story.",
+      "pt": "O conhecimento dos costumes persas dá pistas sobre o ambiente de quem escreveu. Os acréscimos da versão grega mostram que outras pessoas continuaram a desenvolver a história."
+    },
+    "sources": [
+      {
+        "title": "Babylonian Talmud · Bava Batra 15a.2–5",
+        "url": "https://www.sefaria.org/Bava_Batra.15a?with=Talmud"
+      },
+      {
+        "title": "NABRE · Esther 9:20–23",
+        "url": "https://bible.usccb.org/bible/esther/9"
+      },
+      {
+        "title": "Enter the Bible · Esther, authorship",
+        "url": "https://enterthebible.org/courses/esther/lessons/summary-of-esther/"
+      },
+      {
+        "title": "NABRE · Esther introduction",
+        "url": "https://bible.usccb.org/bible/esther/0"
+      }
+    ]
+  },
+  "job": {
+    "name": {
+      "en": "Moses",
+      "pt": "Moisés"
+    },
+    "tradition": {
+      "en": "A tradition in the Babylonian Talmud attributes Job to Moses. The book itself is anonymous.",
+      "pt": "Uma tradição do Talmude Babilônico atribui Jó a Moisés. O livro é anônimo."
+    },
+    "text": {
+      "en": "In Job 19:23–24, Job wishes someone would record his words. The passage leaves the writer unnamed.",
+      "pt": "Em Jó 19:23–24, Jó deseja que alguém registre suas palavras. A fala deixa em aberto quem as escreveria."
+    },
+    "assessment": {
+      "en": "The prose frame surrounds dialogues in poetry marked by Aramaic influence. The authorship and number of contributors remain uncertain.",
+      "pt": "A narrativa em prosa envolve diálogos em versos com influência do aramaico. A autoria e o número de colaboradores permanecem incertos."
+    },
+    "sources": [
+      {
+        "title": "Babylonian Talmud · Bava Batra 14b.12",
+        "url": "https://www.sefaria.org/Bava_Batra.14b?no_applink=1"
+      },
+      {
+        "title": "NABRE · Job 19:23–24",
+        "url": "https://bible.usccb.org/bible/job/19"
+      },
+      {
+        "title": "Edward L. Greenstein · The Historical Context of the Book of Job, opening paragraphs",
+        "url": "https://yalebooks.yale.edu/2020/08/05/the-historical-context-of-the-book-of-job/"
+      },
+      {
+        "title": "NABRE · Job introduction",
+        "url": "https://bible.usccb.org/bible/job/0"
+      },
+      {
+        "title": "Enter the Bible · Job, authorship",
+        "url": "https://enterthebible.org/courses/job/lessons/summary-of-job/"
+      }
+    ]
+  },
+  "ps": {
+    "name": {
+      "en": "David and others",
+      "pt": "Davi e outros"
+    },
+    "tradition": {
+      "en": "Rabbinic tradition portrays David as a composer and collector who included songs from other voices.",
+      "pt": "A tradição rabínica apresenta Davi como compositor e organizador de uma coletânea que inclui cantos de outras pessoas."
+    },
+    "text": {
+      "en": "Psalm 72:20 marks the end of a collection associated with David within the larger Psalter.",
+      "pt": "O Salmo 72:20 marca o fim de uma coletânea ligada a Davi dentro do Saltério."
+    },
+    "assessment": {
+      "en": "The range of historical settings and the grouping of songs suggest several collections and generations of writers. A heading alone cannot establish authorship.",
+      "pt": "A variedade de contextos históricos e os agrupamentos de cânticos sugerem várias coletâneas e gerações de autores. Um título isolado não comprova autoria."
+    },
+    "sources": [
+      {
+        "title": "Babylonian Talmud · Bava Batra 14b.12",
+        "url": "https://www.sefaria.org/Bava_Batra.14b?no_applink=1"
+      },
+      {
+        "title": "NABRE · Psalm 72:20",
+        "url": "https://bible.usccb.org/bible/psalms/72"
+      },
+      {
+        "title": "Enter the Bible · Psalms, authorship",
+        "url": "https://enterthebible.org/courses/psalms/lessons/summary-of-psalms/"
+      },
+      {
+        "title": "NABRE · Psalms introduction",
+        "url": "https://bible.usccb.org/bible/psalms/0"
+      }
+    ]
+  },
+  "prov": {
+    "name": {
+      "en": "Solomon and others",
+      "pt": "Salomão e outros"
+    },
+    "tradition": {
+      "en": "Tradition associates Proverbs with Solomon. The Talmud also gives Hezekiah and his circle a role in writing it.",
+      "pt": "A tradição associa Provérbios a Salomão. O Talmude também atribui a Ezequias e a seu círculo um papel na escrita."
+    },
+    "text": {
+      "en": "Proverbs 25:1 describes Hezekiah’s officials transmitting sayings credited to Solomon. Chapters 30 and 31 name Agur and Lemuel.",
+      "pt": "Provérbios 25:1 conta que os funcionários de Ezequias transmitiram ditados atribuídos a Salomão. Os capítulos 30 e 31 citam Agur e Lemuel."
+    },
+    "assessment": {
+      "en": "The shift from extended lessons to short sayings suggests that editors brought together several collections. Individual sayings are hard to trace.",
+      "pt": "A passagem de lições longas a ditados breves sugere que editores reuniram várias coletâneas. É difícil rastrear a origem de cada provérbio."
+    },
+    "sources": [
+      {
+        "title": "Babylonian Talmud · Bava Batra 15a.2–5",
+        "url": "https://www.sefaria.org/Bava_Batra.15a?with=Talmud"
+      },
+      {
+        "title": "NABRE · Proverbs 25:1",
+        "url": "https://bible.usccb.org/bible/proverbs/25"
+      },
+      {
+        "title": "Enter the Bible · Proverbs, authorship",
+        "url": "https://enterthebible.org/courses/proverbs/lessons/summary-of-proverbs/"
+      },
+      {
+        "title": "NABRE · Proverbs introduction",
+        "url": "https://bible.usccb.org/bible/proverbs/0"
+      }
+    ]
+  },
+  "eccl": {
+    "name": {
+      "en": "Solomon",
+      "pt": "Salomão"
+    },
+    "tradition": {
+      "en": "Readers traditionally identified the royal speaker with Solomon. The Talmud credits Hezekiah’s circle with writing the book.",
+      "pt": "A tradição identificou o rei que fala no livro com Salomão. O Talmude atribui a escrita ao círculo de Ezequias."
+    },
+    "text": {
+      "en": "Ecclesiastes 1:1 calls Qoheleth a son of David and king in Jerusalem. In 12:9–10 another voice describes him as a teacher.",
+      "pt": "Eclesiastes 1:1 apresenta Coélet como filho de Davi e rei em Jerusalém. Em 12:9–10, outra voz o descreve como mestre."
+    },
+    "assessment": {
+      "en": "The Hebrew grammar and style point to a later period. Many readers understand the king as a literary voice created by an anonymous writer.",
+      "pt": "A gramática e o estilo do hebraico apontam para uma época posterior. Muitos intérpretes veem o rei como uma voz literária criada por um autor anônimo."
+    },
+    "sources": [
+      {
+        "title": "Babylonian Talmud · Bava Batra 15a.2–5",
+        "url": "https://www.sefaria.org/Bava_Batra.15a?with=Talmud"
+      },
+      {
+        "title": "NABRE · Ecclesiastes 12:9–10",
+        "url": "https://bible.usccb.org/bible/ecclesiastes/12"
+      },
+      {
+        "title": "Enter the Bible · Ecclesiastes, authorship",
+        "url": "https://enterthebible.org/courses/ecclesiastes/lessons/summary-of-ecclesiastes/"
+      },
+      {
+        "title": "NABRE · Ecclesiastes introduction",
+        "url": "https://bible.usccb.org/bible/ecclesiastes/0"
+      }
+    ]
+  },
+  "song": {
+    "name": {
+      "en": "Solomon",
+      "pt": "Salomão"
+    },
+    "tradition": {
+      "en": "The traditional title associates the poems with Solomon. A rabbinic list also credits Hezekiah’s circle with writing them down.",
+      "pt": "O título tradicional associa os poemas a Salomão. Uma lista rabínica também atribui seu registro escrito ao círculo de Ezequias."
+    },
+    "text": {
+      "en": "Song of Songs 1:1 names Solomon. In the next verse a woman voices her longing for her beloved.",
+      "pt": "Cântico dos Cânticos 1:1 menciona Salomão. No versículo seguinte, ouvimos a voz de uma mulher que fala de seu amado."
+    },
+    "assessment": {
+      "en": "The Persian word for orchard in 4:13 suggests a later phase of composition. Scholars debate whether a single poet arranged older songs.",
+      "pt": "A palavra de origem persa para pomar em 4:13 sugere uma fase posterior de composição. Discute-se se uma só pessoa organizou cantos anteriores."
+    },
+    "sources": [
+      {
+        "title": "Babylonian Talmud · Bava Batra 15a.2–5",
+        "url": "https://www.sefaria.org/Bava_Batra.15a?with=Talmud"
+      },
+      {
+        "title": "NABRE · Song of Songs 1:1",
+        "url": "https://bible.usccb.org/bible/songofsongs/1"
+      },
+      {
+        "title": "NABRE · Song of Songs introduction",
+        "url": "https://bible.usccb.org/bible/songofsongs/0"
+      },
+      {
+        "title": "Gary A. Rendsburg · Israelian Hebrew in the Song of Songs, p. 318",
+        "url": "https://jewishstudies.rutgers.edu/images/documents/faculty/Rendsburg/IH%20in%20Song.BH%20NWS.pdf#page=4"
+      }
+    ]
+  },
+  "isa": {
+    "name": {
+      "en": "Isaiah",
+      "pt": "Isaías"
+    },
+    "tradition": {
+      "en": "The book takes its name from Isaiah son of Amoz, a prophet in Jerusalem.",
+      "pt": "O livro leva o nome de Isaías, filho de Amós, que profetizou em Jerusalém."
+    },
+    "text": {
+      "en": "Isaiah 1:1 introduces his vision of Judah and Jerusalem under four kings.",
+      "pt": "Isaías 1:1 apresenta a visão do profeta sobre Judá e Jerusalém no tempo de quatro reis."
+    },
+    "assessment": {
+      "en": "The audience changes from eighth-century Judah to exiles in chapters 40–55 and a community after the return in 56–66. Most scholars see later writers extending Isaiah’s work.",
+      "pt": "O público muda de Judá no século VIII a.C. para os exilados nos capítulos 40–55 e a comunidade após a volta em 56–66. A maioria dos estudiosos vê aqui a continuação da obra por outros autores."
+    },
+    "sources": [
+      {
+        "title": "NABRE · Isaiah 1:1",
+        "url": "https://bible.usccb.org/bible/isaiah/1"
+      },
+      {
+        "title": "Enter the Bible · Isaiah, Who Wrote It?",
+        "url": "https://enterthebible.org/courses/isaiah/lessons/summary-of-isaiah/"
+      },
+      {
+        "title": "NABRE · Isaiah, introduction",
+        "url": "https://bible.usccb.org/bible/isaiah/0"
+      }
+    ]
+  },
+  "jer": {
+    "name": {
+      "en": "Jeremiah",
+      "pt": "Jeremias"
+    },
+    "tradition": {
+      "en": "Tradition credits Jeremiah, with a special role for his scribe Baruch.",
+      "pt": "A tradição atribui o livro a Jeremias e destaca a participação de seu escriba, Baruc."
+    },
+    "text": {
+      "en": "In Jeremiah 36:4 and 36:32, Baruch writes at Jeremiah’s dictation. The replacement scroll includes additional material.",
+      "pt": "Em Jeremias 36:4 e 36:32, Baruc escreve o que Jeremias dita. O rolo que substitui o primeiro inclui novos trechos."
+    },
+    "assessment": {
+      "en": "The account of rewriting and the circulation of different editions suggest that several hands shaped the prophet’s words. Baruch’s precise contribution remains uncertain.",
+      "pt": "O relato da reescrita e a circulação de edições diferentes sugerem que várias pessoas deram forma às palavras do profeta. A contribuição exata de Baruc permanece incerta."
+    },
+    "sources": [
+      {
+        "title": "NABRE · Jeremiah 36:4, 32",
+        "url": "https://bible.usccb.org/bible/jeremiah/36"
+      },
+      {
+        "title": "Enter the Bible · Jeremiah, Who Wrote It?",
+        "url": "https://enterthebible.org/courses/jeremiah/lessons/summary-of-jeremiah/"
+      },
+      {
+        "title": "NABRE · Jeremiah, introduction",
+        "url": "https://bible.usccb.org/bible/jeremiah/0"
+      }
+    ]
+  },
+  "lam": {
+    "name": {
+      "en": "Jeremiah",
+      "pt": "Jeremias"
+    },
+    "tradition": {
+      "en": "Tradition associates these poems with Jeremiah, who lived through Jerusalem’s fall and composed laments.",
+      "pt": "A tradição associa os poemas a Jeremias, que viveu a queda de Jerusalém e compôs lamentos."
+    },
+    "text": {
+      "en": "In Lamentations 1:1–11 an observer describes Jerusalem. In 1:12–16 the city itself speaks, and neither voice names a poet.",
+      "pt": "Em Lamentações 1:1–11, alguém descreve Jerusalém. Em 1:12–16, a própria cidade fala, e nenhuma das vozes identifica o poeta."
+    },
+    "assessment": {
+      "en": "Jeremiah’s experience helps explain the attribution. The shifts in voice leave open whether one poet or several composed the collection.",
+      "pt": "A experiência de Jeremias ajuda a explicar a atribuição. As mudanças de voz deixam em aberto se um ou vários poetas compuseram a coletânea."
+    },
+    "sources": [
+      {
+        "title": "NABRE · Lamentations 1:1–16",
+        "url": "https://bible.usccb.org/bible/lamentations/1"
+      },
+      {
+        "title": "Enter the Bible · Lamentations, Who Wrote It?",
+        "url": "https://enterthebible.org/courses/lamentations/lessons/summary-of-lamentations/"
+      }
+    ]
+  },
+  "ezek": {
+    "name": {
+      "en": "Ezekiel",
+      "pt": "Ezequiel"
+    },
+    "tradition": {
+      "en": "Readers have long associated the visions with Ezekiel, a priest among the exiles in Babylon.",
+      "pt": "A tradição associa as visões a Ezequiel, sacerdote entre os exilados na Babilônia."
+    },
+    "text": {
+      "en": "Ezekiel 1:1 begins in the first person. Verses 2–3 shift to a narrator who names Ezekiel son of Buzi.",
+      "pt": "Ezequiel 1:1 começa em primeira pessoa. Nos versículos 2–3, um narrador identifica Ezequiel, filho de Buzi."
+    },
+    "assessment": {
+      "en": "The dated visions fit the prophet’s life in exile. The introductory frame may reflect the work of followers who collected his words.",
+      "pt": "As datas das visões condizem com a vida do profeta no exílio. A introdução pode refletir o trabalho de seguidores que reuniram suas palavras."
+    },
+    "sources": [
+      {
+        "title": "NABRE · Ezekiel 1:1–3",
+        "url": "https://bible.usccb.org/bible/ezekiel/1"
+      },
+      {
+        "title": "Enter the Bible · Ezekiel, Who Wrote It?",
+        "url": "https://enterthebible.org/courses/ezekiel/lessons/summary-of-ezekiel/"
+      }
+    ]
+  },
+  "dan": {
+    "name": {
+      "en": "Daniel",
+      "pt": "Daniel"
+    },
+    "tradition": {
+      "en": "One tradition credits Daniel with the book. The Babylonian Talmud assigns its writing to members of the Great Assembly.",
+      "pt": "Uma tradição atribui o livro a Daniel. O Talmude Babilônico atribui a escrita aos membros da Grande Assembleia."
+    },
+    "text": {
+      "en": "In Daniel 7:1–2, a narrator says Daniel recorded a dream, then Daniel recounts it in the first person.",
+      "pt": "Em Daniel 7:1–2, um narrador diz que Daniel registrou um sonho. Em seguida, Daniel o relata em primeira pessoa."
+    },
+    "assessment": {
+      "en": "The visions closely follow events under Antiochus IV. Many scholars see a later writer combining these visions with older court stories.",
+      "pt": "As visões acompanham de perto os acontecimentos do reinado de Antíoco IV. Muitos pesquisadores atribuem a um autor posterior a união dessas visões com relatos mais antigos da corte."
+    },
+    "sources": [
+      {
+        "title": "Babylonian Talmud · Bava Batra 15a.2–5",
+        "url": "https://www.sefaria.org/Bava_Batra.15a?with=Talmud"
+      },
+      {
+        "title": "NABRE · Daniel 7:1–2",
+        "url": "https://bible.usccb.org/bible/daniel/7"
+      },
+      {
+        "title": "Enter the Bible · Daniel, authorship",
+        "url": "https://enterthebible.org/courses/daniel/lessons/summary-of-daniel/"
+      },
+      {
+        "title": "NABRE · Daniel introduction",
+        "url": "https://bible.usccb.org/bible/daniel/0"
+      },
+      {
+        "title": "Lawrence M. Wills · The Lead up to Chanukah, Daniel 11, n. 4",
+        "url": "https://thetorah.com/article/the-lead-up-to-chanukah-in-the-book-of-daniel"
+      }
+    ]
+  },
+  "hos": {
+    "name": {
+      "en": "Hosea",
+      "pt": "Oseias"
+    },
+    "tradition": {
+      "en": "The collection is traditionally linked to Hosea, a prophet of the northern kingdom of Israel.",
+      "pt": "A tradição associa a coletânea a Oseias, profeta do reino do Norte, Israel."
+    },
+    "text": {
+      "en": "Hosea 1:1 names the prophet and his father Beeri. In 1:2–3 a narrator recounts Hosea’s marriage.",
+      "pt": "Oseias 1:1 identifica o profeta e seu pai, Beeri. Em 1:2–3, um narrador conta como Oseias se casou."
+    },
+    "assessment": {
+      "en": "Many of the sayings probably come from Hosea. The family narrative and recurring promises of hope at the ends of sections suggest editorial arrangement.",
+      "pt": "Muitos dos ditos provavelmente vêm de Oseias. A história da família e as promessas de esperança no fim de várias seções sugerem que alguém organizou o material."
+    },
+    "sources": [
+      {
+        "title": "NABRE · Hosea 1:1–3",
+        "url": "https://bible.usccb.org/bible/hosea/1"
+      },
+      {
+        "title": "Enter the Bible · Hosea, Who Wrote It?",
+        "url": "https://enterthebible.org/courses/hosea/lessons/summary-of-hosea/"
+      }
+    ]
+  },
+  "joel": {
+    "name": {
+      "en": "Joel",
+      "pt": "Joel"
+    },
+    "tradition": {
+      "en": "The prophetic tradition identifies Joel through his father, Pethuel.",
+      "pt": "A tradição profética identifica Joel pelo nome de seu pai, Petuel."
+    },
+    "text": {
+      "en": "Joel 1:1 names the recipient of the divine message. It gives no hometown or reigning king.",
+      "pt": "Joel 1:1 nomeia quem recebeu a mensagem divina. O versículo não informa a cidade de origem nem o rei da época."
+    },
+    "assessment": {
+      "en": "The prominence of priests and Temple rites helps locate the setting. It gives little basis for identifying Joel’s own occupation or the book’s compiler.",
+      "pt": "O destaque dado aos sacerdotes e aos ritos do Templo ajuda a situar o livro. Há poucos indícios sobre a ocupação de Joel ou sobre quem reuniu o texto."
+    },
+    "sources": [
+      {
+        "title": "NABRE · Joel 1:1, 13–14",
+        "url": "https://bible.usccb.org/bible/joel/1"
+      },
+      {
+        "title": "Enter the Bible · Joel, Who Wrote It?",
+        "url": "https://enterthebible.org/courses/joel/lessons/summary-of-joel/"
+      },
+      {
+        "title": "NABRE · Joel, introduction",
+        "url": "https://bible.usccb.org/bible/joel/0"
+      }
+    ]
+  },
+  "amos": {
+    "name": {
+      "en": "Amos",
+      "pt": "Amós"
+    },
+    "tradition": {
+      "en": "Tradition traces the messages to Amos, a herdsman called to prophesy in Israel.",
+      "pt": "A tradição associa as mensagens a Amós, pastor de rebanhos chamado a profetizar em Israel."
+    },
+    "text": {
+      "en": "In Amos 7:1 the speaker recounts a vision. In 7:10–15 a narrator describes Amos facing the priest Amaziah.",
+      "pt": "Em Amós 7:1, o profeta relata uma visão. Em 7:10–15, um narrador descreve o confronto entre Amós e o sacerdote Amasias."
+    },
+    "assessment": {
+      "en": "The shift in perspective and fragments of hymns among the speeches suggest that others arranged the collection. We cannot tell whether Amos wrote down his own words.",
+      "pt": "A mudança de perspectiva e os trechos de hinos entre os discursos sugerem que outras pessoas organizaram a coletânea. Não sabemos se Amós registrou suas próprias palavras."
+    },
+    "sources": [
+      {
+        "title": "NABRE · Amos 7:1–15",
+        "url": "https://bible.usccb.org/bible/amos/7"
+      },
+      {
+        "title": "Enter the Bible · Amos, Who Wrote It?",
+        "url": "https://enterthebible.org/courses/amos/lessons/summary-of-amos/"
+      }
+    ]
+  },
+  "obad": {
+    "name": {
+      "en": "Obadiah",
+      "pt": "Abdias"
+    },
+    "tradition": {
+      "en": "The title preserves the name Obadiah with no family or place of origin.",
+      "pt": "O título preserva o nome de Abdias sem informar sua família ou origem."
+    },
+    "text": {
+      "en": "Verse 1 calls the message about Edom a vision of Obadiah. Verses 11–14 describe the plunder of Jerusalem.",
+      "pt": "O versículo 1 apresenta a mensagem sobre Edom como uma visão de Abdias. Os versículos 11–14 descrevem o saque de Jerusalém."
+    },
+    "assessment": {
+      "en": "The accusations against Edom suggest a link to Jerusalem’s fall. No evidence securely identifies this prophet with any other biblical Obadiah.",
+      "pt": "As acusações contra Edom sugerem uma ligação com a queda de Jerusalém. Não há evidência segura de que o profeta seja algum dos outros personagens bíblicos chamados Abdias."
+    },
+    "sources": [
+      {
+        "title": "NABRE · Obadiah 1, 11–14",
+        "url": "https://bible.usccb.org/bible/obadiah/1"
+      },
+      {
+        "title": "Enter the Bible · Obadiah, Who Wrote It?",
+        "url": "https://enterthebible.org/courses/obadiah/lessons/summary-of-obadiah/"
+      }
+    ]
+  },
+  "jonah": {
+    "name": {
+      "en": "Jonah",
+      "pt": "Jonas"
+    },
+    "tradition": {
+      "en": "Some readers attribute the story to Jonah son of Amittai, a prophet also mentioned in 2 Kings 14:25.",
+      "pt": "Alguns leitores atribuem o relato a Jonas, filho de Amati, profeta também citado em 2 Reis 14:25."
+    },
+    "text": {
+      "en": "Jonah 1:1–3 describes the prophet’s call and flight in the third person. The narrator gives no name.",
+      "pt": "Jonas 1:1–3 relata em terceira pessoa o chamado e a fuga do profeta. O narrador não se identifica."
+    },
+    "assessment": {
+      "en": "Most scholars see an anonymous writer telling a later story about Jonah. Its language and treatment of foreigners fit a time well after the prophet lived.",
+      "pt": "A maioria dos estudiosos atribui a narrativa a um autor anônimo. A linguagem e a abordagem dos estrangeiros apontam para uma época bem posterior à vida do profeta."
+    },
+    "sources": [
+      {
+        "title": "NABRE · Jonah 1:1–3",
+        "url": "https://bible.usccb.org/bible/jonah/1"
+      },
+      {
+        "title": "Enter the Bible · Jonah, Who Wrote It?",
+        "url": "https://enterthebible.org/courses/jonah/lessons/summary-of-jonah/"
+      },
+      {
+        "title": "NABRE · 2 Kings 14:25",
+        "url": "https://bible.usccb.org/bible/2kings/14"
+      }
+    ]
+  },
+  "mic": {
+    "name": {
+      "en": "Micah",
+      "pt": "Miqueias"
+    },
+    "tradition": {
+      "en": "Tradition connects the book to Micah of Moresheth, a prophet in Judah.",
+      "pt": "A tradição liga o livro a Miqueias de Morasti, profeta de Judá."
+    },
+    "text": {
+      "en": "Micah 1:1 names three kings of Judah and identifies Samaria and Jerusalem as the subjects of the vision.",
+      "pt": "Miqueias 1:1 cita três reis de Judá e identifica Samaria e Jerusalém como tema da visão."
+    },
+    "assessment": {
+      "en": "Many speeches fit the Assyrian threat during Micah’s lifetime. Other passages reflect exile and recovery, and scholars disagree on how much comes from Micah himself.",
+      "pt": "Muitos discursos refletem a ameaça assíria na época de Miqueias. Outros trechos evocam o exílio e a restauração, e há debate sobre quanto do livro vem do próprio profeta."
+    },
+    "sources": [
+      {
+        "title": "NABRE · Micah 1:1",
+        "url": "https://bible.usccb.org/bible/micah/1"
+      },
+      {
+        "title": "Enter the Bible · Micah, Who Wrote It?",
+        "url": "https://enterthebible.org/courses/micah/lessons/summary-of-micah/"
+      },
+      {
+        "title": "NABRE · Micah, introduction",
+        "url": "https://bible.usccb.org/bible/micah/0"
+      }
+    ]
+  },
+  "nah": {
+    "name": {
+      "en": "Nahum",
+      "pt": "Naum"
+    },
+    "tradition": {
+      "en": "The title links the book to Nahum of Elkosh.",
+      "pt": "O título associa o livro a Naum de Elcós."
+    },
+    "text": {
+      "en": "Nahum 1:1 describes an oracle about Nineveh and names Nahum as the visionary.",
+      "pt": "Naum 1:1 apresenta um oráculo sobre Nínive e identifica Naum como aquele que teve a visão."
+    },
+    "assessment": {
+      "en": "The reference to the fall of Thebes in 3:8–10 helps date the poem. The prophet’s life and the identity of anyone who edited his work remain obscure.",
+      "pt": "A referência à queda de Tebas em 3:8–10 ajuda a datar o poema. Pouco se sabe sobre a vida do profeta ou sobre quem possa ter editado a obra."
+    },
+    "sources": [
+      {
+        "title": "NABRE · Nahum 1:1",
+        "url": "https://bible.usccb.org/bible/nahum/1"
+      },
+      {
+        "title": "Enter the Bible · Nahum, Who Wrote It?",
+        "url": "https://enterthebible.org/courses/nahum/lessons/summary-of-nahum/"
+      },
+      {
+        "title": "NABRE · Nahum 3:8–10",
+        "url": "https://bible.usccb.org/bible/nahum/3"
+      }
+    ]
+  },
+  "hab": {
+    "name": {
+      "en": "Habakkuk",
+      "pt": "Habacuque"
+    },
+    "tradition": {
+      "en": "Both the oracle and the prayer have circulated under Habakkuk’s name.",
+      "pt": "Tanto o oráculo quanto a oração circulam sob o nome de Habacuque."
+    },
+    "text": {
+      "en": "Habakkuk 1:1 attributes a vision to the prophet. A second heading in 3:1 introduces his prayer.",
+      "pt": "Habacuque 1:1 atribui uma visão ao profeta. Um segundo título, em 3:1, introduz sua oração."
+    },
+    "assessment": {
+      "en": "The Babylonian threat helps place the earliest material. Later editing is likely, and the two headings alone cannot establish who joined the sections.",
+      "pt": "A ameaça babilônica ajuda a situar os trechos mais antigos. É provável que tenha havido uma edição posterior, mas os dois títulos não revelam quem reuniu as partes."
+    },
+    "sources": [
+      {
+        "title": "NABRE · Habakkuk 3:1",
+        "url": "https://bible.usccb.org/bible/habakkuk/3"
+      },
+      {
+        "title": "Enter the Bible · Habakkuk, Who Wrote It?",
+        "url": "https://enterthebible.org/courses/habakkuk/lessons/summary-of-habakkuk/"
+      },
+      {
+        "title": "NABRE · Habakkuk 1:1",
+        "url": "https://bible.usccb.org/bible/habakkuk/1"
+      }
+    ]
+  },
+  "zeph": {
+    "name": {
+      "en": "Zephaniah",
+      "pt": "Sofonias"
+    },
+    "tradition": {
+      "en": "Zephaniah’s unusually long genealogy has led some readers to propose royal ancestry.",
+      "pt": "A genealogia de Sofonias, mais longa que o habitual, levou alguns leitores a sugerir uma origem real."
+    },
+    "text": {
+      "en": "Zephaniah 1:1 traces his family back to Hezekiah and dates the message to Josiah’s reign.",
+      "pt": "Sofonias 1:1 remonta a linhagem do profeta até Ezequias e situa a mensagem no reinado de Josias."
+    },
+    "assessment": {
+      "en": "The heading gives Hezekiah no royal title. Identifying this ancestor with King Hezekiah remains uncertain, as does the prophet’s role in compiling the book.",
+      "pt": "O título não apresenta Ezequias como rei. É incerto se esse antepassado era o rei Ezequias e qual foi o papel do profeta na organização do livro."
+    },
+    "sources": [
+      {
+        "title": "NABRE · Zephaniah 1:1",
+        "url": "https://bible.usccb.org/bible/zephaniah/1"
+      },
+      {
+        "title": "Enter the Bible · Zephaniah, Who Wrote It?",
+        "url": "https://enterthebible.org/courses/zephaniah/lessons/summary-of-zephaniah/"
+      }
+    ]
+  },
+  "hag": {
+    "name": {
+      "en": "Haggai",
+      "pt": "Ageu"
+    },
+    "tradition": {
+      "en": "The book preserves messages attributed to Haggai, whom Ezra 5:1 also names as a prophet.",
+      "pt": "O livro preserva mensagens atribuídas a Ageu, também citado como profeta em Esdras 5:1."
+    },
+    "text": {
+      "en": "Haggai 1:1 dates a message to the reign of Darius. In 1:12–14 a narrator recounts the people’s response.",
+      "pt": "Ageu 1:1 situa uma mensagem no reinado de Dario. Em 1:12–14, um narrador relata a reação do povo."
+    },
+    "assessment": {
+      "en": "The dated speeches give Haggai a prominent voice in the rebuilding of the Temple. The person who arranged them within the narrative remains unknown.",
+      "pt": "Os discursos datados destacam a atuação de Ageu na reconstrução do Templo. Não sabemos quem os organizou na narrativa."
+    },
+    "sources": [
+      {
+        "title": "NABRE · Haggai 1:1–14",
+        "url": "https://bible.usccb.org/bible/haggai/1"
+      },
+      {
+        "title": "Enter the Bible · Haggai, Who Wrote It?",
+        "url": "https://enterthebible.org/courses/haggai/lessons/summary-of-haggai/"
+      },
+      {
+        "title": "NABRE · Ezra 5:1",
+        "url": "https://bible.usccb.org/bible/ezra/5"
+      }
+    ]
+  },
+  "zech": {
+    "name": {
+      "en": "Zechariah",
+      "pt": "Zacarias"
+    },
+    "tradition": {
+      "en": "The entire collection bears the name of Zechariah, a contemporary of Haggai.",
+      "pt": "A coletânea inteira leva o nome de Zacarias, contemporâneo de Ageu."
+    },
+    "text": {
+      "en": "Zechariah 1:1 identifies the prophet by his father and grandfather. New headings at 9:1 and 12:1 introduce oracles without naming a speaker.",
+      "pt": "Zacarias 1:1 identifica o profeta pelo pai e pelo avô. Novos títulos em 9:1 e 12:1 introduzem oráculos sem nomear o profeta."
+    },
+    "assessment": {
+      "en": "Changes in style and the reference to Greeks in 9:13 lead many scholars to place chapters 9–14 with later writers. Their identities remain uncertain.",
+      "pt": "Mudanças de estilo e a menção aos gregos em 9:13 levam muitos estudiosos a atribuir os capítulos 9–14 a autores posteriores. Suas identidades continuam incertas."
+    },
+    "sources": [
+      {
+        "title": "NABRE · Zechariah 1:1",
+        "url": "https://bible.usccb.org/bible/zechariah/1"
+      },
+      {
+        "title": "Enter the Bible · Zechariah, Who Wrote It?",
+        "url": "https://enterthebible.org/courses/zechariah/lessons/summary-of-zechariah/"
+      },
+      {
+        "title": "NABRE · Zechariah, introduction",
+        "url": "https://bible.usccb.org/bible/zechariah/0"
+      },
+      {
+        "title": "NABRE · Zechariah 9:1, 13",
+        "url": "https://bible.usccb.org/bible/zechariah/9"
+      },
+      {
+        "title": "NABRE · Zechariah 12:1",
+        "url": "https://bible.usccb.org/bible/zechariah/12"
+      }
+    ]
+  },
+  "mal": {
+    "name": {
+      "en": "Malachi",
+      "pt": "Malaquias"
+    },
+    "tradition": {
+      "en": "Tradition reads Malachi as a prophet’s name. The same Hebrew word can mean “my messenger.”",
+      "pt": "A tradição lê Malaquias como nome de um profeta. A mesma palavra hebraica pode significar “meu mensageiro”."
+    },
+    "text": {
+      "en": "Malachi 1:1 introduces the oracle through Malachi. In 3:1 God promises to send “my messenger.”",
+      "pt": "Malaquias 1:1 apresenta o oráculo transmitido por Malaquias. Em 3:1, Deus promete enviar “meu mensageiro”."
+    },
+    "assessment": {
+      "en": "The repeated wording suggests the name may be a title or a pen name. The book gives no biography that could settle the question.",
+      "pt": "A repetição sugere que o nome possa ser um título ou pseudônimo. O livro não traz dados biográficos que resolvam a questão."
+    },
+    "sources": [
+      {
+        "title": "NABRE · Malachi 1:1",
+        "url": "https://bible.usccb.org/bible/malachi/1"
+      },
+      {
+        "title": "Enter the Bible · Malachi, Who Wrote It?",
+        "url": "https://enterthebible.org/courses/malachi/lessons/summary-of-malachi/"
+      },
+      {
+        "title": "NABRE · Malachi 3:1",
+        "url": "https://bible.usccb.org/bible/malachi/3"
+      }
+    ]
+  },
+  "tob": {
+    "name": {
+      "en": "Anonymous",
+      "pt": "Anônimo"
+    },
+    "tradition": {
+      "en": "The book takes its name from Tobit, the father whose family the story follows.",
+      "pt": "O título remete a Tobit, o pai da família cuja história o livro conta."
+    },
+    "text": {
+      "en": "Tobit 1:1 introduces him in the third person. In 1:3 Tobit begins to tell his own story.",
+      "pt": "Tobias 1:1 apresenta Tobit em terceira pessoa. Em 1:3, ele começa a contar a própria história."
+    },
+    "assessment": {
+      "en": "The shifts in voice and the weaving of prayers and folklore into the plot suggest a crafted family tale. The identity of its Jewish author is unknown.",
+      "pt": "As mudanças de voz e a combinação de orações e contos populares sugerem uma narrativa familiar cuidadosamente elaborada. Desconhecemos a identidade do autor judeu."
+    },
+    "sources": [
+      {
+        "title": "NABRE · Tobit 1:1–3",
+        "url": "https://bible.usccb.org/bible/tobit/1"
+      },
+      {
+        "title": "NABRE · Tobit, introduction",
+        "url": "https://bible.usccb.org/bible/tobit/0?bk=Tobit&ch="
+      }
+    ]
+  },
+  "jdt": {
+    "name": {
+      "en": "Anonymous",
+      "pt": "Anônimo"
+    },
+    "tradition": {
+      "en": "The title honors Judith, the widow at the center of the story. The storyteller remains unnamed.",
+      "pt": "O título homenageia Judite, a viúva que protagoniza a história. Quem conta a história não se identifica."
+    },
+    "text": {
+      "en": "Judith 1:1 opens with a narrator placing Nebuchadnezzar on the Assyrian throne in Nineveh.",
+      "pt": "Em Judite 1:1, o narrador apresenta Nabucodonosor como rei dos assírios em Nínive."
+    },
+    "assessment": {
+      "en": "The story combines details from different empires and periods. Many scholars read it as historical fiction by an unknown writer exploring how Israel might be saved.",
+      "pt": "A narrativa combina detalhes de impérios e épocas diferentes. Muitos estudiosos a leem como uma ficção histórica de autoria desconhecida sobre a salvação de Israel."
+    },
+    "sources": [
+      {
+        "title": "NABRE · Judith 1:1",
+        "url": "https://bible.usccb.org/bible/judith/1"
+      },
+      {
+        "title": "NABRE · Judith, introduction",
+        "url": "https://bible.usccb.org/bible/judith/0"
+      }
+    ]
+  },
+  "1macc": {
+    "name": {
+      "en": "Anonymous",
+      "pt": "Anônimo"
+    },
+    "tradition": {
+      "en": "The title recalls Judas Maccabeus, a leader of the revolt. The historian remains unnamed.",
+      "pt": "O título remete a Judas Macabeu, líder da revolta. O historiador não se identifica."
+    },
+    "text": {
+      "en": "In 1 Maccabees 16:23–24 the narrator points readers to a separate record of John’s high priesthood.",
+      "pt": "Em 1 Macabeus 16:23–24, o narrador remete o leitor a outro registro sobre o período de João como sumo sacerdote."
+    },
+    "assessment": {
+      "en": "Knowledge of local events suggests a Jewish writer in Judea. The surviving Greek translation preserves turns of phrase that point to a Hebrew original.",
+      "pt": "O conhecimento dos acontecimentos locais sugere um autor judeu da Judeia. A tradução grega preserva expressões que apontam para um original hebraico."
+    },
+    "sources": [
+      {
+        "title": "NABRE · 1 Maccabees 16:23–24",
+        "url": "https://bible.usccb.org/bible/1maccabees/16"
+      },
+      {
+        "title": "NABRE · 1 Maccabees, introduction",
+        "url": "https://bible.usccb.org/bible/1maccabees/0"
+      }
+    ]
+  },
+  "2macc": {
+    "name": {
+      "en": "Anonymous abridger",
+      "pt": "Compilador anônimo"
+    },
+    "tradition": {
+      "en": "Jason of Cyrene receives credit for the longer work behind this account. The person who condensed it gives no name.",
+      "pt": "Jasão de Cirene recebe o crédito pela obra mais extensa que serviu de base ao relato. Quem a resumiu não se identifica."
+    },
+    "text": {
+      "en": "In 2 Maccabees 2:23–26 the writer describes combining Jason’s five volumes into one for a wider readership.",
+      "pt": "Em 2 Macabeus 2:23–26, o autor explica que condensou os cinco volumes de Jasão em um só para facilitar a leitura."
+    },
+    "assessment": {
+      "en": "The preface distinguishes the two writers. Since Jason’s work has not survived, we cannot measure how extensively the abridger reshaped it.",
+      "pt": "O prefácio distingue os dois autores. Como a obra de Jasão se perdeu, não sabemos até que ponto o compilador a modificou."
+    },
+    "sources": [
+      {
+        "title": "NABRE · 2 Maccabees 2:23–26",
+        "url": "https://bible.usccb.org/bible/2maccabees/2"
+      },
+      {
+        "title": "New American Bible · 2 Maccabees, introduction",
+        "url": "https://www.vatican.va/archive/ENG0839/_PE4.HTM"
+      }
+    ]
+  },
+  "wis": {
+    "name": {
+      "en": "Solomon",
+      "pt": "Salomão"
+    },
+    "tradition": {
+      "en": "The traditional title Wisdom of Solomon links the teaching to Israel’s model of a wise king.",
+      "pt": "O título tradicional Sabedoria de Salomão associa o ensinamento ao rei que simboliza a sabedoria em Israel."
+    },
+    "text": {
+      "en": "In Wisdom 9:7–8 the speaker recalls being chosen as king and charged with building the Temple, without giving his name.",
+      "pt": "Em Sabedoria 9:7–8, quem fala recorda que foi escolhido como rei e recebeu a missão de construir o Templo, sem dizer seu nome."
+    },
+    "assessment": {
+      "en": "The author writes in Greek using patterns of Hebrew poetry. Scholars often see a Jewish writer from Alexandria speaking in Solomon’s voice.",
+      "pt": "O autor escreve em grego e usa formas da poesia hebraica. Muitos estudiosos veem na voz de Salomão um recurso literário de um autor judeu, possivelmente de Alexandria."
+    },
+    "sources": [
+      {
+        "title": "NABRE · Wisdom 9:7–8",
+        "url": "https://bible.usccb.org/bible/wisdom/9"
+      },
+      {
+        "title": "NABRE · Wisdom, introduction",
+        "url": "https://bible.usccb.org/bible/wisdom/0"
+      }
+    ]
+  },
+  "sir": {
+    "name": {
+      "en": "Ben Sira",
+      "pt": "Ben Sira"
+    },
+    "tradition": {
+      "en": "The traditional name Ben Sira identifies a Jewish teacher from Jerusalem, also known as Jesus son of Sira.",
+      "pt": "O nome tradicional Ben Sira identifica um mestre judeu de Jerusalém, também chamado Jesus, filho de Sirá."
+    },
+    "text": {
+      "en": "In Sirach 50:27 the speaker names himself as the writer. The Greek foreword identifies the translator as his grandson.",
+      "pt": "Em Eclesiástico 50:27, o autor se identifica. No prólogo grego, o tradutor se apresenta como neto do autor."
+    },
+    "assessment": {
+      "en": "The signature and the grandson’s account support the attribution. Surviving Hebrew manuscripts allow comparison with the later Greek translation.",
+      "pt": "A assinatura e o relato do neto sustentam a atribuição. Os manuscritos hebraicos preservados permitem comparar o texto com a tradução grega posterior."
+    },
+    "sources": [
+      {
+        "title": "NABRE · Sirach 50:27",
+        "url": "https://bible.usccb.org/bible/sirach/50"
+      },
+      {
+        "title": "NABRE · Sirach, introduction",
+        "url": "https://bible.usccb.org/bible/sirach/0"
+      }
+    ]
+  },
+  "bar": {
+    "name": {
+      "en": "Baruch",
+      "pt": "Baruc"
+    },
+    "tradition": {
+      "en": "Tradition associates the book with Baruch son of Neriah, Jeremiah’s scribe.",
+      "pt": "A tradição associa o livro a Baruc, filho de Nerias e escriba de Jeremias."
+    },
+    "text": {
+      "en": "Baruch 1:1–3 presents Baruch writing a scroll in Babylon and reading it to the exiles. In the Catholic arrangement, 6:1 introduces a letter attributed to Jeremiah.",
+      "pt": "Baruc 1:1–3 apresenta Baruc como autor de um rolo escrito na Babilônia e lido aos exilados. Na divisão católica, 6:1 introduz uma carta atribuída a Jeremias."
+    },
+    "assessment": {
+      "en": "The distinct compositions and the separate circulation of the letter in Greek manuscripts suggest a later collection. Its editors remain unidentified.",
+      "pt": "Os textos de gêneros diversos e a circulação da carta em separado nos manuscritos gregos sugerem uma coletânea posterior. Não sabemos quem a organizou."
+    },
+    "sources": [
+      {
+        "title": "NABRE · Baruch 1:1–3",
+        "url": "https://bible.usccb.org/bible/baruch/1"
+      },
+      {
+        "title": "NABRE · Baruch, introduction",
+        "url": "https://bible.usccb.org/bible/baruch/0"
+      },
+      {
+        "title": "NABRE · Baruch 6:1",
+        "url": "https://bible.usccb.org/bible/baruch/6"
+      },
+      {
+        "title": "NABRE · Jeremiah 36:4",
+        "url": "https://bible.usccb.org/bible/jeremiah/36"
+      }
+    ]
+  },
+  "matt": {
+    "name": {
+      "en": "Matthew",
+      "pt": "Mateus"
+    },
+    "tradition": {
+      "en": "Early Christian tradition credits the apostle Matthew, a tax collector.",
+      "pt": "A tradição cristã antiga atribui o evangelho ao apóstolo Mateus, cobrador de impostos."
+    },
+    "text": {
+      "en": "The narrator describes Matthew’s call in 9:9 and lists him among the Twelve in 10:3 without claiming his identity.",
+      "pt": "O narrador conta o chamado de Mateus em 9:9 e o inclui entre os Doze em 10:3, sem se identificar com ele."
+    },
+    "assessment": {
+      "en": "Extensive revisions of Mark suggest a writer working with earlier accounts. Most scholars leave the author unnamed.",
+      "pt": "As muitas adaptações de Marcos indicam que o autor trabalhou com relatos anteriores. Para a maioria dos estudiosos, sua identidade permanece desconhecida."
+    },
+    "sources": [
+      {
+        "title": "USCCB · Matthew, introduction",
+        "url": "https://bible.usccb.org/bible/matthew/0"
+      },
+      {
+        "title": "Open Yale Courses · Dale Martin, RLST 152, lecture 2",
+        "url": "https://oyc.yale.edu/religious-studies/rlst-152/lecture-2"
+      },
+      {
+        "title": "Yale Bible Study · Matthew, introduction, p. 1",
+        "url": "https://yalebiblestudy.org/wp-content/uploads/2020/01/Matthew-Introduction-Study-Guide.pdf#page=1"
+      },
+      {
+        "title": "USCCB · Matthew 9",
+        "url": "https://bible.usccb.org/bible/matthew/9"
+      },
+      {
+        "title": "USCCB · Matthew 10",
+        "url": "https://bible.usccb.org/bible/matthew/10"
+      }
+    ]
+  },
+  "mark": {
+    "name": {
+      "en": "Mark",
+      "pt": "Marcos"
+    },
+    "tradition": {
+      "en": "Papias described Mark as Peter’s interpreter. Some readers identify him with John Mark in Acts.",
+      "pt": "Papias descreveu Marcos como intérprete de Pedro. Alguns o identificam com João Marcos, mencionado em Atos."
+    },
+    "text": {
+      "en": "The opening in 1:1 names Jesus as its subject and leaves the narrator anonymous. Manuscripts preserve different endings after 16:8.",
+      "pt": "A abertura em 1:1 apresenta Jesus e deixa o narrador anônimo. Os manuscritos preservam finais diferentes depois de 16:8."
+    },
+    "assessment": {
+      "en": "The writer shaped earlier stories into a narrative. Neither his identity nor the extent of Peter’s contribution can be established.",
+      "pt": "O autor organizou relatos anteriores em uma narrativa. Sua identidade e a participação de Pedro continuam incertas."
+    },
+    "sources": [
+      {
+        "title": "USCCB · Mark, introduction",
+        "url": "https://bible.usccb.org/bible/mark/0"
+      },
+      {
+        "title": "Open Yale Courses · Dale Martin, RLST 152, lecture 2",
+        "url": "https://oyc.yale.edu/religious-studies/rlst-152/lecture-2"
+      },
+      {
+        "title": "Enter the Bible · Mark, authorship",
+        "url": "https://enterthebible.org/courses/mark/lessons/summary-of-mark/"
+      },
+      {
+        "title": "USCCB · Mark 1",
+        "url": "https://bible.usccb.org/bible/mark/1"
+      },
+      {
+        "title": "USCCB · Mark 16",
+        "url": "https://bible.usccb.org/bible/mark/16"
+      }
+    ]
+  },
+  "luke": {
+    "name": {
+      "en": "Luke",
+      "pt": "Lucas"
+    },
+    "tradition": {
+      "en": "From the late second century, Christians attributed this Gospel and Acts to Luke, a physician and companion of Paul.",
+      "pt": "Desde o fim do século II, cristãos atribuem este evangelho e Atos a Lucas, médico e companheiro de Paulo."
+    },
+    "text": {
+      "en": "In 1:1–4 an unnamed writer addresses Theophilus and describes investigating traditions that came from eyewitnesses.",
+      "pt": "Em 1:1–4, o autor se dirige a Teófilo e conta que investigou relatos transmitidos por testemunhas, sem dizer seu nome."
+    },
+    "assessment": {
+      "en": "The preface and the use of Mark point to a later compiler. The link to Paul’s companion remains uncertain.",
+      "pt": "O prefácio e o uso de Marcos apontam para alguém que reuniu fontes de uma geração anterior. A identificação com o companheiro de Paulo continua incerta."
+    },
+    "sources": [
+      {
+        "title": "USCCB · Luke, introduction",
+        "url": "https://bible.usccb.org/bible/luke/0"
+      },
+      {
+        "title": "Open Yale Courses · Dale Martin, RLST 152, lecture 2",
+        "url": "https://oyc.yale.edu/religious-studies/rlst-152/lecture-2"
+      },
+      {
+        "title": "Yale Bible Study · Acts, introduction, p. 1",
+        "url": "https://yalebiblestudy.org/wp-content/uploads/2019/09/Book-of-Acts-Introduction-Study-Guide.pdf#page=1"
+      },
+      {
+        "title": "USCCB · Luke 1",
+        "url": "https://bible.usccb.org/bible/luke/1"
+      }
+    ]
+  },
+  "john": {
+    "name": {
+      "en": "John",
+      "pt": "João"
+    },
+    "tradition": {
+      "en": "Christian tradition identifies the beloved disciple with John, son of Zebedee, and credits him with the Gospel.",
+      "pt": "A tradição cristã identifica o discípulo amado com João, filho de Zebedeu, e lhe atribui o evangelho."
+    },
+    "text": {
+      "en": "In 21:20–24 a group speaking as “we” vouches for the unnamed disciple’s testimony and credits him with writing.",
+      "pt": "Em 21:20–24, a voz de um grupo confirma o testemunho do discípulo anônimo e lhe atribui a escrita."
+    },
+    "assessment": {
+      "en": "The change of voice may reflect an editor preserving a witness’s account. The disciple’s identity remains disputed.",
+      "pt": "A mudança de voz pode indicar que um editor preservou o relato de uma testemunha. A identidade do discípulo continua em debate."
+    },
+    "sources": [
+      {
+        "title": "USCCB · John, introduction",
+        "url": "https://bible.usccb.org/bible/john/0"
+      },
+      {
+        "title": "Open Yale Courses · Dale Martin, RLST 152, lecture 2",
+        "url": "https://oyc.yale.edu/religious-studies/rlst-152/lecture-2"
+      },
+      {
+        "title": "Yale Bible Study · John, introduction",
+        "url": "https://yalebiblestudy.org/courses/the-gospel-of-john/lessons/introduction-to-the-course-10/"
+      },
+      {
+        "title": "USCCB · John 21",
+        "url": "https://bible.usccb.org/bible/john/21"
+      }
+    ]
+  },
+  "acts": {
+    "name": {
+      "en": "Luke",
+      "pt": "Lucas"
+    },
+    "tradition": {
+      "en": "Early Christians linked Acts to Luke, the companion of Paul also credited with the third Gospel.",
+      "pt": "Os primeiros cristãos associaram Atos a Lucas, companheiro de Paulo a quem também atribuíram o terceiro evangelho."
+    },
+    "text": {
+      "en": "The writer recalls a first book for Theophilus in 1:1. The journey to Macedonia shifts into “we” in 16:10.",
+      "pt": "Em 1:1, o autor menciona um primeiro livro dirigido a Teófilo. Na viagem à Macedônia, passa a usar “nós” em 16:10."
+    },
+    "assessment": {
+      "en": "The matching dedications strongly link Acts with Luke’s Gospel. The travel passages alone cannot establish who wrote them.",
+      "pt": "As dedicatórias semelhantes ligam Atos ao Evangelho de Lucas. Os relatos de viagem, por si sós, não identificam o autor."
+    },
+    "sources": [
+      {
+        "title": "USCCB · Acts, introduction",
+        "url": "https://bible.usccb.org/bible/acts/0"
+      },
+      {
+        "title": "Yale Bible Study · Acts, introduction, p. 1",
+        "url": "https://yalebiblestudy.org/wp-content/uploads/2019/09/Book-of-Acts-Introduction-Study-Guide.pdf#page=1"
+      },
+      {
+        "title": "USCCB · Luke, introduction",
+        "url": "https://bible.usccb.org/bible/luke/0"
+      },
+      {
+        "title": "USCCB · Luke 1",
+        "url": "https://bible.usccb.org/bible/luke/1"
+      },
+      {
+        "title": "USCCB · Acts 1",
+        "url": "https://bible.usccb.org/bible/acts/1"
+      },
+      {
+        "title": "USCCB · Acts 16",
+        "url": "https://bible.usccb.org/bible/acts/16"
+      }
+    ]
+  },
+  "rom": {
+    "name": {
+      "en": "Paul",
+      "pt": "Paulo"
+    },
+    "tradition": {
+      "en": "Christian tradition counts Romans among Paul’s letters, with a scribe involved in its production.",
+      "pt": "A tradição cristã inclui Romanos entre as cartas de Paulo, com a participação de um escriba."
+    },
+    "text": {
+      "en": "Paul introduces himself in 1:1. In 16:22 Tertius adds his own greeting as the person who wrote the letter down.",
+      "pt": "Paulo se apresenta em 1:1. Em 16:22, Tércio acrescenta sua saudação e se identifica como quem pôs a carta por escrito."
+    },
+    "assessment": {
+      "en": "Scholars widely accept Paul’s authorship. The greeting leaves open how much freedom Tertius had in wording the letter.",
+      "pt": "Há amplo consenso sobre a autoria de Paulo. A saudação deixa em aberto quanta liberdade Tércio teve na escolha das palavras."
+    },
+    "sources": [
+      {
+        "title": "USCCB · Romans, introduction",
+        "url": "https://bible.usccb.org/bible/romans/0"
+      },
+      {
+        "title": "Open Yale Courses · Dale Martin, RLST 152, lecture 14",
+        "url": "https://oyc.yale.edu/religious-studies/rlst-152/lecture-14"
+      },
+      {
+        "title": "USCCB · Romans 1",
+        "url": "https://bible.usccb.org/bible/romans/1"
+      },
+      {
+        "title": "USCCB · Romans 16",
+        "url": "https://bible.usccb.org/bible/romans/16"
+      }
+    ]
+  },
+  "1cor": {
+    "name": {
+      "en": "Paul",
+      "pt": "Paulo"
+    },
+    "tradition": {
+      "en": "Tradition credits Paul, who founded the community at Corinth.",
+      "pt": "A tradição atribui a carta a Paulo, fundador da comunidade de Corinto."
+    },
+    "text": {
+      "en": "Paul and Sosthenes appear together in 1:1. Paul identifies the greeting in 16:21 as handwritten by him.",
+      "pt": "Paulo e Sóstenes aparecem juntos em 1:1. Em 16:21, Paulo diz ter escrito a saudação de próprio punho."
+    },
+    "assessment": {
+      "en": "The personal closing and replies to local questions fit Paul’s role. Scholars widely accept his authorship, while Sosthenes’s contribution is unclear.",
+      "pt": "A despedida pessoal e as respostas a questões locais condizem com a atuação de Paulo. Sua autoria é amplamente aceita, mas a participação de Sóstenes é incerta."
+    },
+    "sources": [
+      {
+        "title": "USCCB · 1 Corinthians, introduction",
+        "url": "https://bible.usccb.org/bible/1corinthians/0"
+      },
+      {
+        "title": "Open Yale Courses · Dale Martin, RLST 152, lecture 14",
+        "url": "https://oyc.yale.edu/religious-studies/rlst-152/lecture-14"
+      },
+      {
+        "title": "USCCB · 1 Corinthians 1:1–3",
+        "url": "https://bible.usccb.org/bible/readings/011826.cfm"
+      },
+      {
+        "title": "USCCB · 1 Corinthians 16",
+        "url": "https://bible.usccb.org/bible/1corinthians/16"
+      }
+    ]
+  },
+  "2cor": {
+    "name": {
+      "en": "Paul",
+      "pt": "Paulo"
+    },
+    "tradition": {
+      "en": "Tradition preserves this correspondence with Corinth as one letter from Paul.",
+      "pt": "A tradição preserva essa correspondência com Corinto como uma única carta de Paulo."
+    },
+    "text": {
+      "en": "The greeting names Paul and Timothy in 1:1. Paul makes a personal appeal in 10:1.",
+      "pt": "A saudação em 1:1 menciona Paulo e Timóteo. Em 10:1, Paulo faz um apelo pessoal."
+    },
+    "assessment": {
+      "en": "Scholars generally accept Paul’s authorship. The change of tone in chapter 10 raises the possibility that several letters were combined.",
+      "pt": "Em geral, os estudiosos aceitam a autoria de Paulo. A mudança de tom no capítulo 10 sugere que várias cartas podem ter sido reunidas."
+    },
+    "sources": [
+      {
+        "title": "USCCB · 2 Corinthians, introduction",
+        "url": "https://bible.usccb.org/bible/2corinthians/0"
+      },
+      {
+        "title": "Open Yale Courses · Dale Martin, RLST 152, lecture 14",
+        "url": "https://oyc.yale.edu/religious-studies/rlst-152/lecture-14"
+      },
+      {
+        "title": "USCCB · 2 Corinthians 1",
+        "url": "https://bible.usccb.org/bible/2corinthians/1"
+      },
+      {
+        "title": "USCCB · 2 Corinthians 10",
+        "url": "https://bible.usccb.org/bible/2corinthians/10"
+      }
+    ]
+  },
+  "gal": {
+    "name": {
+      "en": "Paul",
+      "pt": "Paulo"
+    },
+    "tradition": {
+      "en": "Christian tradition attributes this defense of Paul’s mission to the apostle himself.",
+      "pt": "A tradição cristã atribui a defesa da missão de Paulo ao próprio apóstolo."
+    },
+    "text": {
+      "en": "Paul names himself in 1:1 and recounts his earlier persecution of the church in 1:13. In 6:11 he draws attention to his handwriting.",
+      "pt": "Paulo se apresenta em 1:1 e relata em 1:13 que antes perseguia a igreja. Em 6:11, chama a atenção para sua caligrafia."
+    },
+    "assessment": {
+      "en": "The personal history and closing support the broad scholarly agreement that Paul wrote the letter.",
+      "pt": "O relato pessoal e a despedida reforçam o amplo consenso de que Paulo escreveu a carta."
+    },
+    "sources": [
+      {
+        "title": "USCCB · Galatians, introduction",
+        "url": "https://bible.usccb.org/bible/galatians/0"
+      },
+      {
+        "title": "Open Yale Courses · Dale Martin, RLST 152, lecture 14",
+        "url": "https://oyc.yale.edu/religious-studies/rlst-152/lecture-14"
+      },
+      {
+        "title": "USCCB · Galatians 1",
+        "url": "https://bible.usccb.org/bible/galatians/1"
+      },
+      {
+        "title": "USCCB · Galatians 6",
+        "url": "https://bible.usccb.org/bible/galatians/6"
+      }
+    ]
+  },
+  "eph": {
+    "name": {
+      "en": "Paul",
+      "pt": "Paulo"
+    },
+    "tradition": {
+      "en": "Christian tradition places Ephesians among the letters Paul sent from prison.",
+      "pt": "A tradição cristã inclui Efésios entre as cartas que Paulo enviou da prisão."
+    },
+    "text": {
+      "en": "The opening in 1:1 identifies Paul as an apostle. In 3:1 he presents himself as a prisoner on behalf of the Gentiles.",
+      "pt": "A abertura em 1:1 identifica Paulo como apóstolo. Em 3:1, ele se apresenta como prisioneiro em favor dos gentios."
+    },
+    "assessment": {
+      "en": "Many scholars see a later follower expanding on Paul’s ideas because of the distinctive style and close parallels with Colossians. Others defend Paul’s authorship.",
+      "pt": "O estilo próprio e os paralelos com Colossenses levam muitos estudiosos a propor que um discípulo desenvolveu as ideias de Paulo. Outros defendem a autoria do apóstolo."
+    },
+    "sources": [
+      {
+        "title": "USCCB · Ephesians, introduction",
+        "url": "https://bible.usccb.org/bible/ephesians/0"
+      },
+      {
+        "title": "Open Yale Courses · Dale Martin, RLST 152, lecture 14",
+        "url": "https://oyc.yale.edu/religious-studies/rlst-152/lecture-14"
+      },
+      {
+        "title": "USCCB · Ephesians 1",
+        "url": "https://bible.usccb.org/bible/ephesians/1"
+      },
+      {
+        "title": "USCCB · Ephesians 3",
+        "url": "https://bible.usccb.org/bible/ephesians/3"
+      }
+    ]
+  },
+  "phil": {
+    "name": {
+      "en": "Paul",
+      "pt": "Paulo"
+    },
+    "tradition": {
+      "en": "Tradition credits Paul during an imprisonment, though the location is debated.",
+      "pt": "A tradição atribui a carta a Paulo durante uma de suas prisões, em local incerto."
+    },
+    "text": {
+      "en": "Paul and Timothy send greetings in 1:1. In 4:18 the writer acknowledges a gift delivered by Epaphroditus.",
+      "pt": "Paulo e Timóteo enviam saudações em 1:1. Em 4:18, o autor confirma que recebeu uma oferta entregue por Epafrodito."
+    },
+    "assessment": {
+      "en": "Scholars generally accept Paul’s authorship. Abrupt transitions prompt debate over whether the text combines several notes from him.",
+      "pt": "Há amplo consenso sobre a autoria de Paulo. As transições bruscas geram debate sobre a possível reunião de vários bilhetes dele."
+    },
+    "sources": [
+      {
+        "title": "USCCB · Philippians, introduction",
+        "url": "https://bible.usccb.org/bible/philippians/0"
+      },
+      {
+        "title": "Open Yale Courses · Dale Martin, RLST 152, lecture 14",
+        "url": "https://oyc.yale.edu/religious-studies/rlst-152/lecture-14"
+      },
+      {
+        "title": "Yale Bible Study · Galatians and Philippians, introduction",
+        "url": "https://yalebiblestudy.org/courses/galatians-philippians/lessons/introduction-to-the-course-7/"
+      },
+      {
+        "title": "USCCB · Philippians 1",
+        "url": "https://bible.usccb.org/bible/philippians/1"
+      },
+      {
+        "title": "USCCB · Philippians 4",
+        "url": "https://bible.usccb.org/bible/philippians/4"
+      }
+    ]
+  },
+  "col": {
+    "name": {
+      "en": "Paul",
+      "pt": "Paulo"
+    },
+    "tradition": {
+      "en": "Tradition attributes Colossians to Paul writing from prison with Timothy at his side.",
+      "pt": "A tradição atribui Colossenses a Paulo, na prisão, com Timóteo a seu lado."
+    },
+    "text": {
+      "en": "The greeting names Paul and Timothy in 1:1. The final greeting in 4:18 claims Paul’s own handwriting.",
+      "pt": "A abertura em 1:1 menciona Paulo e Timóteo. Em 4:18, Paulo diz ter escrito a saudação final de próprio punho."
+    },
+    "assessment": {
+      "en": "Names shared with Philemon support a link to Paul. Distinctive language about Christ and the church leads some scholars to propose a disciple.",
+      "pt": "Nomes em comum com Filemom reforçam o vínculo com Paulo. A linguagem sobre Cristo e a igreja leva alguns estudiosos a propor a autoria de um discípulo."
+    },
+    "sources": [
+      {
+        "title": "USCCB · Colossians, introduction",
+        "url": "https://bible.usccb.org/bible/colossians/0"
+      },
+      {
+        "title": "Open Yale Courses · Dale Martin, RLST 152, lecture 14",
+        "url": "https://oyc.yale.edu/religious-studies/rlst-152/lecture-14"
+      },
+      {
+        "title": "Enter the Bible · Colossians, authorship",
+        "url": "https://enterthebible.org/courses/colossians/lessons/summary-of-colossians/"
+      },
+      {
+        "title": "Early Christian Writings · Colossians, discussion of Philemon",
+        "url": "https://earlychristianwritings.com/colossians.html"
+      },
+      {
+        "title": "USCCB · Colossians 1",
+        "url": "https://bible.usccb.org/bible/colossians/1"
+      },
+      {
+        "title": "USCCB · Colossians 4",
+        "url": "https://bible.usccb.org/bible/colossians/4"
+      }
+    ]
+  },
+  "1thess": {
+    "name": {
+      "en": "Paul",
+      "pt": "Paulo"
+    },
+    "tradition": {
+      "en": "Tradition credits Paul as the leading voice of a missionary team.",
+      "pt": "A tradição atribui a carta a Paulo, a voz principal de uma equipe de missionários."
+    },
+    "text": {
+      "en": "Paul, Silvanus and Timothy appear together in 1:1. In 2:18 Paul speaks for himself about wanting to return.",
+      "pt": "Paulo, Silvano e Timóteo aparecem juntos em 1:1. Em 2:18, Paulo fala em nome próprio sobre o desejo de voltar."
+    },
+    "assessment": {
+      "en": "Scholars widely accept Paul’s role. The frequent use of “we” makes it hard to separate the contributions of the three senders.",
+      "pt": "A participação de Paulo é amplamente aceita. O uso frequente de “nós” dificulta distinguir a contribuição de cada remetente."
+    },
+    "sources": [
+      {
+        "title": "USCCB · 1 Thessalonians, introduction",
+        "url": "https://bible.usccb.org/bible/1thessalonians/0"
+      },
+      {
+        "title": "Open Yale Courses · Dale Martin, RLST 152, lecture 14",
+        "url": "https://oyc.yale.edu/religious-studies/rlst-152/lecture-14"
+      },
+      {
+        "title": "Enter the Bible · 1 Thessalonians, authorship",
+        "url": "https://enterthebible.org/courses/1-thessalonians/lessons/summary-of-1-thessalonians/"
+      },
+      {
+        "title": "USCCB · 1 Thessalonians 1",
+        "url": "https://bible.usccb.org/bible/1thessalonians/1"
+      },
+      {
+        "title": "USCCB · 1 Thessalonians 2",
+        "url": "https://bible.usccb.org/bible/1thessalonians/2"
+      }
+    ]
+  },
+  "2thess": {
+    "name": {
+      "en": "Paul",
+      "pt": "Paulo"
+    },
+    "tradition": {
+      "en": "Tradition reads this as a second letter from Paul and his companions to Thessalonica.",
+      "pt": "A tradição lê o texto como uma segunda carta de Paulo e seus companheiros a Tessalônica."
+    },
+    "text": {
+      "en": "Paul, Silvanus and Timothy appear in 1:1. In 3:17 the writer presents Paul’s handwritten greeting as a mark of authenticity.",
+      "pt": "Paulo, Silvano e Timóteo se apresentam em 1:1. Em 3:17, o autor aponta a saudação de próprio punho de Paulo como sinal de autenticidade."
+    },
+    "assessment": {
+      "en": "The close resemblance to the first letter could reflect a follow-up by Paul or a later writer deliberately adopting his voice.",
+      "pt": "A semelhança com a primeira carta pode indicar uma nova resposta de Paulo ou a escolha de um autor posterior de escrever em seu nome."
+    },
+    "sources": [
+      {
+        "title": "Open Yale Courses · Dale Martin, RLST 152, lecture 14",
+        "url": "https://oyc.yale.edu/religious-studies/rlst-152/lecture-14"
+      },
+      {
+        "title": "Enter the Bible · 2 Thessalonians, authorship",
+        "url": "https://enterthebible.org/courses/2-thessalonians/lessons/summary-of-2-thessalonians/"
+      },
+      {
+        "title": "USCCB · 1 Thessalonians 1",
+        "url": "https://bible.usccb.org/bible/1thessalonians/1"
+      },
+      {
+        "title": "USCCB · 2 Thessalonians 2",
+        "url": "https://bible.usccb.org/bible/2thessalonians/2"
+      },
+      {
+        "title": "USCCB · 2 Thessalonians 1",
+        "url": "https://bible.usccb.org/bible/2thessalonians/1"
+      },
+      {
+        "title": "USCCB · 2 Thessalonians 3",
+        "url": "https://bible.usccb.org/bible/2thessalonians/3"
+      }
+    ]
+  },
+  "1tim": {
+    "name": {
+      "en": "Paul",
+      "pt": "Paulo"
+    },
+    "tradition": {
+      "en": "Christian tradition reads this as Paul’s advice to Timothy, one of his coworkers.",
+      "pt": "A tradição cristã lê a carta como conselhos de Paulo a Timóteo, um de seus colaboradores."
+    },
+    "text": {
+      "en": "In 1:1–3 Paul asks Timothy to remain in Ephesus. The writer explains in 3:14–15 why instructions must arrive before his visit.",
+      "pt": "Em 1:1–3, Paulo pede a Timóteo que fique em Éfeso. Em 3:14–15, o autor explica por que as instruções devem chegar antes de sua visita."
+    },
+    "assessment": {
+      "en": "The vocabulary and detailed rules for church offices lead many scholars to a later follower writing in Paul’s name. Others allow a secretary’s influence.",
+      "pt": "O vocabulário e as regras detalhadas para os cargos na igreja levam muitos estudiosos a propor um discípulo que escreveu em nome de Paulo. Outros admitem a influência de um secretário."
+    },
+    "sources": [
+      {
+        "title": "USCCB · 1 Timothy, introduction",
+        "url": "https://bible.usccb.org/bible/1timothy/0"
+      },
+      {
+        "title": "Open Yale Courses · Dale Martin, RLST 152, lecture 14",
+        "url": "https://oyc.yale.edu/religious-studies/rlst-152/lecture-14"
+      },
+      {
+        "title": "Yale Bible Study · The Pastoral Epistles",
+        "url": "https://yalebiblestudy.org/courses/the-minor-epistles/lessons/the-pastoral-epistles-study-guide/"
+      },
+      {
+        "title": "Enter the Bible · 1 Timothy, authorship",
+        "url": "https://enterthebible.org/courses/1-timothy/lessons/summary-of-1-timothy/"
+      },
+      {
+        "title": "USCCB · 1 Timothy 3",
+        "url": "https://bible.usccb.org/bible/1timothy/3"
+      },
+      {
+        "title": "Bible Gateway · 1 Timothy 1:1–3",
+        "url": "https://www.biblegateway.com/passage/?search=1+Timothy"
+      }
+    ]
+  },
+  "2tim": {
+    "name": {
+      "en": "Paul",
+      "pt": "Paulo"
+    },
+    "tradition": {
+      "en": "Tradition understands the letter as Paul’s farewell to Timothy near the end of his life.",
+      "pt": "A tradição entende a carta como a despedida de Paulo a Timóteo perto do fim da vida."
+    },
+    "text": {
+      "en": "Paul addresses Timothy in 1:1–2. In 4:6–8 he anticipates death, then asks for a cloak and books in 4:13.",
+      "pt": "Paulo se dirige a Timóteo em 1:1–2. Em 4:6–8, prevê a própria morte e, em 4:13, pede uma capa e livros."
+    },
+    "assessment": {
+      "en": "The language resembles the other Pastoral Letters, which many date after Paul. Personal details have led some to propose earlier notes or direct authorship.",
+      "pt": "A linguagem lembra as outras cartas pastorais, que muitos situam após a morte de Paulo. Detalhes pessoais levam alguns a propor bilhetes anteriores ou autoria direta."
+    },
+    "sources": [
+      {
+        "title": "USCCB · 2 Timothy, introduction",
+        "url": "https://bible.usccb.org/bible/2timothy/0"
+      },
+      {
+        "title": "Open Yale Courses · Dale Martin, RLST 152, lecture 14",
+        "url": "https://oyc.yale.edu/religious-studies/rlst-152/lecture-14"
+      },
+      {
+        "title": "Yale Bible Study · The Pastoral Epistles",
+        "url": "https://yalebiblestudy.org/courses/the-minor-epistles/lessons/the-pastoral-epistles-study-guide/"
+      },
+      {
+        "title": "USCCB · 1 Timothy, introduction",
+        "url": "https://bible.usccb.org/bible/1timothy/0"
+      },
+      {
+        "title": "Enter the Bible · 2 Timothy, authorship",
+        "url": "https://enterthebible.org/courses/2-timothy/lessons/summary-of-2-timothy/"
+      },
+      {
+        "title": "USCCB · 2 Timothy 1",
+        "url": "https://bible.usccb.org/bible/2timothy/1"
+      },
+      {
+        "title": "USCCB · 2 Timothy 4",
+        "url": "https://bible.usccb.org/bible/2timothy/4"
+      }
+    ]
+  },
+  "titus": {
+    "name": {
+      "en": "Paul",
+      "pt": "Paulo"
+    },
+    "tradition": {
+      "en": "Tradition credits Paul with sending instructions to his coworker Titus in Crete.",
+      "pt": "A tradição atribui a Paulo o envio de instruções a seu colaborador Tito, em Creta."
+    },
+    "text": {
+      "en": "In 1:1–5 Paul addresses Titus and recalls leaving him in Crete to appoint elders in each town.",
+      "pt": "Em 1:1–5, Paulo se dirige a Tito e lembra que o deixou em Creta para nomear presbíteros em cada cidade."
+    },
+    "assessment": {
+      "en": "Vocabulary and rules for leadership connect Titus to 1 Timothy. Many scholars favor a later follower of Paul, though some defend direct authorship.",
+      "pt": "O vocabulário e as regras de liderança aproximam Tito de 1 Timóteo. Muitos estudiosos propõem um discípulo de Paulo, embora alguns defendam a autoria direta."
+    },
+    "sources": [
+      {
+        "title": "USCCB · Titus, introduction",
+        "url": "https://bible.usccb.org/bible/titus/0"
+      },
+      {
+        "title": "Open Yale Courses · Dale Martin, RLST 152, lecture 14",
+        "url": "https://oyc.yale.edu/religious-studies/rlst-152/lecture-14"
+      },
+      {
+        "title": "Yale Bible Study · The Pastoral Epistles",
+        "url": "https://yalebiblestudy.org/courses/the-minor-epistles/lessons/the-pastoral-epistles-study-guide/"
+      },
+      {
+        "title": "USCCB · 1 Timothy, introduction",
+        "url": "https://bible.usccb.org/bible/1timothy/0"
+      },
+      {
+        "title": "Enter the Bible · Titus, authorship",
+        "url": "https://enterthebible.org/courses/titus/lessons/summary-of-titus/"
+      },
+      {
+        "title": "USCCB · Titus 1",
+        "url": "https://bible.usccb.org/bible/titus/1"
+      }
+    ]
+  },
+  "phlm": {
+    "name": {
+      "en": "Paul",
+      "pt": "Paulo"
+    },
+    "tradition": {
+      "en": "Tradition credits Paul with this personal appeal to Philemon on behalf of Onesimus.",
+      "pt": "A tradição atribui a Paulo este apelo pessoal a Filemom em favor de Onésimo."
+    },
+    "text": {
+      "en": "Verse 1 names Paul and Timothy. In verses 18–19 Paul offers to repay any debt and marks the pledge as handwritten.",
+      "pt": "O versículo 1 menciona Paulo e Timóteo. Nos versículos 18–19, Paulo se oferece para pagar qualquer dívida e diz que escreveu a promessa de próprio punho."
+    },
+    "assessment": {
+      "en": "The personal guarantee and the network of named acquaintances fit Paul’s correspondence. His authorship is widely accepted.",
+      "pt": "A garantia pessoal e a rede de conhecidos citados pelo nome condizem com a correspondência de Paulo. Sua autoria é amplamente aceita."
+    },
+    "sources": [
+      {
+        "title": "USCCB · Philemon, introduction",
+        "url": "https://bible.usccb.org/bible/philemon/0"
+      },
+      {
+        "title": "Open Yale Courses · Dale Martin, RLST 152, lecture 14",
+        "url": "https://oyc.yale.edu/religious-studies/rlst-152/lecture-14"
+      },
+      {
+        "title": "Enter the Bible · Philemon, authorship",
+        "url": "https://enterthebible.org/courses/philemon/lessons/summary-of-philemon/"
+      },
+      {
+        "title": "USCCB · Philemon 1",
+        "url": "https://bible.usccb.org/bible/philemon/1"
+      }
+    ]
+  },
+  "heb": {
+    "name": {
+      "en": "Anonymous",
+      "pt": "Autoria desconhecida"
+    },
+    "tradition": {
+      "en": "Many early Eastern Christians attributed Hebrews to Paul. Western Christians disputed that attribution for centuries.",
+      "pt": "Muitos cristãos do Oriente antigo atribuíram Hebreus a Paulo. No Ocidente, essa atribuição foi contestada durante séculos."
+    },
+    "text": {
+      "en": "The author gives no name, includes the audience among those who heard the message secondhand in 2:3 and mentions Timothy in 13:23.",
+      "pt": "O autor não dá seu nome. Em 2:3, diz ter recebido a mensagem por meio de outras testemunhas e, em 13:23, menciona Timóteo."
+    },
+    "assessment": {
+      "en": "The Greek style and vocabulary differ sharply from Paul’s letters. Most scholars consider the author unknown.",
+      "pt": "O estilo e o vocabulário gregos diferem bastante dos das cartas de Paulo. Para a maioria dos estudiosos, a autoria permanece desconhecida."
+    },
+    "sources": [
+      {
+        "title": "USCCB · Hebrews, introduction",
+        "url": "https://bible.usccb.org/bible/hebrews/0"
+      },
+      {
+        "title": "USCCB · Hebrews 2",
+        "url": "https://bible.usccb.org/bible/hebrews/2"
+      },
+      {
+        "title": "USCCB · Hebrews 13",
+        "url": "https://bible.usccb.org/bible/hebrews/13"
+      }
+    ]
+  },
+  "jas": {
+    "name": {
+      "en": "James",
+      "pt": "Tiago"
+    },
+    "tradition": {
+      "en": "Tradition usually identifies the writer with James, the brother of Jesus who led the Jerusalem community.",
+      "pt": "A tradição costuma identificar o autor com Tiago, irmão de Jesus e líder da comunidade de Jerusalém."
+    },
+    "text": {
+      "en": "In 1:1 James calls himself a servant of God and Jesus Christ. He gives no family connection.",
+      "pt": "Em 1:1, Tiago se apresenta como servo de Deus e de Jesus Cristo. Não menciona nenhum parentesco."
+    },
+    "assessment": {
+      "en": "The polished Greek and the argument about faith and deeds in 2:14–26 suggest a later writer to many scholars. Others see the outlook of James himself.",
+      "pt": "O grego elaborado e o debate sobre fé e obras em 2:14–26 sugerem a muitos estudiosos um autor posterior. Outros reconhecem ali o pensamento do próprio Tiago."
+    },
+    "sources": [
+      {
+        "title": "USCCB · James, introduction",
+        "url": "https://bible.usccb.org/bible/james/0"
+      },
+      {
+        "title": "USCCB · James 1",
+        "url": "https://bible.usccb.org/bible/james/1"
+      },
+      {
+        "title": "USCCB · James 2",
+        "url": "https://bible.usccb.org/bible/james/2"
+      }
+    ]
+  },
+  "1pet": {
+    "name": {
+      "en": "Peter",
+      "pt": "Pedro"
+    },
+    "tradition": {
+      "en": "Early Christian writers including Irenaeus credited the apostle Peter.",
+      "pt": "Autores cristãos antigos, entre eles Irineu, atribuíram a carta ao apóstolo Pedro."
+    },
+    "text": {
+      "en": "In 1:1 the sender identifies himself as Peter, an apostle. In 5:12 he says he wrote through Silvanus.",
+      "pt": "Em 1:1, o remetente se apresenta como o apóstolo Pedro. Em 5:12, diz ter escrito por intermédio de Silvano."
+    },
+    "assessment": {
+      "en": "The polished Greek has led some scholars to propose a writer from Peter’s circle. Others suggest Silvanus helped put Peter’s thoughts into words.",
+      "pt": "O grego elaborado leva alguns estudiosos a propor um autor do círculo de Pedro. Outros sugerem que Silvano ajudou Pedro a expressar suas ideias por escrito."
+    },
+    "sources": [
+      {
+        "title": "USCCB · 1 Peter, introduction",
+        "url": "https://bible.usccb.org/bible/1peter/0"
+      },
+      {
+        "title": "Enter the Bible · 1 Peter, authorship",
+        "url": "https://enterthebible.org/courses/1-peter/lessons/summary-of-1-peter/"
+      },
+      {
+        "title": "USCCB · 1 Peter 1",
+        "url": "https://bible.usccb.org/bible/1peter/1"
+      },
+      {
+        "title": "USCCB · 1 Peter 5",
+        "url": "https://bible.usccb.org/bible/1peter/5"
+      }
+    ]
+  },
+  "2pet": {
+    "name": {
+      "en": "Peter",
+      "pt": "Pedro"
+    },
+    "tradition": {
+      "en": "Christian tradition associates the letter with Simon Peter, one of Jesus’ original disciples.",
+      "pt": "A tradição cristã associa a carta a Simão Pedro, um dos primeiros discípulos de Jesus."
+    },
+    "text": {
+      "en": "The sender names himself Peter in 1:1 and recalls hearing a voice on the mountain in 1:16–18. In 3:15–16 he discusses Paul’s letters.",
+      "pt": "O remetente se apresenta como Pedro em 1:1 e recorda ter ouvido uma voz no monte em 1:16–18. Em 3:15–16, comenta as cartas de Paulo."
+    },
+    "assessment": {
+      "en": "The apparent circulation of a collection of Paul’s letters and the overlap with Jude lead most scholars to a later writer using Peter’s name.",
+      "pt": "A provável circulação de uma coletânea de cartas de Paulo e os paralelos com Judas levam a maioria dos estudiosos a propor que um autor posterior escreveu em nome de Pedro."
+    },
+    "sources": [
+      {
+        "title": "USCCB · 2 Peter, introduction",
+        "url": "https://bible.usccb.org/bible/2peter/0"
+      },
+      {
+        "title": "Enter the Bible · 2 Peter, authorship",
+        "url": "https://enterthebible.org/courses/2-peter/lessons/summary-of-2-peter/"
+      },
+      {
+        "title": "USCCB · 2 Peter 1",
+        "url": "https://bible.usccb.org/bible/2peter/1"
+      },
+      {
+        "title": "USCCB · 2 Peter 3",
+        "url": "https://bible.usccb.org/bible/2peter/3"
+      }
+    ]
+  },
+  "1john": {
+    "name": {
+      "en": "John",
+      "pt": "João"
+    },
+    "tradition": {
+      "en": "Early Christian tradition attributed this work to the apostle John.",
+      "pt": "A tradição cristã antiga atribuiu esta obra ao apóstolo João."
+    },
+    "text": {
+      "en": "The opening in 1:1–4 uses “we” to describe hearing, seeing and touching. No individual signs the account.",
+      "pt": "A abertura em 1:1–4 usa “nós” para relatar o que o grupo ouviu, viu e tocou. Ninguém assina o relato."
+    },
+    "assessment": {
+      "en": "Vocabulary and ideas link the work to John’s Gospel. Scholars debate whether the same person wrote both or whether the letter reflects debate in a shared community.",
+      "pt": "O vocabulário e as ideias aproximam a obra do Evangelho de João. Discute-se se os dois textos têm o mesmo autor ou se a carta reflete debates de uma comunidade em comum."
+    },
+    "sources": [
+      {
+        "title": "USCCB · 1 John, introduction",
+        "url": "https://bible.usccb.org/bible/1john/0"
+      },
+      {
+        "title": "USCCB · 1 John 1",
+        "url": "https://bible.usccb.org/bible/1john/1"
+      }
+    ]
+  },
+  "2john": {
+    "name": {
+      "en": "John",
+      "pt": "João"
+    },
+    "tradition": {
+      "en": "Christian tradition links this short letter to the apostle John.",
+      "pt": "A tradição cristã associa esta breve carta ao apóstolo João."
+    },
+    "text": {
+      "en": "The writer addresses a lady and her children in verse 1, identifying himself only as the elder. In verse 12 he hopes to visit.",
+      "pt": "No versículo 1, o autor se dirige a uma senhora e a seus filhos e se apresenta apenas como o ancião. No versículo 12, manifesta o desejo de visitá-los."
+    },
+    "assessment": {
+      "en": "The title and closing resemble 3 John closely enough to suggest a common writer. His personal identity remains unknown.",
+      "pt": "O título usado pelo remetente e a despedida lembram 3 João e sugerem um autor comum. Sua identidade permanece desconhecida."
+    },
+    "sources": [
+      {
+        "title": "USCCB · 2 John, introduction",
+        "url": "https://bible.usccb.org/bible/2john/0"
+      },
+      {
+        "title": "USCCB · 2 John 1",
+        "url": "https://bible.usccb.org/bible/2john/1"
+      }
+    ]
+  },
+  "3john": {
+    "name": {
+      "en": "John",
+      "pt": "João"
+    },
+    "tradition": {
+      "en": "Tradition groups this letter with two others attributed to the apostle John.",
+      "pt": "A tradição reúne esta carta com outras duas atribuídas ao apóstolo João."
+    },
+    "text": {
+      "en": "The elder greets Gaius in verse 1. In verses 9–10 he describes resistance to his authority from Diotrephes.",
+      "pt": "O ancião saúda Gaio no versículo 1. Nos versículos 9–10, relata como Diótrefes contesta sua autoridade."
+    },
+    "assessment": {
+      "en": "The greeting and preference for a personal visit closely match 2 John. Many scholars see the same unnamed leader behind both letters.",
+      "pt": "A saudação e a preferência por uma visita pessoal lembram muito 2 João. Muitos estudiosos atribuem as duas cartas ao mesmo líder de nome desconhecido."
+    },
+    "sources": [
+      {
+        "title": "USCCB · 3 John, introduction",
+        "url": "https://bible.usccb.org/bible/3john/0"
+      },
+      {
+        "title": "USCCB · 2 John, introduction",
+        "url": "https://bible.usccb.org/bible/2john/0"
+      },
+      {
+        "title": "USCCB · 2 John 1",
+        "url": "https://bible.usccb.org/bible/2john/1"
+      },
+      {
+        "title": "USCCB · 3 John 1",
+        "url": "https://bible.usccb.org/bible/3john/1"
+      }
+    ]
+  },
+  "jude": {
+    "name": {
+      "en": "Jude",
+      "pt": "Judas"
+    },
+    "tradition": {
+      "en": "Tradition usually identifies this Jude with the brother of James named among Jesus’ relatives.",
+      "pt": "A tradição costuma identificar este Judas com o irmão de Tiago citado entre os parentes de Jesus."
+    },
+    "text": {
+      "en": "In verse 1 Jude calls himself James’s brother. Verse 17 asks readers to remember what the apostles foretold.",
+      "pt": "No versículo 1, Judas se apresenta como irmão de Tiago. O versículo 17 pede aos leitores que recordem o que os apóstolos anunciaram."
+    },
+    "assessment": {
+      "en": "The backward glance at the apostles suggests a later generation to many scholars. The historical Jude remains a possibility.",
+      "pt": "Para muitos estudiosos, a referência aos apóstolos como figuras do passado sugere uma geração posterior. A autoria do próprio Judas continua possível."
+    },
+    "sources": [
+      {
+        "title": "USCCB · Jude, introduction",
+        "url": "https://bible.usccb.org/bible/jude/0"
+      },
+      {
+        "title": "USCCB · Jude 1",
+        "url": "https://bible.usccb.org/bible/jude/1"
+      }
+    ]
+  },
+  "rev": {
+    "name": {
+      "en": "John of Patmos",
+      "pt": "João de Patmos"
+    },
+    "tradition": {
+      "en": "Christian tradition identified the visionary with John, son of Zebedee, also credited with the fourth Gospel.",
+      "pt": "A tradição cristã identificou o autor das visões com João, filho de Zebedeu, a quem também atribuiu o quarto evangelho."
+    },
+    "text": {
+      "en": "John addresses seven churches in 1:4 and places himself on Patmos in 1:9. He gives no family name.",
+      "pt": "Em 1:4, João se dirige a sete igrejas e, em 1:9, diz que estava em Patmos. Ele não identifica sua família."
+    },
+    "assessment": {
+      "en": "Differences in language and style make common authorship with the fourth Gospel unlikely. John of Patmos is a convenient name for this writer.",
+      "pt": "Diferenças de linguagem e estilo tornam improvável que o mesmo autor tenha escrito o quarto evangelho. João de Patmos é uma forma de identificar esse autor pelo lugar mencionado."
+    },
+    "sources": [
+      {
+        "title": "USCCB · Revelation, introduction",
+        "url": "https://bible.usccb.org/bible/revelation/0"
+      },
+      {
+        "title": "Yale Bible Study · Revelation, introduction",
+        "url": "https://yalebiblestudy.org/courses/revelation/lessons/introduction-to-the-course-3/"
+      },
+      {
+        "title": "USCCB · Revelation 1",
+        "url": "https://bible.usccb.org/bible/revelation/1"
+      }
+    ]
+  }
+}

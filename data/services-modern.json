@@ -1,0 +1,94 @@
+[
+  {
+    "date": {
+      "en": "5 January 2025",
+      "pt": "5 de janeiro de 2025"
+    },
+    "title": {
+      "en": "Epiphany Mass · Archdiocese of Goiânia",
+      "pt": "Missa da Epifania · Arquidiocese de Goiânia"
+    },
+    "text": {
+      "en": "In this Brazilian Catholic leaflet, follow T for the assembly from the greeting in §2 through Eucharistic Prayer II in §18 to the dismissal in §26. The homily is a cue, the Creed and Sanctus are abbreviated, and §19 sends readers to the Roman Missal after the opening of the Lord’s Prayer.",
+      "pt": "No folheto católico, a letra T indica as falas da assembleia. Veja a saudação no nº 2, a Oração Eucarística II no nº 18 e a despedida no nº 26. O folheto apenas indica a homilia, abrevia o Creio e o Santo e remete ao Missal Romano após o início do Pai-Nosso no nº 19."
+    },
+    "sources": [
+      {
+        "url": "https://arquidiocesedegoiania.org.br/wp-content/uploads/2025/02/05-jan-2025-epifania-do-senhor-03952566.pdf",
+        "title": "Comunhão e Participação · nº 2381, §§1–26"
+      },
+      {
+        "url": "https://arquidiocesedegoiania.org.br/wp-content/uploads/2025/02/05-jan-2025-epifania-01847602.pdf",
+        "title": "Arquidiocese de Goiânia · Cifras do folheto, Epifania"
+      }
+    ]
+  },
+  {
+    "date": {
+      "en": "18 May 2025",
+      "pt": "18 de maio de 2025"
+    },
+    "title": {
+      "en": "Anglican Sung Eucharist · Westminster Abbey",
+      "pt": "Eucaristia anglicana cantada · Abadia de Westminster"
+    },
+    "text": {
+      "en": "At 11:15 the order runs from the entrance hymn to the Easter dismissal. Bold type marks the congregation’s words and hymns. Look for the reply after each petition under Prayers of Intercession and the acclamation after the cup in the Eucharistic Prayer. The petitions are omitted and James Hawkey’s sermon is published separately.",
+      "pt": "O roteiro das 11h15 vai do canto de entrada à despedida pascal. O negrito marca as falas e os hinos da assembleia. Veja a resposta a cada pedido em Prayers of Intercession e a aclamação após as palavras sobre o cálice na oração eucarística. Os pedidos não estão transcritos. O sermão de James Hawkey saiu à parte."
+    },
+    "sources": [
+      {
+        "url": "https://www.westminster-abbey.org/order-of-service?id=15087",
+        "title": "Westminster Abbey · Fifth Sunday of Easter, Sung Eucharist"
+      },
+      {
+        "url": "https://www.westminster-abbey.org/abbey-sermons/sermon-sung-eucharist-easter-5-2025",
+        "title": "James Hawkey · Sermon, 18 May 2025"
+      }
+    ]
+  },
+  {
+    "date": {
+      "en": "2 November 2025",
+      "pt": "2 de novembro de 2025"
+    },
+    "title": {
+      "en": "All Saints’ Communion · Village Lutheran Church",
+      "pt": "Santa Ceia de Todos os Santos · Village Lutheran Church"
+    },
+    "text": {
+      "en": "For the morning services, follow P for the pastor and C for the congregation. Start with the invocation on page 1, then find the preface on page 4, the peace on page 5 and the dismissal on page 6. The bulletin omits the sermon text, gives hymnal numbers and refers to a separate memorial insert.",
+      "pt": "Nos cultos da manhã, P indica o pastor e C, a comunidade. Acompanhe a invocação na página 1, o prefácio na 4, a saudação da paz na 5 e a despedida na 6. O boletim indica o pregador sem transcrever a pregação, remete aos números do hinário e deixa a lista dos falecidos em folha separada."
+    },
+    "sources": [
+      {
+        "url": "https://storage2.snappages.site/C66P6D/assets/files/Bulletin-11-2-25.pdf",
+        "title": "Village Lutheran Church · All Saints Sunday, 9:00 and 10:45 am, pp. 1–6"
+      }
+    ]
+  },
+  {
+    "date": {
+      "en": "14 December 2025",
+      "pt": "14 de dezembro de 2025"
+    },
+    "title": {
+      "en": "Episcopal Holy Eucharist · Washington National Cathedral",
+      "pt": "Eucaristia episcopal · Catedral Nacional de Washington"
+    },
+    "text": {
+      "en": "The people’s lines appear in bold. Follow the opening acclamation on page 2, the Great Thanksgiving on page 10 and the English and Spanish dismissal on page 13. Page 8 prints the response to the intercessions without the individual petitions. Jan Naylor Cope’s sermon is available separately.",
+      "pt": "As falas do povo aparecem em negrito. Acompanhe a aclamação inicial na página 2, a Grande Ação de Graças na 10 e a despedida em inglês e espanhol na 13. A página 8 traz a resposta às intercessões sem os pedidos individuais. O sermão de Jan Naylor Cope está disponível à parte."
+    },
+    "sources": [
+      {
+        "url": "https://cathedral.org/wp-content/uploads/2025/12/Advent-3-121425.pdf",
+        "title": "Washington National Cathedral · Advent III, 11:15 am, pp. 1–13"
+      },
+      {
+        "url": "https://cathedral.org/sermons/jesus-the-unquenchable-light/",
+        "title": "Jan Naylor Cope · Jesus, the Unquenchable Light"
+      }
+    ]
+  }
+]

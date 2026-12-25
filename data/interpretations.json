@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-25",
+  "cases": [
+    {
+      "refs": [
+        "matt.2.15",
+        "hos.11.1"
+      ],
+      "thread": "https://hermeneutics.stackexchange.com/questions/165",
+      "answers": [
+        {
+          "url": "https://hermeneutics.stackexchange.com/a/7537",
+          "name": "Jas 3.1",
+          "profile": "https://hermeneutics.stackexchange.com/users/529/jas-3-1",
+          "score": 9,
+          "license": "CC BY-SA 3.0",
+          "en": "Matthew presents Jesus as a faithful son who succeeds where Israel failed. This reading sees a pattern repeated in a new setting.",
+          "pt": "Mateus apresenta Jesus como filho fiel que triunfa onde Israel falhou. Essa leitura vê um padrão que se repete em outro contexto."
+        },
+        {
+          "url": "https://hermeneutics.stackexchange.com/a/2579",
+          "name": "Eli Rosencruft",
+          "profile": "https://hermeneutics.stackexchange.com/users/515/eli-rosencruft",
+          "score": 7,
+          "license": "CC BY-SA 3.0",
+          "en": "A Jewish practice of interpretation called derash can apply an earlier story to a new situation. In its immediate context Hosea recalls Israel.",
+          "pt": "Uma prática judaica de interpretação chamada derash permite aplicar uma narrativa antiga a outra situação. No contexto imediato, Oseias recorda Israel."
+        },
+        {
+          "url": "https://hermeneutics.stackexchange.com/a/168",
+          "name": "David Boswell",
+          "profile": "https://hermeneutics.stackexchange.com/users/28/david-boswell",
+          "score": 5,
+          "license": "CC BY-SA 3.0",
+          "en": "Reading Israel’s story in light of the resurrection, the answer connects Israel and Jesus through the recurring image of a son.",
+          "pt": "À luz da ressurreição, a resposta liga Israel e Jesus pela imagem recorrente de um filho."
+        }
+      ]
+    },
+    {
+      "refs": [
+        "matt.4.4",
+        "deut.8.3"
+      ],
+      "thread": "https://hermeneutics.stackexchange.com/questions/63937",
+      "answers": [
+        {
+          "url": "https://hermeneutics.stackexchange.com/a/63946",
+          "name": "Dottard",
+          "profile": "https://hermeneutics.stackexchange.com/users/33540/dottard",
+          "score": 5,
+          "license": "CC BY-SA 4.0",
+          "en": "Israel’s time in the wilderness and Jesus’s hunger both illustrate dependence on God’s word for life.",
+          "pt": "O período de Israel no deserto e a fome de Jesus ilustram a dependência da palavra de Deus para viver."
+        }
+      ]
+    },
+    {
+      "refs": [
+        "ps.110.1"
+      ],
+      "thread": "https://hermeneutics.stackexchange.com/questions/81512",
+      "answers": [
+        {
+          "url": "https://hermeneutics.stackexchange.com/a/81523",
+          "name": "Dan Fefferman",
+          "profile": "https://hermeneutics.stackexchange.com/users/51318/dan-fefferman",
+          "score": 3,
+          "license": "CC BY-SA 4.0",
+          "en": "In a royal setting the singer could address David as “my lord.”",
+          "pt": "Em contexto real, o cantor poderia dirigir-se a Davi como “meu senhor”."
+        },
+        {
+          "url": "https://hermeneutics.stackexchange.com/a/81526",
+          "name": "Dottard",
+          "profile": "https://hermeneutics.stackexchange.com/users/33540/dottard",
+          "score": 2,
+          "license": "CC BY-SA 4.0",
+          "en": "Read alongside Hebrews 10:12–13, the seated figure is the exalted Christ awaiting victory.",
+          "pt": "Em diálogo com Hebreus 10:12–13, a figura sentada é o Cristo exaltado que aguarda a vitória."
+        }
+      ]
+    },
+    {
+      "refs": [
+        "john.1.1"
+      ],
+      "thread": "https://hermeneutics.stackexchange.com/questions/13375",
+      "answers": [
+        {
+          "url": "https://hermeneutics.stackexchange.com/a/13376",
+          "name": "Susan",
+          "profile": "https://hermeneutics.stackexchange.com/users/3555/susan",
+          "score": 25,
+          "license": "CC BY-SA 3.0",
+          "en": "The Greek article identifies logos as the subject and theos as the predicate. Interchanging them would change the claim.",
+          "pt": "O artigo grego identifica logos como sujeito e theos como predicativo. Inverter as funções muda a afirmação."
+        },
+        {
+          "url": "https://hermeneutics.stackexchange.com/a/42099",
+          "name": "oldhermit",
+          "profile": "https://hermeneutics.stackexchange.com/users/29569/oldhermit",
+          "score": 1,
+          "license": "CC BY-SA 4.0",
+          "en": "English translations can express the Greek grammatical roles without copying the order of the words.",
+          "pt": "Traduções inglesas podem expressar as funções gramaticais do grego sem copiar a ordem das palavras."
+        }
+      ]
+    },
+    {
+      "refs": [
+        "gen.1.1"
+      ],
+      "thread": "https://hermeneutics.stackexchange.com/questions/8331",
+      "answers": [
+        {
+          "url": "https://hermeneutics.stackexchange.com/a/8336",
+          "name": "user2910",
+          "profile": null,
+          "score": 30,
+          "license": "CC BY-SA 3.0",
+          "en": "The verb for creating is singular here. That is a clue to how the plural form elohim functions in this sentence.",
+          "pt": "O verbo criar está no singular. Isso ajuda a entender a função da forma plural elohim nesta frase."
+        },
+        {
+          "url": "https://hermeneutics.stackexchange.com/a/8337",
+          "name": "user862",
+          "profile": null,
+          "score": 10,
+          "license": "CC BY-SA 3.0",
+          "en": "A Hebrew plural form can have a singular sense. The ending alone cannot decide the meaning.",
+          "pt": "Uma forma plural em hebraico pode ter sentido singular. A terminação sozinha não decide o significado."
+        }
+      ]
+    }
+  ]
+}

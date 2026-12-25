@@ -24,6 +24,7 @@ const ConnectionMap = (() => {
     return `<section class="block connections">
       <div class="book-heading"><h1>${T("Bible cross-references", "Referências cruzadas")}</h1>
       <a href="#books">← ${T("Book timeline", "Cronologia dos livros")}</a></div>
+      ${subviews(false)}
       <p class="lead">${T("Select an arc to read the linked passages. Longer arcs connect chapters farther apart in the Bible.", "Selecione um arco para ler as passagens. Arcos maiores ligam capítulos mais distantes na Bíblia.")}</p>
       <div id="map-body" aria-busy="true">${T("Loading references…", "Carregando referências…")}</div>
       <details class="map-notes"><summary>${T("How to read this map and check the sources", "Como ler o mapa e conferir as fontes")}</summary>
@@ -123,6 +124,9 @@ const ConnectionMap = (() => {
   }
   function parseFilters() {
     const [, key, chapter, verse, other, index] = location.hash.split("/");
+    const [, , , , , , rating, year] = location.hash.split("/");
+    const level = key === undefined ? 0 : /^[0-6]$/.test(rating) ? +rating : -1;
+    const until = cutoffs.includes(+year) ? +year : -1;
     const book = data.order.indexOf(key),
       dest = data.order.indexOf(other);
     let ch = -1,
@@ -138,7 +142,15 @@ const ConnectionMap = (() => {
       +verse <= verseCount(ch)
     )
       v = data.starts[ch] + Number(verse) - 1;
-    return { book, ch, v, dest, pos: /^\d+$/.test(index) ? Number(index) : 0 };
+    return {
+      level,
+      until,
+      book,
+      ch,
+      v,
+      dest,
+      pos: /^\d+$/.test(index) ? Number(index) : 0,
+    };
   }
   function saveFilters() {
     const { book, ch, v, dest, pos } = view;
@@ -149,10 +161,26 @@ const ConnectionMap = (() => {
       v < 0 ? "" : v - data.starts[ch] + 1,
       data.order[dest] || "",
       pos || "",
+      view.level < 0 ? "" : view.level,
+      view.until === -1 ? "" : view.until,
     ];
     const hash = tokens.join("/").replace(/\/+$/, "");
-    if (hash !== location.hash) history.replaceState(history.state, "", hash);
+    history.replaceState(
+      history.state,
+      "",
+      hash === "#connections" ? "#connections/all" : hash,
+    );
   }
+  const cutoffs = [-500, -300, -100, 50, 70, 100, 120, 150, 200];
+  const levels = () => [
+    T("A + B · Strongest evidence", "A + B · Evidência mais forte"),
+    T("A · Explicit quotation", "A · Citação explícita"),
+    T("B · Strong parallel", "B · Paralelo forte"),
+    T("C · Possible allusion", "C · Possível alusão"),
+    T("D · Person or event", "D · Pessoa ou evento"),
+    T("E · Shared theme", "E · Tema em comum"),
+    T("Awaiting classification", "A classificar"),
+  ];
   function filterPanel() {
     const books = data.order.map((key, i) => [i, name(i)]);
     const { book, ch, v, dest } = view;
@@ -167,16 +195,37 @@ const ConnectionMap = (() => {
             data.starts[ch] + i,
             i + 1,
           ]);
-    return `<div class="map-filter">
+    return `<div class="scope-filter">
+      ${control(
+        T("Evidence", "Evidência"),
+        "level",
+        levels().map((n, i) => [i, n]),
+        view.level,
+        T("All links", "Todos os vínculos") + " · " + number(data.count),
+      )}
+      ${control(
+        T("Books dated by", "Livros datados até"),
+        "until",
+        cutoffs.map((n) => [
+          n,
+          Math.abs(n) + (n < 0 ? T(" BCE", " a.C.") : T(" CE", " d.C.")),
+        ]),
+        view.until,
+        T("Any date", "Qualquer data"),
+      )}
+      </div>
+      <p class="scope-explain">${view.level >= 0 && view.level < 6 ? T("Only pairs reviewed by Babel appear here. Select All links for the full map.", "Aqui aparecem apenas pares revisados pelo Babel. Selecione Todos os vínculos para ver o mapa inteiro.") : T("Most editorial links still need review.", "A maioria dos vínculos editoriais ainda aguarda revisão.")} ${view.until !== -1 ? T("Both books’ estimated composition ranges must end by this year. The link itself may be later.", "A data final estimada de composição de ambos os livros deve ser anterior ou igual ao ano escolhido. A ligação pode ser posterior.") : ""}</p>
+      <div class="map-filter">
       ${control(T("Book", "Livro"), "book", books, book, T("All books", "Todos os livros"))}
       ${control(T("Chapter", "Capítulo"), "ch", chapters, ch, all)}
       ${control(T("Verse", "Versículo"), "v", verses, v, all)}
       ${control(T("Linked book", "Livro relacionado"), "dest", books, dest, T("All books", "Todos os livros"))}
-      <button id="xref-reset" ${book < 0 && dest < 0 ? "disabled" : ""}>${T("Reset", "Limpar")}</button></div>`;
+      <button id="xref-reset" ${book < 0 && dest < 0 && view.level === -1 && view.until === -1 ? "disabled" : ""}>${T("Reset", "Limpar")}</button></div>`;
   }
   function redraw() {
     const { book, ch, v, dest } = view;
     const ids = [];
+    const dates = data.order.map((k) => db["book-dates"][k].range[1]);
     const backwards = new Uint8Array(data.count);
     const matches = (a, b) =>
       (book < 0 || bookOf(a) === book) &&
@@ -184,6 +233,16 @@ const ConnectionMap = (() => {
       (v < 0 || a === v) &&
       (dest < 0 || bookOf(b) === dest);
     for (let i = 0; i < data.count; i++) {
+      if (view.level >= 0) {
+        const level = data.ratings[i]?.level;
+        const code = level ? "ABCDE".indexOf(level) + 1 : 6;
+        if (view.level === 0 ? code > 2 : code !== view.level) continue;
+      }
+      if (
+        view.until !== -1 &&
+        [from(i), to(i), end(i)].some((x) => dates[bookOf(x)] > view.until)
+      )
+        continue;
       if (!matches(from(i), to(i))) {
         if (data.reverse[i] === undefined || !matches(to(i), from(i))) continue;
         backwards[i] = 1;
@@ -222,7 +281,7 @@ const ConnectionMap = (() => {
       <a href="assets/connections.png" download="Babel.png">${T("Download full chart", "Baixar mapa completo")} ↓</a></figcaption></figure>
       <div id="map-reader"></div>`);
     body.setAttribute("aria-busy", "false");
-    body.querySelectorAll(".map-filter select").forEach(
+    body.querySelectorAll(".map-filter select,.scope-filter select").forEach(
       (s) =>
         (s.onchange = () => {
           const k = s.id.slice(5);
@@ -236,7 +295,7 @@ const ConnectionMap = (() => {
         }),
     );
     $("#xref-reset").onclick = () => {
-      view.book = view.ch = view.v = view.dest = -1;
+      view.until = view.level = view.book = view.ch = view.v = view.dest = -1;
       view.pos = 0;
       saveFilters();
       redraw();
@@ -395,8 +454,9 @@ const ConnectionMap = (() => {
         edition,
       )}</select></div>
       <p class="link-note">${linkNote(id)}</p>
+      ${data.ratings[id] ? `<p class="link-note"><strong>${levels()["ABCDE".indexOf(data.ratings[id].level) + 1]}</strong> · ${tr(data.ratings[id])} ${out(data.ratings[id].url, data.ratings[id].title)}</p>` : ""}
       <div class="passage-pair" aria-live="polite"></div>
-      ${data.citations[id]?.context?`<p class="link-note">${tr(data.citations[id].context)} ${out(data.citations[id].research,T("Source","Fonte"))}</p>`:""}`;
+      ${data.citations[id]?.context ? `<p class="link-note">${tr(data.citations[id].context)} ${out(data.citations[id].research, T("Source", "Fonte"))}</p>` : ""}`;
     for (const [k, d] of [
       ["prev-arc", -1],
       ["next-arc", 1],
@@ -449,7 +509,16 @@ const ConnectionMap = (() => {
               "]",
         )
         .join(" ");
-      item.append(p);
+      const ch = data.verseChapter[a],
+        book = bookOf(a);
+      const read = document.createElement("a");
+      read.className = "explore-link";
+      read.href = `#interpret/${data.order[book]}/${ch - data.bookStart[book] + 1}/${a - data.starts[ch] + 1}`;
+      read.textContent =
+        T("Interpretations", "Interpretações") +
+        (a === b ? "" : " · " + ref(a)) +
+        " →";
+      item.append(p, read);
       root.append(item);
     }
   }
@@ -474,5 +543,5 @@ const ConnectionMap = (() => {
       console.error(error);
     }
   }
-  return { pageHTML, init };
+  return { pageHTML, init, load };
 })();

@@ -729,7 +729,399 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
 [Westminster Confession · I.2–3](https://www.westminsterconfession.org/resources/confessional-standards/the-confession-of-faith-of-the-westminster-assembly-of-divines/) · [Westminster College · 1646](https://www.westminster.cam.ac.uk/library-archives-history/archives-collections/westminster-confession-of-faith)
 
+## Authorship
+
+[Approach and limitations](docs/RECEPTION.md) · [All records](data/authors.json)
+
+**Genesis** · [NABRE · The Pentateuch, composition](https://bible.usccb.org/bible/thepentateuch/0) · [NABRE · Genesis 2:4](https://bible.usccb.org/bible/genesis/2) · [NABRE · Genesis introduction](https://bible.usccb.org/bible/genesis/0) · [Enter the Bible · Genesis, authorship](https://enterthebible.org/courses/genesis/lessons/summary-of-genesis/)
+
+**Exodus** · [NABRE · The Pentateuch, composition](https://bible.usccb.org/bible/thepentateuch/0) · [NABRE · Exodus 24:4–7](https://bible.usccb.org/bible/exodus/24) · [Enter the Bible · Exodus, authorship](https://enterthebible.org/courses/exodus/lessons/summary-of-exodus/) · [NABRE · Exodus introduction](https://bible.usccb.org/bible/exodus/0)
+
+**Leviticus** · [NABRE · The Pentateuch, composition](https://bible.usccb.org/bible/thepentateuch/0) · [NABRE · Leviticus 1:1–2](https://bible.usccb.org/bible/leviticus/1) · [Enter the Bible · Leviticus, authorship](https://enterthebible.org/courses/leviticus/lessons/summary-of-leviticus/)
+
+**Numbers** · [Babylonian Talmud · Bava Batra 14b.12](https://www.sefaria.org/Bava_Batra.14b?no_applink=1) · [NABRE · Numbers 33:1–3](https://bible.usccb.org/bible/numbers/33) · [Enter the Bible · Numbers, authorship](https://enterthebible.org/courses/numbers/lessons/summary-of-numbers/) · [NABRE · Numbers introduction](https://bible.usccb.org/bible/numbers/0)
+
+**Deuteronomy** · [Babylonian Talmud · Bava Batra 14b.12](https://www.sefaria.org/Bava_Batra.14b?no_applink=1) · [Babylonian Talmud · Bava Batra 15a.2–5](https://www.sefaria.org/Bava_Batra.15a?with=Talmud) · [NABRE · Deuteronomy 31:22–26](https://bible.usccb.org/bible/deuteronomy/31) · [NABRE · Deuteronomy 34:5–12](https://bible.usccb.org/bible/deuteronomy/34) · [Christine Hayes · Yale RLST 145, lecture 11, stages of composition](https://oyc.yale.edu/religious-studies/rlst-145/lecture-11) · [Enter the Bible · Deuteronomy, authorship](https://enterthebible.org/courses/deuteronomy/lessons/summary-of-deuteronomy/)
+
+**Joshua** · [Babylonian Talmud · Bava Batra 14b.12](https://www.sefaria.org/Bava_Batra.14b?no_applink=1) · [NABRE · Joshua 24:25–33](https://bible.usccb.org/bible/joshua/24) · [Enter the Bible · Joshua, authorship](https://enterthebible.org/courses/joshua/lessons/summary-of-joshua/) · [NABRE · Joshua introduction](https://bible.usccb.org/bible/joshua/0)
+
+**Judges** · [Babylonian Talmud · Bava Batra 14b.12](https://www.sefaria.org/Bava_Batra.14b?no_applink=1) · [NABRE · Judges 21:25](https://bible.usccb.org/bible/judges/21) · [Enter the Bible · Judges, authorship](https://enterthebible.org/courses/judges/lessons/summary-of-judges/) · [NABRE · Judges introduction](https://bible.usccb.org/bible/judges/0)
+
+**Ruth** · [Babylonian Talmud · Bava Batra 14b.12](https://www.sefaria.org/Bava_Batra.14b?no_applink=1) · [NABRE · Ruth 4:17–22](https://bible.usccb.org/bible/ruth/4) · [NABRE · Ruth introduction](https://bible.usccb.org/bible/ruth/0) · [Elsie R. Stern · Kinship over Covenant, n. 3](https://thetorah.com/article/kinship-over-covenant-the-book-of-ruths-traditional-challenge-to-deuteronomy)
+
+**1 Samuel** · [Babylonian Talmud · Bava Batra 14b.12](https://www.sefaria.org/Bava_Batra.14b?no_applink=1) · [Babylonian Talmud · Bava Batra 15a.7–8](https://www.sefaria.org/Bava_Batra.15a.7?with=Joshua) · [NABRE · 1 Samuel 25:1](https://bible.usccb.org/bible/1samuel/25) · [NABRE · 1–2 Samuel introduction](https://bible.usccb.org/bible/1samuel/0) · [Enter the Bible · 1 Samuel, authorship](https://enterthebible.org/courses/1-samuel/lessons/summary-of-1-samuel/)
+
+**2 Samuel** · [Babylonian Talmud · Bava Batra 15a.7–8](https://www.sefaria.org/Bava_Batra.15a.7?with=Joshua) · [NABRE · 2 Samuel 1:17–18](https://bible.usccb.org/bible/2samuel/1) · [NABRE · 1–2 Samuel introduction](https://bible.usccb.org/bible/1samuel/0) · [Enter the Bible · 2 Samuel, authorship](https://enterthebible.org/courses/2-samuel/lessons/summary-of-2-samuel/)
+
+**1 Kings** · [Babylonian Talmud · Bava Batra 15a.2–5](https://www.sefaria.org/Bava_Batra.15a?with=Talmud) · [NABRE · 1 Kings 11:41](https://bible.usccb.org/bible/1kings/11) · [NABRE · 1–2 Kings introduction](https://bible.usccb.org/bible/1kings/0) · [Enter the Bible · 1 Kings, authorship](https://enterthebible.org/courses/1-kings/lessons/summary-of-1-kings/)
+
+**2 Kings** · [Babylonian Talmud · Bava Batra 15a.2–5](https://www.sefaria.org/Bava_Batra.15a?with=Talmud) · [NABRE · 2 Kings 25:27–30](https://bible.usccb.org/bible/2kings/25) · [NABRE · 1–2 Kings introduction](https://bible.usccb.org/bible/1kings/0) · [Enter the Bible · 2 Kings, authorship](https://enterthebible.org/courses/2-kings/lessons/summary-of-2-kings/)
+
+**1 Chronicles** · [Babylonian Talmud · Bava Batra 15a.2–3](https://www.sefaria.org/Bava_Batra.15a.2?no_applink=1) · [NABRE · 1 Chronicles 29:29](https://bible.usccb.org/bible/1chronicles/29) · [Enter the Bible · 1 Chronicles, authorship](https://enterthebible.org/courses/1-chronicles/lessons/summary-of-1-chronicles/) · [John J. Collins · A Short Introduction to the Hebrew Bible, ch. 22, p. 301](https://palimpsest.stmarytx.edu/thanneken/th3310/Collins-2018-ShortIntroHebrewBible/Collins-Chronicles.pdf#page=2)
+
+**2 Chronicles** · [Enter the Bible · 2 Chronicles, authorship](https://enterthebible.org/courses/2-chronicles/lessons/summary-of-2-chronicles/) · [NABRE · 2 Chronicles 36:22–23](https://bible.usccb.org/bible/2chronicles/36) · [NABRE · Ezra 1:1–3](https://bible.usccb.org/bible/ezra/1) · [NABRE · Ezra introduction](https://bible.usccb.org/bible/ezra/0) · [John J. Collins · A Short Introduction to the Hebrew Bible, ch. 22, p. 301](https://palimpsest.stmarytx.edu/thanneken/th3310/Collins-2018-ShortIntroHebrewBible/Collins-Chronicles.pdf#page=2)
+
+**Ezra** · [Babylonian Talmud · Bava Batra 15a.2–5](https://www.sefaria.org/Bava_Batra.15a?with=Talmud) · [NABRE · Ezra 7:27–28](https://bible.usccb.org/bible/ezra/7) · [NABRE · Ezra introduction](https://bible.usccb.org/bible/ezra/0) · [Enter the Bible · Ezra, authorship](https://enterthebible.org/courses/ezra/lessons/summary-of-ezra/)
+
+**Nehemiah** · [Enter the Bible · Nehemiah, authorship](https://enterthebible.org/courses/nehemiah/lessons/summary-of-nehemiah/) · [NABRE · Nehemiah 1:1–5](https://bible.usccb.org/bible/nehemiah/1) · [NABRE · Nehemiah introduction](https://bible.usccb.org/bible/nehemiah/0) · [NABRE · Ezra introduction](https://bible.usccb.org/bible/ezra/0)
+
+**Esther** · [Babylonian Talmud · Bava Batra 15a.2–5](https://www.sefaria.org/Bava_Batra.15a?with=Talmud) · [NABRE · Esther 9:20–23](https://bible.usccb.org/bible/esther/9) · [Enter the Bible · Esther, authorship](https://enterthebible.org/courses/esther/lessons/summary-of-esther/) · [NABRE · Esther introduction](https://bible.usccb.org/bible/esther/0)
+
+**Job** · [Babylonian Talmud · Bava Batra 14b.12](https://www.sefaria.org/Bava_Batra.14b?no_applink=1) · [NABRE · Job 19:23–24](https://bible.usccb.org/bible/job/19) · [Edward L. Greenstein · The Historical Context of the Book of Job, opening paragraphs](https://yalebooks.yale.edu/2020/08/05/the-historical-context-of-the-book-of-job/) · [NABRE · Job introduction](https://bible.usccb.org/bible/job/0) · [Enter the Bible · Job, authorship](https://enterthebible.org/courses/job/lessons/summary-of-job/)
+
+**Psalms** · [Babylonian Talmud · Bava Batra 14b.12](https://www.sefaria.org/Bava_Batra.14b?no_applink=1) · [NABRE · Psalm 72:20](https://bible.usccb.org/bible/psalms/72) · [Enter the Bible · Psalms, authorship](https://enterthebible.org/courses/psalms/lessons/summary-of-psalms/) · [NABRE · Psalms introduction](https://bible.usccb.org/bible/psalms/0)
+
+**Proverbs** · [Babylonian Talmud · Bava Batra 15a.2–5](https://www.sefaria.org/Bava_Batra.15a?with=Talmud) · [NABRE · Proverbs 25:1](https://bible.usccb.org/bible/proverbs/25) · [Enter the Bible · Proverbs, authorship](https://enterthebible.org/courses/proverbs/lessons/summary-of-proverbs/) · [NABRE · Proverbs introduction](https://bible.usccb.org/bible/proverbs/0)
+
+**Ecclesiastes** · [Babylonian Talmud · Bava Batra 15a.2–5](https://www.sefaria.org/Bava_Batra.15a?with=Talmud) · [NABRE · Ecclesiastes 12:9–10](https://bible.usccb.org/bible/ecclesiastes/12) · [Enter the Bible · Ecclesiastes, authorship](https://enterthebible.org/courses/ecclesiastes/lessons/summary-of-ecclesiastes/) · [NABRE · Ecclesiastes introduction](https://bible.usccb.org/bible/ecclesiastes/0)
+
+**Song of Songs** · [Babylonian Talmud · Bava Batra 15a.2–5](https://www.sefaria.org/Bava_Batra.15a?with=Talmud) · [NABRE · Song of Songs 1:1](https://bible.usccb.org/bible/songofsongs/1) · [NABRE · Song of Songs introduction](https://bible.usccb.org/bible/songofsongs/0) · [Gary A. Rendsburg · Israelian Hebrew in the Song of Songs, p. 318](https://jewishstudies.rutgers.edu/images/documents/faculty/Rendsburg/IH%20in%20Song.BH%20NWS.pdf#page=4)
+
+**Isaiah** · [NABRE · Isaiah 1:1](https://bible.usccb.org/bible/isaiah/1) · [Enter the Bible · Isaiah, Who Wrote It?](https://enterthebible.org/courses/isaiah/lessons/summary-of-isaiah/) · [NABRE · Isaiah, introduction](https://bible.usccb.org/bible/isaiah/0)
+
+**Jeremiah** · [NABRE · Jeremiah 36:4, 32](https://bible.usccb.org/bible/jeremiah/36) · [Enter the Bible · Jeremiah, Who Wrote It?](https://enterthebible.org/courses/jeremiah/lessons/summary-of-jeremiah/) · [NABRE · Jeremiah, introduction](https://bible.usccb.org/bible/jeremiah/0)
+
+**Lamentations** · [NABRE · Lamentations 1:1–16](https://bible.usccb.org/bible/lamentations/1) · [Enter the Bible · Lamentations, Who Wrote It?](https://enterthebible.org/courses/lamentations/lessons/summary-of-lamentations/)
+
+**Ezekiel** · [NABRE · Ezekiel 1:1–3](https://bible.usccb.org/bible/ezekiel/1) · [Enter the Bible · Ezekiel, Who Wrote It?](https://enterthebible.org/courses/ezekiel/lessons/summary-of-ezekiel/)
+
+**Daniel** · [Babylonian Talmud · Bava Batra 15a.2–5](https://www.sefaria.org/Bava_Batra.15a?with=Talmud) · [NABRE · Daniel 7:1–2](https://bible.usccb.org/bible/daniel/7) · [Enter the Bible · Daniel, authorship](https://enterthebible.org/courses/daniel/lessons/summary-of-daniel/) · [NABRE · Daniel introduction](https://bible.usccb.org/bible/daniel/0) · [Lawrence M. Wills · The Lead up to Chanukah, Daniel 11, n. 4](https://thetorah.com/article/the-lead-up-to-chanukah-in-the-book-of-daniel)
+
+**Hosea** · [NABRE · Hosea 1:1–3](https://bible.usccb.org/bible/hosea/1) · [Enter the Bible · Hosea, Who Wrote It?](https://enterthebible.org/courses/hosea/lessons/summary-of-hosea/)
+
+**Joel** · [NABRE · Joel 1:1, 13–14](https://bible.usccb.org/bible/joel/1) · [Enter the Bible · Joel, Who Wrote It?](https://enterthebible.org/courses/joel/lessons/summary-of-joel/) · [NABRE · Joel, introduction](https://bible.usccb.org/bible/joel/0)
+
+**Amos** · [NABRE · Amos 7:1–15](https://bible.usccb.org/bible/amos/7) · [Enter the Bible · Amos, Who Wrote It?](https://enterthebible.org/courses/amos/lessons/summary-of-amos/)
+
+**Obadiah** · [NABRE · Obadiah 1, 11–14](https://bible.usccb.org/bible/obadiah/1) · [Enter the Bible · Obadiah, Who Wrote It?](https://enterthebible.org/courses/obadiah/lessons/summary-of-obadiah/)
+
+**Jonah** · [NABRE · Jonah 1:1–3](https://bible.usccb.org/bible/jonah/1) · [Enter the Bible · Jonah, Who Wrote It?](https://enterthebible.org/courses/jonah/lessons/summary-of-jonah/) · [NABRE · 2 Kings 14:25](https://bible.usccb.org/bible/2kings/14)
+
+**Micah** · [NABRE · Micah 1:1](https://bible.usccb.org/bible/micah/1) · [Enter the Bible · Micah, Who Wrote It?](https://enterthebible.org/courses/micah/lessons/summary-of-micah/) · [NABRE · Micah, introduction](https://bible.usccb.org/bible/micah/0)
+
+**Nahum** · [NABRE · Nahum 1:1](https://bible.usccb.org/bible/nahum/1) · [Enter the Bible · Nahum, Who Wrote It?](https://enterthebible.org/courses/nahum/lessons/summary-of-nahum/) · [NABRE · Nahum 3:8–10](https://bible.usccb.org/bible/nahum/3)
+
+**Habakkuk** · [NABRE · Habakkuk 3:1](https://bible.usccb.org/bible/habakkuk/3) · [Enter the Bible · Habakkuk, Who Wrote It?](https://enterthebible.org/courses/habakkuk/lessons/summary-of-habakkuk/) · [NABRE · Habakkuk 1:1](https://bible.usccb.org/bible/habakkuk/1)
+
+**Zephaniah** · [NABRE · Zephaniah 1:1](https://bible.usccb.org/bible/zephaniah/1) · [Enter the Bible · Zephaniah, Who Wrote It?](https://enterthebible.org/courses/zephaniah/lessons/summary-of-zephaniah/)
+
+**Haggai** · [NABRE · Haggai 1:1–14](https://bible.usccb.org/bible/haggai/1) · [Enter the Bible · Haggai, Who Wrote It?](https://enterthebible.org/courses/haggai/lessons/summary-of-haggai/) · [NABRE · Ezra 5:1](https://bible.usccb.org/bible/ezra/5)
+
+**Zechariah** · [NABRE · Zechariah 1:1](https://bible.usccb.org/bible/zechariah/1) · [Enter the Bible · Zechariah, Who Wrote It?](https://enterthebible.org/courses/zechariah/lessons/summary-of-zechariah/) · [NABRE · Zechariah, introduction](https://bible.usccb.org/bible/zechariah/0) · [NABRE · Zechariah 9:1, 13](https://bible.usccb.org/bible/zechariah/9) · [NABRE · Zechariah 12:1](https://bible.usccb.org/bible/zechariah/12)
+
+**Malachi** · [NABRE · Malachi 1:1](https://bible.usccb.org/bible/malachi/1) · [Enter the Bible · Malachi, Who Wrote It?](https://enterthebible.org/courses/malachi/lessons/summary-of-malachi/) · [NABRE · Malachi 3:1](https://bible.usccb.org/bible/malachi/3)
+
+**Tobit** · [NABRE · Tobit 1:1–3](https://bible.usccb.org/bible/tobit/1) · [NABRE · Tobit, introduction](https://bible.usccb.org/bible/tobit/0?bk=Tobit&ch=)
+
+**Judith** · [NABRE · Judith 1:1](https://bible.usccb.org/bible/judith/1) · [NABRE · Judith, introduction](https://bible.usccb.org/bible/judith/0)
+
+**1 Maccabees** · [NABRE · 1 Maccabees 16:23–24](https://bible.usccb.org/bible/1maccabees/16) · [NABRE · 1 Maccabees, introduction](https://bible.usccb.org/bible/1maccabees/0)
+
+**2 Maccabees** · [NABRE · 2 Maccabees 2:23–26](https://bible.usccb.org/bible/2maccabees/2) · [New American Bible · 2 Maccabees, introduction](https://www.vatican.va/archive/ENG0839/_PE4.HTM)
+
+**Wisdom** · [NABRE · Wisdom 9:7–8](https://bible.usccb.org/bible/wisdom/9) · [NABRE · Wisdom, introduction](https://bible.usccb.org/bible/wisdom/0)
+
+**Sirach** · [NABRE · Sirach 50:27](https://bible.usccb.org/bible/sirach/50) · [NABRE · Sirach, introduction](https://bible.usccb.org/bible/sirach/0)
+
+**Baruch** · [NABRE · Baruch 1:1–3](https://bible.usccb.org/bible/baruch/1) · [NABRE · Baruch, introduction](https://bible.usccb.org/bible/baruch/0) · [NABRE · Baruch 6:1](https://bible.usccb.org/bible/baruch/6) · [NABRE · Jeremiah 36:4](https://bible.usccb.org/bible/jeremiah/36)
+
+**Matthew** · [USCCB · Matthew, introduction](https://bible.usccb.org/bible/matthew/0) · [Open Yale Courses · Dale Martin, RLST 152, lecture 2](https://oyc.yale.edu/religious-studies/rlst-152/lecture-2) · [Yale Bible Study · Matthew, introduction, p. 1](https://yalebiblestudy.org/wp-content/uploads/2020/01/Matthew-Introduction-Study-Guide.pdf#page=1) · [USCCB · Matthew 9](https://bible.usccb.org/bible/matthew/9) · [USCCB · Matthew 10](https://bible.usccb.org/bible/matthew/10)
+
+**Mark** · [USCCB · Mark, introduction](https://bible.usccb.org/bible/mark/0) · [Open Yale Courses · Dale Martin, RLST 152, lecture 2](https://oyc.yale.edu/religious-studies/rlst-152/lecture-2) · [Enter the Bible · Mark, authorship](https://enterthebible.org/courses/mark/lessons/summary-of-mark/) · [USCCB · Mark 1](https://bible.usccb.org/bible/mark/1) · [USCCB · Mark 16](https://bible.usccb.org/bible/mark/16)
+
+**Luke** · [USCCB · Luke, introduction](https://bible.usccb.org/bible/luke/0) · [Open Yale Courses · Dale Martin, RLST 152, lecture 2](https://oyc.yale.edu/religious-studies/rlst-152/lecture-2) · [Yale Bible Study · Acts, introduction, p. 1](https://yalebiblestudy.org/wp-content/uploads/2019/09/Book-of-Acts-Introduction-Study-Guide.pdf#page=1) · [USCCB · Luke 1](https://bible.usccb.org/bible/luke/1)
+
+**John** · [USCCB · John, introduction](https://bible.usccb.org/bible/john/0) · [Open Yale Courses · Dale Martin, RLST 152, lecture 2](https://oyc.yale.edu/religious-studies/rlst-152/lecture-2) · [Yale Bible Study · John, introduction](https://yalebiblestudy.org/courses/the-gospel-of-john/lessons/introduction-to-the-course-10/) · [USCCB · John 21](https://bible.usccb.org/bible/john/21)
+
+**Acts** · [USCCB · Acts, introduction](https://bible.usccb.org/bible/acts/0) · [Yale Bible Study · Acts, introduction, p. 1](https://yalebiblestudy.org/wp-content/uploads/2019/09/Book-of-Acts-Introduction-Study-Guide.pdf#page=1) · [USCCB · Luke, introduction](https://bible.usccb.org/bible/luke/0) · [USCCB · Luke 1](https://bible.usccb.org/bible/luke/1) · [USCCB · Acts 1](https://bible.usccb.org/bible/acts/1) · [USCCB · Acts 16](https://bible.usccb.org/bible/acts/16)
+
+**Romans** · [USCCB · Romans, introduction](https://bible.usccb.org/bible/romans/0) · [Open Yale Courses · Dale Martin, RLST 152, lecture 14](https://oyc.yale.edu/religious-studies/rlst-152/lecture-14) · [USCCB · Romans 1](https://bible.usccb.org/bible/romans/1) · [USCCB · Romans 16](https://bible.usccb.org/bible/romans/16)
+
+**1 Corinthians** · [USCCB · 1 Corinthians, introduction](https://bible.usccb.org/bible/1corinthians/0) · [Open Yale Courses · Dale Martin, RLST 152, lecture 14](https://oyc.yale.edu/religious-studies/rlst-152/lecture-14) · [USCCB · 1 Corinthians 1:1–3](https://bible.usccb.org/bible/readings/011826.cfm) · [USCCB · 1 Corinthians 16](https://bible.usccb.org/bible/1corinthians/16)
+
+**2 Corinthians** · [USCCB · 2 Corinthians, introduction](https://bible.usccb.org/bible/2corinthians/0) · [Open Yale Courses · Dale Martin, RLST 152, lecture 14](https://oyc.yale.edu/religious-studies/rlst-152/lecture-14) · [USCCB · 2 Corinthians 1](https://bible.usccb.org/bible/2corinthians/1) · [USCCB · 2 Corinthians 10](https://bible.usccb.org/bible/2corinthians/10)
+
+**Galatians** · [USCCB · Galatians, introduction](https://bible.usccb.org/bible/galatians/0) · [Open Yale Courses · Dale Martin, RLST 152, lecture 14](https://oyc.yale.edu/religious-studies/rlst-152/lecture-14) · [USCCB · Galatians 1](https://bible.usccb.org/bible/galatians/1) · [USCCB · Galatians 6](https://bible.usccb.org/bible/galatians/6)
+
+**Ephesians** · [USCCB · Ephesians, introduction](https://bible.usccb.org/bible/ephesians/0) · [Open Yale Courses · Dale Martin, RLST 152, lecture 14](https://oyc.yale.edu/religious-studies/rlst-152/lecture-14) · [USCCB · Ephesians 1](https://bible.usccb.org/bible/ephesians/1) · [USCCB · Ephesians 3](https://bible.usccb.org/bible/ephesians/3)
+
+**Philippians** · [USCCB · Philippians, introduction](https://bible.usccb.org/bible/philippians/0) · [Open Yale Courses · Dale Martin, RLST 152, lecture 14](https://oyc.yale.edu/religious-studies/rlst-152/lecture-14) · [Yale Bible Study · Galatians and Philippians, introduction](https://yalebiblestudy.org/courses/galatians-philippians/lessons/introduction-to-the-course-7/) · [USCCB · Philippians 1](https://bible.usccb.org/bible/philippians/1) · [USCCB · Philippians 4](https://bible.usccb.org/bible/philippians/4)
+
+**Colossians** · [USCCB · Colossians, introduction](https://bible.usccb.org/bible/colossians/0) · [Open Yale Courses · Dale Martin, RLST 152, lecture 14](https://oyc.yale.edu/religious-studies/rlst-152/lecture-14) · [Enter the Bible · Colossians, authorship](https://enterthebible.org/courses/colossians/lessons/summary-of-colossians/) · [Early Christian Writings · Colossians, discussion of Philemon](https://earlychristianwritings.com/colossians.html) · [USCCB · Colossians 1](https://bible.usccb.org/bible/colossians/1) · [USCCB · Colossians 4](https://bible.usccb.org/bible/colossians/4)
+
+**1 Thessalonians** · [USCCB · 1 Thessalonians, introduction](https://bible.usccb.org/bible/1thessalonians/0) · [Open Yale Courses · Dale Martin, RLST 152, lecture 14](https://oyc.yale.edu/religious-studies/rlst-152/lecture-14) · [Enter the Bible · 1 Thessalonians, authorship](https://enterthebible.org/courses/1-thessalonians/lessons/summary-of-1-thessalonians/) · [USCCB · 1 Thessalonians 1](https://bible.usccb.org/bible/1thessalonians/1) · [USCCB · 1 Thessalonians 2](https://bible.usccb.org/bible/1thessalonians/2)
+
+**2 Thessalonians** · [Open Yale Courses · Dale Martin, RLST 152, lecture 14](https://oyc.yale.edu/religious-studies/rlst-152/lecture-14) · [Enter the Bible · 2 Thessalonians, authorship](https://enterthebible.org/courses/2-thessalonians/lessons/summary-of-2-thessalonians/) · [USCCB · 1 Thessalonians 1](https://bible.usccb.org/bible/1thessalonians/1) · [USCCB · 2 Thessalonians 2](https://bible.usccb.org/bible/2thessalonians/2) · [USCCB · 2 Thessalonians 1](https://bible.usccb.org/bible/2thessalonians/1) · [USCCB · 2 Thessalonians 3](https://bible.usccb.org/bible/2thessalonians/3)
+
+**1 Timothy** · [USCCB · 1 Timothy, introduction](https://bible.usccb.org/bible/1timothy/0) · [Open Yale Courses · Dale Martin, RLST 152, lecture 14](https://oyc.yale.edu/religious-studies/rlst-152/lecture-14) · [Yale Bible Study · The Pastoral Epistles](https://yalebiblestudy.org/courses/the-minor-epistles/lessons/the-pastoral-epistles-study-guide/) · [Enter the Bible · 1 Timothy, authorship](https://enterthebible.org/courses/1-timothy/lessons/summary-of-1-timothy/) · [USCCB · 1 Timothy 3](https://bible.usccb.org/bible/1timothy/3) · [Bible Gateway · 1 Timothy 1:1–3](https://www.biblegateway.com/passage/?search=1+Timothy)
+
+**2 Timothy** · [USCCB · 2 Timothy, introduction](https://bible.usccb.org/bible/2timothy/0) · [Open Yale Courses · Dale Martin, RLST 152, lecture 14](https://oyc.yale.edu/religious-studies/rlst-152/lecture-14) · [Yale Bible Study · The Pastoral Epistles](https://yalebiblestudy.org/courses/the-minor-epistles/lessons/the-pastoral-epistles-study-guide/) · [USCCB · 1 Timothy, introduction](https://bible.usccb.org/bible/1timothy/0) · [Enter the Bible · 2 Timothy, authorship](https://enterthebible.org/courses/2-timothy/lessons/summary-of-2-timothy/) · [USCCB · 2 Timothy 1](https://bible.usccb.org/bible/2timothy/1) · [USCCB · 2 Timothy 4](https://bible.usccb.org/bible/2timothy/4)
+
+**Titus** · [USCCB · Titus, introduction](https://bible.usccb.org/bible/titus/0) · [Open Yale Courses · Dale Martin, RLST 152, lecture 14](https://oyc.yale.edu/religious-studies/rlst-152/lecture-14) · [Yale Bible Study · The Pastoral Epistles](https://yalebiblestudy.org/courses/the-minor-epistles/lessons/the-pastoral-epistles-study-guide/) · [USCCB · 1 Timothy, introduction](https://bible.usccb.org/bible/1timothy/0) · [Enter the Bible · Titus, authorship](https://enterthebible.org/courses/titus/lessons/summary-of-titus/) · [USCCB · Titus 1](https://bible.usccb.org/bible/titus/1)
+
+**Philemon** · [USCCB · Philemon, introduction](https://bible.usccb.org/bible/philemon/0) · [Open Yale Courses · Dale Martin, RLST 152, lecture 14](https://oyc.yale.edu/religious-studies/rlst-152/lecture-14) · [Enter the Bible · Philemon, authorship](https://enterthebible.org/courses/philemon/lessons/summary-of-philemon/) · [USCCB · Philemon 1](https://bible.usccb.org/bible/philemon/1)
+
+**Hebrews** · [USCCB · Hebrews, introduction](https://bible.usccb.org/bible/hebrews/0) · [USCCB · Hebrews 2](https://bible.usccb.org/bible/hebrews/2) · [USCCB · Hebrews 13](https://bible.usccb.org/bible/hebrews/13)
+
+**James** · [USCCB · James, introduction](https://bible.usccb.org/bible/james/0) · [USCCB · James 1](https://bible.usccb.org/bible/james/1) · [USCCB · James 2](https://bible.usccb.org/bible/james/2)
+
+**1 Peter** · [USCCB · 1 Peter, introduction](https://bible.usccb.org/bible/1peter/0) · [Enter the Bible · 1 Peter, authorship](https://enterthebible.org/courses/1-peter/lessons/summary-of-1-peter/) · [USCCB · 1 Peter 1](https://bible.usccb.org/bible/1peter/1) · [USCCB · 1 Peter 5](https://bible.usccb.org/bible/1peter/5)
+
+**2 Peter** · [USCCB · 2 Peter, introduction](https://bible.usccb.org/bible/2peter/0) · [Enter the Bible · 2 Peter, authorship](https://enterthebible.org/courses/2-peter/lessons/summary-of-2-peter/) · [USCCB · 2 Peter 1](https://bible.usccb.org/bible/2peter/1) · [USCCB · 2 Peter 3](https://bible.usccb.org/bible/2peter/3)
+
+**1 John** · [USCCB · 1 John, introduction](https://bible.usccb.org/bible/1john/0) · [USCCB · 1 John 1](https://bible.usccb.org/bible/1john/1)
+
+**2 John** · [USCCB · 2 John, introduction](https://bible.usccb.org/bible/2john/0) · [USCCB · 2 John 1](https://bible.usccb.org/bible/2john/1)
+
+**3 John** · [USCCB · 3 John, introduction](https://bible.usccb.org/bible/3john/0) · [USCCB · 2 John, introduction](https://bible.usccb.org/bible/2john/0) · [USCCB · 2 John 1](https://bible.usccb.org/bible/2john/1) · [USCCB · 3 John 1](https://bible.usccb.org/bible/3john/1)
+
+**Jude** · [USCCB · Jude, introduction](https://bible.usccb.org/bible/jude/0) · [USCCB · Jude 1](https://bible.usccb.org/bible/jude/1)
+
+**Revelation** · [USCCB · Revelation, introduction](https://bible.usccb.org/bible/revelation/0) · [Yale Bible Study · Revelation, introduction](https://yalebiblestudy.org/courses/revelation/lessons/introduction-to-the-course-3/) · [USCCB · Revelation 1](https://bible.usccb.org/bible/revelation/1)
+
+## Interpretation
+
+[Search, selection, votes and licenses](docs/RECEPTION.md#interpretation) · [Snapshot and adaptations](data/interpretations.json)
+
+[matt.2.15 · hos.11.1](https://hermeneutics.stackexchange.com/questions/165) · [Jas 3.1](https://hermeneutics.stackexchange.com/a/7537) (CC BY-SA 3.0) · [Eli Rosencruft](https://hermeneutics.stackexchange.com/a/2579) (CC BY-SA 3.0) · [David Boswell](https://hermeneutics.stackexchange.com/a/168) (CC BY-SA 3.0)
+
+[matt.4.4 · deut.8.3](https://hermeneutics.stackexchange.com/questions/63937) · [Dottard](https://hermeneutics.stackexchange.com/a/63946) (CC BY-SA 4.0)
+
+[ps.110.1](https://hermeneutics.stackexchange.com/questions/81512) · [Dan Fefferman](https://hermeneutics.stackexchange.com/a/81523) (CC BY-SA 4.0) · [Dottard](https://hermeneutics.stackexchange.com/a/81526) (CC BY-SA 4.0)
+
+[john.1.1](https://hermeneutics.stackexchange.com/questions/13375) · [Susan](https://hermeneutics.stackexchange.com/a/13376) (CC BY-SA 3.0) · [oldhermit](https://hermeneutics.stackexchange.com/a/42099) (CC BY-SA 4.0)
+
+[gen.1.1](https://hermeneutics.stackexchange.com/questions/8331) · [user2910](https://hermeneutics.stackexchange.com/a/8336) (CC BY-SA 3.0) · [user862](https://hermeneutics.stackexchange.com/a/8337) (CC BY-SA 3.0)
+
+## Homily and Mass
+
+[Method and scope](docs/RECEPTION.md#homily-and-mass) · [1844 server dialogue](public/gahan.txt) · [1844 Ordinary](public/gahan-ordinary.txt) · [Electronic source](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_330)
+
+### [Homily](data/homily.json)
+
+| Period or speaker | Passage | Evidence |
+| --- | --- | --- |
+| Persian period, 5th–4th centuries BCE | Explaining the Torah in public | [NABRE · Nehemiah 8:1–8](https://bible.usccb.org/bible/nehemiah/8) · [NABRE · Ezra 7:7–8, chronological note](https://bible.usccb.org/bible/ezra/7) · [The Bible and Interpretation · The Nature and Origins of the 1st-Century Synagogue](https://bibleinterp.arizona.edu/articles/2004/07/run288001) |
+| 1st century CE | Who speaks after the reading? | [NABRE · Luke 4:16–22](https://bible.usccb.org/bible/luke/4) · [NABRE · Acts 13:14–16](https://bible.usccb.org/bible/acts/13) · [The Bible and Interpretation · The Nature and Origins of the 1st-Century Synagogue](https://bibleinterp.arizona.edu/articles/2004/07/run288001) |
+| Around 155 | A Christian Sunday gathering | [Justin Martyr · First Apology, ch. 67](https://www.newadvent.org/fathers/0126.htm) · [Catechism of the Catholic Church · §§1345, 1349](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_3/iv_the_liturgical_celebration_of_the_eucharist.index.html) · [Oxford · homily, word origin](https://www.oxfordlearnersdictionaries.com/us/definition/english/homily) |
+| 3rd century | Origen explains Scripture verse by verse | [The Jurist · 21st-Century Preaching, p. 362, on the word homily](https://www.scs.edu/wp-content/uploads/2023/12/Gregory-JURIST-21st-century-preaching.pdf#page=2) · [Benedict XVI · Origen of Alexandria I, 25 April 2007, commentary and homilies](https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070425.html) · [Indiana University · Origen, Homilies on the Psalms, Codex Monacensis Graecus 314](https://iucat.iu.edu/iui/19043620) |
+| Late 4th century | Interpreters in Jerusalem | [Egeria · Itinerary 47.3–4, quoted in University of Michigan dissertation, n. 123](https://deepblue.lib.umich.edu/bitstream/handle/2027.42/137163/aetalari_1.pdf?sequence=1#page=54) · [Joseph Lupi · The Homily, Melita Theologica 64/2, p. 81, nn. 1–2](https://www.um.edu.mt/library/oar/bitstream/123456789/15290/1/MT%2064.2%20%282014%29%2081-83%20Lupi%20Joseph%2C%20The%20Homily.pdf#page=1) · [Review of Ecumenical Studies · Egeria’s Itinerarium, discussion of 47.4](https://sciendo.com/2/v2/download/article/10.2478/ress-2021-0020.pdf#page=8) |
+| Late 4th to early 5th century | From the pulpit to the page | [John Chrysostom · Homily 50 on Matthew, §§4–5](https://www.newadvent.org/fathers/200150.htm) · [Benedict XVI · John Chrysostom I, 19 September 2007, Antioch](https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070919.html) · [Benedict XVI · Augustine of Hippo IV, 20 February 2008, sermons and transcription](https://www.vatican.va/content/benedict-xvi/en/audiences/2008/documents/hf_ben-xvi_aud_20080220.html) |
+| 813 | Preaching in local languages | [Joseph Lupi · The Homily, Melita Theologica 64/2, p. 81, nn. 1–2](https://www.um.edu.mt/library/oar/bitstream/123456789/15290/1/MT%2064.2%20%282014%29%2081-83%20Lupi%20Joseph%2C%20The%20Homily.pdf#page=1) |
+| 1215 | Bishops share the work of preaching | [Fourth Lateran Council · canon 10, Fordham Medieval Sourcebook](https://sourcebooks.web.fordham.edu/basis/lateran4.asp) |
+| 1562–1563 | Trent and the language of instruction | [Council of Trent · Session XXII, Doctrine on the Sacrifice of the Mass, ch. VIII](https://history.hanover.edu/texts/trent/CT22MAS.html) · [Council of Trent · Session XXIV, Decree on Reformation, ch. VII](https://history.hanover.edu/texts/trent/CT24REF1.html) |
+| 1963 | Vatican II places the homily within the liturgy | [Second Vatican Council · Sacrosanctum Concilium, §§36, 52–54](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_en.html) |
+| 1983 | Who may give the homily? | [Code of Canon Law · canons 766–767](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann756-780_en.html) · [John Paul II · Sacrae Disciplinae Leges, promulgation, 25 January 1983](https://www.vatican.va/content/john-paul-ii/en/apost_constitutions/documents/hf_jp-ii_apc_25011983_sacrae-disciplinae-leges.html) |
+| Roman Rite today | From the day’s readings to daily life | [General Instruction of the Roman Missal · §§65–66](https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-2) · [Congregation for Divine Worship · Homiletic Directory, §32](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20140629_direttorio-omiletico_en.html) · [Catechism of the Catholic Church · §§1345, 1349](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_3/iv_the_liturgical_celebration_of_the_eucharist.index.html) |
+
+### [History of responses](data/mass-history.json)
+
+| Period or speaker | Passage | Evidence |
+| --- | --- | --- |
+| Mid-50s CE | A shared meal in Corinth | [1 Corinthians 11:17–22, 33–34 · USCCB](https://bible.usccb.org/bible/1corinthians/11) · [1 Corinthians 14:15–17 · USCCB](https://bible.usccb.org/bible/1corinthians/14?37=) · [USCCB · 1 Corinthians, introduction](https://bible.usccb.org/bible/1corinthians/0) |
+| Around 155 | Justin describes the Sunday gathering | [Justin Martyr · First Apology, 65 and 67](https://www.newadvent.org/fathers/0126.htm) · [Catechism of the Catholic Church · §1345](https://www.usccb.org/es/node/48987) |
+| By the 4th century | Latin takes hold in Rome | [Francis Arinze · Language in the Roman Rite Liturgy, §§2–3](https://www.fides.org/en/news/8617-VATICAN_LANGUAGE_IN_THE_ROMAN_RITE_LITURGY_LATIN_AND_VERNACULAR_Keynote_Address_at_Gateway_Liturgical_Conference_St_Louis_Missouri_11_November_2006) |
+| 9th century | A lesson for priests | [Els Rose · The Role of the People in the Early Medieval Liturgy of Mass, §3.3, pp. 471–472](https://citizenshipdiscourses.sites.uu.nl/wp-content/uploads/sites/296/2019/11/Els-Rose-Plebs-sancta-ideo-meminere-debet.-The-Role-of-the-People-in-the-Early-Medieval-Liturgy-of-Mass.pdf#page=17) |
+| 13th century | One server speaks in the plural | [Thomas Aquinas · Summa theologiae, III, q. 83, a. 5, ad 12](https://www.newadvent.org/summa/4083.htm) |
+| 1562–1570 | Trent and the Roman Missal | [Council of Trent · Session XXII, ch. VIII and canon IX](https://history.hanover.edu/texts/trent/ct22.html) · [Paul VI · Missale Romanum, opening paragraph](https://www.vatican.va/content/paul-vi/en/apost_constitutions/documents/hf_p-vi_apc_19690403_missale-romanum.html) |
+| 1903 | Chant for the whole congregation | [Pius X · Tra le sollecitudini, II, §3](https://www.vatican.va/content/pius-x/it/motu_proprio/documents/hf_p-x_motu-proprio_19031122_sollecitudini.html) |
+| 1947–1958 | The dialogue Mass | [Pius XII · Mediator Dei, §§104–105](https://www.vatican.va/content/pius-xii/en/encyclicals/documents/hf_p-xii_enc_20111947_mediator-dei.html) · [Sacred Congregation of Rites · De musica sacra et sacra liturgia, §§31–32](https://win.organieorganisti.it/InstructioDeMusicaSacra.htm) |
+| 1963 | Vatican II on speech and silence | [Second Vatican Council · Sacrosanctum Concilium, §§14, 30, 36, 54](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_en.html) |
+| 1969 | A new cue after the consecration | [Paul VI · Missale Romanum, paragraph on Mysterium fidei](https://www.vatican.va/content/paul-vi/en/apost_constitutions/documents/hf_p-vi_apc_19690403_missale-romanum.html) |
+| 27 November 2011 | A revised English greeting in the US | [USCCB · And With Your Spirit, opening comparison](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass/and-with-your-spirit) · [USCCB · Roman Missal, US implementation date](https://www.usccb.org/news/2011/pre-orders-new-roman-missal-editions-accepted-march-1) |
+| 3 December 2023 | A response moves in Brazil | [CNBB · Início do uso da terceira edição típica, 29/11/2023](https://www.cnbb.org.br/missa-dia-3-12-no-santuario-de-aparecida-marca-o-inicio-do-uso-da-terceira-edicao-tipica-do-missal-romano-na-igreja-no-brasil/) · [Diocese de Nova Iguaçu · Dom Armando Bucciol, comparação da Oração Eucarística I](https://diocesedenovaiguacu.org.br/2023/05/30/entrevista-completa-com-dom-armando-bucciol-dias-para-a-secao-pagina-azul-da-revista-caminhando-de-junho-2023/) |
+
+### [The Roman Mass](data/mass-order.json)
+
+| Period or speaker | Passage | Evidence |
+| --- | --- | --- |
+| Assembly | Before Mass | [GIRM § 45](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [CNBB · Missal Romano, edição brasileira](https://www.cnbb.org.br/missal-ate-primeiro-domingo-do-advento-para-comecar-a-usar-nova-traducao/) |
+| Priest and ministers | Entrance | [GIRM §§ 43, 47–48, 120–121, 172](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Priest | Reverence at the altar | [GIRM §§ 49, 122–123, 173, 274](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Priest | Sign of the cross | [GIRM §§ 50, 124](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Priest | Greeting | [GIRM §§ 50, 124](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Liturgy Office · The Order of Mass · Greeting](https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf) · [Diocese da Campanha · Natal 2025, pp. 1–2](https://diocesedacampanha.org.br/wp-content/uploads/2025/11/Folheto-MISSA-DO-DIA-NATAL-DO-SENHOR-ANO-A-25-12-2025.pdf) · [Liturgy Office · Order of Mass, pp. 1–2](https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf) |
+| Priest and assembly | Penitential Act | [GIRM §§ 51, 125](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Liturgy Office · The Order of Mass · Penitential Act](https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf) |
+| Priest | Sunday alternative | [GIRM § 51](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Cantor or choir | Kyrie | [GIRM §§ 52, 125](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Assembly | Gloria | [GIRM §§ 53, 126](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Priest | Collect | [GIRM §§ 54, 127](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Reader | First reading | [GIRM §§ 43, 55–59, 128](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [USCCB · Liturgy of the Word](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass/liturgy-of-the-word) · [Diocese da Campanha · Natal 2025, pp. 1–2](https://diocesedacampanha.org.br/wp-content/uploads/2025/11/Folheto-MISSA-DO-DIA-NATAL-DO-SENHOR-ANO-A-25-12-2025.pdf) · [Liturgy Office · Order of Mass, pp. 1–2](https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf) |
+| Psalmist | Responsorial psalm | [GIRM §§ 61, 129](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Reader | Second reading | [GIRM §§ 57–59, 130, 357](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [USCCB · Order of Mass](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass) · [Diocese da Campanha · Natal 2025, pp. 1–2](https://diocesedacampanha.org.br/wp-content/uploads/2025/11/Folheto-MISSA-DO-DIA-NATAL-DO-SENHOR-ANO-A-25-12-2025.pdf) · [Liturgy Office · Order of Mass, pp. 1–2](https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf) |
+| Cantor or choir | Sequence | [GIRM § 64](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Cantor or choir | Gospel acclamation | [GIRM §§ 62–63, 131](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Deacon or priest | Preparing the Gospel | [GIRM §§ 132–133, 175](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Deacon or priest | Gospel greeting | [GIRM §§ 60, 134, 175](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Liturgy Office · The Order of Mass · Gospel greeting](https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf) |
+| Deacon or priest | Gospel | [GIRM §§ 60, 134, 175](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Diocese da Campanha · Natal 2025, pp. 1–2](https://diocesedacampanha.org.br/wp-content/uploads/2025/11/Folheto-MISSA-DO-DIA-NATAL-DO-SENHOR-ANO-A-25-12-2025.pdf) · [Liturgy Office · Order of Mass, pp. 1–2](https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf) |
+| Deacon or priest | Homily | [GIRM §§ 65–66, 136](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Assembly | Profession of faith | [GIRM §§ 67–68, 137](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [USCCB · Appendix II, Profession of Faith](https://www.usccb.org/committees/divine-worship/policies/guidelines-for-the-publication-of-liturgical-books/appendix-ii) |
+| Priest and ministers | Universal Prayer | [GIRM §§ 69–71, 138, 177](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Priest and ministers | Preparing the altar | [GIRM §§ 73–74, 139, 178](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Priest and ministers | Presentation of the gifts | [GIRM §§ 73–74, 140](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Priest | Bread and wine | [GIRM §§ 141–143, 178](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Priest and ministers | Quiet prayer and incense | [GIRM §§ 75, 143–144](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Priest | Washing of hands | [GIRM §§ 76, 145](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Priest | Invitation to pray | [GIRM §§ 77, 146](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Liturgy Office · The Order of Mass · Invitation to pray](https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf) |
+| Priest | Prayer over the offerings | [GIRM §§ 77, 146](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Priest and assembly | Preface dialogue | [GIRM §§ 78, 147–148](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Priest | Preface | [GIRM §§ 79a, 148](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Assembly | Holy, Holy, Holy | [GIRM §§ 79b, 148](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Priest and concelebrants | Invocation of the Spirit | [GIRM §§ 43, 79c, 147, 179](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Priest and concelebrants | Institution and consecration | [GIRM §§ 79d, 147, 150, 274](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Priest and assembly | Mystery of faith | [GIRM §§ 147, 151](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Liturgy Office · The Order of Mass · Mystery of faith](https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf) |
+| Priest and concelebrants | Memorial and offering | [GIRM §§ 79e–f, 147](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Priest and concelebrants | Intercessions | [GIRM §§ 79g, 147, 149](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Priest and concelebrants | Doxology and great Amen | [GIRM §§ 79h, 151, 180, 236](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Assembly | Lord’s Prayer | [GIRM §§ 81, 152](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Priest and assembly | Prayer for deliverance | [GIRM §§ 81, 153](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Priest | Prayer for peace | [GIRM §§ 82, 154](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Liturgy Office · The Order of Mass · Prayer for peace](https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf) |
+| Deacon or priest | Sign of peace | [GIRM §§ 82, 154, 181](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Priest and assembly | Breaking of bread and Lamb of God | [GIRM §§ 83, 155](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Priest | Invitation to Communion | [GIRM §§ 84, 156–157](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Priest and ministers | Communion chant | [GIRM §§ 86–87, 158–159, 182](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Communion ministers | Receiving Communion | [GIRM §§ 160–162, 182, 286–287](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Priest and ministers | Care of the vessels | [GIRM §§ 163, 183, 192, 279](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Assembly | Thanksgiving | [GIRM §§ 88, 164](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Priest | Prayer after Communion | [GIRM §§ 89, 165](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Deacon or priest | Announcements | [GIRM §§ 90a, 166, 184](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Priest | Blessing | [GIRM §§ 90b, 167, 185](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+| Deacon or priest | Dismissal | [GIRM §§ 90c, 168, 185](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Liturgy Office · The Order of Mass · Dismissal](https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf) |
+| Priest and ministers | Departure | [GIRM §§ 90d, 169–170, 186](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) |
+
+### [Orders and papal Mass](data/mass-texts.json)
+
+| Period or speaker | Passage | Evidence |
+| --- | --- | --- |
+| 24 December 2024 | Christmas Eve at St Peter’s, Rome | [Vatican · Booklet / Livreto](https://www.vatican.va/news_services/liturgy/libretti/2024/20241224-libretto-natale-notte.pdf) · [Francis · Homily](https://www.vatican.va/content/francesco/en/homilies/2024/documents/20241224-omelia-natale.html) · [Francisco · Homilia](https://www.vatican.va/content/francesco/pt/homilies/2024/documents/20241224-omelia-natale.html) · [Vatican · Video](https://www.vatican.va/content/francesco/en/events/event.dir.html/content/vaticanevents/en/2024/12/24/messa-natale.html) |
+| Roman Missal | Follow the modern Roman Rite | [Liturgy Office · Order of Mass](https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf) · [1973 · Latin · 2010](https://www.liturgyoffice.org.uk/Missal/Text/Compare-3-Peoples.pdf) · [Eucharistic Prayer I](https://www.liturgyoffice.org.uk/Missal/Text/EP1-A4.pdf) · [Eucharistic Prayer II](https://www.liturgyoffice.org.uk/Missal/Text/EP2-A4.pdf) · [Eucharistic Prayer III](https://www.liturgyoffice.org.uk/Missal/Text/EP3-A4.pdf) · [Eucharistic Prayer IV](https://www.liturgyoffice.org.uk/Missal/Text/EP4-A4.pdf) · [Liturgy Office · Missal](https://www.liturgyoffice.org.uk/Missal/Text/index.shtml) |
+
+### [Dated services](data/services-modern.json)
+
+| Period or speaker | Passage | Evidence |
+| --- | --- | --- |
+| 5 January 2025 | Epiphany Mass · Archdiocese of Goiânia | [Comunhão e Participação · nº 2381, §§1–26](https://arquidiocesedegoiania.org.br/wp-content/uploads/2025/02/05-jan-2025-epifania-do-senhor-03952566.pdf) · [Arquidiocese de Goiânia · Cifras do folheto, Epifania](https://arquidiocesedegoiania.org.br/wp-content/uploads/2025/02/05-jan-2025-epifania-01847602.pdf) |
+| 18 May 2025 | Anglican Sung Eucharist · Westminster Abbey | [Westminster Abbey · Fifth Sunday of Easter, Sung Eucharist](https://www.westminster-abbey.org/order-of-service?id=15087) · [James Hawkey · Sermon, 18 May 2025](https://www.westminster-abbey.org/abbey-sermons/sermon-sung-eucharist-easter-5-2025) |
+| 2 November 2025 | All Saints’ Communion · Village Lutheran Church | [Village Lutheran Church · All Saints Sunday, 9:00 and 10:45 am, pp. 1–6](https://storage2.snappages.site/C66P6D/assets/files/Bulletin-11-2-25.pdf) |
+| 14 December 2025 | Episcopal Holy Eucharist · Washington National Cathedral | [Washington National Cathedral · Advent III, 11:15 am, pp. 1–13](https://cathedral.org/wp-content/uploads/2025/12/Advent-3-121425.pdf) · [Jan Naylor Cope · Jesus, the Unquenchable Light](https://cathedral.org/sermons/jesus-the-unquenchable-light/) |
+
+### [Historical orders](data/services-historical.json)
+
+| Period or speaker | Passage | Evidence |
+| --- | --- | --- |
+| 1549 | Church of England · Holy Communion | [Book of Common Prayer · Holy Communion, 1549](https://justus.anglican.org/resources/bcp/1549/Communion_1549.htm) · [Collects, Epistles and Gospels · 1549, 1552, 1559](https://justus.anglican.org/resources/bcp/1549/collects_epistles_gospels_1549.htm) |
+| 1662 | Church of England · The Lord’s Supper | [Church of England · The Lord’s Supper or Holy Communion](https://www.churchofengland.org/liturgy/book-of-common-prayer/lords-supper-or-holy-communion) · [Church of England · Collects, Epistles and Gospels](https://www.churchofengland.org/liturgy/book-of-common-prayer/collects-epistles-and-gospels) · [Church of England · Book of Common Prayer, 1662 · Cambridge edition, 2006](https://www.churchofengland.org/liturgy/book-of-common-prayer) |
+| 1866 translation | Byzantine Orthodox · Divine Liturgy of St John Chrysostom | [J. Masters · Liturgy of the Catechumens and Liturgy of the Faithful, 1866](https://en.wikisource.org/wiki/Service_of_the_Divine_and_Sacred_Liturgy_of_our_Holy_Father_John_Chrysostom/Liturgy) · [J. Masters · London title page, 1866](https://en.wikisource.org/wiki/Service_of_the_Divine_and_Sacred_Liturgy_of_our_Holy_Father_John_Chrysostom) |
+| 1962 Missal | Roman Catholic · Latin Mass | [Una Voce America · Low Mass, 1945 hand missal with 1962 variants](https://unavoce.org/resources/latin-english-text-for-mass/) · [Maternal Heart · Latin–English Ordinary of the Mass, 1962 · PDF](https://maternalheart.org/library/missal.pdf) · [Project Liturgy · 1962 Order of Mass, Latin and English](https://projectliturgy.org/mass-guide-tlm) |
+
+[Speech cues](data/mass-voices.json) · [Order of Mass · Greeting and readings](https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf) · [Order of Mass · Gospel, invitation and dismissal](https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf) · [Eucharistic Prayer II · Preface dialogue](https://www.liturgyoffice.org.uk/Missal/Text/EP2-A4.pdf) · [USCCB · GIRM §161 · Communion](https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-4)
+
+[Play the exchanges](https://babel.tokens4humanity.com/#homily/order/audio) · [Approved dry voice tracks](research/voices/) · [Request and audio checksums](research/voices/takes.json) · [Public stereo mixes](public/voices/) · [Generation](scripts/voice.py) · [Mix](scripts/mix.py)
+
 ## Bible cross-references
+
+[Directions](data/citations.json) · [Evidence categories](data/relations.json)
+
+A · matt.1.23 / isa.7.14 · [SBLGNT · Matthew 1:22–23](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/61-Mt.txt#L368-L403)
+
+A · matt.2.6 / mic.5.2 · [SBLGNT · Matthew 2:5–6](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/61-Mt.txt#L504-L541)
+
+A · matt.2.15 / hos.11.1 · [SBLGNT · Matthew 2:15](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/61-Mt.txt#L712-L734)
+
+A · matt.4.4 / deut.8.3 · [SBLGNT · Matthew 4:4](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/61-Mt.txt#L1266-L1285)
+
+A · matt.4.7 / deut.6.16 · [SBLGNT · Matthew 4:7](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/61-Mt.txt#L1335-L1346)
+
+A · matt.8.17 / isa.53.4 · [SBLGNT · Matthew 8:17](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/61-Mt.txt#L3914-L3931)
+
+A · matt.9.13 / hos.6.6 · [SBLGNT · Matthew 9:13](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/61-Mt.txt#L4423-L4439)
+
+A · matt.12.7 / hos.6.6 · [SBLGNT · Matthew 12:7](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/61-Mt.txt#L6193-L6207)
+
+A · matt.19.4 / gen.1.27 · [SBLGNT · Matthew 19:4](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/61-Mt.txt#L10972-L10987)
+
+A · matt.21.13 / isa.56.7 · [SBLGNT · Matthew 21:13](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/61-Mt.txt#L12216-L12231)
+
+A · matt.21.13 / jer.7.11 · [SBLGNT · Matthew 21:13](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/61-Mt.txt#L12216-L12231)
+
+A · matt.21.16 / ps.8.2 · [SBLGNT · Matthew 21:16](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/61-Mt.txt#L12270-L12292)
+
+A · matt.22.32 / exod.3.6 · [SBLGNT · Matthew 22:31–32](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/61-Mt.txt#L13319-L13353)
+
+A · matt.26.31 / zech.13.7 · [SBLGNT · Matthew 26:31](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/61-Mt.txt#L16212-L16236)
+
+A · john.6.45 / isa.54.13 · [SBLGNT · John 6:45](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/64-Jn.txt#L4421-L4441)
+
+A · john.12.38 / isa.53.1 · [SBLGNT · John 12:38](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/64-Jn.txt#L9623-L9643)
+
+A · john.13.18 / ps.41.9 · [SBLGNT · John 13:18](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/64-Jn.txt#L10153-L10177)
+
+A · acts.1.20 / ps.69.25 · [SBLGNT · Acts 1:20](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/65-Ac.txt#L384-L406)
+
+A · acts.13.33 / ps.2.7 · [SBLGNT · Acts 13:33](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/65-Ac.txt#L8606-L8631)
+
+A · acts.13.34 / isa.55.3 · [SBLGNT · Acts 13:34](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/65-Ac.txt#L8632-L8652)
+
+A · acts.13.47 / isa.49.6 · [SBLGNT · Acts 13:47](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/65-Ac.txt#L8857-L8876)
+
+A · acts.23.5 / exod.22.28 · [SBLGNT · Acts 23:5](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/65-Ac.txt#L14889-L14908)
+
+A · rom.1.17 / hab.2.4 · [SBLGNT · Romans 1:17](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/66-Ro.txt#L256-L273)
+
+A · rom.3.4 / ps.51.4 · [SBLGNT · Romans 3:4](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/66-Ro.txt#L1032-L1057)
+
+A · rom.8.36 / ps.44.22 · [SBLGNT · Romans 8:36](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/66-Ro.txt#L3676-L3688)
+
+A · rom.9.17 / exod.9.16 · [SBLGNT · Romans 9:17](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/66-Ro.txt#L3977-L4005)
+
+A · rom.9.29 / isa.1.9 · [SBLGNT · Romans 9:29](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/66-Ro.txt#L4185-L4204)
+
+A · rom.10.5 / lev.18.5 · [SBLGNT · Romans 10:5](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/66-Ro.txt#L4317-L4332)
+
+A · rom.10.11 / isa.28.16 · [SBLGNT · Romans 10:11](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/66-Ro.txt#L4425-L4435)
+
+A · rom.10.19 / deut.32.21 · [SBLGNT · Romans 10:19](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/66-Ro.txt#L4547-L4566)
+
+A · rom.12.19 / deut.32.35 · [SBLGNT · Romans 12:19](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/66-Ro.txt#L5432-L5448)
+
+A · rom.13.9 / lev.19.18 · [SBLGNT · Romans 13:9](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/66-Ro.txt#L5642-L5669)
+
+A · rom.15.3 / ps.69.9 · [SBLGNT · Romans 15:3](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/66-Ro.txt#L6156-L6173)
+
+A · rom.15.11 / ps.117.1 · [SBLGNT · Romans 15:11](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/66-Ro.txt#L6287-L6300)
+
+A · gal.3.10 / deut.27.26 · [SBLGNT · Galatians 3:10](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/69-Ga.txt#L861-L888)
+
+A · gal.3.13 / deut.21.23 · [SBLGNT · Galatians 3:13](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/69-Ga.txt#L919-L938)
+
+A · gal.5.14 / lev.19.18 · [SBLGNT · Galatians 5:14](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/69-Ga.txt#L1802-L1817)
+
+B · john.1.1 / gen.1.1 · [NABRE · John 1:1, opening words](https://bible.usccb.org/bible/john/1)
+
+B · isa.2.4 / mic.4.3 · [NABRE · Micah 4:1–4, textual parallels](https://bible.usccb.org/bible/micah/4)
+
+B · matt.2.20 / exod.4.19 · [NABRE · Matthew 2:20, note on Moses](https://bible.usccb.org/bible/matthew/2)
+
+C · rom.8.32 / gen.22.12 · [Was Paul a Trinitarian? A Look at Romans 8 · p. 6, notes 25–28](https://facultyshare.liberty.edu/ws/portalfiles/portal/40223173/fulltext.pdf#page=6)
+
+C · john.1.51 / gen.28.12 · [Working Preacher · Commentary on John 1:43–51](https://www.workingpreacher.org/commentaries/revised-common-lectionary/second-sunday-after-epiphany-2/commentary-on-john-143-51-6)
+
+C · rev.12.9 / gen.3.1 · [NABRE · Revelation 12:9, note on the ancient serpent](https://bible.usccb.org/bible/revelation/12)
+
+D · exod.2.10 / heb.11.24 · [Bible Gateway · Exodus 2:10 · Hebrews 11:24 (KJV)](https://www.biblegateway.com/passage/?search=Exodus+2%3A10%2CHebrews+11%3A24&version=KJV)
+
+D · exod.14.22 / heb.11.29 · [Bible Gateway · Exodus 14:22 · Hebrews 11:29 (KJV)](https://www.biblegateway.com/passage/?search=Exodus+14%3A22%2CHebrews+11%3A29&version=KJV)
+
+D · josh.2.1 / heb.11.31 · [Bible Gateway · Joshua 2:1 · Hebrews 11:31 (KJV)](https://www.biblegateway.com/passage/?search=Joshua+2%3A1%2CHebrews+11%3A31&version=KJV)
+
+D · 1kgs.17.1 / jas.5.17 · [Bible Gateway · 1 Kings 17:1 · James 5:17 (KJV)](https://www.biblegateway.com/passage/?search=1+Kings+17%3A1%2CJames+5%3A17&version=KJV)
+
+E · gen.1.1 / acts.17.24 · [Bible Gateway · Genesis 1:1 · Acts 17:24 (KJV)](https://www.biblegateway.com/passage/?search=Genesis+1%3A1%2CActs+17%3A24&version=KJV)
+
+E · gen.3.15 / luke.10.19 · [Bible Gateway · Genesis 3:15 · Luke 10:19 (KJV)](https://www.biblegateway.com/passage/?search=Genesis+3%3A15%2CLuke+10%3A19&version=KJV)
+
+E · jer.31.31 / heb.9.15 · [Bible Gateway · Jeremiah 31:31 · Hebrews 9:15 (KJV)](https://www.biblegateway.com/passage/?search=Jeremiah+31%3A31%2CHebrews+9%3A15&version=KJV)
+
+E · ps.23.1 / john.10.11 · [Bible Gateway · Psalm 23:1 · John 10:11 (KJV)](https://www.biblegateway.com/passage/?search=Psalm+23%3A1%2CJohn+10%3A11&version=KJV)
 
 [Interactive map](https://babel.tokens4humanity.com/#connections) · [Method and credits](docs/CONNECTIONS.md) · [Full-resolution chart](public/assets/connections.png)
 
@@ -925,6 +1317,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 
 - [data/analysis.json](data/analysis.json)
 - [data/audit.json](data/audit.json)
+- [data/authors.json](data/authors.json)
 - [data/book-dates.json](data/book-dates.json)
 - [data/book-evidence.json](data/book-evidence.json)
 - [data/book-keys.json](data/book-keys.json)
@@ -936,11 +1329,20 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [data/evidence.json](data/evidence.json)
 - [data/folios.json](data/folios.json)
 - [data/glosses.json](data/glosses.json)
+- [data/homily.json](data/homily.json)
 - [data/inputs.json](data/inputs.json)
+- [data/interpretations.json](data/interpretations.json)
+- [data/mass-history.json](data/mass-history.json)
+- [data/mass-order.json](data/mass-order.json)
+- [data/mass-texts.json](data/mass-texts.json)
+- [data/mass-voices.json](data/mass-voices.json)
 - [data/openings.json](data/openings.json)
 - [data/passages.json](data/passages.json)
 - [data/psalm.json](data/psalm.json)
+- [data/relations.json](data/relations.json)
 - [data/series.json](data/series.json)
+- [data/services-historical.json](data/services-historical.json)
+- [data/services-modern.json](data/services-modern.json)
 - [data/transcriptions.json](data/transcriptions.json)
 - [data/usage.json](data/usage.json)
 - [data/alignments.tsv](data/alignments.tsv)
@@ -959,14 +1361,18 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [scripts/extract.py](scripts/extract.py)
 - [scripts/fetch.py](scripts/fetch.py)
 - [scripts/measure.py](scripts/measure.py)
+- [scripts/mix.py](scripts/mix.py)
 - [scripts/openings.py](scripts/openings.py)
+- [scripts/voice.py](scripts/voice.py)
 
 - [tests/browser.cjs](tests/browser.cjs)
 - [tests/check.py](tests/check.py)
 - [tests/connections.cjs](tests/connections.cjs)
 - [tests/explore.cjs](tests/explore.cjs)
 - [tests/live.py](tests/live.py)
+- [tests/new.cjs](tests/new.cjs)
 - [tests/video.mjs](tests/video.mjs)
+- [tests/voices.py](tests/voices.py)
 
 ## Additional references and reuse terms
 
@@ -1039,6 +1445,23 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 [docs/METHOD.md](docs/METHOD.md)
 
 - [Editio Critica Maior](https://www.uni-muenster.de/INTF/ECM.html)
+
+[docs/RECEPTION.md](docs/RECEPTION.md)
+
+- [Authors](https://babel.tokens4humanity.com/#authors)
+- [Search](https://babel.tokens4humanity.com/#interpret)
+- [Stack Exchange API](https://api.stackexchange.com/docs/answers-on-questions)
+- [answer](https://api.stackexchange.com/docs/types/answer)
+- [the five questions](https://api.stackexchange.com/2.3/questions/165;63937;81512;13375;8331/answers?site=hermeneutics&sort=votes&order=desc&pagesize=100)
+- [Stack Exchange licensing](https://stackoverflow.com/help/licensing)
+- [the history of preaching](https://babel.tokens4humanity.com/#homily)
+- [the Roman order](https://babel.tokens4humanity.com/#homily/order)
+- [the history of replies](https://babel.tokens4humanity.com/#homily/history)
+- [scan](https://archive.org/details/CompleteManualOfCatholicPiety/page/n5)
+- [service directory](https://babel.tokens4humanity.com/#homily/texts)
+- [OpenRouter Realtime](https://openrouter.ai/docs/guides/overview/multimodal/realtime)
+- [OpenAI GPT-Realtime 2.1 Mini](https://openrouter.ai/openai/gpt-realtime-2.1-mini)
+- [OpenAI Realtime](https://developers.openai.com/api/docs/guides/realtime-conversations)
 
 [film/README.md](film/README.md)
 

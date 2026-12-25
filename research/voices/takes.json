@@ -1,0 +1,90 @@
+{
+  "first-0.wav": {
+    "request": "05612cf2c28fd26832f691024308048155102cb9582c3b076abdbf417f70c3ba",
+    "audio": "3ec822bff8be741252b549b2b50aa6f358a11319600cf49713c8ab982ba3777a"
+  },
+  "first-1.wav": {
+    "request": "a1b8a3c1bd0a0e1b2f0c09bac29b50cbb534b4bdf281f19f6c0e6e899c837677",
+    "audio": "471bd65b83f145ef7097957aa05752e99f01e5db85e49b365a92d17f9e6cd33f"
+  },
+  "first-2.wav": {
+    "request": "b9b7badbf69790e2cd884efb29ee006f60a02e7a17d0493d13af13e43e3eb443",
+    "audio": "92f9a27ee062c0dc3bcd0017eefa6e014ae0978b728afafda9d8b6a02c808d19"
+  },
+  "first-3.wav": {
+    "request": "7053a2caed005d797105990333be3128a1afec95b227ebaeccf754dbc8c9ef28",
+    "audio": "5d59bf679d2b9228a2118e76c73d472b4acfe3c608bdf0e4e7f3a4b37baaa7e9"
+  },
+  "first-4.wav": {
+    "request": "2c349efb22ab3d59db5908ce7fc17a94c287b51f4127fd67d239def1f7cef5bf",
+    "audio": "6ea0cb87fb46e12417970e840c8006c85f96a91e5d8871eca65ba3b2cbb392dc"
+  },
+  "first-5.wav": {
+    "request": "116b2fdb3f774e0eed955f6043c88e7cc1304c883cc9abd1bda4ce3eb2b29b9a",
+    "audio": "b12de5a14ba0297f840b44d6ffcbff3cfaf5ff207657964098d83682d5b79dc7"
+  },
+  "first-6.wav": {
+    "request": "35b9e20867fd1b3fa3858629725f110c68febac1e759cb4066d8abc3f90c00ea",
+    "audio": "8745d95f3de2193295c4d32ea69615ee6c310bea35eb3ba888892791753667cd"
+  },
+  "minister-0.wav": {
+    "request": "f3384a5d7f3a6b919ee4951610dc39339c419d9496f4dd84994131ec46082170",
+    "audio": "3c63d3d57d0cbfa1d3c68ca9f59180897deb1408899671538b7cba9bbfdd4550"
+  },
+  "minister-1.wav": {
+    "request": "725c7835b795c6a771d23097cb4fddaf77f3b1b1c2b7d05d5c8eb3a86fc80c9c",
+    "audio": "d95979a442961e176863c4f5475b4df7680a4f5f312167acbeeb8c4555636bca"
+  },
+  "minister-2.wav": {
+    "request": "2a12718fade6be955a467ae9927cdfa2d90d6174d39f0acbe302b746c9bd69ea",
+    "audio": "6480b04d70a9df73de8f470c717abbdb9cbef4e8989ecd85e62e70d6b8701be9"
+  },
+  "minister-3.wav": {
+    "request": "cd36e5aed0e1a9dda1110aa91b1716a95d933bca356730d1ad901e08f9becec9",
+    "audio": "09a5dd843e15ed7e1c5b3a1467c0e790fedd4190241b9e5a0010903f3cda6705"
+  },
+  "minister-4.wav": {
+    "request": "933e360ed4b2357ccf61abcf1d5be36ed91c10ea37890520585e866c6cff8d6d",
+    "audio": "2982ddbc70f63f8cb6c312e75307ae4fcec18615770a7ae1a00c391b44507548"
+  },
+  "minister-5.wav": {
+    "request": "463fe3f005fc9ad15929ad8980a5c1de12c7ae35fe3f662d5d8ffeffccc7de0c",
+    "audio": "b923d8d3502cf505c28a5a02b5c1978d5b4f7dc29f0c8114bea1af33fb986a5c"
+  },
+  "minister-6.wav": {
+    "request": "8f647dcac231223c574e18f4f0ded62afa614f16bd5f272718a5f32135dd4fb9",
+    "audio": "0eefe340035fe39847cf1b6d274a7db7a112829198c8588d947a007a67ff66cf"
+  },
+  "minister-7.wav": {
+    "request": "5b888122ecaf8660710dac8c6cbd63b7c086b27f3885f890efa3dcd8ec444212",
+    "audio": "cf013a63af3e04332b26a05e83a1208e33a1be169784b337476d5524813fec24"
+  },
+  "second-0.wav": {
+    "request": "d0ae71832c0435f5b41a24bb5ad95e16c370316fbf21fb6d82b3736292c14983",
+    "audio": "ecf8531b2a0ea0444256c13229d808de208e200037ac1a588c53adff907b52fc"
+  },
+  "second-1.wav": {
+    "request": "de11e460015d2150f2cd97d1eab5e482aa5002bd2d2fe8789b19fc96bb6960dc",
+    "audio": "dc2329a4adc1f4560090662b46828521d19698b1708180a4b55331be910e1fee"
+  },
+  "second-2.wav": {
+    "request": "d0f776f5a9c8186163aa09b667018af7cbe394e22633ee29f51a2a04270f2182",
+    "audio": "7b74ed9040e32a3d6e2554608a539186a4f5eeeec79f2cf8e6fd2fc7827f78d5"
+  },
+  "second-3.wav": {
+    "request": "c981faed87d44e3c01c50aebde9fa52c764375d971ca96c7da7b207ad75dd0b4",
+    "audio": "1fbd47387c0eff3b067e1743a58802f1632e5c5770409ccde159511767e9f2aa"
+  },
+  "second-4.wav": {
+    "request": "0d2d48931e58db2011ab5aa76178ee1abb67b679aed2d78982e920b694828531",
+    "audio": "697e1b61d08ace2d67fcdce4be03a4fbe66e24d836530e97d86a045200948088"
+  },
+  "second-5.wav": {
+    "request": "53a51be6bcbf4460997eda8fbb5fe72fdf9472d5a9df1dac773cc209733366f6",
+    "audio": "31c42c1c4b73b67bf2df567caf3f2c7b2ded4a1a955ce1a324a183b5d80e9286"
+  },
+  "second-6.wav": {
+    "request": "159ef6d187914cca1ba985a44caa2a43b3e82d21729826fc05d538da39002155",
+    "audio": "aec0e27b387220296cd07a2bef19e9f945da3d850ef91555d46767234931bcc9"
+  }
+}

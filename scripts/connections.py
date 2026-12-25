@@ -51,6 +51,9 @@ def merge_links(lines, index, sources):
         links[source,target] = int(votes)
     assert all((a,b) in links and (b,a) in links for a,b in sources)
     records, reverse, citations = bytearray(), {}, {}
+    reviews = json.loads((ROOT / "data/relations.json").read_text())
+    review = {frozenset([x["a"],x["b"]]):x for x in reviews}
+    ratings = {}
     for (a,b), score in links.items():
         i = len(records)//8
         if (b,a) in links:
@@ -60,12 +63,16 @@ def merge_links(lines, index, sources):
             reverse[i] = links[b,a]
             if (a,b) in sources:
                 citations[i] = sources[a,b]
+        key = frozenset([a,b])
+        if key in review:
+            ratings[i] = review[key]
         targets = b.split("-")
         start, end = index[targets[0]],index[targets[-1]]
         assert start <= end and len(targets) <= 2
         records.extend(struct.pack("<HHHh",index[a],start,end,score))
     assert len(records)//8 + len(reverse) == len(links)
-    return dict(packed=base64.b64encode(records).decode(),reverse=reverse,citations=citations)
+    assert len(ratings)==len(reviews)==len(review), [r for r in reviews if r not in ratings.values()]
+    return dict(ratings=ratings,packed=base64.b64encode(records).decode(),reverse=reverse,citations=citations)
 
 
 def pack():
@@ -132,7 +139,10 @@ process.stdout.write(Buffer.from(rgb));
 
 if __name__ == "__main__":
     data,texts = pack()
+    addresses = {k:data[k] for k in ("order","starts","chapters","bookStart","lengths")}
+    (PUBLIC/"verse-index.js").write_text("window.verseIndex="+compact(addresses)+";\n")
     (PUBLIC/"reference-data.js").write_text("window.referenceData="+compact(data)+";\n")
     for edition,lines in texts.items():
         (PUBLIC/f"reader-{edition}.js").write_text(f"window.reader{edition}="+compact(lines)+";\n")
     (PUBLIC/"assets/connections.png").write_bytes(print_map(3600))
+    (PUBLIC/"assets/map-preview.png").write_bytes(print_map(480))

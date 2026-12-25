@@ -1,0 +1,704 @@
+The Ordinary Of The Holy Mass.
+The Rev. William Gahan, O.S.A., The Complete Manual Of Catholic Piety, supplement, pp. 340–367.
+Dublin edition, published by James Duffy and printed by J. M. O’Toole, 1844.
+
+Source
+Scan cited by the electronic transcriber
+https://archive.org/details/CompleteManualOfCatholicPiety/page/n5
+Extracted from Don Kostuch’s HTML transcription, eBook 62988, 20 August 2020.
+SHA-256 of the source HTML
+de1acf08b360aaebeed4a24cb73ae00905dcde721f0d3f900faed69e6f347539
+
+Reading guide
+Gahan’s five parts run from the prayers at the foot of the altar to the response after John’s Gospel. Latin often precedes its English translation. These pairs give two versions of a line, not two successive speeches. The Canon appears in English. The book also offers private prayers to use as the priest says Mass.
+The original P. marks the priest and R. a response, often assigned to the clerk. Ant. marks an antiphon. Added labels [Priest], [Reader] and [Direction] indicate likely roles or instructions from context. [Reader] identifies a worshipper using the book privately. Uncertain roles and shared texts are left unassigned.
+
+Scope and transcription
+All five parts are included, except the optional hymn with its introductory cue on page 358. The manual shortens some prayers with &c., including the priest’s confession on page 342 and the Our Father on page 360. It offers alternatives and devotional substitutes for variable texts. For the day’s readings it directs readers to pages 388–481. This section alone cannot reconstruct every word spoken on a particular date.
+Braces mark printed pages. HTML tags, italics and indentation were removed, character entities decoded and wrapped lines joined. The original paragraph on pages 350–351 continues across the page marker. Source abbreviations and apparent errors remain, including “deduxenmt” on page 341, inconsistent Kyrie speaker labels on page 344, “drink ve” on page 358 and “B.” on page 365. The extract was checked against the HTML, not against the scan.
+
+---
+
+{340}
+
+The Ordinary Of The Holy Mass.
+
+Part I.
+
+The Preparation Of The Offerers, By Acts Of Humility, Praise, Faith, Etc.
+
+[Direction] The Priest beginning at the foot of the Altar, says,
+
+[Priest] In nomine Patris, et Filii, et Spiritus Sancti. Amen.
+
+[Priest] In the name of the Father, &c. Amen.
+
+[Priest] Ant. Introibo ad altare Dei.
+
+[Priest] Ant. I will go unto the altar of God.
+
+R. Ad Deum qui lætificat juventutem meam.
+
+R. To God, who rejoiceth my youth.
+
+[Direction] The following Psalm (42nd) is omitted in Passion time, and in Masses for the Dead.
+
+[Priest] Judica me, Deus, et discerne causam meam de gente non sancta: ab homine iniquo et doloso erne me.
+
+[Priest] Judge me, O God, and distinguish my cause from the nation that is not holy: from the unjust and deceitful man deliver me.
+
+R. Quia tu es, Deus, fortitudo mea, quare me repulisti? et quare tristis incedo, dum affligit me inimicus?
+
+R. Since thou, O God, art my strength, why hast thou cast me off? and why do I go sorrowful, while the enemy afflicteth me?
+
+{341}
+
+P. Emitte lucem tuam et veritatem tuam: ipsa me deduxenmt et adduxenint in montem sanctum tuum, et in tabernacula tua.
+
+P. Send forth thy light and thy truth: they have conducted and brought me to thy holy mount, and into thy tabernacles.
+
+R. Et introibo ad altare Dei: ad Deum qui lætificat juventutem me am.
+
+R. And I will go unto the altar of God; to God who rejoiceth my youth.
+
+P. Confitebor tibi in cithara, Deus, Deus, meus: quare tristis es, anima mea; et quare conturbas me?
+
+P. I will praise thee on the harp, O God, my God: why art thou sorrowful, O my soul; and why dost thou disturb me?
+
+R. Spera in Deo, quoniam adhuc confitebor illi: salutare vultus mei, et Deus meus.
+
+R. Hope in God, for I will yet praise him: the salvation of my countenance, and my God.
+
+P. Gloria Patri, et Filio, et Spiritui Sancto:
+
+P. Glory be to the Father, and to the Son, &c.
+
+R. Sicut erat in principio, et nunc, et semper, et in sæcula sæculorum. Amen.
+
+R. As it was in the beginning, is now, and ever shall be, world without end. Amen.
+
+P. Introibo ad altare Dei.
+
+P. I will go unto the altar of God.
+
+R. Ad Deum qui lætificat juventutem meam.
+
+R. To God who rejoiceth my youth.
+
+P. Adjutorium nostrum in nomine Domini.
+
+P. Our help is in the name of the Lord.
+
+R. Qui fecit cœlum et terrain.
+
+R. Who made heaven and earth.
+
+{342}
+
+P. Confiteor Deo omnipotenti, &c.
+
+P. I confess to almighty God, &c.
+
+R. Misereatur tui omnipotens Deus, et dimissis peccatis tuis, perducat te ad vitam æternam.
+
+R. May almighty God be merciful to thee, and forgiving thee thy sins, bring thee to life everlasting.
+
+P. Amen.
+
+P. Amen.
+
+R. Confiteor Deo omnipotenti, beatæ Mariæ, semper virgine, beato Michaeli archangelo, beato Joanni baptistæ, Sanctis apostolis Petro et Paulo, omnibus Sanctis, et tibi, pater, quia peccavi nimis cogitatione, verbo, et opere: mea culpa, mea culpa, mea maxima culpa. Ideo precor beatam Mariam semper virginem, beatum Michaelem archangelum, beatum Joannem baptistam, sanctos apostolos Petrum et Paulum, omnes sanctos, ette, pater, orare pro me ad Dominum Deum nostrum.
+
+R. I confess to almighty God, to blessed Mary, ever virgin, to blessed Michael the archangel, to blessed John the baptist, to the holy apostles Peter and Paul, to all the saints, and to thee, O father, that I have grievously sinned in thought, word, and deed: through my fault, through my fault, through my exceeding great fault. Therefore I beseech the blessed Mary, ever virgin, blessed Michael the archangel, blessed John the baptist, the holy apostles Peter and Paul, and all the saints, and thee, O father, to pray to the Lord our God for me.
+
+P. Misereatur vestri omnipotens Deus, et dimissis peccatis vestris, perducat vos ad vitam æternam.
+
+R. Amen.
+
+P. May almighty God have mercy on you, forgive you your sins, and bring you to life everlasting.
+
+R. Amen.
+
+{343}
+
+P. Indulgentiam, absolutionem, et remissionem peccaturum nostrorum, tribuat nobis omnipotens et misericors Dominus.
+
+R. Amen.
+
+P. May the almighty and merciful Lord grant us pardon, absolution, and remission of our sins.
+
+R. Amen.
+
+P. Deus, tu conversus vivificabis nos.
+
+P. O God, thou being turned towards us, wilt receive us.
+
+R. Et plebs tua lætabitur in te.
+
+R. And thy people shall rejoice in thee.
+
+P. Ostende nobis, Domine, misericordiam tuam.
+
+P. Show us thy mercy, O Lord.
+
+R. Et salutare tuum da nobis.
+
+R. And grant us thy salvation.
+
+P. Domine, exaudi orationem meam.
+
+P. O Lord, hear my prayer.
+
+R. Et clamor meus ad te veniat.
+
+R. And let my cry come unto thee.
+
+P. Dominus vobiscum:
+
+P. The Lord be with you:
+
+R. Et cum spiritu tuo.
+
+R. And with thy spirit.
+
+[Direction] When the Priest goes up to the Altar, say,
+
+[Reader] Take away from us our iniquities, we beseech thee, O Lord, that we may be worthy to assist with pure minds at the celebration of these tremendous mysteries; through Christ our Lord. Amen.
+
+{344}
+
+[Direction] When he bows down before the Altar, say,
+
+[Reader] We beseech thee, O Lord, by the merits of thy saints, whose relics are enclosed in this altar, and of all the saints, that thou wouldst vouchsafe to forgive us all our sins. Amen.
+
+[Direction] Here at Solemn Masses, the Priest having blessed the incense with the sign of the cross, and these words, "Mayest thou be blessed by him in whose honour thou wilt be burned," fumes the altar therewith, and then turning to the book, reads the Introit, which, being different every day, may be supplied by the following prayer:
+
+[Reader] It is in thy name, O adorable Trinity! it is to honour thee, and to do thee homage, that I assist at this most holy and august sacrifice. Permit me, then, O Lord, to unite my intention with that of thy minister now at the altar, in offering up this precious victim; and give me the same sentiments I ought to have had on Mount Calvary, had I been an eye-witness of that bloody sacrifice.
+
+[Direction] After which follows:
+
+P. Kyrie eleison.
+
+P. Lord have mercy on us.
+
+R. Kyrie eleison.
+
+P. Lord have mercy on us.
+
+P. Kyrie eleison.
+
+P. Lord have mercy on us.
+
+R. Christe eleison,
+
+R. Christ have mercy on us.
+
+R. Christe eleison,
+
+R. Christ have mercy on us.
+
+R. Christe eleison,
+
+R. Christ have mercy on us.
+
+P. Kyrie eleison.
+
+P. Lord have mercy on us.
+
+P. Kyrie eleison.
+
+P. Lord have mercy on us.
+
+P. Kyrie eleison.
+
+P. Lord have mercy on us.
+
+{345}
+
+[Direction] Then, if it be neither Lent or Advent, nor a Mass for the Dead, is said or sung the angelical hymn, "Gloria in Excelsis."
+
+Gloria in excelsis Deo, et in terra pax hominibus bonæ voluntatis. Laudamus te, benedicimus te, adoramus te, glorificamus te. Gratias agimus tibi propter magnam gloriam tuam, Domine Deus, Rex cœlestis, Deus Pater omnipotens. Domine Fili unigenite Jesu Christe, Domine Deus, Agnus Dei, Filius Patris, qui tollis peccata mundi, miserere nobis; qui tollis peccata mundi, suscipe deprecationem nostram; qui sedes ad dexteram Patris, miserere nobis. Quoniam tu solus sanctus, tu solus Dominus, tu solus altissimus, Jesu Christe, cum Sancto Spiritu, in gloria Dei Patris. Amen.
+
+Glory be to God on high, and on earth peace to men of good will. We praise thee, we bless thee, we adore thee, we glorify thee. We give thanks to thee for thy great glory, O Lord God, heavenly King, God the Father, almighty. O Lord Jesus Christ, the only begotten Son. O Lord God, Lamb of God, Son of the Father, who takest away the sins of the world have mercy on us; who takest away the sins of the world, receive our prayer; who sitteth at the right hand of the Father, have mercy on us. For thou only art holy, thou only art the Lord, thou only, O Jesus Christ, together with the Holy Ghost, art most high, in the glory of God the Father. Amen.
+
+{346}
+
+[Direction] The Priest, turning towards the people, says,
+
+P. Dominus vobiscum:
+
+P. The Lord be with you:
+
+R. Et cum spiritu tuo.
+
+R. And with thy spirit.
+
+[Direction] Going to the book, he reads the Collects, which being different every day, may be supplied by the following prayer:
+
+[Reader] Almighty and eternal God, we humbly beseech thee to look down from thy heavenly sanctuary upon this congregation, and graciously hear these prayers which thy Church addresses to thee for us by the ministry of this thy priest. Grant us, in thy infinite mercy, pardon of our sins, health of mind and body, peace in our days, unity and increase of Catholic faith, fervent charity, sincere devotion, patience in suffering, and every thing else conducive to thy glory and our own salvation; through Jesus Christ our Lord. Amen.
+
+[Direction] At the end of the Collects, the Clerk answers, Amen. Whilst the Priest reads the Epistle for the day,* the following prayer may be said.
+
+[Reader] O eternal God, who never ceasest to excite us to the worship and love of thy holy name, or to arm us against the attacks of the world, the flesh, and the devil, by the public ministry of thy church, by the doctrine of thy prophets and apostles, and by many other holy admonitions; grant we may faithfully attend to these lessons of salvation, that thus our knowledge of thy law may never rise in judgment against us, but guide us securely to thee: through Jesus Christ our Lord. Amen.
+
+* See Gospels and Epistles for all Sundays and festivals, p. 388 to 481.
+
+{347}
+
+[Direction] At the end of the Epistle, the Clerk answers,
+
+R. Deo gratias.
+
+R. Thanks be to God.
+
+[Direction] Whilst the Priest reads the Gradual, or the Tract, which differs every day, the following may be said:
+
+[Reader] How wonderful, O Lord, is thy name throughout the whole earth: I will bless our Lord at all times; his praise shall be always in my mouth. Be thou my God and my protector. In thee alone will I put my trust; O let me never be confounded.
+
+The Prayer Before The Gospel.
+
+[Reader] Cleanse my heart and my lips, O almighty God, who didst cleanse the lips of the prophet Isaiah with a burning coal; and vouchsafe, through thy gracious mercy, so to purify me, that I may worthily attend to thy holy gospel: through Christ our Lord. Amen.
+
+[Reader] Bless me, O Lord.
+
+[Reader] May the Lord be in my heart, and on my lips, that I may worthily and in a becoming manner, attend to his holy gospel. Amen.
+
+P. Dominus vobiscum:
+
+P. The Lord be with you:
+
+R. Et cum spiritu tuo,
+
+R. And with thy spirit.
+
+P. Sequentia [vel initium] sancti Evangelii secundum, &c.
+
+P. The continuation [or the beginning] of the holy Gospel according to St. &o.
+
+R. Gloria tibi, Domine.
+
+R. Glory be to thee, O Lord.
+
+{348}
+
+[Direction] Whilst the Priest reads the Gospel of the day, [Footnote 3] the following prayer may be said:
+
+[Footnote 3: See Gospels and Epistles for all Sundays and festivals, pp. 388-481.]
+
+[Reader] It is not thy interpreters, O God, who are now to instruct me; it is thy only Son; it is his word I am about to hear. I most gratefully embrace this heavenly doctrine. I stand up to declare in the face of heaven and earth, that I will walk faithfully in that way which he hath marked out for me. He tells me here, "that it will avail a man nothing to gain the whole world, if he lose his own soul; that the sensual, the covetous, the worldling, the libertine, the detractor, and such as are insensible to the miseries of the poor, shall have no share in his heavenly kingdom; and that in order to become his disciple, I must take up my cross and follow him." I receive with my whole heart all these sacred maxims. Grant me the grace to put them in practice; for to what purpose should I declare myself thy disciple, if I were not to live according to the maxims of thy gospel?
+
+[Direction] At the end of the Gospel, the Clerk answers,
+
+R. Laus tibi Christe.
+
+R. Praise be to thee, O Christ.
+
+[Direction] Then say with the Priest, in a low voice, "May our sins be blotted out by the words of the Gospel."
+
+The Nicene Creed.
+
+Credo in unum Deum, Patrem omnipotentem, factorem cœli et terrae, visibilium omnium et invisibilium.
+
+{349}
+
+Et in unum Dominum Jesum Christum, Filium Dei unigenitum; et ex Patre natum ante omnia sæcula; Deum de Deo; Lumen de Lumine; Deum verum de Deo vero; Genitum non factum; consubstantialem Patri, per quem omnia facta sunt. Qui propter nos homines, et propter nostram salutem, descendit de cœlis, et incarnatus est de Spiritu Sancto, ex Maria Virgine; [Footnote 4] ET HOMO FACTUS EST. Crucifixus etiam pro nobis, sub Pontio Pilato passus, et sepultus est; et resurrexit tertia die, secundum scripturas; et ascendit in cœlum, sedet ad dexteram Patris et iterum venturus est cum gloria judicare vivos et mortuos; cujus regni non erit finis.
+
+Et in Spiritum Sanctum, Dominum et Vivificantem, qui ex Patre Filioque procedit; qui cum Patre et Filio simul adoratur et conglorificatur; qui locutus est per prophetas. Et unam sanctam Catholicam et Apostolicam Ecclesiam Confiteor unam Baptisma in remissionem peccatorum. Et expecto resurrectionem mortuorum, et vitam venturi sæculi. Amen.
+
+I Believe in one God the Father almighty, maker of heaven and earth, and of all things visible and invisible.
+
+And in one Lord Jesus Christ, the only begotten Son of God; and born of the Father before ail ages; God of God; Light of Light; true God of true God; begotten, not made; consubstantial to the Father, by whom all things were made. Who for us men, and for our salvation, came down from heaven, and was incarnate by the Holy Ghost, of the Virgin Mary; [Footnote 4] AND WAS MADE, MAN. Was crucified also for us, suffered under Pontius Pilate, and was buried; and the third day he rose again, according to the scriptures; and ascended into heaven, sitteth at the right hand of the Father, and shall come again with glory to judge both the living and the dead; of whose kingdom there shall be no end.
+
+And in the Holy Ghost, the Lord and Giver of Life, who proceedeth from the Father and the Son; who, together with the Father and the Son, is adored and glorified; who spake by the prophets. And one holy Catholic and Apostolic Church. I confess one baptism for the remission of sins. And I expect the resurrection of the dead, and the life of the world to come. Amen.
+
+[Footnote 4: At these words the people kneel down to adore God for the ineffable mystery of the incarnation.]
+
+{350}
+
+Part II.
+
+The Preparation And Sanctification Of The Bread And Wine For The Use Of The Sacrifice.
+
+P. Dominus vobiscum:
+
+P. The Lord be with you:
+
+R. Et cum spiritu tuo.
+
+R. And with thy spirit.
+
+P. Oremus.
+
+P. Let us pray.
+
+[Direction] During the Offertory, which differs every day, may be said the following Prayers:
+
+[Reader] O Holy Father, almighty and eternal God, how unworthy soever I may appear in thy presence, yet I presume to offer thee this host, by the hands of the priest, with the same intention which Christ my Saviour had when he first instituted this august sacrifice, and which he now has at this very instant that he immolates himself for us.
+
+{351}
+
+[Reader] I offer it in acknowledgment of thy supreme dominion over me and all creatures. I offer it in expiation of my crimes, in thanksgiving for all thy benefits. I offer it to obtain from thy infinite goodness, for my parents, benefactors, friends, and enemies, all those precious gifts and graces which only through him can be obtained, who is JUST by excellence, and who became a victim for the sins of man. I earnestly entreat thee to bless and protect the holy Catholic Church; our chief pastor the Pope, our Bishops and Clergy; the Queen and Royal Family; and all our fellow-subjects of every denomination. Remember also, O Lord, the souls of the faithful departed; and grant them, through the merits of thy Son, eternal light and peace. Have mercy upon all heretics, infidels, and sinners. Bless and preserve all mine enemies; and as I freely forgive them the injuries they have done, or mean to do me, so do thou, in thy mercy, forgive me mine offences. Amen.
+
+[Direction] The Priest offering up the Host, says,
+
+[Priest] Accept, O holy Father, almighty and eternal God, this unspotted host, which I, thy unworthy servant, offer unto thee, my living and true God, for my own innumerable sins, offences, and negligences, and for all here present, as also for all faithful Christians, both living and dead, that it may avail both me and them unto eternal life. Amen.
+
+{352}
+
+[Direction] Putting the Wine and Water into the Chalice, he says,
+
+[Priest] O God, who, in creating human nature, hast wonderfully dignified it, and still more wonderfully reformed it, grant that, by the mystery of this water and wine, we may be made partakers of his divinity, who vouchsafed to become partaker of our humanity, namely, Jesus Christ our Lord, thy Son, who, with thee, in the unity of the Holy Ghost, liveth and reigneth God, for ever and ever. Amen.
+
+[Direction] At Offering the Chalice, he says,
+
+[Priest] We offer thee, O Lord, the chalice of salvation, beseeching thy clemency, that it may ascend before thy divine Majesty, as a most sweet odour, for our salvation, and for that of the whole world. Amen.
+
+[Direction] The Priest humbly bowing himself, says,
+
+[Priest] Accept us, O Lord, in the spirit of humility, and contrition of heart; and grant that the sacrifice which we offer this day in thy sight, may be pleasing to thee, O Lord God.
+
+[Direction] At blessing the Bread and Wine, he says,
+
+[Priest] Come, O almighty and eternal God, the Sanctifier, and bless this sacrifice prepared for the glory of thy holy name.
+
+[Direction] Here, in solemn Masses, he blesses the Incense, saying,
+
+[Priest] May the Lord, by the intercession of the blessed Michael the Archangel, who standeth at the right side of the altar of perfumes, and of all his elect, vouchsafe to bless this incense, and receive it as an odour of sweetness: through Christ our Lord. Amen.
+
+[Direction] At incensing the Bread and Wine, he says,
+
+[Priest] May this incense which thou hast blessed, O Lord, ascend to thee, and may thy mercies descend upon us.
+
+{353}
+
+[Direction] At incensing the Altar, he says, Psalm cxl.
+
+[Priest] Let my prayer ascend, O Lord, like incense, in thy sight; and the lifting up of my hands, as an evening sacrifice: place, O Lord, a guard upon my mouth, and a gate of prudence before my lips; that my heart may not wander after words of malice, to seek excuses in sin.
+
+[Direction] Giving the Censer to the Deacon, he says,
+
+[Priest] May the Lord enkindle within us the fire of his love, and the flames of everlasting charity. Amen.
+
+[Direction] At washing his Hands, he says, Psalm xxv. 6.
+
+[Priest] I will wash my hands among the innocent; and go up to thy altar, O Lord, that I may hear the voice of praise: and publish all thy wonderful works. O Lord, I have loved the beauty of thy house, and the place where thy glory dwelleth. Destroy not my soul with the impious: nor my life with men of blood. In whose hands are iniquities: their right hand is filled with bribes. But I have walked in mine innocence: rescue me, and have mercy on me. My feet have stood in the right path: in the assembly of the faithful I will bless thee, O Lord. Glory, &c.
+
+[Direction] Bowing in the midst of the Altar, he says,
+
+[Priest] Accept, O holy Trinity, this oblation which we make thee, in memory of the passion, resurrection, and ascension of our Lord Jesus Christ; and in honour of the ever blessed Virgin Mary, the blessed John Baptist, the holy apostles Peter and Paul, and all the saints, that it may be available to their honour and to our salvation. And may they vouchsafe to intercede for us in heaven, whose memory we celebrate on earth: through the same Christ our Lord. Amen.
+
+{354}
+
+[Direction] Turning himself towards the People, he says,
+
+[Priest] Brethren, pray that my sacrifice and yours may be acceptable in the sight of God the Father Almighty.
+
+R. May the Lord receive the sacrifice from thy hands, to the praise and glory of his own name, and to our benefit, and that of all his holy church.
+
+[Direction] When the Priest says the Secret Prayer in a low voice, which differs every day, you may say as follows:
+
+[Reader] Mercifully hear our prayers, O Lord, and graciously accept this oblation, which we thy servants are making to thee; that as we offer it to the honour of thy name, so it may be to us a means of obtaining thy grace in this life, and in the next everlasting happiness: through, &c.
+
+P. Per omnia sæcula sæculorum.
+
+P. World without end.
+
+R. Amen.
+
+R. Amen.
+
+The Preface.
+
+P. Dominus vobiscum:
+
+P. The Lord be with you:
+
+R. Et cum spiritu tuo.
+
+R. And with thy spirit.
+
+P. Sursum corda.
+
+P. Raise up your hearts on high.
+
+R. Habemus ad Dominum.
+
+R. We have raised them to the Lord.
+
+{355}
+
+P. Gratias agamus Domino Deo nostro.
+
+P. Let us give thanks to the Lord our God.
+
+R. Dignum et justum est.
+
+R. It is meet and just.
+
+[Direction] The Preface for all the Sundays in the year, except from Christmas to the Octave of the Epiphany, and from Ash-Wednesday to Whit-Sunday, inclusively.
+
+[Priest] It is truly meet, just, right, and available to salvation, that we should always and in all places give thanks to thee, O holy Lord, Father almighty, eternal God, who, together with thine only begotten Son, and the Holy Ghost, art one God and one Lord; not in a singularity of one person, but in a trinity of one substance. For what, according as thou hast revealed, we believe of thy glory, the same we believe of the Son, the same we believe of the Holy Ghost, without any difference or distinction. So that in the confession of the true and eternal deity, we adore a distinction in the person, an unity in the essence, and an equality in the majesty; which the angels and archangels, the cherubim, and likewise the seraphim, praise, and cease not daily to cry out with united voice, saying,
+
+Holy, Holy, Holy, is the Lord God of Hosts. The heavens and the earth are full of thy glory. Hosanna to him who is on high. Blessed is he who cometh in the name of the Lord. Hosanna to him who is on high.
+
+[Direction] The Common Preface for Festivals which have none proper, and in Masses for the Dead.
+
+{356}
+
+[Priest] It is truly meet and just, right and available to salvation, that we should always, and in all places, give thanks to thee, O holy Lord, Father almighty, eternal God, through Christ our Lord; by whom the angels praise thy Majesty; the dominations adore it; the powers tremble before it; the heavens, the heavenly host, and blessed seraphim, with common jubilee glorify it: together with whom we humbly beseech thee to admit our voices of praise, saying in the most suppliant manner, Holy, Holy, Holy, &c. (as in the foregoing Preface for Sundays.)
+
+Part III.
+
+The Canon Of The Mass, Or Main Action Of The Sacrifice.
+
+[Priest] We therefore humbly beseech thee, most merciful Father, through Jesus Christ thy Son, our Lord, that thou wouldst vouchsafe to accept and bless these gifts and offerings, this holy and unspotted sacrifice, which in the first place we offer unto thee for thy holy Catholic Church, to which we beseech thee that thou wouldst vouchsafe to grant peace; as also to preserve, unite, and govern it, throughout the world; together with thy servant N. our Pope, N. our Bishop, and N. our Queen, as also all orthodox believers and professors of the Catholic and Apostolic faith.
+
+Commemoration Of The Living.
+
+[Priest] Be mindful, O Lord, of thy servants, men and women, [name them.]
+
+[Direction] [Here the Priest prays awhile for those he intends to pray for:]
+
+[Priest] And of all here present, whose faith and devotion are known unto thee; for whom we offer, or who offer up to thee this sacrifice of praise for themselves, and for all that belong to them; for the redemption of their own souls; for the safety and salvation they hope for; and who now pay their vows to thee, the eternal, living, and true God.
+
+{357}
+
+[Priest] Being united in communion with the saints, and honouring, in the first place, the memory of the glorious Mary, ever virgin, mother of our Lord Jesus Christ; as also of the blessed apostles and martyrs, Peter and Paul, Andrew, James, John, Thomas, James, Philip, Bartholomew, Matthew, Simon and Thadeus, Linus, Cletus, Clement, Xystus, Cornelius, Cyprian, Laurence, Chrysogonus, John and Paul, Cosmas, and Damian, and of all thy saints; by whose merits and prayers, grant that we may on all occasions be defended by the help of thy protection: through the same Christ our Lord. Amen.
+
+[Direction] Spreading his hands over the Oblation, he says,
+
+[Priest] We therefore beseech thee, O Lord, graciously to accept this offering of our homage, as also of thy whole family: dispose our days in thy peace, preserve us from eternal damnation, and rank us in the number of thine elect: through Christ our Lord. Amen.
+
+[Priest] Which oblation do thou, O Lord, vouchsafe, we beseech thee, in all respects, to bless, approve, ratify, and accept; that it may be made to us the body and blood of thy most beloved Son, our Lord Jesus Christ:
+
+{358}
+
+[Priest] Who, the day before he suffered, took bread into his sacred and venerable hands, and with his eyes lifted up towards heaven, to thee, almighty God, his father, giving thanks, he blessed it, brake it, and gave it to his disciples, saying:
+
+[Priest] "Take, and eat ye all of this, for THIS IS MY BODY."
+
+[Optional hymn and its introductory cue omitted.]
+
+[Direction] After the Priest has adored and elevated the sacred Host, he proceeds:
+
+[Priest] In like manner, after he had supped, taking this most excellent chalice into his sacred and venerable hands, and giving thanks also unto thee, he blessed it, and gave it to his disciples, saying:
+
+[Priest] "Take, and drink ve all of this, for this is the chalice of my blood, of the new and eternal testament— the mystery of faith, which shall be shed for you and for many, to the remission of sins," "As often as ye do these things, ye shall do them in commemoration of me."
+
+[Direction] Here, after he has adored and elevated the Chalice, he goes on:
+
+{359}
+
+[Priest] Wherefore, we thy servants, O Lord, as also thy holy people, being mindful as well of the blessed passion of the same Christ thy Son our Lord, as of his resurrection from the dead, and his glorious ascension into heaven, offer unto thy most excellent Majesty, of thy gifts bestowed upon us, a pure host, a holy host, an immaculate host, the holy bread of eternal life, and chalice of everlasting salvation.
+
+[Priest] Upon which vouchsafe, we beseech thee, to look with a propitious and pleasing countenance, and to accept them, as thou wert pleased graciously to accept the gifts of thy just servant Abel, and the sacrifice of our patriarch Abraham, and that which thy high priest Melchisedech offered unto thee, a holy sacrifice and spotless victim.
+
+[Priest] We most humbly beseech thee, O Almighty God, that thou wouldst command these offerings to be carried by the hands of thy holy angel unto thine altar on high, in the sight of thy divine Majesty, that as many of us as assist at this oblation, or partake of the sacred body and blood of thy Son, may be filled with every heavenly grace and blessing: through the same Christ our Lord. Amen.
+
+The Commemoration Of The Dead.
+
+[Priest] Be mindful, O Lord, of thy servants, men and women, who are gone before us with the sign of faith, and rest in the sleep of peace.
+
+[Direction] [Here such Dead as are prayed for, should be particularly mentioned.]
+
+[Priest] To these, O Lord, and to all who sleep in Christ, grant, we beseech thee, a place of refreshment, light, and peace: through the same Christ our Lord. Amen.
+
+{360}
+
+[Direction] Striking his breast, he says:
+
+[Priest] And to us also, thy unworthy servants, who hope in the multitude of thy mercies, vouchsafe to grant some part and fellowship with thy holy apostles and martyrs, with John, Stephen, Matthias, Barnabas, Ignatius, Alexander, Marcelline, Peter, Felicitas, Perpetua, Agatha, Lucy, Agnes, Cecily, Anastasia, and all thy saints: into whose company we beseech thee to admit us, not in confidence of any merit of our own, but of thine own gracious mercy and pardon: through Jesus Christ our Lord.
+
+[Priest] By whom, O Lord, thou dost always create, sanctify, quicken, bless, and give us those good gifts; so, by him, with him, and in him is to thee, O God the Father Almighty, in the unity of the Holy Ghost, all honour and glory.
+
+P. Per omnia sæcula sæculorum.
+
+P. For ever and ever,
+
+R. Amen.
+
+R. Amen.
+
+Part IV. The Communion, Or Sacramental Part Of The Canon.
+
+[Priest] Let Us Pray.
+
+[Priest] Instructed in thy saving precepts, and following thy divine directions, we presume to say:
+
+[Priest] Our Father, &c.
+
+R. But deliver us from evil.
+
+P. Amen.
+
+{361}
+
+[Priest] Deliver us we beseech thee, O Lord, from all evils, past, present, and to come. And by the intercession of the blessed and ever glorious Virgin Mary, mother of God, and of the holy apostles Peter and Paul, of Andrew, and of all the saints mercifully grant peace in our days, that through the assistance of thy mercy, we may be always free from sin, and secure from all disturbance: through the same Lord Jesus Christ thy son, who liveth and reigneth with thee God, in unity with the holy Ghost.
+
+P. Per omnia sæcula sæculorum.
+
+P. World without end.
+
+R. Amen.
+
+R. Amen.
+
+P. Pax Domini sit semper vobiscum.
+
+P. May the peace of the Lord be always with you;
+
+R. Et cum spiritu tuo.
+
+R. And with thy spirit.
+
+[Direction] Breaking the Host, he puts a particle thereof into the Chalice, saying:
+
+[Priest] May this mixture together, and consecration of the body and blood of our Lord Jesus be to us that receive it, or assist thereat, effectual to eternal life. Amen.
+
+[Direction] Then bowing and striking his breast, he says thrice:
+
+[Priest] Lamb of God, who takest away the sins of the world, have mercy on us.
+
+[Priest] Lamb of God who takest away the sins of the world, have mercy on us.
+
+[Priest] Lamb of God who takest away the sins of the world, give us peace.
+
+{362}
+
+[Direction] In Masses for the Dead, instead of "Have mercy on us," he says, twice, "Give them rest," and lastly "Give them eternal rest." The following Prayer is also omitted:
+
+[Priest] Lord Jesus Christ who saidst to thy apostles "I leave you peace, I give you my peace," regard not my sins, but the faith of thy church, and vouchsafe to grant her that peace and unity which is agreeable to thy will; who livest and reignest for ever and ever. Amen.
+
+[Priest] O Lord Jesus Christ, Son of the living God, who, according to the will of thy Father, with the co-operation of the Holy Ghost, hast, by thy death, given life to the world, deliver me by this thy most sacred body and blood, from all my iniquities, and from all evils; make me always live up to thy commandments; and never suffer me to be separated from thee, who livest and reignest with God the Father, in the unity of the Holy Ghost, world without end. Amen.
+
+[Priest] Let not the participation of thy body, O Lord Jesus Christ, which I, though unworthy, presume to receive, turn to my judgment and condemnation; but let it, through thy mercy, become a safeguard and remedy, both of soul and body: who with God the Father, in the unity of the Holy Ghost, livest and reignest God for ever and ever. Amen.
+
+[Direction] Kneeling, rising, and taking the Host in his hands, he says:
+
+[Priest] I will partake of this heavenly bread, and call upon the name of the Lord.
+
+[Direction] He strikes his breast, saying devoutly, thrice:
+
+[Priest] Lord, I am not worthy that thou shouldst enter under my roof; speak only the word, and my soul shall be healed.
+
+{363}
+
+[Direction] During the time of the Priest's communicating, it would be profitable for persons who are not then in a state of actually communicating, to communicate also spiritually or in desire; for this purpose say the following prayer:
+
+[Reader] O that I were among the number of those whose sanctity allows them to communicate daily! What a happiness, O my God! could I at this moment erect a throne for thee in my heart, pay thee my homage, lay open to thee my wants, and participate in the favours thou grantest to those who really and worthily receive thee. But since I am unworthy, do thou, O Lord, supply my want of the proper dispositions. Grant the pardon of my manifold sins, which I detest from the bottom of my heart, because they displease thee. Cast thy compassionate eye upon me, and purify my soul, that the ardent wish I now conceive to be united to thee by a worthy communion may be speedily accomplished. But until the arrival of so happy a moment I earnestly entreat thee, O dearest Lord, that thou wouldst make me partaker of all those advantages which the communion of the priest may produce in those thy people. By the efficacy of this enlivening sacrament, increase my faith, strengthen my hope, revive in my soul the rays of divine charity, inflame my heart with thy love, that it may pant only for thee and live for thee alone. Amen.
+
+[Direction] Receiving reverently both parts of the Host, he says:
+
+[Priest] May the body of our Lord Jesus Christ preserve my soul to life everlasting. Amen.
+
+{364}
+
+[Direction] Taking the Chalice, he says:
+
+[Priest] What return shall I make to the Lord for all the good things that he hath given unto me? I will partake of the chalice of salvation, and call upon the name of the Lord. Praising I will call upon the Lord, and I shall be saved from mine enemies.
+
+[Direction] Receiving the Blood of our Saviour, he says:
+
+[Priest] May the blood of our Lord Jesus Christ preserve my soul to life everlasting. Amen.
+
+[Direction] Taking the first Ablution, he says:
+
+[Priest] Grant, Lord, that what we have partaken of with our mouth, we may receive with purity of mind; and that of a temporal gift it may become unto us an everlasting remedy. Amen.
+
+[Direction] Taking the second Ablution, he says:
+
+[Priest] May thy body, O Lord, which I have received, and thy blood which I have drank, cleave to my soul: and grant that no stain of sin remain within me, who have been fed with this pure and holy sacrament. Who livest and reignest for ever and ever. Amen.
+
+[Direction] Having wiped his Mouth, his Fingers, and the Chalice, he then continues the Mass. The Communion being every day different, what follows may be said:
+
+[Reader] Let it be now, O Lord, an effect of thy mercy, that we who have been present at this holy mystery may find the benefit thereof in our souls.
+
+{365}
+
+Part V. The Public Thanksgiving After Communion.
+
+[Priest] Dominus vobiscum:
+
+[Priest] The Lord be with you:
+
+R. Et cum spiritu tuo.
+
+R. And with thy spirit.
+
+P. Oremus.
+
+P. Let us pray.
+
+[Direction] The Post Communion being also different every day, what follows may be said:
+
+[Reader] We give thee thanks O God, for thy mercy in admitting us to have a part in offering this sacrifice to thy holy name: accept it now to thy glory, and be ever mindful of our weakness; pardon all our defects, and grant our request; through, &c. Amen.
+
+P. Dominus vobiscum:
+
+P. May the Lord be with you:
+
+B. Et cum spiritu tuo.
+
+R. And with thy spirit.
+
+P. Ite, Missa est.
+
+P. Depart, the Mass is finished.
+
+[Direction] Or, if "Gloria in excelsis" has not been said,
+
+P. Benidicamus Domino.
+
+P. Let us bless the Lord.
+
+R. Deo gratias.
+
+R. Thanks be to God.
+
+[Direction] In Masses for the Dead.
+
+P. Requiescant in pace.
+
+P. May they rest in peace.
+
+R. Amen.
+
+R. Amen.
+
+{366}
+
+[Priest] May the performance of this my homage be pleasing to thee, O Holy Trinity; and grant that the sacrifice which I, though unworthy, have offered up, in the sight of the Divine Majesty, may be acceptable to thee, and, through thy mercy, become a propitiation for me, and all those for whom it hath been offered: through Christ our Lord. Amen.
+
+[Direction] The Priest turning himself towards the people, says, (except in Masses for the Dead.)
+
+[Priest] May almighty God, the Father, Son, and Holy Ghost, bless you. Amen.
+
+P. Dominus vobiscum:
+
+P. May the Lord be with you:
+
+R. Et cum spiritu tuo.
+
+R. And with thy spirit.
+
+P. Initium sancti Evangelii secundum Joannem.
+
+P. The beginning of the Gospel according to St. John.
+
+R. Gloria tibi, Domine.
+
+R. Glory be to thee, O Lord.
+
+The Gospel According To St. John.
+
+[Priest] In the beginning was the Word, and the Word was with God, and God was the Word; the same was in the beginning with God. All things were made by him; and without him was made nothing that was made. In him was life, and the life was the light of men: and the light shineth in darkness, and the darkness did not comprehend it.
+
+[Priest] There was a man sent from God, whose name was John. This man came for a witness to give testimony of the light, that all men might believe through him. He was not the light, but was to give testimony of the light. It was the true light which enlighteneth every man that cometh into this world.
+
+{367}
+
+[Priest] He was in the world, and the world was made by him, and the world knew him not. He came unto his own, and his own received him not. But as many as received him to them he gave power to be made the sons of God, to those that believe in his name; who are born, not of blood nor of the will of the flesh, nor of the will of man, but of God. And the Word was made flesh, and dwelt amongst us. And we saw his glory, the glory as it were of the only begotten Son of the Father, full of grace and truth.
+
+R. Deo gratias.
+
+R. Thanks be to God.

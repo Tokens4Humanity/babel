@@ -25,6 +25,8 @@ def checksum_list():
     files = set()
     for folder in (ARCHIVE, ROOT / "data"):
         files.update(p for p in folder.rglob("*") if p.is_file() and p.name != ".DS_Store")
+    files.update((ROOT/"public").glob("gahan*.txt"))
+    files.update((ROOT/"public/voices").glob("*.wav"))
     files.discard(CHECKSUMS)
     files.update(ROOT / p for p in ("lexicon.json", "history.json", "witnesses.json", "film/mark.jpg"))
     files.update((ROOT / "public/assets").glob("*.jpg"))
@@ -198,7 +200,28 @@ def catalog():
     for e in sorted(evidence["events"],key=lambda e:e["range"][0]):
         names = ", ".join(books[k]["en"] for k in e["books"])
         add("**"+e.get("date",{}).get("en",span(e["range"]))+" · "+e.get("label",{}).get("en",e["kind"])+"** · "+names+"\n\n"+e["en"]+"\n\n"+book_citations(e))
+    add("## Authorship")
+    add("[Approach and limitations](docs/RECEPTION.md) · [All records](data/authors.json)")
+    for k,item in read("data/authors.json").items():
+        add("**"+books[k]["en"]+"** · "+book_citations(item))
+    add("## Interpretation")
+    add("[Search, selection, votes and licenses](docs/RECEPTION.md#interpretation) · [Snapshot and adaptations](data/interpretations.json)")
+    for case in read("data/interpretations.json")["cases"]:
+        add(link(" · ".join(case["refs"]),case["thread"])+" · "+" · ".join(link(a["name"],a["url"])+" ("+a["license"]+")" for a in case["answers"]))
+    add("## Homily and Mass")
+    add("[Method and scope](docs/RECEPTION.md#homily-and-mass) · [1844 server dialogue](public/gahan.txt) · [1844 Ordinary](public/gahan-ordinary.txt) · [Electronic source](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_330)")
+    for key,label in (("homily","Homily"),("mass-history","History of responses"),("mass-order","The Roman Mass"),("mass-texts","Orders and papal Mass"),("services-modern","Dated services"),("services-historical","Historical orders")):
+        add("### "+link(label,"data/"+key+".json"))
+        table=["| Period or speaker | Passage | Evidence |","| --- | --- | --- |"]
+        for e in read("data/"+key+".json"):
+            table.append("| "+e.get("date",e.get("role"))["en"]+" | "+e["title"]["en"]+" | "+book_citations(e)+" |")
+        add("\n".join(table))
+    add("[Speech cues](data/mass-voices.json) · "+book_citations(read("data/mass-voices.json")))
+    add("[Play the exchanges](https://babel.tokens4humanity.com/#homily/order/audio) · [Approved dry voice tracks](research/voices/) · [Request and audio checksums](research/voices/takes.json) · [Public stereo mixes](public/voices/) · [Generation](scripts/voice.py) · [Mix](scripts/mix.py)")
     add("## Bible cross-references")
+    add("[Directions](data/citations.json) · [Evidence categories](data/relations.json)")
+    for row in read("data/relations.json"):
+        add(row["level"]+" · "+row["a"]+" / "+row["b"]+" · "+link(row["title"],row["url"]))
     add("[Interactive map](https://babel.tokens4humanity.com/#connections) · [Method and credits](docs/CONNECTIONS.md) · [Full-resolution chart](public/assets/connections.png)")
     add("[OpenBible.info](https://www.openbible.info/labs/cross-references/) · [Original download](https://a.openbible.info/data/cross-references.zip) · [Archived ZIP](research/connections/openbible.zip) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Babel counts 314,921 distinct links from the 344,799 directed records in the 21 December 2026 snapshot. Exact reverse pairs count once. The [Harrison and Römhild graphic](https://www.chrisharrison.net/index.php/Visualizations/BibleViz) uses a separate list of 63,779 references.")
     add("[King James](research/editions/KJV.json) · [Bíblia Livre](research/editions/PorBLivre.json) · [Packer](scripts/connections.py) · [Renderer](public/arcs.js) · [Interaction](public/connections.js) · [Packed data](public/reference-data.js)")
@@ -224,7 +247,7 @@ def catalog():
         add("\n".join("- "+link(str(p.relative_to(ROOT)),str(p.relative_to(ROOT))) for p in files))
     add("## Additional references and reuse terms")
     seen = set(re.findall(r"\]\((https?://[^)]+)\)", "\n".join(out)))
-    for doc in ("docs/SOURCES.md","docs/PORTUGUESE.md","docs/METHOD.md","docs/READINGS.md","film/README.md","lexicon.md"):
+    for doc in ("docs/SOURCES.md","docs/PORTUGUESE.md","docs/METHOD.md","docs/READINGS.md","docs/RECEPTION.md","film/README.md","lexicon.md"):
         items = []
         for title,url in re.findall(r"\[([^\]\n]+)\]\((https?://[^)\s]+)\)",(ROOT/doc).read_text()):
             if url not in seen:

@@ -37,6 +37,10 @@ const home =
       await p.goto(link + "#books");
       await p.locator('.book-heading [href="#connections"]').click();
       await ready();
+      assert.match(await p.locator(".arc-count").textContent(), /^40\D/);
+      await shot("review");
+      await p.selectOption("#xref-level", "-1");
+      await ready();
       assert.match(await p.locator(".arc-count").textContent(), /314[.,]921/);
       assert.equal(await p.locator("#xref-book option").count(), 67);
       await shot("xref");
@@ -97,6 +101,12 @@ const home =
         await p.locator(".map-filter").evaluate((x) => x.scrollIntoView());
         await shot("citation");
       }
+      await p.locator('.passage-pair [href="#interpret/matt/4/4"]').click();
+      await p.waitForSelector('a[href*="questions/63937"]');
+      assert.equal(
+        await p.locator("nav a.on").getAttribute("href"),
+        "#connections",
+      );
       await p.goto(link + "#connections/gen/3/15/luke");
       await p.waitForFunction(() =>
         document
@@ -104,7 +114,7 @@ const home =
           ?.textContent.endsWith("3:15"),
       );
       assert.match(
-        await p.locator(".link-note").innerText(),
+        await p.locator(".link-note").first().innerText(),
         /Editorial|editorial/,
       );
       assert.match(

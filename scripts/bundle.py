@@ -4,8 +4,24 @@ from pathlib import Path
 def read(name):return json.loads(Path(name+'.json').read_text())
 def build():
     db={k:read(k) for k in ('history','lexicon','witnesses')}
-    for k in ('passages','analysis','editions','audit','folios','glosses','usage','series','evidence','books-ot','books-nt','collections','openings','psalm','book-dates','book-evidence'):db[k]=read('data/'+k)
+    for k in ('passages','analysis','editions','audit','folios','glosses','usage','series','evidence','books-ot','books-nt','collections','openings','psalm','book-dates','book-evidence','authors','interpretations','mass-voices'):db[k]=read('data/'+k)
+    for key in ('homily','mass-order','mass-history','mass-texts','services-modern','services-historical'):
+        db[key]=read('data/'+key)
+        fields=('title','role','text','reply') if key=='mass-order' else ('date','title','text')
+        for row in db[key]:
+            assert all(row[field][lang].strip() for lang in ('en','pt') for field in fields)
+            assert row['sources'] and all(s['url'].startswith('https://') and s['title'] for s in row['sources'])
+    for key in ('gahan','gahan-ordinary'):
+        db[key]=Path('public/'+key+'.txt').read_text()
+    voices=db["mass-voices"]
+    voices["ready"]=[k for k,parts in voices["scenes"].items()
+                     if all(Path("public/voices/"+part+".wav").is_file() for part in parts)]
+    assert all(r["scene"] in voices["scenes"] for r in db["mass-order"] if "scene" in r)
     books = set(db['books-ot']) | set(db['books-nt'])
+    assert db['authors'].keys()==books
+    for k,item in db['authors'].items():
+        assert all(item[field][lang].strip() for field in ('name','tradition','text','assessment') for lang in ('en','pt')), k
+        assert item['sources'] and all(s['url'].startswith('https://') and s['title'] for s in item['sources']), k
     evidence = db['book-evidence']
     mapped = [k for volume in evidence['volumes'].values() for k in volume['folios']]
     assert len(mapped)==len(books) and set(mapped)==books==db['book-dates'].keys()

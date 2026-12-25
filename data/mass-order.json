@@ -1,0 +1,1456 @@
+[
+  {
+    "part": 1,
+    "role": {
+      "en": "Assembly",
+      "pt": "Assembleia"
+    },
+    "title": {
+      "en": "Before Mass",
+      "pt": "Antes da Missa"
+    },
+    "text": {
+      "en": "The community prepares to celebrate together.",
+      "pt": "A comunidade se prepara para celebrar."
+    },
+    "reply": {
+      "en": "Take a moment of quiet in the church before the entrance begins.",
+      "pt": "Faça um momento de silêncio na igreja antes da entrada."
+    },
+    "sources": [
+      {
+        "title": "GIRM § 45",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "CNBB · Missal Romano, edição brasileira",
+        "url": "https://www.cnbb.org.br/missal-ate-primeiro-domingo-do-advento-para-comecar-a-usar-nova-traducao/"
+      }
+    ]
+  },
+  {
+    "part": 1,
+    "role": {
+      "en": "Priest and ministers",
+      "pt": "Padre e ministros"
+    },
+    "title": {
+      "en": "Entrance",
+      "pt": "Entrada"
+    },
+    "text": {
+      "en": "The cross, candles and Book of the Gospels may lead the procession toward the altar.",
+      "pt": "A cruz, as velas e o Evangeliário podem ir à frente na procissão até o altar."
+    },
+    "reply": {
+      "en": "Stand and join the entrance chant. Without singing, an entrance antiphon may be read together or by one voice.",
+      "pt": "Fique de pé e participe do canto de entrada. Sem canto, a antífona de entrada pode ser recitada por todos ou por uma só pessoa."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 43, 47–48, 120–121, 172",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "part": 1,
+    "role": {
+      "en": "Priest",
+      "pt": "Padre"
+    },
+    "title": {
+      "en": "Reverence at the altar",
+      "pt": "Saudação ao altar"
+    },
+    "text": {
+      "en": "The ministers bow or genuflect as appropriate. The priest and deacon kiss the altar and the priest may use incense.",
+      "pt": "Os ministros fazem inclinação ou genuflexão, conforme o caso. O padre e o diácono beijam o altar, e o padre pode usar incenso."
+    },
+    "reply": {
+      "en": "Remain standing as the entrance continues.",
+      "pt": "Continue de pé até o fim da entrada."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 49, 122–123, 173, 274",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "part": 1,
+    "role": {
+      "en": "Priest",
+      "pt": "Padre"
+    },
+    "title": {
+      "en": "Sign of the cross",
+      "pt": "Sinal da cruz"
+    },
+    "text": {
+      "en": "At the chair the priest invokes the Father, Son and Holy Spirit.",
+      "pt": "Na cadeira da presidência, o padre invoca o Pai, o Filho e o Espírito Santo."
+    },
+    "reply": {
+      "en": "Make the sign of the cross together and answer Amen.",
+      "pt": "Faça o sinal da cruz com todos e responda Amém."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 50, 124",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ],
+    "answer": {
+      "en": "Amen.",
+      "pt": "Amém."
+    },
+    "scene": "amen"
+  },
+  {
+    "part": 1,
+    "role": {
+      "en": "Priest",
+      "pt": "Padre"
+    },
+    "title": {
+      "en": "Greeting",
+      "pt": "Saudação"
+    },
+    "text": {
+      "en": "The priest greets the community in the Lord’s name. A minister may briefly introduce the celebration.",
+      "pt": "O padre saúda a comunidade em nome do Senhor. Um ministro pode apresentar brevemente a celebração."
+    },
+    "reply": {
+      "en": "Return the greeting with a prayer for the celebrant’s spirit.",
+      "pt": "Participe da resposta da assembleia conforme a saudação escolhida pelo padre."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 50, 124",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Liturgy Office · The Order of Mass · Greeting",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf"
+      },
+      {
+        "title": "Diocese da Campanha · Natal 2025, pp. 1–2",
+        "url": "https://diocesedacampanha.org.br/wp-content/uploads/2025/11/Folheto-MISSA-DO-DIA-NATAL-DO-SENHOR-ANO-A-25-12-2025.pdf"
+      },
+      {
+        "title": "Liturgy Office · Order of Mass, pp. 1–2",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf"
+      }
+    ],
+    "cue": {
+      "en": "The Lord be with you.",
+      "pt": "O Senhor esteja convosco."
+    },
+    "answer": {
+      "en": "And with your spirit.",
+      "pt": "Ele está no meio de nós."
+    },
+    "scene": "greeting"
+  },
+  {
+    "part": 1,
+    "role": {
+      "en": "Priest and assembly",
+      "pt": "Padre e assembleia"
+    },
+    "title": {
+      "en": "Penitential Act",
+      "pt": "Ato penitencial"
+    },
+    "text": {
+      "en": "The priest invites everyone to acknowledge sin and pauses for silence. The rite ends with a prayer for mercy.",
+      "pt": "O padre convida todos a reconhecer seus pecados e faz uma pausa em silêncio. O rito termina com um pedido de misericórdia."
+    },
+    "reply": {
+      "en": "Follow the chosen form by confessing together, answering two petitions or responding to invocations of Christ. Answer Amen at the end.",
+      "pt": "Conforme a fórmula, participe da confissão em comum, responda a dois pedidos ou às invocações dirigidas a Cristo. No final, responda Amém."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 51, 125",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Liturgy Office · The Order of Mass · Penitential Act",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf"
+      }
+    ]
+  },
+  {
+    "part": 1,
+    "role": {
+      "en": "Priest",
+      "pt": "Padre"
+    },
+    "title": {
+      "en": "Sunday alternative",
+      "pt": "Alternativa aos domingos"
+    },
+    "text": {
+      "en": "On some Sundays, especially in Easter Time, the priest blesses and sprinkles water in remembrance of Baptism. This replaces the Penitential Act.",
+      "pt": "Em alguns domingos, sobretudo no Tempo Pascal, o padre abençoa e asperge água em memória do Batismo. A aspersão substitui o ato penitencial."
+    },
+    "reply": {
+      "en": "Recall your Baptism and join any song during the sprinkling.",
+      "pt": "Recorde o seu Batismo e, se houver canto, participe durante a aspersão."
+    },
+    "sources": [
+      {
+        "title": "GIRM § 51",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "part": 1,
+    "role": {
+      "en": "Cantor or choir",
+      "pt": "Cantor ou coral"
+    },
+    "title": {
+      "en": "Kyrie",
+      "pt": "Senhor, tende piedade"
+    },
+    "text": {
+      "en": "The Lord is acclaimed in a litany of mercy. It follows the usual Penitential Act unless already included in its invocations.",
+      "pt": "A comunidade aclama o Senhor e pede misericórdia. A súplica vem após o ato penitencial habitual quando ainda não fez parte das invocações."
+    },
+    "reply": {
+      "en": "Echo the appeals to the Lord, to Christ and again to the Lord, sometimes sung in Greek.",
+      "pt": "Repita os pedidos ao Senhor, a Cristo e de novo ao Senhor, às vezes cantados em grego."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 52, 125",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "part": 1,
+    "role": {
+      "en": "Assembly",
+      "pt": "Assembleia"
+    },
+    "title": {
+      "en": "Gloria",
+      "pt": "Glória"
+    },
+    "text": {
+      "en": "This hymn of praise is usual on Sundays outside Advent and Lent, on solemnities and feasts, and at some special celebrations.",
+      "pt": "Este hino de louvor é próprio dos domingos fora do Advento e da Quaresma, das solenidades, das festas e de algumas celebrações especiais."
+    },
+    "reply": {
+      "en": "Sing or recite it together or in alternation. If the choir sings it alone, listen.",
+      "pt": "Cante ou recite o hino em conjunto ou alternadamente. Se o coral cantar sozinho, escute."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 53, 126",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "part": 1,
+    "role": {
+      "en": "Priest",
+      "pt": "Padre"
+    },
+    "title": {
+      "en": "Collect",
+      "pt": "Oração coleta"
+    },
+    "text": {
+      "en": "The priest invites prayer, waits, then gathers the community’s intentions in the prayer of the day.",
+      "pt": "O padre convida à oração, faz uma pausa e reúne as intenções da comunidade na oração do dia."
+    },
+    "reply": {
+      "en": "Pray silently during the pause and answer Amen when the prayer ends.",
+      "pt": "Reze em silêncio durante a pausa e responda Amém ao fim da oração."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 54, 127",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ],
+    "answer": {
+      "en": "Amen.",
+      "pt": "Amém."
+    },
+    "scene": "invitation"
+  },
+  {
+    "part": 2,
+    "role": {
+      "en": "Reader",
+      "pt": "Leitor"
+    },
+    "title": {
+      "en": "First reading",
+      "pt": "Primeira leitura"
+    },
+    "text": {
+      "en": "A reader proclaims Scripture from the ambo. On Sundays this is usually from the Old Testament, or from Acts in Easter Time.",
+      "pt": "Um leitor proclama a Escritura no ambão. Aos domingos, a leitura costuma vir do Antigo Testamento ou, no Tempo Pascal, dos Atos dos Apóstolos."
+    },
+    "reply": {
+      "en": "Sit and listen. When the reader announces the end, give thanks to God, then allow time for silence.",
+      "pt": "Sente-se e escute. Quando o leitor anunciar o fim da leitura, dê graças a Deus e acolha a pausa de silêncio."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 43, 55–59, 128",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "USCCB · Liturgy of the Word",
+        "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass/liturgy-of-the-word"
+      },
+      {
+        "title": "Diocese da Campanha · Natal 2025, pp. 1–2",
+        "url": "https://diocesedacampanha.org.br/wp-content/uploads/2025/11/Folheto-MISSA-DO-DIA-NATAL-DO-SENHOR-ANO-A-25-12-2025.pdf"
+      },
+      {
+        "title": "Liturgy Office · Order of Mass, pp. 1–2",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf"
+      }
+    ],
+    "cue": {
+      "en": "The word of the Lord.",
+      "pt": "Palavra do Senhor."
+    },
+    "answer": {
+      "en": "Thanks be to God.",
+      "pt": "Graças a Deus."
+    },
+    "scene": "reading"
+  },
+  {
+    "part": 2,
+    "role": {
+      "en": "Psalmist",
+      "pt": "Salmista"
+    },
+    "title": {
+      "en": "Responsorial psalm",
+      "pt": "Salmo responsorial"
+    },
+    "text": {
+      "en": "The psalmist sings or reads the verses as a prayer in response to the reading.",
+      "pt": "O salmista canta ou recita os versos como oração em resposta à leitura."
+    },
+    "reply": {
+      "en": "Remain seated and repeat the refrain between verses unless the whole psalm is sung straight through.",
+      "pt": "Continue sentado e repita o refrão entre as estrofes, a menos que o salmo seja cantado sem refrão."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 61, 129",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "role": {
+      "en": "Reader",
+      "pt": "Leitor"
+    },
+    "title": {
+      "en": "Second reading",
+      "pt": "Segunda leitura"
+    },
+    "text": {
+      "en": "Sundays and solemnities normally include another reading before the Gospel. On most weekdays the liturgy moves on after the psalm.",
+      "pt": "Domingos e solenidades normalmente têm outra leitura antes do Evangelho. Na maioria dos dias de semana, a liturgia segue adiante após o salmo."
+    },
+    "reply": {
+      "en": "Listen seated, give thanks to God at the end and reflect in silence.",
+      "pt": "Escute sentado, dê graças a Deus no final e reflita em silêncio."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 57–59, 130, 357",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "USCCB · Order of Mass",
+        "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass"
+      },
+      {
+        "title": "Diocese da Campanha · Natal 2025, pp. 1–2",
+        "url": "https://diocesedacampanha.org.br/wp-content/uploads/2025/11/Folheto-MISSA-DO-DIA-NATAL-DO-SENHOR-ANO-A-25-12-2025.pdf"
+      },
+      {
+        "title": "Liturgy Office · Order of Mass, pp. 1–2",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf"
+      }
+    ],
+    "scene": "reading",
+    "answer": {
+      "en": "Thanks be to God.",
+      "pt": "Graças a Deus."
+    },
+    "cue": {
+      "en": "The word of the Lord.",
+      "pt": "Palavra do Senhor."
+    }
+  },
+  {
+    "part": 2,
+    "role": {
+      "en": "Cantor or choir",
+      "pt": "Cantor ou coral"
+    },
+    "title": {
+      "en": "Sequence",
+      "pt": "Sequência"
+    },
+    "text": {
+      "en": "A special hymn comes before the Gospel acclamation on Easter Sunday and Pentecost. Other appointed sequences are optional.",
+      "pt": "Um hino especial precede a aclamação ao Evangelho no Domingo da Páscoa e em Pentecostes. As demais sequências previstas são facultativas."
+    },
+    "reply": {
+      "en": "Join the hymn as led or listen as the singers present it.",
+      "pt": "Participe do hino conforme a orientação ou escute os cantores."
+    },
+    "sources": [
+      {
+        "title": "GIRM § 64",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "role": {
+      "en": "Cantor or choir",
+      "pt": "Cantor ou coral"
+    },
+    "title": {
+      "en": "Gospel acclamation",
+      "pt": "Aclamação ao Evangelho"
+    },
+    "text": {
+      "en": "The cantor or choir sings a verse between acclamations. Lent has its own chant in place of Alleluia.",
+      "pt": "O cantor ou o coral canta um versículo entre as aclamações. Na Quaresma, um canto próprio substitui o Aleluia."
+    },
+    "reply": {
+      "en": "Stand and sing the acclamation. On days with a single reading before the Gospel it may be omitted if unsung.",
+      "pt": "Fique de pé e cante a aclamação. Nos dias com uma só leitura antes do Evangelho, ela pode ser omitida se não for cantada."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 62–63, 131",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "role": {
+      "en": "Deacon or priest",
+      "pt": "Diácono ou padre"
+    },
+    "title": {
+      "en": "Preparing the Gospel",
+      "pt": "Preparação para o Evangelho"
+    },
+    "text": {
+      "en": "The deacon asks the priest for a blessing or the priest prays quietly before proclaiming the Gospel. Candles and incense may accompany the book.",
+      "pt": "O diácono pede a bênção ao padre ou o próprio padre reza em silêncio antes de proclamar o Evangelho. Velas e incenso podem acompanhar o livro."
+    },
+    "reply": {
+      "en": "Remain standing and turn toward the ambo.",
+      "pt": "Continue de pé e volte-se para o ambão."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 132–133, 175",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "role": {
+      "en": "Deacon or priest",
+      "pt": "Diácono ou padre"
+    },
+    "title": {
+      "en": "Gospel greeting",
+      "pt": "Saudação antes do Evangelho"
+    },
+    "text": {
+      "en": "The minister greets the people and announces which Gospel they will hear.",
+      "pt": "O ministro saúda o povo e anuncia de qual Evangelho vem a passagem."
+    },
+    "reply": {
+      "en": "Return the greeting, trace small crosses on forehead, lips and chest, and give glory to the Lord.",
+      "pt": "Responda à saudação, trace pequenas cruzes na testa, nos lábios e no peito e dê glória ao Senhor."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 60, 134, 175",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Liturgy Office · The Order of Mass · Gospel greeting",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf"
+      }
+    ],
+    "scene": "glory"
+  },
+  {
+    "part": 2,
+    "role": {
+      "en": "Deacon or priest",
+      "pt": "Diácono ou padre"
+    },
+    "title": {
+      "en": "Gospel",
+      "pt": "Evangelho"
+    },
+    "text": {
+      "en": "The deacon or priest proclaims the passage and announces its close, then venerates the book with a kiss.",
+      "pt": "O diácono ou padre proclama a passagem, anuncia o fim da leitura e beija o livro em sinal de veneração."
+    },
+    "reply": {
+      "en": "Listen standing and answer the closing acclamation with praise to Christ.",
+      "pt": "Escute de pé e responda à aclamação final com um louvor a Cristo."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 60, 134, 175",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Diocese da Campanha · Natal 2025, pp. 1–2",
+        "url": "https://diocesedacampanha.org.br/wp-content/uploads/2025/11/Folheto-MISSA-DO-DIA-NATAL-DO-SENHOR-ANO-A-25-12-2025.pdf"
+      },
+      {
+        "title": "Liturgy Office · Order of Mass, pp. 1–2",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf"
+      }
+    ],
+    "cue": {
+      "en": "The Gospel of the Lord.",
+      "pt": "Palavra da Salvação."
+    },
+    "answer": {
+      "en": "Praise to you, Lord Jesus Christ.",
+      "pt": "Glória a vós, Senhor!"
+    },
+    "scene": "gospel"
+  },
+  {
+    "part": 2,
+    "role": {
+      "en": "Deacon or priest",
+      "pt": "Diácono ou padre"
+    },
+    "title": {
+      "en": "Homily",
+      "pt": "Homilia"
+    },
+    "text": {
+      "en": "The priest usually preaches, sometimes another priest or a deacon. A homily is required on Sundays and holy days of obligation unless a serious reason prevents it, and recommended on other days.",
+      "pt": "O padre normalmente faz a homilia, que pode caber a outro padre ou ao diácono. É obrigatória aos domingos e dias de preceito, salvo motivo grave, e recomendada nos demais dias."
+    },
+    "reply": {
+      "en": "Sit and consider how the readings or prayers speak to daily life. Pause in silence afterward.",
+      "pt": "Sente-se e reflita sobre a ligação entre as leituras ou orações e a vida cotidiana. Ao fim, faça silêncio."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 65–66, 136",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ],
+    "answer": {
+      "en": "No spoken response.",
+      "pt": "Sem resposta falada."
+    }
+  },
+  {
+    "part": 2,
+    "role": {
+      "en": "Assembly",
+      "pt": "Assembleia"
+    },
+    "title": {
+      "en": "Profession of faith",
+      "pt": "Profissão de fé"
+    },
+    "text": {
+      "en": "The Creed follows on Sundays and solemnities and may be used on other special occasions. The Apostles’ Creed can replace the Nicene Creed, especially in Lent and Easter Time.",
+      "pt": "O Credo é rezado aos domingos e nas solenidades e pode ser usado em outras ocasiões especiais. O Símbolo dos Apóstolos pode substituir o Niceno-Constantinopolitano, sobretudo na Quaresma e no Tempo Pascal."
+    },
+    "reply": {
+      "en": "Stand and profess the faith together. Bow deeply at the Incarnation, genuflecting instead at Christmas and the Annunciation.",
+      "pt": "De pé, professe a fé com todos. Faça uma inclinação profunda ao recordar a Encarnação e, no Natal e na Anunciação, faça genuflexão."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 67–68, 137",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "USCCB · Appendix II, Profession of Faith",
+        "url": "https://www.usccb.org/committees/divine-worship/policies/guidelines-for-the-publication-of-liturgical-books/appendix-ii"
+      }
+    ]
+  },
+  {
+    "part": 2,
+    "role": {
+      "en": "Priest and ministers",
+      "pt": "Padre e ministros"
+    },
+    "title": {
+      "en": "Universal Prayer",
+      "pt": "Oração dos fiéis"
+    },
+    "text": {
+      "en": "The priest opens and closes the prayer. The deacon or another minister announces needs of the Church, the world, people in distress and the local community.",
+      "pt": "O padre abre e encerra a oração. O diácono ou outro ministro apresenta as necessidades da Igreja, do mundo, de quem sofre e da comunidade local."
+    },
+    "reply": {
+      "en": "Stand and repeat the chosen plea after each intention or pray silently. Answer Amen to the closing prayer.",
+      "pt": "De pé, repita a súplica escolhida após cada intenção ou reze em silêncio. Responda Amém à oração final."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 69–71, 138, 177",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "role": {
+      "en": "Priest and ministers",
+      "pt": "Padre e ministros"
+    },
+    "title": {
+      "en": "Preparing the altar",
+      "pt": "Preparação do altar"
+    },
+    "text": {
+      "en": "The deacon or another minister sets out the Missal, chalice and altar linens as the offertory begins.",
+      "pt": "O diácono ou outro ministro dispõe o Missal, o cálice e os panos litúrgicos sobre o altar no início do ofertório."
+    },
+    "reply": {
+      "en": "Sit and join the offertory song if there is one.",
+      "pt": "Sente-se e participe do canto das oferendas, se houver."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 73–74, 139, 178",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "role": {
+      "en": "Priest and ministers",
+      "pt": "Padre e ministros"
+    },
+    "title": {
+      "en": "Presentation of the gifts",
+      "pt": "Apresentação das oferendas"
+    },
+    "text": {
+      "en": "Members of the community may bring bread and wine to the priest. Donations for the Church and people in need are set apart from the altar.",
+      "pt": "Pessoas da comunidade podem levar pão e vinho ao padre. As ofertas para a Igreja e os necessitados ficam em outro lugar, fora do altar."
+    },
+    "reply": {
+      "en": "Continue the chant and participate in the collection as you wish.",
+      "pt": "Continue o canto e participe da coleta se desejar."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 73–74, 140",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "role": {
+      "en": "Priest",
+      "pt": "Padre"
+    },
+    "title": {
+      "en": "Bread and wine",
+      "pt": "Pão e vinho"
+    },
+    "text": {
+      "en": "The priest presents the bread, then the wine mixed with a little water. The deacon may prepare the chalice.",
+      "pt": "O padre apresenta o pão e depois o vinho misturado com um pouco de água. O diácono pode preparar o cálice."
+    },
+    "reply": {
+      "en": "If the priest says the blessings aloud, bless God after each one. Otherwise continue singing or praying quietly.",
+      "pt": "Se o padre disser as bênçãos em voz alta, bendiga a Deus após cada uma. Caso contrário, continue cantando ou rezando em silêncio."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 141–143, 178",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "role": {
+      "en": "Priest and ministers",
+      "pt": "Padre e ministros"
+    },
+    "title": {
+      "en": "Quiet prayer and incense",
+      "pt": "Oração em silêncio e incenso"
+    },
+    "text": {
+      "en": "The priest bows in prayer. If incense is used, he incenses the gifts, cross and altar before a minister incenses the priest and people.",
+      "pt": "O padre se inclina em oração. Se houver incenso, ele incensa as oferendas, a cruz e o altar, e depois um ministro incensa o padre e o povo."
+    },
+    "reply": {
+      "en": "Follow the local gesture of reverence if incense is used. There is no spoken reply.",
+      "pt": "Se houver incenso, acompanhe o gesto de reverência da comunidade. Não há resposta falada."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 75, 143–144",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "role": {
+      "en": "Priest",
+      "pt": "Padre"
+    },
+    "title": {
+      "en": "Washing of hands",
+      "pt": "Lavabo"
+    },
+    "text": {
+      "en": "A server pours water over the priest’s hands as he quietly prays for inner cleansing.",
+      "pt": "Um ajudante derrama água nas mãos do padre, que pede em silêncio a purificação interior."
+    },
+    "reply": {
+      "en": "Continue praying or singing without a separate reply.",
+      "pt": "Continue a oração ou o canto, sem resposta própria."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 76, 145",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "role": {
+      "en": "Priest",
+      "pt": "Padre"
+    },
+    "title": {
+      "en": "Invitation to pray",
+      "pt": "Convite à oração"
+    },
+    "text": {
+      "en": "The priest turns to the people and asks them to pray for the acceptance of the sacrifice.",
+      "pt": "O padre se volta para o povo e pede que reze pela aceitação do sacrifício."
+    },
+    "reply": {
+      "en": "Stand and ask God to accept the offering for divine praise and the good of the Church.",
+      "pt": "De pé, peça que Deus aceite a oferta para sua glória e para o bem da Igreja."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 77, 146",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Liturgy Office · The Order of Mass · Invitation to pray",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "role": {
+      "en": "Priest",
+      "pt": "Padre"
+    },
+    "title": {
+      "en": "Prayer over the offerings",
+      "pt": "Oração sobre as oferendas"
+    },
+    "text": {
+      "en": "The priest concludes the preparation with the prayer appointed for the occasion.",
+      "pt": "O padre conclui a preparação com a oração própria da celebração."
+    },
+    "reply": {
+      "en": "Make the prayer your own with Amen.",
+      "pt": "Confirme a oração com Amém."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 77, 146",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ],
+    "answer": {
+      "en": "Amen.",
+      "pt": "Amém."
+    },
+    "scene": "amen"
+  },
+  {
+    "part": 3,
+    "role": {
+      "en": "Priest and assembly",
+      "pt": "Padre e assembleia"
+    },
+    "title": {
+      "en": "Preface dialogue",
+      "pt": "Diálogo do prefácio"
+    },
+    "text": {
+      "en": "Three exchanges open the Eucharistic Prayer. The priest greets the people, calls them to lift their hearts and invites thanksgiving.",
+      "pt": "Três diálogos iniciam a Oração Eucarística. O padre saúda o povo, convida a elevar os corações e propõe dar graças."
+    },
+    "reply": {
+      "en": "Answer the greeting, affirm that your hearts are turned to God and agree that giving thanks is right.",
+      "pt": "Responda à saudação, confirme que os corações estão voltados para Deus e reconheça que é justo dar graças."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 78, 147–148",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ],
+    "scene": "hearts"
+  },
+  {
+    "part": 3,
+    "role": {
+      "en": "Priest",
+      "pt": "Padre"
+    },
+    "title": {
+      "en": "Preface",
+      "pt": "Prefácio"
+    },
+    "text": {
+      "en": "The priest thanks the Father for salvation, often highlighting the season or feast.",
+      "pt": "O padre agradece ao Pai pela salvação e muitas vezes destaca o tempo litúrgico ou a festa."
+    },
+    "reply": {
+      "en": "Listen and join in the thanksgiving silently.",
+      "pt": "Escute e una-se em silêncio à ação de graças."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 79a, 148",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "role": {
+      "en": "Assembly",
+      "pt": "Assembleia"
+    },
+    "title": {
+      "en": "Holy, Holy, Holy",
+      "pt": "Santo"
+    },
+    "text": {
+      "en": "The priest and people join the praise of heaven in the Sanctus.",
+      "pt": "O padre e o povo se unem ao louvor do céu no canto do Santo."
+    },
+    "reply": {
+      "en": "Sing or recite the whole acclamation together, including the Hosannas.",
+      "pt": "Cante ou recite toda a aclamação com a comunidade, incluindo os hosanas."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 79b, 148",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "role": {
+      "en": "Priest and concelebrants",
+      "pt": "Padre e concelebrantes"
+    },
+    "title": {
+      "en": "Invocation of the Spirit",
+      "pt": "Invocação do Espírito Santo"
+    },
+    "text": {
+      "en": "In the prayer called the epiclesis the Church asks that the Spirit sanctify the gifts. The deacon normally kneels here.",
+      "pt": "Na oração chamada epiclese, a Igreja pede que o Espírito santifique as oferendas. O diácono normalmente se ajoelha neste momento."
+    },
+    "reply": {
+      "en": "Follow local practice for kneeling, as health permits. Join only the responses assigned to the people.",
+      "pt": "Acompanhe o costume local de se ajoelhar, conforme a sua saúde permitir. Participe das respostas próprias do povo."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 43, 79c, 147, 179",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "role": {
+      "en": "Priest and concelebrants",
+      "pt": "Padre e concelebrantes"
+    },
+    "title": {
+      "en": "Institution and consecration",
+      "pt": "Narrativa da instituição e consagração"
+    },
+    "text": {
+      "en": "The priest recalls Jesus’ words and actions at the Last Supper and shows the consecrated host and then the chalice. Bells or incense may accompany each elevation.",
+      "pt": "O padre recorda as palavras e os gestos de Jesus na Última Ceia e mostra a hóstia consagrada e depois o cálice. Pode haver sinos ou incenso em cada elevação."
+    },
+    "reply": {
+      "en": "Adore in silence as the priest shows each gift and genuflects.",
+      "pt": "Adore em silêncio enquanto o padre mostra cada um dos dons e faz genuflexão."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 79d, 147, 150, 274",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "role": {
+      "en": "Priest and assembly",
+      "pt": "Padre e assembleia"
+    },
+    "title": {
+      "en": "Mystery of faith",
+      "pt": "Mistério da fé"
+    },
+    "text": {
+      "en": "After the consecration the priest gives the cue for the memorial acclamation.",
+      "pt": "Após a consagração, o padre convida o povo a fazer a aclamação memorial."
+    },
+    "reply": {
+      "en": "Sing or say the chosen response proclaiming Christ’s saving work.",
+      "pt": "Cante ou recite a resposta escolhida que proclama a obra salvadora de Cristo."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 147, 151",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Liturgy Office · The Order of Mass · Mystery of faith",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "role": {
+      "en": "Priest and concelebrants",
+      "pt": "Padre e concelebrantes"
+    },
+    "title": {
+      "en": "Memorial and offering",
+      "pt": "Memorial e oferta"
+    },
+    "text": {
+      "en": "The Church recalls Christ’s death, resurrection and ascension and offers Christ to the Father.",
+      "pt": "A Igreja recorda a morte, a ressurreição e a ascensão de Cristo e o oferece ao Pai."
+    },
+    "reply": {
+      "en": "Join in offering yourself and follow any approved local acclamations.",
+      "pt": "Ofereça também a própria vida e participe das aclamações previstas para a comunidade."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 79e–f, 147",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "role": {
+      "en": "Priest and concelebrants",
+      "pt": "Padre e concelebrantes"
+    },
+    "title": {
+      "en": "Intercessions",
+      "pt": "Intercessões"
+    },
+    "text": {
+      "en": "The prayer embraces the whole Church, including the pope and local bishop, the living and the dead. The order varies with the Eucharistic Prayer.",
+      "pt": "A oração abrange toda a Igreja, incluindo o papa e o bispo local, os vivos e os falecidos. A ordem varia conforme a Oração Eucarística."
+    },
+    "reply": {
+      "en": "Remember those for whom you pray and join any responses assigned to the assembly.",
+      "pt": "Recorde as pessoas por quem você reza e participe das respostas previstas para a assembleia."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 79g, 147, 149",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "role": {
+      "en": "Priest and concelebrants",
+      "pt": "Padre e concelebrantes"
+    },
+    "title": {
+      "en": "Doxology and great Amen",
+      "pt": "Doxologia e grande Amém"
+    },
+    "text": {
+      "en": "The priest concludes with praise to the Father through Christ in the Spirit. The deacon, if present, raises the chalice alongside the priest holding the paten.",
+      "pt": "O padre conclui com um louvor ao Pai por Cristo no Espírito. Se houver diácono, ele ergue o cálice ao lado do padre que eleva a patena."
+    },
+    "reply": {
+      "en": "Sing or say Amen together to affirm the entire Eucharistic Prayer.",
+      "pt": "Cante ou diga Amém com todos, confirmando toda a Oração Eucarística."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 79h, 151, 180, 236",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ],
+    "answer": {
+      "en": "Amen.",
+      "pt": "Amém."
+    },
+    "scene": "amen"
+  },
+  {
+    "part": 3,
+    "role": {
+      "en": "Assembly",
+      "pt": "Assembleia"
+    },
+    "title": {
+      "en": "Lord’s Prayer",
+      "pt": "Pai-nosso"
+    },
+    "text": {
+      "en": "The priest invites everyone to pray as Jesus taught.",
+      "pt": "O padre convida todos a rezar como Jesus ensinou."
+    },
+    "reply": {
+      "en": "Stand and pray together through the petition for deliverance from evil, then pause for the priest.",
+      "pt": "De pé, reze com todos até o pedido de libertação do mal e aguarde a oração do padre."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 81, 152",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "role": {
+      "en": "Priest and assembly",
+      "pt": "Padre e assembleia"
+    },
+    "title": {
+      "en": "Prayer for deliverance",
+      "pt": "Oração pela libertação"
+    },
+    "text": {
+      "en": "The priest expands the final petition of the Lord’s Prayer, asking for peace while awaiting Christ.",
+      "pt": "O padre desenvolve o último pedido do Pai-nosso e pede a paz enquanto se aguarda a vinda de Cristo."
+    },
+    "reply": {
+      "en": "Answer by acclaiming God’s kingdom, power and glory.",
+      "pt": "Responda aclamando o reino, o poder e a glória de Deus."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 81, 153",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "role": {
+      "en": "Priest",
+      "pt": "Padre"
+    },
+    "title": {
+      "en": "Prayer for peace",
+      "pt": "Oração pela paz"
+    },
+    "text": {
+      "en": "The priest asks Christ to bring peace and unity to the Church, then greets everyone with peace.",
+      "pt": "O padre pede a Cristo paz e unidade para a Igreja e depois saúda a todos com a paz."
+    },
+    "reply": {
+      "en": "Answer Amen to the prayer, then return the greeting of peace.",
+      "pt": "Responda Amém à oração e depois retribua a saudação de paz."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 82, 154",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Liturgy Office · The Order of Mass · Prayer for peace",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "role": {
+      "en": "Deacon or priest",
+      "pt": "Diácono ou padre"
+    },
+    "title": {
+      "en": "Sign of peace",
+      "pt": "Gesto da paz"
+    },
+    "text": {
+      "en": "When appropriate, the deacon or priest invites a gesture of reconciliation.",
+      "pt": "Quando oportuno, o diácono ou o padre convida a um gesto de reconciliação."
+    },
+    "reply": {
+      "en": "If invited, exchange a simple sign of peace with those nearby according to local custom.",
+      "pt": "Se houver convite, partilhe um gesto simples de paz com quem está perto, conforme o costume local."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 82, 154, 181",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "role": {
+      "en": "Priest and assembly",
+      "pt": "Padre e assembleia"
+    },
+    "title": {
+      "en": "Breaking of bread and Lamb of God",
+      "pt": "Fração do pão e Cordeiro de Deus"
+    },
+    "text": {
+      "en": "The priest breaks the consecrated bread and places a fragment in the chalice. The chant accompanies the breaking of bread.",
+      "pt": "O padre parte o pão consagrado e coloca um fragmento no cálice. O canto acompanha a fração do pão."
+    },
+    "reply": {
+      "en": "Respond to the invocations by asking for mercy as often as needed and for peace on the last one.",
+      "pt": "Responda às invocações pedindo misericórdia quantas vezes for necessário e, na última, peça a paz."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 83, 155",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "role": {
+      "en": "Priest",
+      "pt": "Padre"
+    },
+    "title": {
+      "en": "Invitation to Communion",
+      "pt": "Convite à Comunhão"
+    },
+    "text": {
+      "en": "After quiet prayer the priest shows the host and invites the people to Christ’s banquet.",
+      "pt": "Depois de rezar em silêncio, o padre mostra a hóstia e convida o povo à ceia de Cristo."
+    },
+    "reply": {
+      "en": "Prepare silently, then join the priest in a single response expressing humility and trust in Christ’s healing word.",
+      "pt": "Prepare-se em silêncio e depois responda com o padre uma só vez, com humildade e confiança na palavra de Cristo que cura."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 84, 156–157",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "role": {
+      "en": "Priest and ministers",
+      "pt": "Padre e ministros"
+    },
+    "title": {
+      "en": "Communion chant",
+      "pt": "Canto de Comunhão"
+    },
+    "text": {
+      "en": "The chant begins as the priest receives Communion. The deacon receives from the priest before helping distribute Communion.",
+      "pt": "O canto começa quando o padre comunga. O diácono recebe a Comunhão do padre antes de ajudar a distribuí-la."
+    },
+    "reply": {
+      "en": "Join the singing or listen to the choir. If there is no singing, the Communion antiphon is recited.",
+      "pt": "Participe do canto ou escute o coral. Quando não há canto, recita-se a antífona da Comunhão."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 86–87, 158–159, 182",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "role": {
+      "en": "Communion ministers",
+      "pt": "Ministros da Comunhão"
+    },
+    "title": {
+      "en": "Receiving Communion",
+      "pt": "Recepção da Comunhão"
+    },
+    "text": {
+      "en": "The priest and deacon may be assisted by other priests or, when needed, extraordinary ministers. Communion may be given under one or both kinds.",
+      "pt": "O padre e o diácono podem contar com outros padres ou, quando necessário, com ministros extraordinários. A Comunhão pode ser distribuída sob uma ou duas espécies."
+    },
+    "reply": {
+      "en": "If receiving, answer Amen and consume the host immediately. Answer again if drinking from the chalice, or once only if the priest dips the host and places it on your tongue.",
+      "pt": "Se for comungar, responda Amém e consuma a hóstia imediatamente. Responda de novo se beber do cálice, ou uma vez só se o padre molhar a hóstia no cálice e colocá-la na sua língua."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 160–162, 182, 286–287",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ],
+    "answer": {
+      "en": "Amen.",
+      "pt": "Amém."
+    },
+    "scene": "communion"
+  },
+  {
+    "part": 3,
+    "role": {
+      "en": "Priest and ministers",
+      "pt": "Padre e ministros"
+    },
+    "title": {
+      "en": "Care of the vessels",
+      "pt": "Cuidado com os vasos sagrados"
+    },
+    "text": {
+      "en": "The remaining hosts are consumed or reserved and the remaining Precious Blood is consumed. The priest, deacon or instituted acolyte purifies the vessels now or after Mass.",
+      "pt": "As hóstias restantes são consumidas ou guardadas no sacrário, e o restante do Sangue de Cristo é consumido. O padre, o diácono ou o acólito instituído purifica os vasos agora ou depois da Missa."
+    },
+    "reply": {
+      "en": "Continue in prayer without a spoken reply.",
+      "pt": "Continue em oração, sem resposta falada."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 163, 183, 192, 279",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "role": {
+      "en": "Assembly",
+      "pt": "Assembleia"
+    },
+    "title": {
+      "en": "Thanksgiving",
+      "pt": "Ação de graças"
+    },
+    "text": {
+      "en": "A time of quiet may follow Communion, or everyone may sing a psalm or hymn of praise.",
+      "pt": "Após a Comunhão, pode haver um tempo de silêncio ou um salmo ou hino de louvor cantado por todos."
+    },
+    "reply": {
+      "en": "Give thanks in silence or join the hymn.",
+      "pt": "Agradeça em silêncio ou participe do canto."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 88, 164",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "part": 3,
+    "role": {
+      "en": "Priest",
+      "pt": "Padre"
+    },
+    "title": {
+      "en": "Prayer after Communion",
+      "pt": "Oração depois da Comunhão"
+    },
+    "text": {
+      "en": "The priest invites prayer and asks that the sacrament bear fruit in the life of the community.",
+      "pt": "O padre convida à oração e pede que o sacramento dê frutos na vida da comunidade."
+    },
+    "reply": {
+      "en": "Stand, pray during any pause and answer Amen.",
+      "pt": "De pé, reze durante a pausa, se houver, e responda Amém."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 89, 165",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ],
+    "answer": {
+      "en": "Amen.",
+      "pt": "Amém."
+    },
+    "scene": "invitation"
+  },
+  {
+    "part": 4,
+    "role": {
+      "en": "Deacon or priest",
+      "pt": "Diácono ou padre"
+    },
+    "title": {
+      "en": "Announcements",
+      "pt": "Avisos"
+    },
+    "text": {
+      "en": "The deacon or priest may briefly share practical news for the community.",
+      "pt": "O diácono ou padre pode dar avisos breves à comunidade."
+    },
+    "reply": {
+      "en": "Listen for announcements, which are omitted when none are needed.",
+      "pt": "Escute os avisos, que só são dados quando necessário."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 90a, 166, 184",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "part": 4,
+    "role": {
+      "en": "Priest",
+      "pt": "Padre"
+    },
+    "title": {
+      "en": "Blessing",
+      "pt": "Bênção final"
+    },
+    "text": {
+      "en": "The priest greets the people and blesses them. A solemn blessing or a prayer over the people may precede the final blessing.",
+      "pt": "O padre saúda o povo e dá a bênção. Pode haver uma fórmula solene ou uma oração sobre o povo antes da bênção final."
+    },
+    "reply": {
+      "en": "Return the greeting, bow if invited and answer Amen to each petition and the final blessing.",
+      "pt": "Responda à saudação, incline-se se houver convite e diga Amém após cada invocação e a bênção final."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 90b, 167, 185",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ],
+    "answer": {
+      "en": "Amen.",
+      "pt": "Amém."
+    },
+    "scene": "amen"
+  },
+  {
+    "part": 4,
+    "role": {
+      "en": "Deacon or priest",
+      "pt": "Diácono ou padre"
+    },
+    "title": {
+      "en": "Dismissal",
+      "pt": "Despedida"
+    },
+    "text": {
+      "en": "The deacon or priest sends the assembly out to live what it has celebrated.",
+      "pt": "O diácono ou padre envia a assembleia para viver o que celebrou."
+    },
+    "reply": {
+      "en": "Respond with thanksgiving to God.",
+      "pt": "Responda dando graças a Deus."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 90c, 168, 185",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Liturgy Office · The Order of Mass · Dismissal",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf"
+      }
+    ],
+    "scene": "dismissal"
+  },
+  {
+    "part": 4,
+    "role": {
+      "en": "Priest and ministers",
+      "pt": "Padre e ministros"
+    },
+    "title": {
+      "en": "Departure",
+      "pt": "Saída"
+    },
+    "text": {
+      "en": "The priest and deacon kiss the altar, and the ministers make the customary reverence and depart. If another liturgical rite follows immediately, the usual conclusion may be omitted.",
+      "pt": "O padre e o diácono beijam o altar, e os ministros fazem a reverência habitual e saem. Se outro rito litúrgico vier logo em seguida, a conclusão habitual pode ser omitida."
+    },
+    "reply": {
+      "en": "There is no further spoken response. Follow the ministers’ directions if another rite begins.",
+      "pt": "Não há outra resposta falada. Siga as orientações dos ministros se começar outro rito."
+    },
+    "sources": [
+      {
+        "title": "GIRM §§ 90d, 169–170, 186",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  }
+]

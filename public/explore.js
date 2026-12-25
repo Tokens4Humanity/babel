@@ -283,14 +283,19 @@ function books() {
     "1thess": "#evidence",
     mark: "#manuscripts",
   }[key];
-  return `<div class="block books-top"><div class="book-heading"><h1>${T("When were the books written?", "Quando os livros foram escritos?")}</h1><a href="#connections">${T("Cross-references", "Referências cruzadas")} →</a></div>
-<p class="lead">${T("Bars show when a book or passage may have taken shape. Select a book to see surviving copies and when communities listed it as Scripture.", "As barras mostram datas estimadas para livros ou trechos. Selecione um livro para ver cópias preservadas e quando diferentes comunidades o incluíram nas Escrituras.")}</p>
+  return `<div class="block books-top"><div class="book-heading"><h1>${T("Books and authors", "Livros e autores")}</h1><a class="map-preview" href="#connections"><img src="assets/map-preview.png" width="92" height="52" alt=""><span>${T("Cross-references", "Referências cruzadas")} →</span></a></div>
+${subviews(true,key)}
+<p class="lead">${T("Select a book to compare its traditional author with the evidence for when it was written, copied and accepted as Scripture.", "Escolha um livro para comparar a autoria tradicional com as evidências de quando foi escrito, copiado e aceito como Escritura.")}</p>
 <div class="shelf">${links.join("")}</div></div>
 <section class="library"><div class="index">${bookChart(set, code, active, title, parts)}
 <details class="reading-key"><summary>${T("How to read the dates", "Como interpretar as datas")}</summary><p>${T("Each bar shows one scholarly estimate for a book or a layer of it. Overlapping ranges leave the order open. A short bar can appear as a dot. The New Testament uses a closer scale.", "Cada barra mostra uma estimativa de pesquisadores para um livro ou uma de suas camadas. Intervalos sobrepostos deixam a ordem em aberto. Uma barra curta pode aparecer como um ponto. A escala muda no Novo Testamento.")}</p><p>${T("A grouped book spans the estimates for its parts. Select a part to check its own dates. Copies and lists are selected examples. A list shows what one community recognized at that time. Earlier acceptance is possible.", "Um livro agrupado abrange as estimativas das partes. Selecione uma delas para ver suas datas. As cópias e listas são exemplos. Cada lista mostra o que uma comunidade reconhecia na época. A aceitação pode ser anterior.")}</p></details>
 <details class="reading-key"><summary>${T("About this collection", "Sobre esta coleção")}</summary><p>${tr(set.about)}</p>${refs(set.sources)}</details></div>
 <article id="book-detail"><button class="back-index" data-act="backIndex">↑ ${T("All books", "Todos os livros")}</button><h2>${tr(record)}</h2>
 <p>${tr(record.about)}</p>
+<div class="byline"><strong>${T("Traditional attribution","Atribuição tradicional")}</strong> · ${tr(db.authors[key].name)}
+<p>${tr(db.authors[key].assessment)}</p>
+<a class="explore-link book-writer" href="#authors/${key}">${T("Authorship evidence","Evidências de autoria")} →</a>
+</div>
 ${Object.hasOwn(db.openings[key], "KJV") ? `<a class="explore-link" href="#connections/${key}">${T("Map cross-references", "Mapear referências cruzadas")} →</a>` : ""}
 ${split}
 ${bookTrail(key)}

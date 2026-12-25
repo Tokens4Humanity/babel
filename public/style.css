@@ -2119,3 +2119,593 @@ strong {
     display: none;
   }
 }
+.short-ref {
+  display: none;
+}
+nav {
+  gap: clamp(14px, 2vw, 27px);
+}
+.bar {
+  gap: 28px;
+}
+@media (min-width: 771px) and (max-width: 1070px) {
+  .bar {
+    gap: 14px;
+  }
+  nav {
+    gap: 12px;
+  }
+  nav a {
+    font-size: 13px;
+  }
+}
+@media (max-width: 970px) {
+  .short-ref {
+    display: inline;
+  }
+  .wide-ref {
+    display: none;
+  }
+}
+@media (max-width: 924px) {
+  .bar {
+    height: auto;
+    flex-wrap: wrap;
+    gap: 4px;
+    padding-top: 10px;
+  }
+  nav {
+    order: 3;
+    gap: 0;
+    justify-content: space-between;
+    width: 100%;
+    height: 42px;
+  }
+}
+@media (max-width: 660px) {
+  nav {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    height: 74px;
+  }
+  nav a {
+    justify-content: center;
+    font-size: 13px;
+  }
+}
+@media (max-width: 360px) {
+  nav a {
+    font-size: 12px;
+  }
+}
+.map-preview {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 5px 16px 5px 5px;
+  font-weight: 500;
+  border: 1px solid var(--hair);
+  border-radius: 8px;
+  font-size: 14px;
+}
+.map-preview img {
+  border-radius: 4px;
+  object-fit: cover;
+}
+.map-preview:hover {
+  border-color: var(--blue);
+}
+.book-writer {
+  margin-right: 18px;
+}
+.author-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.3fr);
+  gap: 6%;
+  border-top: 1px solid var(--hair);
+  margin-top: 24px;
+  padding-top: 24px;
+  align-items: start;
+  scroll-margin-top: 12px;
+}
+.author-index {
+  position: sticky;
+  top: 20px;
+  scroll-margin-top: 18px;
+}
+#find-author {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid #cdd5e0;
+  border-radius: 6px;
+  color: var(--ink);
+  font:
+    400 15px Inter,
+    sans-serif;
+}
+.author-columns-label,
+.author-list a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: 12px;
+  align-items: center;
+  font-size: 14px;
+  line-height: 1.45;
+  padding: 11px 12px;
+  border-bottom: 1px solid #e8ecf1;
+}
+.author-columns-label {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 8px;
+}
+.author-list {
+  max-height: 62vh;
+  overflow: auto;
+  scrollbar-color: #b8c5d8 transparent;
+  scrollbar-width: thin;
+}
+.author-list p {
+  padding: 14px 0;
+}
+.author-list a[hidden] {
+  display: none;
+}
+.author-list a {
+  text-decoration: none;
+  color: var(--ink);
+  outline-offset: -2px;
+  overflow-wrap: anywhere;
+}
+.author-list a span + span {
+  color: #546377;
+}
+.author-list a:hover {
+  background: #f6f8fc;
+}
+.author-list a[aria-current] {
+  background: #eaf1ff;
+  box-shadow: inset 3px 0 var(--blue);
+  font-weight: 550;
+}
+.author-list a[aria-current] span {
+  color: var(--blue);
+}
+#author-detail {
+  scroll-margin-top: 16px;
+}
+#author-detail h2 {
+  font-size: 38px;
+}
+#author-detail .book-heading {
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--hair);
+  gap: 8px;
+}
+#author-detail .book-heading a {
+  font-size: 14px;
+}
+#author-detail h3 {
+  margin: 21px 0 7px;
+  font-size: 24px;
+}
+#author-detail p {
+  line-height: 1.65;
+  font-size: 16px;
+}
+.author-sources {
+  margin-top: 20px;
+  border-top: 1px solid var(--hair);
+}
+.author-sources .refs {
+  gap: 6px;
+}
+@media (max-width: 700px) {
+  .author-columns {
+    display: block;
+    padding-top: 16px;
+    margin-top: 16px;
+  }
+  .author-index {
+    position: static;
+  }
+  .author-list {
+    max-height: 28vh;
+  }
+  .author-columns-label,
+  .author-list a {
+    padding: 9px 10px;
+    font-size: 13px;
+  }
+  #author-detail {
+    margin-top: 20px;
+  }
+  #author-detail h2 {
+    font-size: 31px;
+  }
+  #author-detail p,
+  .authors .lead {
+    font-size: 15px;
+  }
+  .book-heading .map-preview {
+    margin: 4px 0;
+    gap: 10px;
+  }
+  .map-preview img {
+    width: 70px;
+    height: 39px;
+  }
+}
+nav a {
+  white-space: nowrap;
+}
+.section-switch {
+  display: flex;
+  gap: 26px;
+  margin: 14px 0;
+  border-bottom: 1px solid var(--hair);
+}
+.section-switch a {
+  padding: 9px 0;
+  text-decoration: none;
+  font-weight: 500;
+  border-bottom: 2px solid transparent;
+}
+.section-switch a[aria-current] {
+  color: var(--ink);
+  border-color: var(--ink);
+}
+.section-switch a:hover {
+  border-color: var(--blue);
+}
+.byline {
+  margin: 18px 0 0;
+  padding-left: 16px;
+  border-left: 2px solid #aac2ef;
+}
+.byline strong {
+  font-weight: 550;
+}
+.byline p {
+  margin-top: 5px;
+}
+.byline a.explore-link {
+  margin-top: 5px;
+}
+@media (min-width: 925px) and (max-width: 1070px) {
+  nav {
+    gap: 10px;
+  }
+  .bar {
+    padding-inline: 24px;
+  }
+}
+@media (max-width: 660px) {
+  nav {
+    align-items: stretch;
+    grid-template-rows: repeat(2, 1fr);
+    justify-content: space-between;
+  }
+}
+@media (max-width: 360px) {
+  nav a {
+    font-size: 11.5px;
+  }
+}
+.scope-filter,
+.part-links,
+.reading-tabs {
+  display: flex;
+  gap: 10px 24px;
+  flex-wrap: wrap;
+  align-items: center;
+  font-size: 14px;
+}
+.scope-filter label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--muted);
+}
+.scope-explain {
+  font-size: 14px;
+  margin: 9px 0 18px;
+  color: var(--muted);
+}
+.reading-tabs {
+  margin-top: 23px;
+  margin-bottom: 12px;
+  gap: 4px 26px;
+}
+.reading-tabs a,
+.part-links a,
+.part-links button {
+  color: var(--blue);
+  text-decoration: none;
+  font-weight: 500;
+  line-height: 1.55;
+}
+.reading-tabs a {
+  padding: 9px 0;
+  border-bottom: 2px solid transparent;
+  font-size: 15px;
+}
+.reading-tabs a[aria-current],
+.part-links a[aria-current] {
+  color: var(--ink);
+  border-color: var(--ink);
+}
+.reading-tabs a:hover {
+  border-color: var(--blue);
+}
+.part-links {
+  margin: 18px 0 24px;
+}
+.part-links a:hover,
+.part-links button:hover {
+  text-decoration: underline;
+}
+.liturgy {
+  max-width: 1000px;
+  margin-inline: auto;
+}
+.liturgy h1 {
+  font-size: clamp(34px, 4vw, 48px);
+}
+.liturgy .entry > span {
+  line-height: 1.5;
+}
+.liturgy .entry p,
+.exchange p,
+#reading p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+.liturgy .refs {
+  gap: 8px;
+  align-items: flex-start;
+}
+.liturgy .refs a {
+  overflow-wrap: anywhere;
+}
+.mass-part {
+  margin-top: 32px;
+  scroll-margin-top: 16px;
+}
+.mass-part h2 {
+  margin-bottom: 20px;
+}
+.exchange {
+  display: grid;
+  grid-template-columns: 1fr 1.65fr 1.65fr;
+  gap: 36px;
+  border-top: 1px solid var(--hair);
+  padding: 24px 0;
+}
+.exchange strong {
+  display: block;
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 550;
+  margin-bottom: 7px;
+}
+.exchange > div:last-child strong,
+.response,
+.exchange summary {
+  color: var(--blue);
+}
+.exchange h3 {
+  font-size: 24px;
+}
+.exchange details {
+  margin: 8px 0 0;
+  padding: 0;
+  border: 0;
+  font-size: 14px;
+}
+.exchange blockquote,
+#reading blockquote {
+  margin: 8px 0 10px;
+  font: 450 23px/1.35 var(--serif);
+}
+.transcript {
+  max-width: 780px;
+  margin: 20px 0;
+}
+.transcript > div {
+  display: grid;
+  grid-template-columns: 90px 1fr;
+  border-top: 1px solid var(--hair);
+  padding: 12px 0;
+  font: 400 20px/1.45 var(--serif);
+}
+.transcript small {
+  font:
+    500 14px/2 Inter,
+    sans-serif;
+}
+.reading-key {
+  max-width: 78ch;
+}
+#quote-search {
+  width: 100%;
+  border: 1px solid #bbc6d6;
+  border-radius: 7px;
+  padding: 13px 15px;
+  margin-top: 22px;
+  font:
+    400 16px Inter,
+    sans-serif;
+}
+#found a {
+  display: block;
+  border-bottom: 1px solid var(--hair);
+  padding: 9px 0;
+  text-decoration: none;
+}
+#found a:hover {
+  background: var(--soft);
+}
+#reading {
+  border-top: 1px solid var(--hair);
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 6%;
+  padding-top: 26px;
+}
+#reading h2 {
+  font-size: 30px;
+  margin-bottom: 14px;
+}
+#reading blockquote {
+  font-size: 26px;
+}
+#reading a,
+#answers p + p {
+  font-size: 14px;
+}
+#reading label {
+  margin: 16px 0 0;
+  display: block;
+  font-size: 14px;
+}
+#minimum {
+  border: 1px solid var(--hair);
+  padding: 6px;
+  border-radius: 6px;
+}
+#answers article {
+  padding: 16px 0;
+  border-top: 1px solid var(--hair);
+  margin-top: 12px;
+}
+#answers p + p {
+  margin-top: 6px;
+}
+@media (max-width: 740px) {
+  .exchange,
+  #reading {
+    display: block;
+  }
+  .exchange {
+    padding: 18px 0;
+  }
+  .exchange > div + div {
+    margin-top: 12px;
+  }
+  .exchange h3 {
+    display: inline;
+    margin-right: 14px;
+  }
+  .exchange details:not([open]) {
+    display: inline;
+  }
+  .exchange details:not([open]) summary {
+    display: inline;
+  }
+  .liturgy .entry p,
+  .exchange p,
+  #reading p {
+    font-size: 15px;
+  }
+  .reading-tabs {
+    gap: 2px 18px;
+    margin-top: 14px;
+  }
+  .reading-tabs a {
+    font-size: 14px;
+    padding: 6px 0;
+  }
+  .liturgy .entry {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+  }
+  .transcript > div {
+    grid-template-columns: 72px 1fr;
+    font-size: 18px;
+  }
+  .transcript small {
+    font-size: 12px;
+  }
+  .part-links {
+    gap: 8px 14px;
+  }
+  .scope-filter label {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    max-width: 100%;
+  }
+  .scope-filter {
+    gap: 10px;
+  }
+  .scope-filter label:first-child {
+    flex: 1;
+  }
+  .scope-filter select {
+    width: 100%;
+    font-size: 13px;
+    min-width: 0;
+  }
+}
+.voice-demo {
+  margin-top: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+}
+.voice-demo button {
+  font-size: 14px;
+  color: var(--blue);
+  font-weight: 550;
+  padding: 4px 0;
+}
+.voice-demo button[aria-pressed="true"] {
+  color: var(--ink);
+}
+.voice-demo small,
+.voice-demo span {
+  font-size: 13px;
+  color: var(--muted);
+}
+.voice-demo span:empty {
+  display: none;
+}
+.mass-tools {
+  display: flex;
+  align-items: baseline;
+  gap: 6px 24px;
+  flex-wrap: wrap;
+  margin: 18px 0 24px;
+}
+.mass-tools .part-links {
+  margin: 0;
+}
+.mass-tools label {
+  cursor: pointer;
+  font-size: 14px;
+}
+.mass-tools input {
+  accent-color: var(--blue);
+  vertical-align: -1px;
+}
+.exchange[hidden] {
+  display: none;
+}
+.voice-demo .spoken-lines {
+  margin-top: 0;
+  display: block;
+  width: 100%;
+}
+.voice-demo .spoken-lines p {
+  font-size: 14px;
+  margin-top: 8px;
+}
+.voice-demo small {
+  width: 100%;
+}
+.voice-demo + details {
+  display: block !important;
+  margin-top: 6px;
+}

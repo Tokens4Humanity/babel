@@ -1,0 +1,106 @@
+[
+  {
+    "date": {
+      "en": "1549",
+      "pt": "1549"
+    },
+    "title": {
+      "en": "Church of England · Holy Communion",
+      "pt": "Igreja da Inglaterra · Santa Comunhão"
+    },
+    "text": {
+      "en": "Follow the labels Priest, Clerkes and Aunswere in the first English prayer book. The Gloria comes near the opening, and the clerks answer the greeting of peace after the Lord’s Prayer. The closing directions allow omissions on weekdays. Look up the day’s readings separately. The sermon itself is left to the preacher.",
+      "pt": "Na primeira edição do livro de oração em inglês, procure Priest para o sacerdote, Clerkes para os clérigos do coro e Aunswere para a resposta. O Glória vem logo no início, e os clérigos respondem à saudação de paz após o Pai-nosso. As instruções finais permitem omitir partes nos dias de semana. As leituras do dia ficam em outra seção e o sermão não vem por extenso."
+    },
+    "sources": [
+      {
+        "title": "Book of Common Prayer · Holy Communion, 1549",
+        "url": "https://justus.anglican.org/resources/bcp/1549/Communion_1549.htm"
+      },
+      {
+        "title": "Collects, Epistles and Gospels · 1549, 1552, 1559",
+        "url": "https://justus.anglican.org/resources/bcp/1549/collects_epistles_gospels_1549.htm"
+      }
+    ]
+  },
+  {
+    "date": {
+      "en": "1662",
+      "pt": "1662"
+    },
+    "title": {
+      "en": "Church of England · The Lord’s Supper",
+      "pt": "Igreja da Inglaterra · Ceia do Senhor"
+    },
+    "text": {
+      "en": "The people respond to each of the Ten Commandments near the beginning. Follow Priest and Answer before the prayer of consecration and notice how the Gloria now follows Communion. The Church of England publishes the day’s prayers and readings separately and gives a place for a sermon or authorized homily without printing it here.",
+      "pt": "O povo responde a cada um dos Dez Mandamentos no início. Procure Priest e Answer antes da oração de consagração e observe que o Glória agora vem depois da Comunhão. A Igreja da Inglaterra publica as orações e leituras do dia à parte e indica o momento do sermão ou da homilia autorizada sem reproduzir o texto aqui."
+    },
+    "sources": [
+      {
+        "title": "Church of England · The Lord’s Supper or Holy Communion",
+        "url": "https://www.churchofengland.org/liturgy/book-of-common-prayer/lords-supper-or-holy-communion"
+      },
+      {
+        "title": "Church of England · Collects, Epistles and Gospels",
+        "url": "https://www.churchofengland.org/liturgy/book-of-common-prayer/collects-epistles-and-gospels"
+      },
+      {
+        "title": "Church of England · Book of Common Prayer, 1662 · Cambridge edition, 2006",
+        "url": "https://www.churchofengland.org/liturgy/book-of-common-prayer"
+      }
+    ]
+  },
+  {
+    "date": {
+      "en": "1866 translation",
+      "pt": "Tradução de 1866"
+    },
+    "title": {
+      "en": "Byzantine Orthodox · Divine Liturgy of St John Chrysostom",
+      "pt": "Tradição ortodoxa bizantina · Divina Liturgia de São João Crisóstomo"
+    },
+    "text": {
+      "en": "This London edition translates the Greek service into English with reference to the Slavonic. Start with the deacon’s petitions and the choir’s replies in the Liturgy of the Catechumens, then follow the priest’s quiet prayers in the Liturgy of the Faithful through Communion and dismissal. The appointed Scripture passages and a local sermon must be supplied separately.",
+      "pt": "Esta edição londrina traduz o rito grego para o inglês com apoio da versão em eslavônico. Na Liturgia dos Catecúmenos, acompanhe as súplicas do diácono e as respostas do coro. Na Liturgia dos Fiéis, siga as orações silenciosas do sacerdote até a Comunhão e a despedida. As passagens bíblicas do dia e o sermão local ficam de fora."
+    },
+    "sources": [
+      {
+        "title": "J. Masters · Liturgy of the Catechumens and Liturgy of the Faithful, 1866",
+        "url": "https://en.wikisource.org/wiki/Service_of_the_Divine_and_Sacred_Liturgy_of_our_Holy_Father_John_Chrysostom/Liturgy"
+      },
+      {
+        "title": "J. Masters · London title page, 1866",
+        "url": "https://en.wikisource.org/wiki/Service_of_the_Divine_and_Sacred_Liturgy_of_our_Holy_Father_John_Chrysostom"
+      }
+    ]
+  },
+  {
+    "date": {
+      "en": "1962 Missal",
+      "pt": "Missal de 1962"
+    },
+    "title": {
+      "en": "Roman Catholic · Latin Mass",
+      "pt": "Igreja Católica · Missa em latim"
+    },
+    "text": {
+      "en": "In the bilingual Low Mass text, P marks the priest and R the server. Braces and brackets flag changes from the 1945 hand missal. Compare the booklet for Solemn Mass, where the faithful join the choir in sung responses. Both guides leave the day’s changing readings and prayers to the proper texts and the sermon to the preacher.",
+      "pt": "No texto bilíngue da Missa rezada, P indica o sacerdote e R o ajudante do altar. Chaves e colchetes mostram as mudanças em relação ao missal dos fiéis de 1945. Compare com o livreto da Missa solene, em que os fiéis cantam as respostas com o coro. As orações e leituras que variam ficam no próprio do dia, e o sermão cabe ao pregador."
+    },
+    "sources": [
+      {
+        "title": "Una Voce America · Low Mass, 1945 hand missal with 1962 variants",
+        "url": "https://unavoce.org/resources/latin-english-text-for-mass/"
+      },
+      {
+        "title": "Maternal Heart · Latin–English Ordinary of the Mass, 1962 · PDF",
+        "url": "https://maternalheart.org/library/missal.pdf"
+      },
+      {
+        "title": "Project Liturgy · 1962 Order of Mass, Latin and English",
+        "url": "https://projectliturgy.org/mass-guide-tlm"
+      }
+    ]
+  }
+]

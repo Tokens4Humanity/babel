@@ -1,0 +1,78 @@
+[
+  {
+    "date": {
+      "en": "24 December 2024",
+      "pt": "24 de dezembro de 2024"
+    },
+    "title": {
+      "en": "Christmas Eve at St Peter’s, Rome",
+      "pt": "Noite de Natal em São Pedro, Roma"
+    },
+    "text": {
+      "en": "Begin with the opening of the Holy Door. At the second Gospel, from Luke, switch to Francis’s homily, then return to the profession of faith. The booklet gives the planned words. Compare the recording for what was audible.",
+      "pt": "Comece pela abertura da Porta Santa. Após o segundo Evangelho, de Lucas, leia a homilia de Francisco e volte à profissão de fé. O livreto registra o rito previsto. Compare com o que se ouve na gravação."
+    },
+    "sources": [
+      {
+        "title": "Vatican · Booklet / Livreto",
+        "url": "https://www.vatican.va/news_services/liturgy/libretti/2024/20241224-libretto-natale-notte.pdf"
+      },
+      {
+        "title": "Francis · Homily",
+        "url": "https://www.vatican.va/content/francesco/en/homilies/2024/documents/20241224-omelia-natale.html"
+      },
+      {
+        "title": "Francisco · Homilia",
+        "url": "https://www.vatican.va/content/francesco/pt/homilies/2024/documents/20241224-omelia-natale.html"
+      },
+      {
+        "title": "Vatican · Video",
+        "url": "https://www.vatican.va/content/francesco/en/events/event.dir.html/content/vaticanevents/en/2024/12/24/messa-natale.html"
+      }
+    ]
+  },
+  {
+    "date": {
+      "en": "Roman Missal",
+      "pt": "Missal Romano"
+    },
+    "title": {
+      "en": "Follow the modern Roman Rite",
+      "pt": "Acompanhe o rito romano atual"
+    },
+    "text": {
+      "en": "Open the Order for the people’s responses. At the Eucharistic Prayer, choose the text used by the celebrant. Compare the Latin and two English versions in the parallel columns. The readings, intentions and homily depend on the day.",
+      "pt": "Abra o Ordinário para ver as respostas da assembleia. Escolha a Oração Eucarística usada pelo celebrante. Compare o latim e duas versões inglesas em colunas paralelas. As leituras, as intenções e a homilia dependem do dia."
+    },
+    "sources": [
+      {
+        "title": "Liturgy Office · Order of Mass",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf"
+      },
+      {
+        "title": "1973 · Latin · 2010",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/Compare-3-Peoples.pdf"
+      },
+      {
+        "title": "Eucharistic Prayer I",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/EP1-A4.pdf"
+      },
+      {
+        "title": "Eucharistic Prayer II",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/EP2-A4.pdf"
+      },
+      {
+        "title": "Eucharistic Prayer III",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/EP3-A4.pdf"
+      },
+      {
+        "title": "Eucharistic Prayer IV",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/EP4-A4.pdf"
+      },
+      {
+        "title": "Liturgy Office · Missal",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/index.shtml"
+      }
+    ]
+  }
+]

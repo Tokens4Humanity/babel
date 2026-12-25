@@ -213,6 +213,28 @@ function editionLink(ed) {
     );
   return out(sourceURL(ed), E[ed][3] + " · " + E[ed][1]);
 }
+function subviews(books, key) {
+  const author = page() === "authors",
+    reading = page() === "interpret";
+  const choices = books
+    ? [
+        [
+          author ? "books/catholic/" + key : "books",
+          T("Timeline", "Cronologia"),
+          !author,
+        ],
+        [
+          author ? "authors" : "authors/" + key,
+          T("Authors", "Autores"),
+          author,
+        ],
+      ]
+    : [
+        ["connections", T("Map", "Mapa"), !reading],
+        ["interpret", T("Interpretations", "Interpretações"), reading],
+      ];
+  return `<div class="section-switch">${choices.map(([path, label, on]) => `<a href="#${path}" ${on ? 'aria-current="page"' : ""}>${label}</a>`).join("")}</div>`;
+}
 function nav() {
   const pages = {
     translations: T("Translations", "Traduções"),
@@ -220,8 +242,16 @@ function nav() {
     manuscripts: T("Manuscripts", "Manuscritos"),
     evidence: T("Evidence", "Evidências"),
     origins: T("Origins", "Origens"),
+    connections: T("Cross-references", "Referências cruzadas"),
+    homily: T("Homily", "Homilia"),
     sources: T("Sources", "Fontes"),
   };
+  const current =
+    page() === "authors"
+      ? "books"
+      : page() === "interpret"
+        ? "connections"
+        : page();
   $("header").innerHTML =
     '<div class="bar"><a href="#translations" class="brand"><img alt="" src="assets/babel.svg">Babel</a><nav>' +
     Object.entries(pages)
@@ -230,11 +260,11 @@ function nav() {
           '<a href="#' +
           k +
           '" class="' +
-          (page() === k || (k === "books" && page() === "connections")
-            ? "on"
-            : "") +
+          (current === k ? "on" : "") +
           '">' +
-          n +
+          (k === "connections"
+            ? `<span class="wide-ref">${n}</span><span class="short-ref">${T("Connections", "Conexões")}</span>`
+            : n) +
           "</a>",
       )
       .join("") +
@@ -244,11 +274,7 @@ function nav() {
     btn("pt", "PT-BR", pt) +
     "</div></div>";
   document.documentElement.lang = T("en", "pt-BR");
-  document.title =
-    "Babel · " +
-    (page() === "connections"
-      ? T("Cross-references", "Referências cruzadas")
-      : pages[page()]);
+  document.title = "Babel · " + (pages[current] || pages.translations);
 }
 const displayTerm = (p) => (pt && p.roman === "Gehenna" ? "Geena" : p.roman);
 function diagram() {
@@ -1344,6 +1370,10 @@ function modal(title, content) {
   d.showModal();
 }
 function render() {
+  MassAudio.stop();
+  const authorState = $(".author-list")
+    ? { query: $("#find-author").value, y: $(".author-list").scrollTop }
+    : null;
   const prior = $(".book-scroll");
   const scroll = prior?.scrollTop;
   nav();
@@ -1354,6 +1384,9 @@ function render() {
       manuscripts,
       books,
       connections: ConnectionMap.pageHTML,
+      authors: Authorship.html,
+      interpret: Interpret.html,
+      homily: Liturgy.html,
       evidence,
       origins,
       sources,
@@ -1362,6 +1395,9 @@ function render() {
   draw();
   bindViewer();
   ConnectionMap.init();
+  if (page() === "interpret") Interpret.bind();
+  if (page() === "homily") Liturgy.bind();
+  if (page() === "authors") Authorship.bind(authorState);
   if (page() === "books") {
     const next = $(".book-scroll");
     if (
@@ -1632,6 +1668,12 @@ document.addEventListener("pointerover", (e) => {
 window.addEventListener("hashchange", (event) => {
   const previous = new URL(event.oldURL).hash.split("/");
   render();
+  if (page() === "authors" && location.hash.split("/")[1]) {
+    if (innerWidth <= 700) $("#author-detail").scrollIntoView();
+    else if (previous[0] !== "#authors") window.scrollTo(0, 0);
+    else $(".author-columns").scrollIntoView({ block: "nearest" });
+    return;
+  }
   if (page() === "books" && location.hash.split("/")[2]) {
     const switched =
       previous[0] === "#books" &&
@@ -1652,6 +1694,13 @@ window.addEventListener("resize", () => {
 render();
 document.fonts.ready.then(() => {
   draw();
+  if (
+    page() === "authors" &&
+    innerWidth <= 700 &&
+    location.hash.split("/")[1] &&
+    !window.scrollY
+  )
+    $("#author-detail").scrollIntoView();
   if (
     innerWidth <= 700 &&
     page() === "books" &&
