@@ -117,5 +117,54 @@
         "Igreja"
       ]
     }
+  },
+  "god": {
+    "en": "Geneva and the KJV already used “Lord” in Psalm 110 centuries before the 2008 directive. What could show whether a particular authority influenced an edition?",
+    "pt": "Genebra e a King James já usavam “Lord” no Salmo 110 séculos antes da orientação de 2008. Que documento poderia mostrar se uma autoridade influenciou uma edição específica?",
+    "axis": [
+      "Forms of Lord",
+      "Formas de Lord"
+    ],
+    "positive": [
+      "Lord",
+      "Lorde",
+      "LORD"
+    ],
+    "portuguese": {
+      "en": "Almeida’s 1819 Psalm prints “JEHOVAH”. Its quotation in the 1681 New Testament reads “Senhor”. Compare these different source languages before treating the dates as a change of policy.",
+      "pt": "O salmo de Almeida de 1819 traz “JEHOVAH”. A citação no Novo Testamento de 1681 traz “Senhor”. Os textos de partida estão em línguas diferentes. Que evidência indicaria uma mudança de orientação?",
+      "axis": [
+        "Forms of Senhor",
+        "Formas de Senhor"
+      ],
+      "positive": [
+        "Senhor",
+        "SENHOR"
+      ]
+    }
+  },
+  "christ": {
+    "en": "Geneva uses “Christ” in both the psalm and its quotation. The KJV uses “anointed” in the psalm and “Christ” in Acts. Would a reader still recognize the quotation?",
+    "pt": "Genebra usa “Christ” no salmo e na citação. A King James usa “anointed” no salmo e “Christ” em Atos. O leitor ainda reconheceria a citação?",
+    "axis": [
+      "Forms of Christ",
+      "Formas de Christ"
+    ],
+    "positive": [
+      "Crist",
+      "Christ"
+    ],
+    "portuguese": {
+      "en": "Figueiredo prints “Christo” in both passages. The NVA has “Messias” in Psalm 2 and “Ungido” in Acts. Compare the heading above Figueiredo’s psalm with the words of the verse.",
+      "pt": "Figueiredo usa “Christo” nos dois trechos. A NVA traz “Messias” no Salmo 2 e “Ungido” em Atos. Compare o título do salmo de Figueiredo com as palavras do próprio versículo.",
+      "axis": [
+        "Forms of Cristo",
+        "Formas de Cristo"
+      ],
+      "positive": [
+        "Christo",
+        "Cristo"
+      ]
+    }
   }
 }

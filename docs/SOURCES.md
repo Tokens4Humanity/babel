@@ -2,7 +2,7 @@
 
 Research and file retrieval date · 25 December 2026
 
-The [input manifest](../data/inputs.json) records the exact download URLs and SHA-256 digests of the 20 inputs consumed by the extraction and embedding scripts. The [passage file](../data/passages.json) preserves the excerpts used in the analysis, including the surrounding English and Portuguese contexts. The [alignment table](../data/alignments.tsv) records the editorial selection for every passage and edition. A blank is missing evidence.
+The [manuscript catalogue](../manuscripts.md) links the scans, edition files, research references and original downloads. The [input manifest](../data/inputs.json) records the exact download URLs and SHA-256 digests of the 20 inputs consumed by the extraction and embedding scripts. The [passage file](../data/passages.json) preserves the excerpts used in the analysis, including the surrounding English and Portuguese contexts. The [alignment table](../data/alignments.tsv) records the editorial selection for every passage and edition. A blank is missing evidence.
 
 ## Claim-level references
 
@@ -20,7 +20,7 @@ The [input manifest](../data/inputs.json) records the exact download URLs and SH
 
 **Lookup identifiers.** The manually paired Strong’s numbers link to [G1067](https://biblehub.com/greek/1067.htm), [G86](https://biblehub.com/greek/86.htm), [H7585](https://biblehub.com/hebrew/7585.htm), [G3340](https://biblehub.com/greek/3340.htm), [G3341](https://biblehub.com/greek/3341.htm), [G4102](https://biblehub.com/greek/4102.htm), [G266](https://biblehub.com/greek/266.htm) and [G1577](https://biblehub.com/greek/1577.htm). These are index keys. The English labels in the graph are transliterations, with the familiar spelling Gehenna.
 
-**Scrollmapper.** The [fixed repository snapshot](https://github.com/scrollmapper/bible_databases/tree/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json) supplies the JSON text for the nine modules below. Its [repository license](https://github.com/scrollmapper/bible_databases/blob/master/LICENSE) covers the project. Individual texts retain their own terms. CrossWire records describe the corresponding modules and their editorial backgrounds. Exact upstream revisions cannot always be established from the JSON, so cite the digest and passage alongside the module name.
+**Scrollmapper.** The [fixed repository snapshot](https://github.com/scrollmapper/bible_databases/tree/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json) supplies the JSON text for the ten modules below. Its [repository license](https://github.com/scrollmapper/bible_databases/blob/master/LICENSE) covers the project. Individual texts retain their own terms. CrossWire records describe the corresponding modules and their editorial backgrounds. Exact upstream revisions cannot always be established from the JSON, so cite the digest and passage alongside the module name.
 
 | Module and editorial record | What the comparison uses |
 | --- | --- |
@@ -35,7 +35,9 @@ The [input manifest](../data/inputs.json) records the exact download URLs and SH
 | [PorBLivre](https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=PorBLivre) | Bíblia Livre, SWORD module dated 2017. Selected verses retained with editorial highlighting. |
 | [PorNVA](https://crosswire.org/sword/modules/ModInfo.jsp?modName=PorNVA) | Bíblia Nova Versão de Acesso Livre, [Bíblia NVA](https://www.biblianva.com.br/), based on the Unlocked Literal Bible. SWORD module 1.0, 10 June 2024. [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The excerpts and any adaptations of them retain these terms. |
 
-**Historical Portuguese texts.** [The passage register](PORTUGUESE.md) links all 22 page readings, with details of spelling, images, verse numbering and unresolved text. The [local transcription file](../data/portuguese.json) supplements the downloaded inputs.
+**Archive terms.** The [stored text inputs](../research/editions) are unaltered copies of the files listed in the [manifest](../data/inputs.json). The Scrollmapper notice applies to its distribution. The Wycliffe module credits [Wikisource contributors](https://en.wikisource.org/wiki/Bible_%28Wycliffe%29) and specifies [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). CrossWire describes WLC, VulgClementine, Tyndale, Geneva1599, DRC and ASV as public domain. Its KJV module credits CrossWire Bible Society © 2003–2023 and lists GPL. Respect territory-specific rights in the Authorized Version. See the [GPL text](../research/GPL-2.0.txt) and each module record above. The Greek text and its annotation have separate licenses as listed above. The original software license does not replace these terms.
+
+**Historical Portuguese texts.** [The passage register](PORTUGUESE.md) links all 40 page readings, with details of spelling, images, verse numbering and unresolved text. The [local transcription file](../data/portuguese.json) supplements the downloaded inputs.
 
 **Portuguese digital editions.** Retrieved 25 December 2026. [Almeida](https://crosswire.org/sword/modules/ModInfo.jsp?modName=PorAlmeida1911) uses the 1911 reprint of the 1900 edition, as transcribed for CrossWire. The [PorAlmeida1911 module](https://www.crosswire.org/ftpmirror/pub/sword/packages/rawzip/PorAlmeida1911.zip) is version 0.2.1, marked GPL by the distributor. See its included mods.d/poralmeida1911.conf and [text source](https://sites.google.com/site/manuscript4u/download). The [extractor](../scripts/almeida.py) follows the module's OSIS chapter headers and SWORD verse slots, removes markup and titles, normalizes whitespace and retains period spellings. This is a historical Portuguese text in the Brazilian interface. The reprint date is distinct from the original translation date. The other dates refer to the digital modules. The [manifest](../data/inputs.json) pins both the original archive and the two Scrollmapper files.
 
@@ -52,8 +54,10 @@ As citações da **Bíblia Livre (BLIVRE)**, © Diego Santos, Mario Sérgio e Ma
 The default locator is the displayed book, chapter and verse. See [extract.py](../scripts/extract.py) for each exception.
 
 - Psalm 16:10 maps to 15:10 in VulgClementine, Wycliffe, DRC and Figueiredo. In the first two files the same record includes the next sentence, which is separated as the following context. Acts 2:27 echoes this psalm, so these rows are dependent evidence.
+- Psalm 82:1 maps to 81:1 and Psalm 110:1, 5 to 109:1, 5 in VulgClementine, Wycliffe, DRC and Figueiredo. Psalm 2:2 retains its numbering. Almeida 1681 numbers John 1:41 as 1:42. The Wycliffe file includes the start of the following sentence in John 1:41. Its Acts 2:34 ends after the second “Lord”. The delivered verse boundaries are retained.
+- [God](../lexicon.md#god--divine-names-and-titles) and [Christ](../lexicon.md#christ--anointing-title-and-name) document the Hebrew and Greek lookup numbers, institutional sources and evidence for the selected occurrences. The Latin example in the God panel comes from VulgClementine Psalm 109:1.
 - Wycliffe Romans 6:23 is the part of its 6:22 record beginning “For the wagis”. The preceding context ends immediately before it. The analysis stops at chapter boundaries.
-- The supplied Tyndale file has no usable text for Galatians 2:16 or Psalm 16:10. No interpolation or zero score is used. A missing digital record does not establish a manuscript omission.
+- The supplied Tyndale file has no usable text for Galatians 2:16 or any of the five selected Psalm verses. No interpolation or zero score is used. A missing digital record does not establish a manuscript omission.
 - The comparison of *pistis* includes the English preposition to expose a grammatical decision. Galatians 2:16 contains two matching nouns. The corresponding Latin forms are fidem and fide. The verb of believing stays outside the alignment. Text with a vertical bar in the TSV lists alternative forms within a single verse.
 - Only a few passages have been checked. The USFM parser and the boundary rules target this sample. Review additional books before expanding the research.
 

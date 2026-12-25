@@ -1,0 +1,207 @@
+{
+  "1911": {
+    "id": "per_the-ancient-biblical-manuscripts_codex-sinaiticus-new-te_helen-and-kirsopp-lake",
+    "record": "https://archive.org/details/per_the-ancient-biblical-manuscripts_codex-sinaiticus-new-te_helen-and-kirsopp-lake",
+    "metadata": "https://archive.org/metadata/per_the-ancient-biblical-manuscripts_codex-sinaiticus-new-te_helen-and-kirsopp-lake",
+    "files": [
+      {
+        "name": "per_the-ancient-biblical-manuscripts_codex-sinaiticus-new-te_helen-and-kirsopp-lake.pdf",
+        "size": "1596132906",
+        "md5": "32c58a07d0d180a9eb17e39dce75a1c4",
+        "sha1": "0a36dd39cd3265183f6f1d33545bb4afae51b58a",
+        "url": "https://archive.org/download/per_the-ancient-biblical-manuscripts_codex-sinaiticus-new-te_helen-and-kirsopp-lake/per_the-ancient-biblical-manuscripts_codex-sinaiticus-new-te_helen-and-kirsopp-lake.pdf"
+      },
+      {
+        "name": "per_the-ancient-biblical-manuscripts_codex-sinaiticus-new-te_helen-and-kirsopp-lake_djvu.xml",
+        "size": "89",
+        "md5": "e6eb43535230ee69935d72330ed82457",
+        "sha1": "39d1c397b70906836441f1887e7dd2acb0f4d7d0",
+        "url": "https://archive.org/download/per_the-ancient-biblical-manuscripts_codex-sinaiticus-new-te_helen-and-kirsopp-lake/per_the-ancient-biblical-manuscripts_codex-sinaiticus-new-te_helen-and-kirsopp-lake_djvu.xml"
+      },
+      {
+        "name": "per_the-ancient-biblical-manuscripts_codex-sinaiticus-new-te_helen-and-kirsopp-lake_hocr_pageindex.json.gz",
+        "size": "1706",
+        "md5": "503c09d22ce15b2fdeffcea0cb5f7135",
+        "sha1": "83a1440cb5ff769a592e3e0511a6757641b0ce22",
+        "url": "https://archive.org/download/per_the-ancient-biblical-manuscripts_codex-sinaiticus-new-te_helen-and-kirsopp-lake/per_the-ancient-biblical-manuscripts_codex-sinaiticus-new-te_helen-and-kirsopp-lake_hocr_pageindex.json.gz"
+      },
+      {
+        "name": "per_the-ancient-biblical-manuscripts_codex-sinaiticus-new-te_helen-and-kirsopp-lake_hocr_searchtext.txt.gz",
+        "size": "28",
+        "md5": "b0909fd0711cdede059c35b2df05dc76",
+        "sha1": "ec4282a504f12c137e614f8ca32bea91416b71f5",
+        "url": "https://archive.org/download/per_the-ancient-biblical-manuscripts_codex-sinaiticus-new-te_helen-and-kirsopp-lake/per_the-ancient-biblical-manuscripts_codex-sinaiticus-new-te_helen-and-kirsopp-lake_hocr_searchtext.txt.gz"
+      },
+      {
+        "name": "per_the-ancient-biblical-manuscripts_codex-sinaiticus-new-te_helen-and-kirsopp-lake_scandata.xml",
+        "size": "109748",
+        "md5": "8037d64dfb8bd27748d6d9fb830e0505",
+        "sha1": "f6064863de27f25c17ecfff61e0b15cc26442228",
+        "url": "https://archive.org/download/per_the-ancient-biblical-manuscripts_codex-sinaiticus-new-te_helen-and-kirsopp-lake/per_the-ancient-biblical-manuscripts_codex-sinaiticus-new-te_helen-and-kirsopp-lake_scandata.xml",
+        "local": "research/ocr/1911-scandata.xml"
+      }
+    ]
+  },
+  "1681": {
+    "id": "PORBAP_DBS_HS",
+    "record": "https://archive.org/details/PORBAP_DBS_HS",
+    "metadata": "https://archive.org/metadata/PORBAP_DBS_HS",
+    "files": [
+      {
+        "name": "Portuguese-(1681)-Novo-Testamento-Almeida.pdf",
+        "size": "187234586",
+        "md5": "7513791fb2172d901534231d41e852c9",
+        "sha1": "d1c0db7511a58623d304bfe5bb35b4d55fba59de",
+        "url": "https://archive.org/download/PORBAP_DBS_HS/Portuguese-%281681%29-Novo-Testamento-Almeida.pdf"
+      },
+      {
+        "name": "Portuguese-(1681)-Novo-Testamento-Almeida_djvu.txt",
+        "size": "1249738",
+        "md5": "b88310383ed02d5a9be47f541a994494",
+        "sha1": "3366eb57c44ee6c1a5cc25653787db2b0881021e",
+        "url": "https://archive.org/download/PORBAP_DBS_HS/Portuguese-%281681%29-Novo-Testamento-Almeida_djvu.txt",
+        "local": "research/ocr/1681-djvu.txt"
+      },
+      {
+        "name": "Portuguese-(1681)-Novo-Testamento-Almeida_djvu.xml",
+        "size": "19184956",
+        "md5": "9d1acb45458100314167456ddfd16029",
+        "sha1": "1f0ff5c51b138bcabefc37c0cf860f63e3542afa",
+        "url": "https://archive.org/download/PORBAP_DBS_HS/Portuguese-%281681%29-Novo-Testamento-Almeida_djvu.xml",
+        "local": "research/ocr/1681-djvu.xml.gz"
+      },
+      {
+        "name": "Portuguese-(1681)-Novo-Testamento-Almeida_hocr_pageindex.json.gz",
+        "size": "6934",
+        "md5": "a166f3dcb9922ea709fcdc40f660fae8",
+        "sha1": "6973983d94471947c263be7a80550c58db711fdb",
+        "url": "https://archive.org/download/PORBAP_DBS_HS/Portuguese-%281681%29-Novo-Testamento-Almeida_hocr_pageindex.json.gz",
+        "local": "research/ocr/1681-hocr_pageindex.json.gz"
+      },
+      {
+        "name": "Portuguese-(1681)-Novo-Testamento-Almeida_hocr_searchtext.txt.gz",
+        "size": "520885",
+        "md5": "ff3bd789c24b2f2782272230527ffda0",
+        "sha1": "565c36e4f1266623a0f8b4cb066fd9c26dbaf39d",
+        "url": "https://archive.org/download/PORBAP_DBS_HS/Portuguese-%281681%29-Novo-Testamento-Almeida_hocr_searchtext.txt.gz",
+        "local": "research/ocr/1681-hocr_searchtext.txt.gz"
+      },
+      {
+        "name": "Portuguese-(1681)-Novo-Testamento-Almeida_scandata.xml",
+        "size": "200247",
+        "md5": "e29c4affb7d86f883fd07e945a9c3815",
+        "sha1": "46d675ff570a58bc349593e5cdc9dac2d0ca7ddd",
+        "url": "https://archive.org/download/PORBAP_DBS_HS/Portuguese-%281681%29-Novo-Testamento-Almeida_scandata.xml"
+      },
+      {
+        "name": "Portuguese-(1681)-Novo-Testamento-Almeida_text.pdf",
+        "size": "80402539",
+        "md5": "6551db52ab5b778308a2c1f4a20b9916",
+        "sha1": "3c3fe46045e9ffcc35ba73bf5090cd5c27848476",
+        "url": "https://archive.org/download/PORBAP_DBS_HS/Portuguese-%281681%29-Novo-Testamento-Almeida_text.pdf"
+      }
+    ]
+  },
+  "1819": {
+    "id": "biblia_almeida_1819",
+    "record": "https://archive.org/details/biblia_almeida_1819",
+    "metadata": "https://archive.org/metadata/biblia_almeida_1819",
+    "files": [
+      {
+        "name": "biblia_almeida_1819.pdf",
+        "size": "143452857",
+        "md5": "6fcdbb6854d32eff3f852b3b4aa84c32",
+        "sha1": "978b6fbfa6a0cf02e2efb92cfc801c7c364a8557",
+        "url": "https://archive.org/download/biblia_almeida_1819/biblia_almeida_1819.pdf"
+      },
+      {
+        "name": "biblia_almeida_1819_djvu.txt",
+        "size": "4293790",
+        "md5": "2af4c097d1923152dbfcbadfda4726ef",
+        "sha1": "190c5cf515064bda34e157252e265195f3673f7d",
+        "url": "https://archive.org/download/biblia_almeida_1819/biblia_almeida_1819_djvu.txt"
+      },
+      {
+        "name": "biblia_almeida_1819_djvu.xml",
+        "size": "62289796",
+        "md5": "7cdc2fcf0222afcfe29c710274a66845",
+        "sha1": "14e210ebe7e896efd5a353426ba9ad1f76bc7218",
+        "url": "https://archive.org/download/biblia_almeida_1819/biblia_almeida_1819_djvu.xml"
+      },
+      {
+        "name": "biblia_almeida_1819_hocr_pageindex.json.gz",
+        "size": "15108",
+        "md5": "c50b347e330ae0293f27653b66f98858",
+        "sha1": "49872e47d1b1a142def1d01757d13f06783ba800",
+        "url": "https://archive.org/download/biblia_almeida_1819/biblia_almeida_1819_hocr_pageindex.json.gz",
+        "local": "research/ocr/1819-hocr_pageindex.json.gz"
+      },
+      {
+        "name": "biblia_almeida_1819_hocr_searchtext.txt.gz",
+        "size": "1437533",
+        "md5": "d9900dd72aa3fbaca8b167120162c985",
+        "sha1": "1e3dd3d4357b50845283c13c3fb66ebed29a458c",
+        "url": "https://archive.org/download/biblia_almeida_1819/biblia_almeida_1819_hocr_searchtext.txt.gz",
+        "local": "research/ocr/1819-hocr_searchtext.txt.gz"
+      },
+      {
+        "name": "biblia_almeida_1819_scandata.xml",
+        "size": "418189",
+        "md5": "ff33e562f6a5843b385c2bc23d234da8",
+        "sha1": "7f9dd3e04bba8886cc659b97b310c3fff03f0c5a",
+        "url": "https://archive.org/download/biblia_almeida_1819/biblia_almeida_1819_scandata.xml"
+      }
+    ]
+  },
+  "1828": {
+    "id": "santabibliaconte00pere",
+    "record": "https://archive.org/details/santabibliaconte00pere",
+    "metadata": "https://archive.org/metadata/santabibliaconte00pere",
+    "files": [
+      {
+        "name": "santabibliaconte00pere.pdf",
+        "size": "81693408",
+        "md5": "119eaebafea94bb8dc1e946d2711c1b0",
+        "sha1": "593c7d55c4c2ebe0b354b1ca00eda605571841da",
+        "url": "https://archive.org/download/santabibliaconte00pere/santabibliaconte00pere.pdf"
+      },
+      {
+        "name": "santabibliaconte00pere_djvu.txt",
+        "size": "5427233",
+        "md5": "1de99025bee8586880a0885114515e9a",
+        "sha1": "cf416455b49133f0fe4aea4629d25502062528a3",
+        "url": "https://archive.org/download/santabibliaconte00pere/santabibliaconte00pere_djvu.txt"
+      },
+      {
+        "name": "santabibliaconte00pere_djvu.xml",
+        "size": "68850458",
+        "md5": "c1c5861e021800a822c960e37b650274",
+        "sha1": "5031037ff3a506909ac3f09f7b0d34f32ffe69d8",
+        "url": "https://archive.org/download/santabibliaconte00pere/santabibliaconte00pere_djvu.xml"
+      },
+      {
+        "name": "santabibliaconte00pere_hocr_pageindex.json.gz",
+        "size": "13103",
+        "md5": "88aba0e4a8e961ae62b8f31c8ac803a8",
+        "sha1": "64be4ddc886b982e4117d8a0b1b7cc1e7b827129",
+        "url": "https://archive.org/download/santabibliaconte00pere/santabibliaconte00pere_hocr_pageindex.json.gz",
+        "local": "research/ocr/1828-hocr_pageindex.json.gz"
+      },
+      {
+        "name": "santabibliaconte00pere_hocr_searchtext.txt.gz",
+        "size": "1692889",
+        "md5": "878f354e328518ec6312039633c2f581",
+        "sha1": "62c2bc820fc026963f86f7ba890f7ec2ffb74c91",
+        "url": "https://archive.org/download/santabibliaconte00pere/santabibliaconte00pere_hocr_searchtext.txt.gz",
+        "local": "research/ocr/1828-hocr_searchtext.txt.gz"
+      },
+      {
+        "name": "santabibliaconte00pere_scandata.xml",
+        "size": "1036924",
+        "md5": "739621ef418ed08f6a02013f594e2dec",
+        "sha1": "a723a4873507ae8d9d1a8e9500faae7e789907af",
+        "url": "https://archive.org/download/santabibliaconte00pere/santabibliaconte00pere_scandata.xml"
+      }
+    ]
+  }
+}

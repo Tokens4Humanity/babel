@@ -3,7 +3,11 @@
     "Mt5.22": {
       "text": "Porem eu vos digo, que qualquer que contra seu irmaõ sem razaõ se indignar será reo de juizo. E qualquer que a seu irmaõ disser Raca, será reo d’o supremo conselho. E qualquer que lhe disser louco, será reo dó inferno.",
       "year": 1681,
-      "url": "https://archive.org/details/PORBAP_DBS_HS/page/n15/mode/1up"
+      "url": "https://archive.org/details/PORBAP_DBS_HS/page/n15/mode/1up",
+      "note": {
+        "en": "Here “conselho” means a judicial council, a body that hears cases.",
+        "pt": "Aqui, “conselho” é um tribunal que julga casos."
+      }
     },
     "Ac2.27": {
       "text": "Pois naõ deixaras minha alma no inferno, nem dar[…] a teu sancto que veja corrupçaõ.",
@@ -85,13 +89,68 @@
         "en": "Psalm 16 comes from the 1819 printing. The 1681 New Testament contains no Psalms.",
         "pt": "Este salmo vem da impressão de 1819. O Novo Testamento de 1681 não contém o livro dos Salmos."
       }
+    },
+    "Ps110.1": {
+      "text": "PSALMO de David. JEHOVAH disse a meu Senhor, assenta te á minha dextra: até que ponha teus inimigos por escabello de teus pés.",
+      "year": 1819,
+      "url": "https://archive.org/details/biblia_almeida_1819/page/n603/mode/1up",
+      "note": {
+        "en": "The printing uses small capitals for JEHOVAH. The second expression is “meu Senhor”.",
+        "pt": "A impressão usa versaletes em JEHOVAH. A segunda expressão é “meu Senhor”."
+      }
+    },
+    "Ac2.34": {
+      "text": "Porque naõ sobio David a os Ceos; antes diz: disse o Senhor a meu Senhor, assentate á minha [maõ] direita.",
+      "year": 1681,
+      "url": "https://archive.org/details/PORBAP_DBS_HS/page/n247/mode/1up"
+    },
+    "Ps82.1": {
+      "text": "PSALMO de Asaph. Deus está no ajuntamento de Deus: julga em meyo dos Deuses.",
+      "year": 1819,
+      "url": "https://archive.org/details/biblia_almeida_1819/page/n588/mode/1up"
+    },
+    "Jn1.1": {
+      "text": "No principio era a Palavra, e a Palavra estava junto de Deus, e a Palavra era Deus.",
+      "year": 1681,
+      "url": "https://archive.org/details/PORBAP_DBS_HS/page/n189/mode/1up"
+    },
+    "Ps2.2": {
+      "text": "Os Reys da terra se levantaõ, e os Principes juntamente consultaõ, contra JEHOVAH, e contra seu Ungido, dizendo.",
+      "year": 1819,
+      "url": "https://archive.org/details/biblia_almeida_1819/page/n549/mode/1up"
+    },
+    "Ac4.26": {
+      "text": "Os Reys da terra se [juntamente] levantaraõ, e os Principes se ajuntaraõ em hum contra o Senhor, e contra seu ungido.",
+      "year": 1681,
+      "url": "https://archive.org/details/PORBAP_DBS_HS/page/n251/mode/1up"
+    },
+    "Jn1.41": {
+      "text": "Este achou primeiro a seu irmaõ, e disselhe: Ja achamos a o Messias, que declarado, he o Christo.",
+      "year": 1681,
+      "url": "https://archive.org/details/PORBAP_DBS_HS/page/n191/mode/1up",
+      "ref": "1:42"
+    },
+    "Ro1.1": {
+      "text": "Paulo servo Jesu Christo, chamado para Apostolo, apartado a o Euangelho de Deus,",
+      "year": 1681,
+      "url": "https://archive.org/details/PORBAP_DBS_HS/page/n314/mode/1up",
+      "modern": "Cristo"
+    },
+    "Ps110.5": {
+      "text": "O Senhor está á tua dextra: ferirá a os Reys em o dia de sua ira.",
+      "year": 1819,
+      "url": "https://archive.org/details/biblia_almeida_1819/page/n603/mode/1up"
     }
   },
   "PorFigueiredo": {
     "Mt5.22": {
       "text": "Pois eu digo-vos: que todo o que se ira contra seu irmão, será réo no Juizo, e o que disser a seu irmão, Raca: será réo no Conselho. E o que lhe disser, Es hum tolo, será réo do fogo do inferno.",
       "year": 1828,
-      "url": "https://archive.org/details/santabibliaconte00pere/page/n767/mode/1up"
+      "url": "https://archive.org/details/santabibliaconte00pere/page/n767/mode/1up",
+      "note": {
+        "en": "Here “conselho” means a judicial council, a body that hears cases.",
+        "pt": "Aqui, “conselho” é um tribunal que julga casos."
+      }
     },
     "Ac2.27": {
       "text": "Porque não deixarás a minha alma no Inferno, nem permittirás que o teu Santo experimente corrupção.",
@@ -148,6 +207,67 @@
       "year": 1828,
       "url": "https://archive.org/details/santabibliaconte00pere/page/n892/mode/1up",
       "modern": "concorrência de povo"
+    },
+    "Ps110.1": {
+      "text": "O Senhor disse ao meu Senhor: Assenta-te á minha mão direita, até que eu reduza os teus inimigos a te servirem d’escabello de teus pés.",
+      "year": 1828,
+      "url": "https://archive.org/details/santabibliaconte00pere/page/n505/mode/1up",
+      "ref": "109:1"
+    },
+    "Ac2.34": {
+      "text": "Porque David não subio ao Ceo: mas elle mesmo disse: O Senhor disse ao meu Senhor: Assenta-te á minha mão direita,",
+      "year": 1828,
+      "url": "https://archive.org/details/santabibliaconte00pere/page/n873/mode/1up"
+    },
+    "Ps82.1": {
+      "text": "Deos se achou na Assembléa dos deoses, e elle julga os deoses, estando no meio d’elles.",
+      "year": 1828,
+      "url": "https://archive.org/details/santabibliaconte00pere/page/n491/mode/1up",
+      "ref": "81:1",
+      "modern": "Deus"
+    },
+    "Jn1.1": {
+      "text": "No principio era o Verbo, e o Verbo estava com Deos, e o Verbo era Deos.",
+      "year": 1828,
+      "url": "https://archive.org/details/santabibliaconte00pere/page/n847/mode/1up",
+      "modern": "Deus"
+    },
+    "Ps2.2": {
+      "text": "Os Reis da terra se oppozerão, e os Principes se ajutárão em Conselho contra o Senhor, e contra o seu Christo.",
+      "year": 1828,
+      "url": "https://archive.org/details/santabibliaconte00pere/page/n453/mode/1up",
+      "note": {
+        "en": "A heading above the psalm names “Jesu Christo”. The verse itself reads “seu Christo”. “Em Conselho” means the rulers met to deliberate together.",
+        "pt": "O título acima do salmo menciona “Jesu Christo”. O versículo traz “seu Christo”. “Em Conselho” indica que os governantes se reuniram para decidir como agir."
+      },
+      "modern": "Cristo"
+    },
+    "Ac4.26": {
+      "text": "Levantarão-se os Reis da terra, e os Principes se ajuntárão em Conselho contra o Senhor, e contra o seu Christo?",
+      "year": 1828,
+      "url": "https://archive.org/details/santabibliaconte00pere/page/n875/mode/1up",
+      "modern": "Cristo",
+      "note": {
+        "en": "“Em Conselho” means the rulers met to deliberate together.",
+        "pt": "“Em Conselho” indica que os governantes se reuniram para decidir como agir."
+      }
+    },
+    "Jn1.41": {
+      "text": "Este encontrou primeiro a seu irmão Simão, e lhe disse: Temos achado ao Messias: (que quer dizer o Christo.)",
+      "year": 1828,
+      "url": "https://archive.org/details/santabibliaconte00pere/page/n848/mode/1up"
+    },
+    "Ro1.1": {
+      "text": "PAULO, servo de Jesu Christo, chamado Apostolo, escolhido para o Evangelho de Deos,",
+      "year": 1828,
+      "url": "https://archive.org/details/santabibliaconte00pere/page/n902/mode/1up",
+      "modern": "Cristo"
+    },
+    "Ps110.5": {
+      "text": "O Senhor está á tua mão direita: elle no dia da sua ira destruio os Reis.",
+      "year": 1828,
+      "url": "https://archive.org/details/santabibliaconte00pere/page/n505/mode/1up",
+      "ref": "109:5"
     }
   }
 }

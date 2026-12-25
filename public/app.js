@@ -71,6 +71,25 @@ const texts = () => ({
       "O mesmo substantivo grego nomeia uma comunidade e uma multidão em tumulto.",
     ),
   ],
+  god: [
+    T("God", "Deus"),
+    T(
+      "When does God’s name become “Lord”?",
+      "Quando o nome de Deus vira “Senhor”?",
+    ),
+    T(
+      "Follow YHWH and Adonai in Psalm 110 and compare the quotation in Acts.",
+      "Siga YHWH e Adonai no Salmo 110 e compare a citação em Atos.",
+    ),
+  ],
+  christ: [
+    T("Christ", "Cristo"),
+    T("When does a title become a name?", "Quando um título vira nome?"),
+    T(
+      "Follow the anointed king of Psalm 2 into Acts, then compare how John and Paul use “Christ”.",
+      "Veja como Atos retoma a figura do rei ungido do Salmo 2 e compare o uso de “Cristo” em João e Paulo.",
+    ),
+  ],
 });
 const english = [
   "Wycliffe",
@@ -96,7 +115,7 @@ const chartColumns = {
 const defaultPair = (topic) =>
   portugueseTexts
     ? ["PorAlmeida", "PorNVA"]
-    : topic === "metanoia"
+    : topic === "metanoia" || topic === "christ"
       ? ["Geneva1599", "KJV"]
       : ["KJV", "WEB"];
 const short = {
@@ -113,7 +132,7 @@ const short = {
   PorNVA: "NVA",
 };
 const compact = (ed) => short[ed] || ed;
-const palette = ["#244fbd", "#b64d1a", "#087967"];
+const palette = ["#244fbd", "#b64d1a", "#087967", "#834799", "#7d5321"];
 const startTopic = query.get("topic");
 let concept = Object.hasOwn(texts(), startTopic) ? startTopic : "hell",
   row = concept === "hell" || concept === "metanoia" ? 1 : 0,
@@ -195,8 +214,8 @@ function editionLink(ed) {
       out(sourceURL(ed), "Almeida · Novo Testamento · 1681") +
       " · " +
       out(
-        "https://archive.org/details/biblia_almeida_1819/page/n554/mode/1up",
-        "Almeida · Salmo 16 · 1819",
+        "https://archive.org/details/biblia_almeida_1819",
+        "Almeida · Salmos · 1819",
       )
     );
   return out(sourceURL(ed), E[ed][3] + " · " + E[ed][1]);
@@ -232,6 +251,7 @@ function nav() {
 }
 const displayTerm = (p) => (pt && p.roman === "Gehenna" ? "Geena" : p.roman);
 function diagram() {
+  const mixed = rows().some((p) => p.source === "WLC");
   const opts = Object.fromEntries(series().map((e) => [e, E[e][0]]));
   return (
     '<div class="series">' +
@@ -252,9 +272,7 @@ function diagram() {
     '"><div class="grid heads"><div><div class="pick">' +
     T("Source terms", "Termos") +
     '</div><div class="date">' +
-    (concept === "hell"
-      ? T("Greek & Hebrew", "Grego e hebraico")
-      : T("Greek", "Grego")) +
+    (mixed ? T("Greek & Hebrew", "Grego e hebraico") : T("Greek", "Grego")) +
     "</div></div>" +
     cols
       .map(
@@ -275,7 +293,7 @@ function diagram() {
           ) +
           '<div class="date">' +
           (ed === "PorAlmeida"
-            ? concept === "hell"
+            ? mixed
               ? T("NT 1681<br>Ps 1819", "NT 1681<br>Sl 1819")
               : "1681"
             : E[ed][1]) +
@@ -306,7 +324,11 @@ function draw() {
     paths = "";
   const columns = ["source", ...cols].map((ed, c) => {
     const labels = ps.map((p) =>
-      c === 0 ? p.roman : (p.terms[ed] || "—").toLowerCase(),
+      c === 0
+        ? p.roman
+        : concept === "god"
+          ? p.terms[ed] || "—"
+          : (p.terms[ed] || "—").toLowerCase(),
     );
     const groups = [...new Set(labels)];
     const ends = [];
@@ -319,7 +341,7 @@ function draw() {
         count = groups.length;
       const y =
         H *
-        (count === 1 ? 0.5 : count === 3 ? 0.17 + 0.33 * j : 0.28 + 0.44 * j);
+        (count === 1 ? 0.5 : count === 2 ? 0.28 + 0.44 * j : (j + 0.5) / count);
       const printed =
         c === 0
           ? displayTerm(ps[i])
@@ -349,7 +371,7 @@ function draw() {
         ids +
         '" class="node ' +
         (c === 0 ? "left" : c === last ? "end" : "") +
-        (value.length > 9 ? " long" : "") +
+        (count >= 4 ? " narrow" : value.length > 9 ? " long" : "") +
         '" style="' +
         pos +
         "color:" +
@@ -474,6 +496,16 @@ function printedDetail(print, id) {
     '%"></a>'
   );
 }
+function locator(p, ed) {
+  const alternate = p.references?.[ed];
+  if (alternate)
+    return (
+      " · " +
+      (p.source === "WLC" ? T("Ps ", "Sl ") : T("Jn ", "Jo ")) +
+      alternate
+    );
+  return p.id === "Ro6.23" && ed === "Wycliffe" ? " · Rom 6:22b" : "";
+}
 function compare() {
   const ps = rows(),
     p = ps[row],
@@ -487,13 +519,7 @@ function compare() {
     const ed = id === "source" ? p.source : id;
     const print = p.prints[ed];
     const date = print?.year || E[ed][1],
-      special =
-        p.id === "Ps16.10" &&
-        ["DRC", "VulgClementine", "Wycliffe", "PorFigueiredo"].includes(ed)
-          ? T(" · Ps 15:10", " · Sl 15:10")
-          : p.id === "Ro6.23" && ed === "Wycliffe"
-            ? " · Rom 6:22b"
-            : "";
+      special = locator(p, ed);
     return (
       '<article class="version"><div class="row">' +
       pick("version" + i, editions, id, T("Edition ", "Edição ") + (i + 1)) +
@@ -565,7 +591,34 @@ function compare() {
         " " +
         arrow,
     ) +
-    '</div><div class="compare">' +
+    "</div>" +
+    (concept === "god"
+      ? '<p class="small focus-note">' +
+        {
+          "Ps110.1": T(
+            "The first term identifies the speaker. “My lord” is the person addressed.",
+            "O primeiro termo identifica quem fala. “Meu senhor” é a pessoa a quem ele se dirige.",
+          ),
+          "Ps110.5": T(
+            "The Hebrew spells out Adonai here. Compare YHWH in verse 1.",
+            "O texto hebraico traz Adonai. Compare com YHWH no versículo 1.",
+          ),
+          "Ac2.34": T(
+            "The first “Lord” is the speaker in the quotation from Psalm 110.",
+            "O primeiro “Senhor” é quem fala na citação do Salmo 110.",
+          ),
+          "Ps82.1": T(
+            "Follow the first Elohim, the one judging. The same Hebrew word reappears later in the verse.",
+            "Siga o primeiro Elohim, aquele que julga. A mesma palavra hebraica reaparece no versículo.",
+          ),
+          "Jn1.1": T(
+            "The highlight follows the first occurrence of theos, in the phrase “with God”.",
+            "O destaque acompanha a primeira ocorrência de theos, na expressão “com Deus”.",
+          ),
+        }[p.id] +
+        "</p>"
+      : "") +
+    '<div class="compare">' +
     pair.map(version).join("") +
     "</div>" +
     "<details><summary>" +
@@ -582,7 +635,7 @@ function compare() {
       p.strong + " " + p.lemma,
     ) +
     '<p class="verse" dir="auto">' +
-    highlight(p.verses.source, p.terms.source) +
+    highlight(p.verses.source, p.terms.source, p.occurrences?.source) +
     "</p></div><div>" +
     T("Compare modern editions", "Consultar edições modernas") +
     " &nbsp; " +
@@ -751,7 +804,7 @@ function sourceUsage() {
   if (!item) return "";
   return (
     '<details class="usage"' +
-    (query.get("usage") === "el" ? " open" : "") +
+    (query.get("usage") === "el" && concept === startTopic ? " open" : "") +
     "><summary>" +
     tr(item.title) +
     '</summary><div class="examples">' +
@@ -759,8 +812,11 @@ function sourceUsage() {
       .map(
         (x) =>
           "<article>" +
-          out(x.url || sourceURL("SBLGNT"), tr(x.ref)) +
-          '<p class="verse" lang="' +
+          out(
+            x.url || sourceURL(x.language === "he" ? "WLC" : "SBLGNT"),
+            tr(x.ref),
+          ) +
+          '<p class="verse" dir="auto" lang="' +
           (x.language || "grc") +
           '">' +
           highlight(x.quote, x.term) +
@@ -771,7 +827,9 @@ function sourceUsage() {
       .join("") +
     "</div><p>" +
     tr(item) +
-    "</p></details>"
+    "</p>" +
+    (item.sources ? refs(item.sources) : "") +
+    "</details>"
   );
 }
 function translations() {
@@ -1206,8 +1264,8 @@ function sources() {
         T("Texts and editions", "Textos e edições") +
         '</h2><p class="lead">' +
         T(
-          "The King James translation appeared in 1611. The text here follows 1769 spelling. The Portuguese series uses Almeida’s 1681 New Testament, Psalm 16 from 1819, the 1911 reprint and Figueiredo’s 1828 printing from the Latin Vulgate. The dates for Bíblia Livre and NVA identify the digital modules.",
-          "O explorador usa transcrições de edições específicas. Os trechos de Almeida vêm do Novo Testamento de 1681, do Salmo 16 impresso em 1819 e da reimpressão de 1911. A edição de Figueiredo de 1828 segue a Vulgata latina. Para a Bíblia Livre e a NVA, as datas indicam as versões digitais. A Bíblia King James aqui segue a grafia de 1769. A primeira edição saiu em 1611.",
+          "The King James translation appeared in 1611. The text here follows 1769 spelling. The Portuguese series uses Almeida’s 1681 New Testament, Psalms from 1819, the 1911 reprint and Figueiredo’s 1828 printing from the Latin Vulgate. The dates for Bíblia Livre and NVA identify the digital modules.",
+          "O explorador usa transcrições de edições específicas. Os trechos de Almeida vêm do Novo Testamento de 1681, dos Salmos impressos em 1819 e da reimpressão de 1911. A edição de Figueiredo de 1828 segue a Vulgata latina. Para a Bíblia Livre e a NVA, as datas indicam as versões digitais. A Bíblia King James aqui segue a grafia de 1769. A primeira edição saiu em 1611.",
         ) +
         '</p><div class="refs">' +
         Object.keys(E).map(editionLink).join("") +
@@ -1239,8 +1297,11 @@ function sources() {
           )
           .join("") +
         out(
-          "https://github.com/Tokens4Humanity/babel/blob/main/docs/SOURCES.md",
-          T("Full source register", "Registro completo de fontes"),
+          "https://github.com/Tokens4Humanity/babel/blob/main/manuscripts.md",
+          T(
+            "Manuscripts and research files",
+            "Manuscritos e arquivos de pesquisa",
+          ),
         ),
     )
   );
@@ -1281,13 +1342,13 @@ function change(a, value) {
       T("Following a passage", "Acompanhar uma passagem"),
       "<p>" +
         T(
-          "Each color follows one verse. Lines meet when the selected editions use the same expression, ignoring case. Lines represent comparisons, not descent. Use the menus to change the columns.",
-          "Cada cor acompanha um versículo. Linhas se encontram quando as edições usam a mesma expressão, sem distinguir maiúsculas de minúsculas. As linhas mostram comparações, sem indicar descendência. Use os menus para mudar as colunas.",
+          "Each color follows one verse. Lines meet when the editions use the same expression. The God chart preserves case to distinguish LORD from Lord. Other charts ignore case. Lines represent comparisons, not descent. Use the menus to change the columns.",
+          "Cada cor acompanha um versículo. Linhas se encontram quando as edições usam a mesma expressão. O gráfico de Deus distingue SENHOR de Senhor. Os demais ignoram a diferença entre maiúsculas e minúsculas. As linhas mostram comparações, sem indicar descendência. Use os menus para mudar as colunas.",
         ) +
         "</p><p>" +
         T(
-          "Source labels are transliterations of Greek and Hebrew lemmas. In the Portuguese series, Almeida uses the 1681 New Testament and the 1819 Psalm. Figueiredo follows the Latin Vulgate. The manuscript dates and the modern source editions belong to different histories. A dash means the file lacks a usable verse.",
-          "Os rótulos iniciais identificam os lemas gregos e hebraicos. Nas edições inglesas, a tradução livre em português ajuda na leitura. As linhas seguem o texto inglês, que aparece logo abaixo. Na série portuguesa, a primeira coluna de Almeida usa o Novo Testamento de 1681. O salmo vem da edição de 1819. Figueiredo traduziu a Vulgata latina. A edição de 1828 é uma impressão de Londres. As datas da Bíblia Livre e da NVA identificam suas versões digitais. As datas dos manuscritos e as edições modernas pertencem a histórias diferentes. O traço indica que o arquivo não traz um versículo utilizável.",
+          "Source labels are transliterations of Greek and Hebrew lemmas. In the Portuguese series, Almeida uses the 1681 New Testament and the 1819 Psalms. Figueiredo follows the Latin Vulgate. The manuscript dates and the modern source editions belong to different histories. A dash means the file lacks a usable verse.",
+          "Os rótulos iniciais identificam os lemas gregos e hebraicos. Nas edições inglesas, a tradução livre em português ajuda na leitura. As linhas seguem o texto inglês, que aparece logo abaixo. Na série portuguesa, a primeira coluna de Almeida usa o Novo Testamento de 1681. Os salmos vêm da edição de 1819. Figueiredo traduziu a Vulgata latina. A edição de 1828 é uma impressão de Londres. As datas da Bíblia Livre e da NVA identificam suas versões digitais. As datas dos manuscritos e as edições modernas pertencem a histórias diferentes. O traço indica que o arquivo não traz um versículo utilizável.",
         ) +
         "</p>",
     );
@@ -1304,7 +1365,7 @@ function change(a, value) {
         ) +
         "</p><br>" +
         out(
-          "https://github.com/Tokens4Humanity/babel/blob/main/docs/SOURCES.md",
+          "https://github.com/Tokens4Humanity/babel/blob/main/manuscripts.md",
           T("Source register", "Registro de fontes"),
         ),
     );
@@ -1331,13 +1392,11 @@ function change(a, value) {
           return (
             '<div class="reference">' +
             editionLink(ed) +
-            (k !== "source" && p.id === "Ps16.10"
-              ? T(" · Ps 15:10", " · Sl 15:10")
-              : "") +
+            locator(p, ed) +
             '<p class="verse" dir="auto" lang="' +
             E[ed][2] +
             '">' +
-            highlight(p.verses[k], p.terms[k]) +
+            highlight(p.verses[k], p.terms[k], p.occurrences?.[k]) +
             "</p></div>"
           );
         })

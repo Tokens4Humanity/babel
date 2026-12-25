@@ -1,0 +1,5 @@
+# Preserve exact upstream bytes and keep source archives out of generated diffs.
+research/editions/** -text -diff
+research/ocr/** -text -diff
+research/scans/** -text -diff
+research/review/packets.jsonl -diff

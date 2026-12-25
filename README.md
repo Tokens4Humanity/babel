@@ -2,13 +2,15 @@
 
 Babel is a [Tokens4Humanity](https://github.com/Tokens4Humanity) project dedicated to research on the world’s most important manuscripts and how their texts have mutated over the centuries.
 
-[Watch the introduction](https://babel.tokens4humanity.com/Babel.mp4) · [Film sources and production notes](film/)
+[**Manuscripts and research files**](manuscripts.md) · [Watch the introduction](https://babel.tokens4humanity.com/Babel.mp4) · [Film sources and production notes](film/)
 
 ## Current research
 
 We’re tracing how the Bible has changed over the centuries and what its earliest readers might have understood. By comparing surviving manuscripts, historical translations and the ways people used words at the time, we can ask which original meanings the evidence supports and where more than one reading remains possible.
 
-Our research follows five concepts across 11 passages and examines three places where Greek texts differ. When translators used “hell” for *Gehenna*, *Hades* and *Sheol*, which distinctions could readers still hear?
+Our research follows seven concepts across 20 passages and examines three places where Greek texts differ. When translators used “hell” for *Gehenna*, *Hades* and *Sheol*, which distinctions could readers still hear?
+
+[God](https://babel.tokens4humanity.com/?topic=god) follows YHWH, Adonai, Kyrios, Elohim and Theos. Compare the written name in Psalm 110:1 with the title in verse 5. [Christ](https://babel.tokens4humanity.com/?topic=christ) compares a king’s anointing in Psalm 2 with the quotation in Acts and the use of Christ alongside Jesus in Romans. Both topics distinguish religious teaching from evidence for how people understood the words.
 
 ## Future research
 
@@ -60,7 +62,7 @@ python3 tests/check.py
 python3 scripts/audit.py
 ~~~
 
-The second command exports shuffled annotation packets to an ignored directory. For a full rebuild use Python 3.12 and curl. The pinned analysis inputs take about 225 MB before installing dependencies.
+The second command exports shuffled annotation packets to an ignored directory. For a full rebuild use Python 3.12 and curl. The repository includes all 18 text inputs. The model and tokenizer add about 130 MB before installing dependencies.
 
 ~~~sh
 python3 -m venv .venv
@@ -72,7 +74,7 @@ python3 -m venv .venv
 .venv/bin/python tests/check.py
 ~~~
 
-The fetch script checks all 20 digests. eBible regenerates archives, so the script stops on upstream changes. The checked-in passage files are sufficient to rerun measurements with just the model and tokenizer in raw/. Regenerate public/library.js after changing data. To exercise the UI with Google Chrome installed, run `npm install --no-save --package-lock=false playwright`, then `node tests/browser.cjs`. Screenshots go to raw/review/.
+The fetch script checks all 20 digests and prefers the [archived editions](research/editions/) to network downloads. Run `python3 scripts/catalog.py --check` to verify the research catalogue and its file checksums. The checked-in passage files are sufficient to rerun measurements with just the model and tokenizer in raw/. Regenerate public/library.js after changing data. To exercise the UI with Google Chrome installed, run `npm install --no-save --package-lock=false playwright`, then `node tests/browser.cjs`. Screenshots go to raw/review/.
 
 ## Extending Babel
 

@@ -30,7 +30,7 @@ Fork the repository, create a branch, and open a pull request describing what yo
 | A new source or different tradition | [Source register](docs/SOURCES.md), [input manifest](data/inputs.json) and [extractor](scripts/extract.py) |
 | A visual or interaction change | [public/](public/) and [browser checks](tests/browser.cjs) |
 
-Keep the wording of quotations intact. Supply both interface translations when possible, or flag where you need help. Record every source next to the claim it supports. If a new text uses a different way of locating passages, describe that convention instead of forcing it into biblical chapter and verse numbers.
+Keep the wording of quotations intact. Supply both interface translations when possible, or flag where you need help. Record every source next to the claim it supports. Include shareable primary files in [research/](research/) and register them in [manuscripts.md](manuscripts.md) with `python3 scripts/catalog.py`. Check the generated links and any changes to the checksums. If a new text uses a different way of locating passages, describe that convention instead of forcing it into biblical chapter and verse numbers.
 
 Run these commands from the repository root after changing editorial data.
 

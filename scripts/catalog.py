@@ -1,0 +1,193 @@
+"""Generate the public research index without fetching anything from the network."""
+import argparse
+import csv
+import gzip
+import hashlib
+import json
+from pathlib import Path
+import re
+
+ROOT = Path(__file__).resolve().parents[1]
+ARCHIVE = ROOT / "research"
+CHECKSUMS = ARCHIVE / "SHA256SUMS"
+CATALOG = ROOT / "manuscripts.md"
+
+
+def read(name):
+    return json.loads((ROOT / name).read_text())
+
+
+def sha256(path):
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+
+
+def checksum_list():
+    files = set()
+    for folder in (ARCHIVE, ROOT / "data"):
+        files.update(p for p in folder.rglob("*") if p.is_file() and p.name != ".DS_Store")
+    files.discard(CHECKSUMS)
+    files.update(ROOT / p for p in ("lexicon.json", "history.json", "witnesses.json", "film/mark.jpg"))
+    files.update((ROOT / "public/assets").glob("*.jpg"))
+    files.update((ROOT / "public/assets").glob("*.png"))
+    return "".join(f"{sha256(p)}  {p.relative_to(ROOT)}\n" for p in sorted(files))
+
+
+def link(label, url):
+    if not url.startswith("https://") and not url.startswith("http://"):
+        assert (ROOT / url.split("#")[0]).exists(), url
+    return "[" + label.replace("|", "&#124;") + "](" + url.replace("(", "%28").replace(")", "%29") + ")"
+
+
+def scan(record, key):
+    leaf = record["url"].split("/page/n")[1].split("/")[0]
+    if record["year"] == 1681 and key in ("Mt3.2", "Mt3.8"):
+        return "public/assets/almeida-1681-" + key.lower().replace(".", "-") + ".jpg"
+    return f'research/scans/{record["year"]}/n{leaf}.jpg'
+
+
+def catalog():
+    out = []
+    add = out.append
+    passages = read("data/passages.json")
+    prints = read("data/portuguese.json")
+    volumes = read("research/volumes.json")
+    inputs = read("data/inputs.json")
+    lexicon = read("lexicon.json")
+    history = read("history.json")
+    witnesses = read("witnesses.json")
+    folios = read("data/folios.json")
+    usage = read("data/usage.json")
+    with (ROOT / "data/alignments.tsv").open() as stream:
+        alignment = {r["id"]: r for r in csv.DictReader(stream, delimiter="\t")}
+
+    add("# Manuscripts and research files")
+    add("Start with a [manuscript page](#codex-sinaiticus), a [Portuguese verse](#portuguese-printings), a [downloadable text](#edition-files) or a [research question](#research-by-topic). [Open Babel](https://babel.tokens4humanity.com/) to compare the readings.")
+    add("A handwritten page, a printed edition and an electronic transcription answer different questions. The page links below open the actual images used by Babel. The complete-volume links open the holding archive. See [file checksums](research/SHA256SUMS), [archive notes](research/README.md) and [credits and reuse terms](docs/SOURCES.md).")
+    add("## Codex Sinaiticus")
+    add("The three readings come from one fourth-century manuscript. The Lake photographs were published in 1911. The separate comparison text is Stephanus’s Greek edition of 1550. [Transcriptions](witnesses.json) · [Reading notes](docs/READINGS.md) · [Overlay coordinates and translations](data/folios.json)")
+    for witness in witnesses:
+        page = folios[witness["id"]]
+        add("### " + witness["ref"]["en"] + " · " + page["folio"])
+        add(witness["note"]["en"])
+        add(link("Viewer image", "public/" + page["image"]) + " · " + link("Image source", page["source"]))
+        if witness["id"] == "mark-16-8":
+            add("[Lake photograph used in the film](film/mark.jpg) · " + link("Leaf n92", volumes["1911"]["record"] + "/page/n92/mode/1up"))
+        sources = {i["url"]: i["title"] for i in witness["sources"] + page["sources"]}
+        add("\n".join("- " + link(title, url) for url, title in sources.items()))
+    add("[Adjacent Lake photograph](research/scans/sinaiticus/n131.jpg) · " + link("Leaf n131", volumes["1911"]["record"] + "/page/n131/mode/1up") + ". This reference page has no scored passage.")
+    add("For comparison, consult [Codex Vaticanus, Vat. gr. 1209](https://digi.vatlib.it/view/MSS_Vat.gr.1209) and the [Vatican Library IIIF manifest](https://digi.vatlib.it/iiif/MSS_Vat.gr.1209/manifest.json). The John correction is discussed in the [apparatus notes](docs/READINGS.md#john-134--joão-134).")
+    add("## Portuguese printings")
+    add("Each term links to a full-page image in this repository. The year links to the same leaf at Internet Archive. The first column uses Almeida’s 1681 New Testament and the 1819 Psalms. The second uses Figueiredo’s 1828 London printing. Numbers in parentheses identify alternate verse numbering. See [transcriptions](data/portuguese.json) and [editorial notes](docs/PORTUGUESE.md).")
+    add("[Almeida title page](research/scans/1681/n0.jpg) · [Archive](https://archive.org/details/PORBAP_DBS_HS/page/n0/mode/1up) · [Figueiredo title page](research/scans/1828/n4.jpg) · [Archive](https://archive.org/details/santabibliaconte00pere/page/n4/mode/1up)")
+    names = {"hell":"Hell","metanoia":"Repentance","pistis":"Faith","hamartia":"Sin","ekklesia":"Church"}
+    table = ["| Passage | Topic | Almeida | Figueiredo |", "| --- | --- | --- | --- |"]
+    for p in passages:
+        key = p["id"]
+        cells = [p["ref"]["en"], names.get(p["concept"], p["concept"].capitalize())]
+        for ed, records in prints.items():
+            r = records[key]
+            assert p["verses"][ed] == r["text"]
+            ref = f' ({r["ref"]})' if "ref" in r else ""
+            cells.append(link(alignment[key][ed], scan(r, key)) + " · " + link(str(r["year"]), r["url"]) + ref)
+        table.append("| " + " | ".join(cells) + " |")
+    add("\n".join(table))
+    add("## Complete volumes and search files")
+    add("PDFs can be large. The [archive manifest](research/volumes.json) records the provider’s exact filenames and digests. Machine-readable OCR can contain misread words, broken abbreviations and different page offsets.")
+    for date, label in [("1911","Lake · Codex Sinaiticus"),("1681","Almeida · New Testament"),("1819","Almeida · Bible"),("1828","Figueiredo · Bible")]:
+        v = volumes[date]
+        add("### " + label + " · " + date)
+        add(link("Reader",v["record"]) + " · " + link("Catalogue metadata",v["metadata"]))
+        files = []
+        for f in v["files"]:
+            size = int(f["size"])
+            name = f["name"]
+            if name.endswith(".pdf"):
+                kind = "Searchable PDF" if name.endswith("_text.pdf") else "Full PDF"
+            elif size < 1024:
+                continue
+            else:
+                kind = name.rsplit("_",1)[-1]
+            amount = f"{size/1e6:.2f} MB" if size>=100000 else f"{size/1000:.1f} kB"
+            row = link(f"{kind} · {amount}",f["url"])
+            if "local" in f:
+                local = ROOT / f["local"]
+                content = local.read_bytes()
+                if local.suffix == ".gz" and not name.endswith(".gz"):
+                    content = gzip.decompress(content)
+                assert hashlib.md5(content).hexdigest() == f["md5"], local
+                row += " · " + link("Repository copy",f["local"])
+            files.append("- " + row)
+        add("\n".join(files))
+    add("## Edition files")
+    add("The 18 text files are byte-for-byte copies of the inputs in [data/inputs.json](data/inputs.json). The Greek files contain one book each. For large files, use GitHub’s download button. [Edition details and licenses](docs/SOURCES.md#exact-editions-and-attribution) · [Display names and dates](data/editions.json)")
+    editions = read("data/editions.json")
+    books = {"61-Mt":"Matthew","64-Jn":"John","65-Ac":"Acts","66-Ro":"Romans","69-Ga":"Galatians"}
+    aliases = {"rv":"RV","web":"WEB"}
+    table = ["| Text | Repository file | Upstream |","| --- | --- | --- |"]
+    models = []
+    for name,r in inputs.items():
+        path = "research/editions/" + name
+        if name in ("e5.onnx","tokenizer.json"):
+            models.append(link(name,r["url"]))
+            continue
+        assert sha256(ROOT/path) == r["sha256"], name
+        stem = Path(name).stem
+        if stem in books:
+            title = "MorphGNT · " + books[stem]
+        else:
+            ed = editions[aliases.get(stem,stem)]
+            title = ed[0] if ed[0].endswith(ed[1]) else ed[0]+" · "+ed[1]
+        table.append("| "+title+" | "+link(name,path)+" | "+link("Download",r["url"])+" |")
+    add("\n".join(table))
+    add("The two external analysis dependencies are " + " and ".join(models) + ". Their revisions and SHA-256 digests are pinned alongside the texts. [NIV and NRSVue](docs/SOURCES.md#exact-editions-and-attribution) are reading links only.")
+    add("## Research by topic")
+    add("The [lexicon notes](lexicon.md) explain the proposed senses. [Usage examples](data/usage.json) place selected terms in context. [Research questions on GitHub](https://github.com/Tokens4Humanity/babel/issues) invite alternate readings.")
+    for topic in dict.fromkeys(p["concept"] for p in passages):
+        name = names.get(topic,topic.capitalize())
+        item = lexicon[topic]
+        add("### "+name+" · "+item["lemma"])
+        add(link("Compare", "https://babel.tokens4humanity.com/?topic="+topic)+" · "+", ".join(p["ref"]["en"] for p in passages if p["concept"]==topic))
+        citations = {s["url"]:s["title"] for s in item["sources"]}
+        group = usage.get(topic,{})
+        for entry in group.get("examples",[]):
+            if "url" in entry:
+                citations[entry["url"]] = entry["ref"]["en"]
+        for entry in group.get("sources",[]):
+            citations[entry["url"]] = entry["title"]
+        add("\n".join("- "+link(title,url) for url,title in citations.items()))
+    add("## Historical references")
+    add("[Bilingual chronology](history.md) · [Event records](history.json)")
+    for e in history:
+        add("**"+e['date']['en']+" · "+e['title']['en']+"**\n\n"+"\n".join("- "+link(s["title"],s["url"]) for s in e["sources"]))
+    add("## Analysis and reproducibility")
+    add("Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce-the-research). The machine suggestions and editorial alignments are separate. See also [the introduction](public/Babel.mp4), [film references](film/README.md), [captions](film/Babel.pt-BR.srt) and [renderer](film/render.cjs).")
+    for folder,pattern in [("data","*.json"),("research/review","*"),("scripts","*.py"),("tests","*.*")]:
+        files = sorted((ROOT / folder).glob(pattern))
+        if folder=="data":
+            files += [ROOT / "data/alignments.tsv",ROOT / "lexicon.json",ROOT / "witnesses.json",ROOT / "history.json"]
+        add("\n".join("- "+link(str(p.relative_to(ROOT)),str(p.relative_to(ROOT))) for p in files))
+    add("## Additional references and reuse terms")
+    seen = set(re.findall(r"\]\((https?://[^)]+)\)", "\n".join(out)))
+    for doc in ("docs/SOURCES.md","docs/PORTUGUESE.md","docs/METHOD.md","docs/READINGS.md","film/README.md","lexicon.md"):
+        items = []
+        for title,url in re.findall(r"\[([^\]\n]+)\]\((https?://[^)\s]+)\)",(ROOT/doc).read_text()):
+            if url not in seen:
+                items.append("- "+link(title,url))
+                seen.add(url)
+        if items:
+            add(link(doc,doc)+"\n\n"+"\n".join(items))
+    add("Generated from Babel’s evidence records with [scripts/catalog.py](scripts/catalog.py). See [how to contribute](CONTRIBUTING.md).")
+    return "\n\n".join(out)+"\n"
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true")
+    args = parser.parse_args()
+    for target, text in [(CATALOG,catalog()),(CHECKSUMS,checksum_list())]:
+        if args.check:
+            if target.read_text()!=text:
+                raise SystemExit(f"Review changes and regenerate {target.name} with scripts/catalog.py")
+        else:
+            target.write_text(text)
+        print(target.name,len(text.splitlines()),"lines")

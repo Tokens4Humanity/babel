@@ -925,12 +925,12 @@ strong {
     font-size: 14px;
   }
   .concepts {
-    gap: 4px;
-    justify-content: space-between;
+    gap: 6px;
+    justify-content: flex-start;
   }
   .concepts button {
-    font-size: clamp(11px, 3.1vw, 14px);
-    padding: 7px clamp(4px, 1.8vw, 14px);
+    font-size: 13px;
+    padding: 7px 11px;
   }
 }
 @media (max-width: 700px) {
@@ -1081,4 +1081,47 @@ strong {
 }
 .examples a {
   font-size: 13px;
+}
+
+.focus-note {
+  margin-top: 7px;
+  line-height: 1.55;
+}
+.examples .verse[lang="he"] {
+  text-align: start;
+}
+@media (max-width: 700px) {
+  .usage:not([open]) {
+    margin-top: 12px;
+    padding-block: 10px;
+  }
+  .usage + .series {
+    margin-top: 12px;
+  }
+  .four .heads,
+  .four .chart {
+    height: 372px;
+  }
+  .concepts {
+    margin-block: 16px;
+  }
+  .chart .node.narrow {
+    max-width: 20%;
+  }
+}
+@media (max-width: 700px) {
+  .chart .node.narrow {
+    font-size: clamp(11px, 3.35vw, 16px);
+    max-width: 25%;
+    letter-spacing: -0.3px;
+  }
+  .node.narrow small {
+    font-size: clamp(10px, 2.95vw, 12px);
+  }
+}
+@media (max-width: 360px) {
+  .concepts button {
+    padding-inline: 7px;
+    font-size: 12px;
+  }
 }

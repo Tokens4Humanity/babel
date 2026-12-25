@@ -2,7 +2,7 @@
 
 [The live site](https://babel.tokens4humanity.com/) uses Cloudflare Workers Static Assets. [wrangler.jsonc](../wrangler.jsonc) publishes only [public/](../public/) and binds the custom domain. The workers.dev and preview URLs are disabled. The release is manual. Opening a pull request or pushing a commit does not change production.
 
-Every file committed to this repository is visible on GitHub. The public directory separates the site from development files. The generated library.js includes the selected data, commentary and model output that the browser uses. Confidential notes belong in the ignored private/ directory or separate private storage. The raw/ directory contains local downloads, review packets and screenshots. Neither directory is deployed.
+Every file committed to this repository is visible on GitHub. The public directory separates the site from development files. The generated library.js includes the selected data, commentary and model output that the browser uses. Confidential notes belong in the ignored private/ directory or separate private storage. The research/ directory holds archived editions, scans and review packets. The raw/ directory contains the working cache and screenshots. Both and the root manuscripts.md index stay outside the deployed site.
 
 ## Release from the repository root
 

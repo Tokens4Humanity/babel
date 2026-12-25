@@ -48,6 +48,64 @@ fs.mkdirSync(out, { recursive: true });
       await top();
     };
     await shot("front");
+    assert.deepEqual(await p.locator(".concepts button").allTextContents(), [
+      "Hell",
+      "Repentance",
+      "Faith",
+      "Sin",
+      "Church",
+      "God",
+      "Christ",
+    ]);
+    for (const k of ["god", "christ"]) {
+      await act("concept:" + k);
+      await top();
+      await shot("desktop-" + k);
+      assert.equal(
+        await p.locator("#heat tbody tr").count(),
+        k === "god" ? 5 : 4,
+      );
+      assert.deepEqual(
+        await p.locator(".compare mark").allTextContents(),
+        k === "god" ? ["Lord", "Yahweh"] : ["Christ", "anointed"],
+      );
+      await p.locator(".usage summary").click();
+      assert.equal(await p.locator(".usage mark").count(), k === "god" ? 4 : 2);
+      await shot("reading-" + k);
+      await p.locator(".usage summary").click();
+      if (k === "god") {
+        await act("node:KJV:0,1,2");
+        await act("node:KJV:0");
+        await act("parallel");
+        assert.match(await p.locator("dialog").innerText(), /109:1/);
+        assert.equal(await p.locator("dialog mark").count(), 2);
+        await act("close");
+        await act("node:source:1");
+        assert.deepEqual(await p.locator(".compare mark").allTextContents(), [
+          "אֲדֹנָ֥י",
+          "Lord",
+        ]);
+        await select("row", "3");
+        await act("parallel");
+        assert.match(await p.locator("dialog").innerText(), /81:1/);
+        assert.equal(await p.locator("dialog mark").count(), 2);
+        await act("close");
+        await select("row", "4");
+        await act("parallel");
+        assert.deepEqual(await p.locator("dialog mark").allTextContents(), [
+          "θεόν",
+          "Deum",
+        ]);
+        await act("close");
+      } else {
+        await act("node:source:1,3");
+        await act("node:source:1");
+        assert.deepEqual(await p.locator(".compare mark").allTextContents(), [
+          "χριστοῦ",
+          "Christ",
+        ]);
+      }
+    }
     await act("concept:ekklesia");
     await p.locator(".usage summary").click();
     await shot("greek");
@@ -70,7 +128,15 @@ fs.mkdirSync(out, { recursive: true });
     await act("close");
     await select("column0", "Geneva1599");
     await select("column1", "KJV");
-    for (const k of ["hell", "metanoia", "pistis", "hamartia", "ekklesia"]) {
+    for (const k of [
+      "hell",
+      "metanoia",
+      "pistis",
+      "hamartia",
+      "ekklesia",
+      "god",
+      "christ",
+    ]) {
       await act("concept:" + k);
       const count = await p.locator("[data-act=row] option").count();
       for (let i = 0; i < count; i++) {
@@ -245,12 +311,40 @@ fs.mkdirSync(out, { recursive: true });
     await act("pt");
     await p.locator('nav a[href="#translations"]').click();
     await p.setViewportSize({ width: 375, height: 812 });
-    for (const k of ["hell", "metanoia", "pistis", "hamartia", "ekklesia"]) {
+    for (const k of [
+      "hell",
+      "metanoia",
+      "pistis",
+      "hamartia",
+      "ekklesia",
+      "god",
+      "christ",
+    ]) {
       await act("concept:" + k);
       await top();
       assert.deepEqual(await editionValues("column"), ptEditions);
       assert.equal(await p.locator("#heat thead th").count(), 5);
       await shot("pt-" + k);
+      if (k === "god" || k === "christ") {
+        await p.locator(".usage summary").click();
+        await p.locator(".usage").scrollIntoViewIfNeeded();
+        await shot("usage-phone-" + k);
+        await p.locator(".usage summary").click();
+        if (k === "christ") {
+          await select("row", "2");
+          assert.match(await p.locator(".compare").innerText(), /Jo 1:42/);
+          await select("row", "0");
+          await select("version0", "PorFigueiredo");
+          assert.match(await p.locator(".compare").innerText(), /em Conselho/);
+          await p.locator(".compare").scrollIntoViewIfNeeded();
+          await shot("conselho");
+        }
+        await act("heat:1:3");
+        assert.deepEqual(
+          await p.locator(".compare mark").allTextContents(),
+          k === "god" ? ["Senhor", "Senhor"] : ["Ungido", "Ungido"],
+        );
+      }
       if (k === "metanoia") {
         for (const [i, word] of [
           [0, "emendai-vos"],
@@ -271,6 +365,7 @@ fs.mkdirSync(out, { recursive: true });
         );
       }
     }
+    await act("concept:ekklesia");
     await p.locator(".usage summary").click();
     assert.equal(await p.locator(".usage mark").count(), 4);
     await p.locator(".usage").scrollIntoViewIfNeeded();

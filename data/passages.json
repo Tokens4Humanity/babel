@@ -493,6 +493,12 @@
         "Portanto, o meu coração se alegra e o meu espírito exulta. Certamente, vou viver em segurança.",
         "Tu me ensinas o caminho da vida; na Tua presença, há alegria abundante; na Tua mão direita, há prazer eterno."
       ]
+    },
+    "references": {
+      "VulgClementine": "15:10",
+      "Wycliffe": "15:10",
+      "DRC": "15:10",
+      "PorFigueiredo": "15:10"
     }
   },
   {
@@ -1865,6 +1871,1351 @@
       "PorNVA": [
         "Também alguns dos oficiais da província da Ásia, que eram seus amigos, enviaram-lhe uma mensagem rogando que não entrasse no teatro.",
         "Os judeus tiraram Alexandre para fora da multidão, trazendo-o diante das pessoas. Alexandre, acenando com a mão, queria dar uma explicação ao povo."
+      ]
+    }
+  },
+  {
+    "id": "Ps110.1",
+    "concept": "god",
+    "ref": {
+      "en": "Psalm 110:1",
+      "pt": "Salmos 110:1"
+    },
+    "lemma": "יהוה",
+    "roman": "YHWH",
+    "strong": "H3068",
+    "source": "WLC",
+    "tokens": [],
+    "verses": {
+      "source": "לְדָוִ֗ד מִ֫זְמ֥וֹר נְאֻ֤ם יְהוָ֨ה ׀ לַֽאדֹנִ֗י שֵׁ֥ב לִֽימִינִ֑י עַד־אָשִׁ֥ית אֹ֝יְבֶ֗יךָ הֲדֹ֣ם לְרַגְלֶֽיךָ׃",
+      "VulgClementine": "Psalmus David. Dixit Dominus Domino meo: Sede a dextris meis, donec ponam inimicos tuos scabellum pedum tuorum.",
+      "Wycliffe": "The `title of the hundrid and nynthe salm. `The salm of Dauith. The Lord seide to my Lord; Sitte thou on my riyt side. Til Y putte thin enemyes; a stool of thi feet.",
+      "Tyndale": "",
+      "Geneva1599": "A Psalme of David. The Lord said vnto my Lord, Sit thou at my right hand, vntill I make thine enemies thy footestoole.",
+      "DRC": "A psalm for David. The Lord said to my Lord: Sit thou at my right hand: Until I make thy enemies thy footstool.",
+      "KJV": "A Psalm of David. The Lord said unto my Lord, Sit thou at my right hand, until I make thine enemies thy footstool.",
+      "RV": "The LORD saith unto my lord, Sit thou at my right hand, until I make thine enemies thy footstool.",
+      "ASV": "A Psalm of David. Jehovah saith unto my Lord, Sit thou at my right hand, Until I make thine enemies thy footstool.",
+      "WEB": "Yahweh says to my Lord, “Sit at my right hand, until I make your enemies your footstool for your feet.”",
+      "PorAlmeida1911": "Disse o Senhor ao meu Senhor: Assenta-te á minha mão direita, até que ponha aos teus inimigos por escabello dos teus pés.",
+      "PorBLivre": "Salmo de Davi: O SENHOR disse a meu Senhor: Senta-te à minha direita, até que eu ponha teus inimigos por escabelo de teus pés.",
+      "PorNVA": "Salmo de Davi. Yahweh disse ao meu Senhor: \"Assenta-te à Minha direita até que Eu ponha os Teus inimigos debaixo de Teus pés.\"",
+      "PorAlmeida": "PSALMO de David. JEHOVAH disse a meu Senhor, assenta te á minha dextra: até que ponha teus inimigos por escabello de teus pés.",
+      "PorFigueiredo": "O Senhor disse ao meu Senhor: Assenta-te á minha mão direita, até que eu reduza os teus inimigos a te servirem d’escabello de teus pés."
+    },
+    "context": {
+      "Wycliffe": [
+        "",
+        "The Lord schal sende out fro Syon the yerde of thi vertu; be thou lord in the myddis of thin enemyes."
+      ],
+      "Geneva1599": [
+        "",
+        "The Lord shall send the rod of thy power out of Zion: be thou ruler in the middes of thine enemies."
+      ],
+      "DRC": [
+        "",
+        "The Lord will send forth the sceptre of thy power out of Sion: rule thou in the midst of thy enemies."
+      ],
+      "KJV": [
+        "",
+        "The Lord shall send the rod of thy strength out of Zion: rule thou in the midst of thine enemies."
+      ],
+      "RV": [
+        "",
+        "The LORD shall send forth the rod of thy strength out of Zion: rule thou in the midst of thine enemies."
+      ],
+      "ASV": [
+        "",
+        "Jehovah will send forth the rod of thy strength out of Zion: Rule thou in the midst of thine enemies."
+      ],
+      "WEB": [
+        "",
+        "Yahweh will send out the rod of your strength out of Zion. Rule among your enemies."
+      ],
+      "PorAlmeida1911": [
+        "",
+        "O Senhor enviará o sceptro da tua fortaleza desde Sião, dizendo: Domina no meio dos teus inimigos."
+      ],
+      "PorBLivre": [
+        "",
+        "O SENHOR enviará o cetro de tua força desde Sião, dizendo: Domina tu no meio de teus inimigos."
+      ],
+      "PorNVA": [
+        "",
+        "De Sião, Yahweh tomará o cetro de Sua força; governará entre os Teus inimigos."
+      ]
+    },
+    "references": {
+      "VulgClementine": "109:1",
+      "Wycliffe": "109:1",
+      "DRC": "109:1",
+      "PorFigueiredo": "109:1"
+    },
+    "occurrences": {
+      "source": [
+        1
+      ],
+      "VulgClementine": [
+        1
+      ],
+      "Wycliffe": [
+        1
+      ],
+      "Geneva1599": [
+        1
+      ],
+      "DRC": [
+        1
+      ],
+      "KJV": [
+        1
+      ],
+      "RV": [
+        1
+      ],
+      "ASV": [
+        1
+      ],
+      "WEB": [
+        1
+      ],
+      "PorAlmeida1911": [
+        1
+      ],
+      "PorBLivre": [
+        1
+      ],
+      "PorNVA": [
+        1
+      ],
+      "PorAlmeida": [
+        1
+      ],
+      "PorFigueiredo": [
+        1
+      ]
+    }
+  },
+  {
+    "id": "Ps110.5",
+    "concept": "god",
+    "ref": {
+      "en": "Psalm 110:5",
+      "pt": "Salmos 110:5"
+    },
+    "lemma": "אֲדֹנָי",
+    "roman": "Adonai",
+    "strong": "H136",
+    "source": "WLC",
+    "tokens": [],
+    "verses": {
+      "source": "אֲדֹנָ֥י עַל־יְמִֽינְךָ֑ מָחַ֖ץ בְּיוֹם־אַפּ֣וֹ מְלָכִֽים׃",
+      "VulgClementine": "Dominus a dextris tuis; confregit in die iræ suæ reges.",
+      "Wycliffe": "The Lord on thi riyt side; hath broke kyngis in the dai of his veniaunce.",
+      "Tyndale": "",
+      "Geneva1599": "The Lord, that is at thy right hand, shall wound Kings in the day of his wrath.",
+      "DRC": "The Lord at thy right hand hath broken kings in the day of his wrath.",
+      "KJV": "The Lord at thy right hand shall strike through kings in the day of his wrath.",
+      "RV": "The Lord at thy right hand shall strike through kings in the day of his wrath.",
+      "ASV": "The Lord at thy right hand Will strike through kings in the day of his wrath.",
+      "WEB": "The Lord is at your right hand. He will crush kings in the day of his wrath.",
+      "PorAlmeida1911": "O Senhor, á tua direita, ferirá os reis no dia da sua ira.",
+      "PorBLivre": "O Senhor está à tua direita; ele ferirá aos reis no dia de sua ira.",
+      "PorNVA": "O Senhor, que está à Tua direita, destruirá reis no dia da Sua ira.",
+      "PorAlmeida": "O Senhor está á tua dextra: ferirá a os Reys em o dia de sua ira.",
+      "PorFigueiredo": "O Senhor está á tua mão direita: elle no dia da sua ira destruio os Reis."
+    },
+    "context": {
+      "Wycliffe": [
+        "The Lord swoor, and it schal not repente him; Thou art a preest with outen ende, bi the ordre of Melchisedech.",
+        "He schal deme among naciouns, he schal fille fallyngis; he schal schake heedis in the lond of many men."
+      ],
+      "Geneva1599": [
+        "The Lord sware and wil not repent, Thou art a Priest for euer after ye order of Melchi-zedek.",
+        "He shalbe iudge among the heathen: he shall fill all with dead bodies, and smite the head ouer great countreis."
+      ],
+      "DRC": [
+        "The Lord hath sworn, and he will not repent: Thou art a priest for ever according to the order of Melchisedech.",
+        "He shall judge among nations, he shall fill ruins: he shall crush the heads in the land of many."
+      ],
+      "KJV": [
+        "The Lord hath sworn, and will not repent, Thou art a priest for ever after the order of Melchizedek.",
+        "He shall judge among the heathen, he shall fill the places with the dead bodies; he shall wound the heads over many countries."
+      ],
+      "RV": [
+        "The LORD hath sworn, and will not repent, Thou art a priest for ever after the order of Melchizedek.",
+        "He shall judge among the nations, he shall fill the places with dead bodies; he shall strike through the head in many countries."
+      ],
+      "ASV": [
+        "Jehovah hath sworn, and will not repent: Thou art a priest for ever After the order of Melchizedek.",
+        "He will judge among the nations, He will fill the places with dead bodies; He will strike through the head in many countries."
+      ],
+      "WEB": [
+        "Yahweh has sworn, and will not change his mind: “You are a priest forever in the order of Melchizedek.”",
+        "He will judge among the nations. He will heap up dead bodies. He will crush the ruler of the whole earth."
+      ],
+      "PorAlmeida1911": [
+        "Jurou o Senhor, e não se arrependerá: tu és um sacerdote eterno, segundo a ordem de Melchisedec.",
+        "Julgará entre as nações: tudo encherá de corpos mortos: ferirá os cabeças de grandes terras."
+      ],
+      "PorBLivre": [
+        "O SENHOR jurou, e não se arrependerá: Tu és Sacerdote eterno, segundo a ordem de Melquisedeque.",
+        "Julgará entre as nações; ele as encherá de corpos mortos; e ferirá a cabeça de uma grande terra."
+      ],
+      "PorNVA": [
+        "Yahweh jurou e não se arrependerá: \"Tu és um sacerdote eterno, à maneira de Melquizedeque.\"",
+        "Ele julgará as nações; Ele encherá os campos de batalha com cadáveres; destruirá os líderes em muitas nações."
+      ]
+    },
+    "references": {
+      "VulgClementine": "109:5",
+      "Wycliffe": "109:5",
+      "DRC": "109:5",
+      "PorFigueiredo": "109:5"
+    },
+    "occurrences": {
+      "source": [
+        1
+      ],
+      "VulgClementine": [
+        1
+      ],
+      "Wycliffe": [
+        1
+      ],
+      "Geneva1599": [
+        1
+      ],
+      "DRC": [
+        1
+      ],
+      "KJV": [
+        1
+      ],
+      "RV": [
+        1
+      ],
+      "ASV": [
+        1
+      ],
+      "WEB": [
+        1
+      ],
+      "PorAlmeida1911": [
+        1
+      ],
+      "PorBLivre": [
+        1
+      ],
+      "PorNVA": [
+        1
+      ],
+      "PorAlmeida": [
+        1
+      ],
+      "PorFigueiredo": [
+        1
+      ]
+    }
+  },
+  {
+    "id": "Ac2.34",
+    "concept": "god",
+    "ref": {
+      "en": "Acts 2:34",
+      "pt": "Atos 2:34"
+    },
+    "lemma": "κύριος",
+    "roman": "Kyrios",
+    "strong": "G2962",
+    "source": "SBLGNT",
+    "tokens": [
+      [
+        "οὐ",
+        "οὐ",
+        "--------"
+      ],
+      [
+        "γὰρ",
+        "γάρ",
+        "--------"
+      ],
+      [
+        "Δαυὶδ",
+        "Δαυίδ",
+        "----NSM-"
+      ],
+      [
+        "ἀνέβη",
+        "ἀναβαίνω",
+        "3AAI-S--"
+      ],
+      [
+        "εἰς",
+        "εἰς",
+        "--------"
+      ],
+      [
+        "τοὺς",
+        "ὁ",
+        "----APM-"
+      ],
+      [
+        "οὐρανούς,",
+        "οὐρανός",
+        "----APM-"
+      ],
+      [
+        "λέγει",
+        "λέγω",
+        "3PAI-S--"
+      ],
+      [
+        "δὲ",
+        "δέ",
+        "--------"
+      ],
+      [
+        "αὐτός·",
+        "αὐτός",
+        "----NSM-"
+      ],
+      [
+        "Εἶπεν",
+        "λέγω",
+        "3AAI-S--"
+      ],
+      [
+        "ὁ",
+        "ὁ",
+        "----NSM-"
+      ],
+      [
+        "κύριος",
+        "κύριος",
+        "----NSM-"
+      ],
+      [
+        "τῷ",
+        "ὁ",
+        "----DSM-"
+      ],
+      [
+        "κυρίῳ",
+        "κύριος",
+        "----DSM-"
+      ],
+      [
+        "μου·",
+        "ἐγώ",
+        "----GS--"
+      ],
+      [
+        "Κάθου",
+        "κάθημαι",
+        "2PMD-S--"
+      ],
+      [
+        "ἐκ",
+        "ἐκ",
+        "--------"
+      ],
+      [
+        "δεξιῶν",
+        "δεξιός",
+        "----GPN-"
+      ],
+      [
+        "μου,",
+        "ἐγώ",
+        "----GS--"
+      ]
+    ],
+    "verses": {
+      "source": "οὐ γὰρ Δαυὶδ ἀνέβη εἰς τοὺς οὐρανούς, λέγει δὲ αὐτός· Εἶπεν ὁ κύριος τῷ κυρίῳ μου· Κάθου ἐκ δεξιῶν μου,",
+      "VulgClementine": "Non enim David ascendit in cælum: dixit autem ipse: Dixit Dominus Domino meo: Sede a dextris meis,",
+      "Wycliffe": "For Dauid stiede not in to heuene; but he seith, The Lord seide to my Lord,",
+      "Tyndale": "For David is not ascendyd into heave: but he sayde. The Lorde sayde to my Lorde sit on my right honde",
+      "Geneva1599": "For Dauid is not ascended into heauen, but he sayth, The Lord sayd to my Lord, Sit at my right hande,",
+      "DRC": "For David ascended not into heaven; but he himself said: The Lord said to my Lord: Sit thou on my right hand,",
+      "KJV": "For David is not ascended into the heavens: but he saith himself, The Lord said unto my Lord, Sit thou on my right hand,",
+      "RV": "For David ascended not into the heavens: but he saith himself, The Lord said unto my Lord, Sit thou on my right hand,",
+      "ASV": "For David ascended not into the heavens: but he saith himself, The Lord said unto my Lord, Sit thou on my right hand,",
+      "WEB": "For David didn’t ascend into the heavens, but he says himself, ‘The Lord said to my Lord, “Sit by my right hand",
+      "PorAlmeida1911": "Porque David não subiu aos céus, mas diz: Disse o Senhor ao meu Senhor: Assenta-te á minha direita,",
+      "PorBLivre": "Porque Davi não subiu aos céus; mas sim, ele diz: Disse o Senhor a meu Senhor: Senta-te à minha direita,",
+      "PorNVA": "Porque Davi não subiu aos céus, mas ele diz: \"O Senhor disse ao meu Senhor: 'Assenta-Te à minha direita,",
+      "PorAlmeida": "Porque naõ sobio David a os Ceos; antes diz: disse o Senhor a meu Senhor, assentate á minha [maõ] direita.",
+      "PorFigueiredo": "Porque David não subio ao Ceo: mas elle mesmo disse: O Senhor disse ao meu Senhor: Assenta-te á minha mão direita,"
+    },
+    "context": {
+      "Wycliffe": [
+        "Therfor he was enhaunsid bi the riythoond of God, and thorouy the biheest of the Hooli Goost that he took of the fadir, he schedde out this spirit, that ye seen and heren.",
+        "Sitte thou on my riyt half, til Y putte thin enemyes a stool of thi feet."
+      ],
+      "Tyndale": [
+        "Sence now that he by the right honde of God exalted is and hath receaved of the father the promyse of the holy goost he hath sheed forthe that which ye nowe se and heare.",
+        "vntill I make thy fooes thy fote stole."
+      ],
+      "Geneva1599": [
+        "Since then that he by the right hande of God hath bene exalted, and hath receiued of his Father the promise of the holy Ghost, hee hath shed foorth this which yee nowe see and heare.",
+        "Vntill I make thine enemies thy footestoole."
+      ],
+      "DRC": [
+        "Being exalted therefore by the right hand of God and having received of the Father the promise of the Holy Ghost, he hath poured forth this which you see and hear.",
+        "Until I make thy enemies thy footstool."
+      ],
+      "KJV": [
+        "Therefore being by the right hand of God exalted, and having received of the Father the promise of the Holy Ghost, he hath shed forth this, which ye now see and hear.",
+        "Until I make thy foes thy footstool."
+      ],
+      "RV": [
+        "Being therefore by the right hand of God exalted, and having received of the Father the promise of the Holy Ghost, he hath poured forth this, which ye see and hear.",
+        "Till I make thine enemies the footstool of thy feet."
+      ],
+      "ASV": [
+        "Being therefore by the right hand of God exalted, and having received of the Father the promise of the Holy Spirit, he hath poured forth this, which ye see and hear.",
+        "Till I make thine enemies the footstool of thy feet."
+      ],
+      "WEB": [
+        "Being therefore exalted by the right hand of God, and having received from the Father the promise of the Holy Spirit, he has poured out this which you now see and hear.",
+        "until I make your enemies a footstool for your feet.”’"
+      ],
+      "PorAlmeida1911": [
+        "De sorte que, exaltado já pela dextra de Deus, e recebendo do Pae a promessa do Espirito Sancto, derramou isto que vós agora vêdes e ouvis.",
+        "Até que ponha os teus inimigos por escabello de teus pés."
+      ],
+      "PorBLivre": [
+        "Portanto, tendo sido exaltado à direita de Deus, e recebido do Pai a promessa do Espírito Santo, derramou isto que agora estais vendo e ouvindo.",
+        "Até que eu ponha teus inimigos por escabelo de teus pés."
+      ],
+      "PorNVA": [
+        "Assim, tendo sido elevado à direita de Deus, recebeu do Pai a promessa do Espírito Santo, o qual foi derramado e agora vós vedes e ouvis.",
+        "até que Eu faça dos Teus inimigos estrado para os Teus pés'\"."
+      ]
+    },
+    "occurrences": {
+      "source": [
+        1
+      ],
+      "VulgClementine": [
+        1
+      ],
+      "Wycliffe": [
+        1
+      ],
+      "Tyndale": [
+        1
+      ],
+      "Geneva1599": [
+        1
+      ],
+      "DRC": [
+        1
+      ],
+      "KJV": [
+        1
+      ],
+      "RV": [
+        1
+      ],
+      "ASV": [
+        1
+      ],
+      "WEB": [
+        1
+      ],
+      "PorAlmeida1911": [
+        1
+      ],
+      "PorBLivre": [
+        1
+      ],
+      "PorNVA": [
+        1
+      ],
+      "PorAlmeida": [
+        1
+      ],
+      "PorFigueiredo": [
+        1
+      ]
+    }
+  },
+  {
+    "id": "Ps82.1",
+    "concept": "god",
+    "ref": {
+      "en": "Psalm 82:1",
+      "pt": "Salmos 82:1"
+    },
+    "lemma": "אֱלֹהִים",
+    "roman": "Elohim",
+    "strong": "H430",
+    "source": "WLC",
+    "tokens": [],
+    "verses": {
+      "source": "מִזְמ֗וֹר לְאָ֫סָ֥ף אֱ‍ֽלֹהִ֗ים נִצָּ֥ב בַּעֲדַת־אֵ֑ל בְּקֶ֖רֶב אֱלֹהִ֣ים יִשְׁפֹּֽט׃",
+      "VulgClementine": "Psalmus Asaph. Deus stetit in synagoga deorum; in medio autem deos dijudicat.",
+      "Wycliffe": "The title of the oon and eiytetithe salm. Of Asaph. God stood in the synagoge of goddis; forsothe he demeth goddis in the myddil.",
+      "Tyndale": "",
+      "Geneva1599": "A Psalme committed to Aspah. God standeth in the assemblie of gods: hee iudgeth among gods.",
+      "DRC": "A psalm for Asaph. God hath stood in the congregation of gods: and being in the midst of them he judgeth gods.",
+      "KJV": "A Psalm of Asaph. God standeth in the congregation of the mighty; he judgeth among the gods.",
+      "RV": "God standeth in the congregation of God; he judgeth among the gods.",
+      "ASV": "A Psalm of Asaph. God standeth in the congregation of God; He judgeth among the gods.",
+      "WEB": "God presides in the great assembly. He judges among the gods.",
+      "PorAlmeida1911": "Deus está na congregação dos poderosos; julga no meio dos deuses.",
+      "PorBLivre": "Salmo de Asafe: Deus está na congregação dos poderosos, e julga no meio dos deuses.",
+      "PorNVA": "Salmo de Asafe. Deus põe-Se de pé na divina assembleia; no meio dos deuses, Ele profere o julgamento.",
+      "PorAlmeida": "PSALMO de Asaph. Deus está no ajuntamento de Deus: julga em meyo dos Deuses.",
+      "PorFigueiredo": "Deos se achou na Assembléa dos deoses, e elle julga os deoses, estando no meio d’elles."
+    },
+    "context": {
+      "Wycliffe": [
+        "",
+        "Hou longe demen ye wickidnesse; and taken the faces of synneris?"
+      ],
+      "Geneva1599": [
+        "",
+        "How long wil ye iudge vniustly, and accept the persons of the wicked? Selah."
+      ],
+      "DRC": [
+        "",
+        "How long will you judge unjustly: and accept the persons of the wicked?"
+      ],
+      "KJV": [
+        "",
+        "How long will ye judge unjustly, and accept the persons of the wicked? Selah."
+      ],
+      "RV": [
+        "",
+        "How long will ye judge unjustly, and respect the persons of the wicked? Selah"
+      ],
+      "ASV": [
+        "",
+        "How long will ye judge unjustly, And respect the persons of the wicked? [Selah"
+      ],
+      "WEB": [
+        "",
+        "“How long will you judge unjustly, and show partiality to the wicked?” Selah."
+      ],
+      "PorAlmeida1911": [
+        "",
+        "Até quando julgareis injustamente, e acceitareis as pessoas dos impios? (Selah)."
+      ],
+      "PorBLivre": [
+        "",
+        "Até quando julgareis injustamente, e favoreceis a aparência dos perversos? (Selá)"
+      ],
+      "PorNVA": [
+        "",
+        "Até quando vós julgareis injustamente e mostrareis favoritismo aos ímpios? Interlúdio"
+      ]
+    },
+    "references": {
+      "VulgClementine": "81:1",
+      "Wycliffe": "81:1",
+      "DRC": "81:1",
+      "PorFigueiredo": "81:1"
+    },
+    "occurrences": {
+      "source": [
+        1
+      ],
+      "VulgClementine": [
+        1
+      ],
+      "Wycliffe": [
+        1
+      ],
+      "Geneva1599": [
+        1
+      ],
+      "DRC": [
+        1
+      ],
+      "KJV": [
+        1
+      ],
+      "RV": [
+        1
+      ],
+      "ASV": [
+        1
+      ],
+      "WEB": [
+        1
+      ],
+      "PorAlmeida1911": [
+        1
+      ],
+      "PorBLivre": [
+        1
+      ],
+      "PorNVA": [
+        1
+      ],
+      "PorAlmeida": [
+        1
+      ],
+      "PorFigueiredo": [
+        1
+      ]
+    }
+  },
+  {
+    "id": "Jn1.1",
+    "concept": "god",
+    "ref": {
+      "en": "John 1:1",
+      "pt": "João 1:1"
+    },
+    "lemma": "θεός",
+    "roman": "Theos",
+    "strong": "G2316",
+    "source": "SBLGNT",
+    "tokens": [
+      [
+        "Ἐν",
+        "ἐν",
+        "--------"
+      ],
+      [
+        "ἀρχῇ",
+        "ἀρχή",
+        "----DSF-"
+      ],
+      [
+        "ἦν",
+        "εἰμί",
+        "3IAI-S--"
+      ],
+      [
+        "ὁ",
+        "ὁ",
+        "----NSM-"
+      ],
+      [
+        "λόγος,",
+        "λόγος",
+        "----NSM-"
+      ],
+      [
+        "καὶ",
+        "καί",
+        "--------"
+      ],
+      [
+        "ὁ",
+        "ὁ",
+        "----NSM-"
+      ],
+      [
+        "λόγος",
+        "λόγος",
+        "----NSM-"
+      ],
+      [
+        "ἦν",
+        "εἰμί",
+        "3IAI-S--"
+      ],
+      [
+        "πρὸς",
+        "πρός",
+        "--------"
+      ],
+      [
+        "τὸν",
+        "ὁ",
+        "----ASM-"
+      ],
+      [
+        "θεόν,",
+        "θεός",
+        "----ASM-"
+      ],
+      [
+        "καὶ",
+        "καί",
+        "--------"
+      ],
+      [
+        "θεὸς",
+        "θεός",
+        "----NSM-"
+      ],
+      [
+        "ἦν",
+        "εἰμί",
+        "3IAI-S--"
+      ],
+      [
+        "ὁ",
+        "ὁ",
+        "----NSM-"
+      ],
+      [
+        "λόγος.",
+        "λόγος",
+        "----NSM-"
+      ]
+    ],
+    "verses": {
+      "source": "Ἐν ἀρχῇ ἦν ὁ λόγος, καὶ ὁ λόγος ἦν πρὸς τὸν θεόν, καὶ θεὸς ἦν ὁ λόγος.",
+      "VulgClementine": "In principio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum.",
+      "Wycliffe": "In the bigynnyng was the word, and the word was at God, and God was the word.",
+      "Tyndale": "In the beginnynge was the worde and the worde was with God: and the worde was God.",
+      "Geneva1599": "In the beginning was that Word, and that Word was with God, and that Word was God.",
+      "DRC": "In the beginning was the Word: and the Word was with God: and the Word was God.",
+      "KJV": "In the beginning was the Word, and the Word was with God, and the Word was God.",
+      "RV": "In the beginning was the Word, and the Word was with God, and the Word was God.",
+      "ASV": "In the beginning was the Word, and the Word was with God, and the Word was God.",
+      "WEB": "In the beginning was the Word, and the Word was with God, and the Word was God.",
+      "PorAlmeida1911": "No principio era o Verbo, e o Verbo estava com Deus, e o Verbo era Deus.",
+      "PorBLivre": "No princípio era a Palavra, e a Palavra estava junto de Deus, e a Palavra era Deus.",
+      "PorNVA": "No princípio Aquele que é a Palavra já existia; e a Palavra estava com Deus; e a Palavra era Deus.",
+      "PorAlmeida": "No principio era a Palavra, e a Palavra estava junto de Deus, e a Palavra era Deus.",
+      "PorFigueiredo": "No principio era o Verbo, e o Verbo estava com Deos, e o Verbo era Deos."
+    },
+    "context": {
+      "Wycliffe": [
+        "",
+        "This was in the bigynnyng at God."
+      ],
+      "Tyndale": [
+        "",
+        "The same was in the beginnynge with God."
+      ],
+      "Geneva1599": [
+        "",
+        "This same was in the beginning with God."
+      ],
+      "DRC": [
+        "",
+        "The same was in the beginning with God."
+      ],
+      "KJV": [
+        "",
+        "The same was in the beginning with God."
+      ],
+      "RV": [
+        "",
+        "The same was in the beginning with God."
+      ],
+      "ASV": [
+        "",
+        "The same was in the beginning with God."
+      ],
+      "WEB": [
+        "",
+        "The same was in the beginning with God."
+      ],
+      "PorAlmeida1911": [
+        "",
+        "Elle estava no principio com Deus."
+      ],
+      "PorBLivre": [
+        "",
+        "Esta estava no princípio junto de Deus."
+      ],
+      "PorNVA": [
+        "",
+        "Ele estava desde o princípio com Deus."
+      ]
+    },
+    "occurrences": {
+      "source": [
+        1
+      ],
+      "VulgClementine": [
+        1
+      ],
+      "Wycliffe": [
+        1
+      ],
+      "Tyndale": [
+        1
+      ],
+      "Geneva1599": [
+        1
+      ],
+      "DRC": [
+        1
+      ],
+      "KJV": [
+        1
+      ],
+      "RV": [
+        1
+      ],
+      "ASV": [
+        1
+      ],
+      "WEB": [
+        1
+      ],
+      "PorAlmeida1911": [
+        1
+      ],
+      "PorBLivre": [
+        1
+      ],
+      "PorNVA": [
+        1
+      ],
+      "PorAlmeida": [
+        1
+      ],
+      "PorFigueiredo": [
+        1
+      ]
+    }
+  },
+  {
+    "id": "Ps2.2",
+    "concept": "christ",
+    "ref": {
+      "en": "Psalm 2:2",
+      "pt": "Salmos 2:2"
+    },
+    "lemma": "מָשִׁיחַ",
+    "roman": "Mashiach",
+    "strong": "H4899",
+    "source": "WLC",
+    "tokens": [],
+    "verses": {
+      "source": "יִ֥תְיַצְּב֨וּ ׀ מַלְכֵי־אֶ֗רֶץ וְרוֹזְנִ֥ים נֽוֹסְדוּ־יָ֑חַד עַל־יְ֝הוָה וְעַל־מְשִׁיחֽוֹ׃",
+      "VulgClementine": "Astiterunt reges terræ, et principes convenerunt in unum adversus Dominum, et adversus christum ejus.",
+      "Wycliffe": "The kyngis of erthe stoden togidere; and princes camen togidere ayens the Lord, and ayens his Crist?",
+      "Tyndale": "",
+      "Geneva1599": "The Kings of the earth band themselues, and the princes are assembled together against the Lord, and against his Christ.",
+      "DRC": "The kings of the earth stood up, and the princes met together, against the Lord, and against his Christ.",
+      "KJV": "The kings of the earth set themselves, and the rulers take counsel together, against the Lord, and against his anointed, saying,",
+      "RV": "The kings of the earth set themselves, and the rulers take counsel together, against the LORD, and against his anointed, saying,",
+      "ASV": "The kings of the earth set themselves, And the rulers take counsel together, Against Jehovah, and against his anointed, saying,",
+      "WEB": "The kings of the earth take a stand, and the rulers take counsel together, against Yahweh, and against his Anointed, saying,",
+      "PorAlmeida1911": "Os reis da terra se levantam, e os principes consultam juntamente contra o Senhor e contra o seu ungido, dizendo:",
+      "PorBLivre": "Os reis da terra se levantam, e os governantes tomam conselhos reunidos contra o SENHOR, e contra seu Ungido, dizendo:",
+      "PorNVA": "Os reis da terra juntos se levantam, e os governadores se unem e conspiram contra Yahweh e contra o Seu Messias, dizendo:",
+      "PorAlmeida": "Os Reys da terra se levantaõ, e os Principes juntamente consultaõ, contra JEHOVAH, e contra seu Ungido, dizendo.",
+      "PorFigueiredo": "Os Reis da terra se oppozerão, e os Principes se ajutárão em Conselho contra o Senhor, e contra o seu Christo."
+    },
+    "context": {
+      "Wycliffe": [
+        "Whi gnastiden with teeth hethene men; and puplis thouyten veyn thingis?",
+        "Breke we the bondis of hem; and cast we awei the yok of hem fro vs."
+      ],
+      "Geneva1599": [
+        "Why doe the heathen rage, and the people murmure in vaine?",
+        "Let vs breake their bands, and cast their cordes from vs."
+      ],
+      "DRC": [
+        "Why have the Gentiles raged, and the people devised vain things?",
+        "Let us break their bonds asunder: and let us cast away their yoke from us."
+      ],
+      "KJV": [
+        "Why do the heathen rage, and the people imagine a vain thing?",
+        "Let us break their bands asunder, and cast away their cords from us."
+      ],
+      "RV": [
+        "Why do the nations rage, and the peoples imagine a vain thing?",
+        "Let us break their bands asunder, and cast away their cords from us."
+      ],
+      "ASV": [
+        "Why do the nations rage, And the peoples meditate a vain thing?",
+        "Let us break their bonds asunder, And cast away their cords from us."
+      ],
+      "WEB": [
+        "Why do the nations rage, and the peoples plot a vain thing?",
+        "“Let’s break their bonds apart, and cast their cords from us.”"
+      ],
+      "PorAlmeida1911": [
+        "Porque se amotinam as gentes, e os povos imaginam a vaidade?",
+        "Rompamos as suas ataduras, e sacudamos de nós as suas cordas."
+      ],
+      "PorBLivre": [
+        "Por que as nações se rebelam, e os povos planejam em vão?",
+        "Rompamos as correntes deles, e lancemos fora de nós as cordas deles."
+      ],
+      "PorNVA": [
+        "Por que as nações estão em rebelião e os povos conspiram em vão?",
+        "\"Vamos quebrar as algemas que eles nos colocaram e arrancar suas correntes\"."
+      ]
+    }
+  },
+  {
+    "id": "Ac4.26",
+    "concept": "christ",
+    "ref": {
+      "en": "Acts 4:26",
+      "pt": "Atos 4:26"
+    },
+    "lemma": "Χριστός",
+    "roman": "Christos",
+    "strong": "G5547",
+    "source": "SBLGNT",
+    "tokens": [
+      [
+        "παρέστησαν",
+        "παρίστημι",
+        "3AAI-P--"
+      ],
+      [
+        "οἱ",
+        "ὁ",
+        "----NPM-"
+      ],
+      [
+        "βασιλεῖς",
+        "βασιλεύς",
+        "----NPM-"
+      ],
+      [
+        "τῆς",
+        "ὁ",
+        "----GSF-"
+      ],
+      [
+        "γῆς",
+        "γῆ",
+        "----GSF-"
+      ],
+      [
+        "καὶ",
+        "καί",
+        "--------"
+      ],
+      [
+        "οἱ",
+        "ὁ",
+        "----NPM-"
+      ],
+      [
+        "ἄρχοντες",
+        "ἄρχων",
+        "----NPM-"
+      ],
+      [
+        "συνήχθησαν",
+        "συνάγω",
+        "3API-P--"
+      ],
+      [
+        "ἐπὶ",
+        "ἐπί",
+        "--------"
+      ],
+      [
+        "τὸ",
+        "ὁ",
+        "----ASN-"
+      ],
+      [
+        "αὐτὸ",
+        "αὐτός",
+        "----ASN-"
+      ],
+      [
+        "κατὰ",
+        "κατά",
+        "--------"
+      ],
+      [
+        "τοῦ",
+        "ὁ",
+        "----GSM-"
+      ],
+      [
+        "κυρίου",
+        "κύριος",
+        "----GSM-"
+      ],
+      [
+        "καὶ",
+        "καί",
+        "--------"
+      ],
+      [
+        "κατὰ",
+        "κατά",
+        "--------"
+      ],
+      [
+        "τοῦ",
+        "ὁ",
+        "----GSM-"
+      ],
+      [
+        "χριστοῦ",
+        "Χριστός",
+        "----GSM-"
+      ],
+      [
+        "αὐτοῦ.",
+        "αὐτός",
+        "----GSM-"
+      ]
+    ],
+    "verses": {
+      "source": "παρέστησαν οἱ βασιλεῖς τῆς γῆς καὶ οἱ ἄρχοντες συνήχθησαν ἐπὶ τὸ αὐτὸ κατὰ τοῦ κυρίου καὶ κατὰ τοῦ χριστοῦ αὐτοῦ.",
+      "VulgClementine": "Astiterunt reges terræ, et principes convenerunt in unum adversus Dominum, et adversus Christum ejus.",
+      "Wycliffe": "Kyngis of the erthe stoden nyy, and princis camen togidre `in to oon, ayens the Lord, and ayens his Crist.",
+      "Tyndale": "The kynges of the erth stode vp and the rulars came to gedder agaynst the Lorde and agaynst his Christ.",
+      "Geneva1599": "The Kings of the earth assembled, and the rulers came together against the Lord, and against his Christ.",
+      "DRC": "The kings of the earth stood up: and the princes assembled together against the Lord and his Christ.",
+      "KJV": "The kings of the earth stood up, and the rulers were gathered together against the Lord, and against his Christ.",
+      "RV": "The kings of the earth set themselves in array, And the rulers were gathered together, Against the Lord, and against his Anointed:",
+      "ASV": "The kings of the earth set themselves in array, And the rulers were gathered together, Against the Lord, and against his Anointed:",
+      "WEB": "The kings of the earth take a stand, and the rulers plot together, against the Lord, and against his Christ.’",
+      "PorAlmeida1911": "Levantaram-se os reis da terra, e os principes se ajuntaram á uma, contra o Senhor e contra o seu Ungido.",
+      "PorBLivre": "Os reis da terra se levantaram, e os príncipes se juntaram em um mesmo propósito contra o Senhor, e contra o seu Ungido.",
+      "PorNVA": "Os reis da terra se ajuntaram, e os governantes se reuniram contra o Senhor e contra O Seu Ungido'.",
+      "PorAlmeida": "Os Reys da terra se [juntamente] levantaraõ, e os Principes se ajuntaraõ em hum contra o Senhor, e contra seu ungido.",
+      "PorFigueiredo": "Levantarão-se os Reis da terra, e os Principes se ajuntárão em Conselho contra o Senhor, e contra o seu Christo?"
+    },
+    "context": {
+      "Wycliffe": [
+        "bi the mouth of oure fadir Dauid, thi child, Whi hethen men gnastiden with teeth togidre, and the puplis thouyten veyn thingis?",
+        "For verili Eroude and Pounce Pilat, with hethene men, and puplis of Israel, camen togidre in this citee ayens thin hooli child Jhesu,"
+      ],
+      "Tyndale": [
+        "which by the mouth of thy servaunt David hast sayd: Why dyd the hethen rage and the people immagen vayne thinges.",
+        "For of a trueth agaynst thy holy chylde Iesus whom thou hast annoynted bothe Herode and also Poncius Pylate with the Gentils and the people of Israel gaddered them selves to gedder"
+      ],
+      "Geneva1599": [
+        "Which by the mouth of thy seruant Dauid hast saide, Why did the Gentiles rage, and the people imagine vaine things?",
+        "For doutlesse, against thine holy Sonne Iesus, whome thou haddest anoynted, both Herod and Pontius Pilate, with the Gentiles and the people of Israel gathered themselues together,"
+      ],
+      "DRC": [
+        "Who, by the Holy Ghost, by the mouth of our father David, thy servant, hast said: Why did the Gentiles rage: and the people meditate vain things?",
+        "For of a truth there assembled together in this city against thy holy child Jesus, whom thou hast anointed, Herod, and Pontius Pilate, with the Gentiles and the people of Israel,"
+      ],
+      "KJV": [
+        "Who by the mouth of thy servant David hast said, Why did the heathen rage, and the people imagine vain things?",
+        "For of a truth against thy holy child Jesus, whom thou hast anointed, both Herod, and Pontius Pilate, with the Gentiles, and the people of Israel, were gathered together,"
+      ],
+      "RV": [
+        "who by the Holy Ghost, by the mouth of our father David thy servant, didst say, Why did the Gentiles rage, And the peoples imagine vain things?",
+        "for of a truth in this city against thy holy Servant Jesus, whom thou didst anoint, both Herod and Pontius Pilate, with the Gentiles and the peoples of Israel, were gathered together,"
+      ],
+      "ASV": [
+        "who by the Holy Spirit, by the mouth of our father David thy servant, didst say, Why did the Gentiles rage, And the peoples imagine vain things?",
+        "for of a truth in this city against thy holy Servant Jesus, whom thou didst anoint, both Herod and Pontius Pilate, with the Gentiles and the peoples of Israel, were gathered together,"
+      ],
+      "WEB": [
+        "who by the mouth of your servant David, said, ‘Why do the nations rage, and the peoples plot a vain thing?",
+        "“For truly, both Herod and Pontius Pilate, with the Gentiles and the people of Israel, were gathered together against your holy servant Jesus, whom you anointed,"
+      ],
+      "PorAlmeida1911": [
+        "Que disseste pela bocca de David, teu servo: Porque bramaram as gentes, e os povos pensaram coisas vãs?",
+        "Porque verdadeiramente contra o teu sancto Filho Jesus, que tu ungiste, se ajuntaram, não só Herodes, mas Poncio Pilatos, com os gentios e os povos d'Israel;"
+      ],
+      "PorBLivre": [
+        "Que pelo Espírito Santo por meio da boca de nosso pai, teu servo Davi disseste: Por que os gentios se irritam, e os povos gastam seus pensamentos em coisas vãs?",
+        "Porque verdadeiramente contra teu Santo Filho Jesus, ao qual tu ungiste, se ajuntaram, tanto Herodes, como Pôncio Pilatos, com os gentios e os povos de Israel."
+      ],
+      "PorNVA": [
+        "Tu que, pelo Espírito Santo, pela boca do nosso pai Davi, Seu servo, disseste: 'Por que as nações dos gentios se iram, e os povos imaginam coisas vãs?",
+        "De fato, ambos, Herodes e Pôncio Pilatos, junto com os gentios e o povo de Israel, reunidos nesta cidade contra Teu Santo Servo, Jesus, a quem Tu ungistes."
+      ]
+    }
+  },
+  {
+    "id": "Jn1.41",
+    "concept": "christ",
+    "ref": {
+      "en": "John 1:41",
+      "pt": "João 1:41"
+    },
+    "lemma": "Μεσσίας",
+    "roman": "Messias",
+    "strong": "G3323",
+    "source": "SBLGNT",
+    "tokens": [
+      [
+        "εὑρίσκει",
+        "εὑρίσκω",
+        "3PAI-S--"
+      ],
+      [
+        "οὗτος",
+        "οὗτος",
+        "----NSM-"
+      ],
+      [
+        "πρῶτον",
+        "πρῶτος",
+        "----ASN-"
+      ],
+      [
+        "τὸν",
+        "ὁ",
+        "----ASM-"
+      ],
+      [
+        "ἀδελφὸν",
+        "ἀδελφός",
+        "----ASM-"
+      ],
+      [
+        "τὸν",
+        "ὁ",
+        "----ASM-"
+      ],
+      [
+        "ἴδιον",
+        "ἴδιος",
+        "----ASM-"
+      ],
+      [
+        "Σίμωνα",
+        "Σίμων",
+        "----ASM-"
+      ],
+      [
+        "καὶ",
+        "καί",
+        "--------"
+      ],
+      [
+        "λέγει",
+        "λέγω",
+        "3PAI-S--"
+      ],
+      [
+        "αὐτῷ·",
+        "αὐτός",
+        "----DSM-"
+      ],
+      [
+        "Εὑρήκαμεν",
+        "εὑρίσκω",
+        "1XAI-P--"
+      ],
+      [
+        "τὸν",
+        "ὁ",
+        "----ASM-"
+      ],
+      [
+        "Μεσσίαν",
+        "Μεσσίας",
+        "----ASM-"
+      ],
+      [
+        "(ὅ",
+        "ὅς",
+        "----NSN-"
+      ],
+      [
+        "ἐστιν",
+        "εἰμί",
+        "3PAI-S--"
+      ],
+      [
+        "μεθερμηνευόμενον",
+        "μεθερμηνεύω",
+        "-PPPNSN-"
+      ],
+      [
+        "χριστός).",
+        "Χριστός",
+        "----NSM-"
+      ]
+    ],
+    "verses": {
+      "source": "εὑρίσκει οὗτος πρῶτον τὸν ἀδελφὸν τὸν ἴδιον Σίμωνα καὶ λέγει αὐτῷ· Εὑρήκαμεν τὸν Μεσσίαν (ὅ ἐστιν μεθερμηνευόμενον χριστός).",
+      "VulgClementine": "Invenit hic primum fratrem suum Simonem, et dicit ei: Invenimus Messiam (quod est interpretatum Christus).",
+      "Wycliffe": "This foond first his brother Symount, and he seide to him, We han foundun Messias, that is to seie, Crist; and he ledde him to Jhesu.",
+      "Tyndale": "The same founde his brother Simon fyrst and sayde vnto him: we have founde Messias which is by interpretacion annoynted:",
+      "Geneva1599": "The same founde his brother Simon first, and said vnto him, We haue founde that Messias, which is by interpretation, that Christ.",
+      "DRC": "He findeth first his brother Simon and saith to him: We have found the Messias, which is, being interpreted, the Christ.",
+      "KJV": "He first findeth his own brother Simon, and saith unto him, We have found the Messias, which is, being interpreted, the Christ.",
+      "RV": "He findeth first his own brother Simon, and saith unto him, We have found the Messiah (which is, being interpreted, Christ).",
+      "ASV": "He findeth first his own brother Simon, and saith unto him, We have found the Messiah (which is, being interpreted, Christ).",
+      "WEB": "He first found his own brother, Simon, and said to him, “We have found the Messiah!” (which is, being interpreted, Christ).",
+      "PorAlmeida1911": "Este achou primeiro a seu irmão Simão, e disse-lhe: Já achámos o Messias (que, traduzido, é o Christo).",
+      "PorBLivre": "Este achou primeiro a seu irmão Simão, e disse-lhe: Já achamos ao Messias(que traduzido, é o Cristo).",
+      "PorNVA": "Ele encontrou primeiro seu próprio irmão, Simão, e lhe disse: \"Encontramos o Messias\" (que traduzido significa 'Cristo').",
+      "PorAlmeida": "Este achou primeiro a seu irmaõ, e disselhe: Ja achamos a o Messias, que declarado, he o Christo.",
+      "PorFigueiredo": "Este encontrou primeiro a seu irmão Simão, e lhe disse: Temos achado ao Messias: (que quer dizer o Christo.)"
+    },
+    "context": {
+      "Wycliffe": [
+        "And Andrewe, the brother of Symount Petir, was oon of the tweyne, that herden of Joon, and hadden sued hym.",
+        "And Jhesus bihelde hym, and seide, Thou art Symount, the sone of Johanna; thou schalt be clepid Cefas, that is to seie, Petre."
+      ],
+      "Tyndale": [
+        "One of the two which hearde Iohn speake and folowed Iesus was Andrew Simon Peters brother.",
+        "and brought him to Iesus. And Iesus behelde him and sayde: thou arte Simon the sonne of Ionas thou shalt be called Cephas: which is by interpretacion a stone."
+      ],
+      "Geneva1599": [
+        "Andrew, Simon Peters brother, was one of the two which had heard it of Iohn, and that followed him.",
+        "And he brought him to Iesus. And Iesus behelde him, and saide, Thou art Simon the sonne of Iona: thou shalt be called Cephas, which is by interpretation, a stone."
+      ],
+      "DRC": [
+        "And Andrew, the brother of Simon Peter, was one of the two who had heard of John and followed him.",
+        "And he brought him to Jesus. And Jesus looking upon him, said: Thou art Simon the son of Jona. Thou shalt be called Cephas, which is interpreted Peter."
+      ],
+      "KJV": [
+        "One of the two which heard John speak, and followed him, was Andrew, Simon Peter’s brother.",
+        "And he brought him to Jesus. And when Jesus beheld him, he said, Thou art Simon the son of Jona: thou shalt be called Cephas, which is by interpretation, A stone."
+      ],
+      "RV": [
+        "One of the two that heard John speak, and followed him, was Andrew, Simon Peter’s brother.",
+        "He brought him unto Jesus. Jesus looked upon him, and said, Thou art Simon the son of John: thou shalt be called Cephas (which is by interpretation, Peter)."
+      ],
+      "ASV": [
+        "One of the two that heard John speak, and followed him, was Andrew, Simon Peter’s brother.",
+        "He brought him unto Jesus. Jesus looked upon him, and said, Thou art Simon the son of John: thou shalt be called Cephas (which is by interpretation, Peter)."
+      ],
+      "WEB": [
+        "One of the two who heard John and followed him was Andrew, Simon Peter’s brother.",
+        "He brought him to Jesus. Jesus looked at him and said, “You are Simon the son of Jonah. You shall be called Cephas” (which is by interpretation, Peter)."
+      ],
+      "PorAlmeida1911": [
+        "Era André, irmão de Simão Pedro, um dos dois que ouviram aquillo de João, e o haviam seguido.",
+        "E levou-o a Jesus. E, olhando Jesus para elle, disse: Tu és Simão, filho de Jonas; tu serás chamado Cephas (que quer dizer Pedro)."
+      ],
+      "PorBLivre": [
+        "Era André, o irmão de Simão Pedro, um dos dois que ouvira aquilo de João, e o haviam seguido.",
+        "E levou-o a Jesus. E Jesus, olhando para ele, disse: Tu és Simão, filho de Jonas; tu serás chamado Cefas. (que se traduz Pedro)."
+      ],
+      "PorNVA": [
+        "André, irmão de Simão Pedro, era um dos que ouviram João falar e seguiram a Jesus.",
+        "Ele o levou a Jesus. Olhando para ele, Jesus lhe disse: \"Tu és Simão, filho de João. Serás chamado Cefas (que quer dizer 'Pedro')\"."
+      ]
+    },
+    "references": {
+      "PorAlmeida": "1:42"
+    }
+  },
+  {
+    "id": "Ro1.1",
+    "concept": "christ",
+    "ref": {
+      "en": "Romans 1:1",
+      "pt": "Romanos 1:1"
+    },
+    "lemma": "Χριστός",
+    "roman": "Christos",
+    "strong": "G5547",
+    "source": "SBLGNT",
+    "tokens": [
+      [
+        "Παῦλος",
+        "Παῦλος",
+        "----NSM-"
+      ],
+      [
+        "δοῦλος",
+        "δοῦλος",
+        "----NSM-"
+      ],
+      [
+        "Χριστοῦ",
+        "Χριστός",
+        "----GSM-"
+      ],
+      [
+        "Ἰησοῦ,",
+        "Ἰησοῦς",
+        "----GSM-"
+      ],
+      [
+        "κλητὸς",
+        "κλητός",
+        "----NSM-"
+      ],
+      [
+        "ἀπόστολος,",
+        "ἀπόστολος",
+        "----NSM-"
+      ],
+      [
+        "ἀφωρισμένος",
+        "ἀφορίζω",
+        "-XPPNSM-"
+      ],
+      [
+        "εἰς",
+        "εἰς",
+        "--------"
+      ],
+      [
+        "εὐαγγέλιον",
+        "εὐαγγέλιον",
+        "----ASN-"
+      ],
+      [
+        "θεοῦ",
+        "θεός",
+        "----GSM-"
+      ]
+    ],
+    "verses": {
+      "source": "Παῦλος δοῦλος Χριστοῦ Ἰησοῦ, κλητὸς ἀπόστολος, ἀφωρισμένος εἰς εὐαγγέλιον θεοῦ",
+      "VulgClementine": "Paulus, servus Jesu Christi, vocatus Apostolus, segregatus in Evangelium Dei,",
+      "Wycliffe": "Poul, the seruaunt of Jhesu Crist, clepid an apostle, departid in to the gospel of God;",
+      "Tyndale": "Paul the seruaut of Iesus Christ called to be an Apostle put a parte to preache the Gospell of God",
+      "Geneva1599": "Paul a seruant of Iesus Christ called to be an Apostle, put apart to preache the Gospel of God,",
+      "DRC": "Paul, a servant of Jesus Christ, called to be an apostle, separated unto the gospel of God.",
+      "KJV": "Paul, a servant of Jesus Christ, called to be an apostle, separated unto the gospel of God,",
+      "RV": "Paul, a servant of Jesus Christ, called to be an apostle, separated unto the gospel of God,",
+      "ASV": "Paul, a servant of Jesus Christ, called to be an apostle, separated unto the gospel of God,",
+      "WEB": "Paul, a servant of Jesus Christ, called to be an apostle, set apart for the Good News of God,",
+      "PorAlmeida1911": "Paulo, servo de Jesus Christo, chamado para apostolo, separado para o evangelho de Deus,",
+      "PorBLivre": "Paulo, servo de Cristo Jesus, chamado para ser apóstolo, separado para o evangelho de Deus,",
+      "PorNVA": "Paulo, servo de Jesus Cristo, chamado para ser apóstolo, separado para o Evangelho de Deus,",
+      "PorAlmeida": "Paulo servo Jesu Christo, chamado para Apostolo, apartado a o Euangelho de Deus,",
+      "PorFigueiredo": "PAULO, servo de Jesu Christo, chamado Apostolo, escolhido para o Evangelho de Deos,"
+    },
+    "context": {
+      "Wycliffe": [
+        "",
+        "which he hadde bihote tofore bi his profetis in holi scripturis of his sone,"
+      ],
+      "Tyndale": [
+        "",
+        "which he promysed afore by his Prophetes in the holy scriptures"
+      ],
+      "Geneva1599": [
+        "",
+        "(Which he had promised afore by his Prophetes in the holy Scriptures)"
+      ],
+      "DRC": [
+        "",
+        "Which he had promised before, by his prophets, in the holy scriptures,"
+      ],
+      "KJV": [
+        "",
+        "(Which he had promised afore by his prophets in the holy scriptures,)"
+      ],
+      "RV": [
+        "",
+        "which he promised afore by his prophets in the holy scriptures,"
+      ],
+      "ASV": [
+        "",
+        "which he promised afore through his prophets in the holy scriptures,"
+      ],
+      "WEB": [
+        "",
+        "which he promised before through his prophets in the holy Scriptures,"
+      ],
+      "PorAlmeida1911": [
+        "",
+        "Que antes havia promettido pelos seus prophetas nas sanctas escripturas,"
+      ],
+      "PorBLivre": [
+        "",
+        "que antes havia prometido por meio dos seus profetas nas santas Escrituras,"
+      ],
+      "PorNVA": [
+        "",
+        "o qual Ele prometeu previamente por intermédio dos Seus profetas nas Escrituras Sagradas,"
       ]
     }
   }

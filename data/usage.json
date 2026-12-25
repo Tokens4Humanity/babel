@@ -1,42 +1,173 @@
 {
   "ekklesia": {
-    "title": {"en":"What has ἐκκλησία meant in Greek?", "pt":"Que sentidos teve ἐκκλησία em grego?"},
-    "examples":[
+    "title": {
+      "en": "What has ἐκκλησία meant in Greek?",
+      "pt": "Que sentidos teve ἐκκλησία em grego?"
+    },
+    "examples": [
       {
-        "ref":{"en":"Thucydides 2.22.1 · Classical Greek","pt":"Tucídides 2.22.1 · Grego clássico"},
-        "quote":"ἐκκλησίαν τε οὐκ ἐποίει",
-        "term":"ἐκκλησίαν",
-        "url":"https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0003.tlg001.perseus-grc2%3A2.22.1/",
-        "en":"Pericles refrains from calling a civic assembly.",
-        "pt":"Péricles evita convocar a assembleia dos cidadãos."
+        "ref": {
+          "en": "Thucydides 2.22.1 · Classical Greek",
+          "pt": "Tucídides 2.22.1 · Grego clássico"
+        },
+        "quote": "ἐκκλησίαν τε οὐκ ἐποίει",
+        "term": "ἐκκλησίαν",
+        "url": "https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0003.tlg001.perseus-grc2%3A2.22.1/",
+        "en": "Pericles refrains from calling a civic assembly.",
+        "pt": "Péricles evita convocar a assembleia dos cidadãos."
       },
       {
-        "ref":{"en":"Acts 19:32 · Koine Greek","pt":"Atos 19:32 · Grego koiné"},
-        "quote":"ἦν γὰρ ἡ ἐκκλησία συγκεχυμένη",
-        "term":"ἐκκλησία",
-        "passage":"Ac19.32",
-        "en":"The gathering is in confusion. Most people do not know why they have come.",
-        "pt":"A reunião está tumultuada. A maioria nem sabe por que se reuniu."
+        "ref": {
+          "en": "Acts 19:32 · Koine Greek",
+          "pt": "Atos 19:32 · Grego koiné"
+        },
+        "quote": "ἦν γὰρ ἡ ἐκκλησία συγκεχυμένη",
+        "term": "ἐκκλησία",
+        "passage": "Ac19.32",
+        "en": "The gathering is in confusion. Most people do not know why they have come.",
+        "pt": "A reunião está tumultuada. A maioria nem sabe por que se reuniu."
       },
       {
-        "ref":{"en":"Matthew 16:18 · Koine Greek","pt":"Mateus 16:18 · Grego koiné"},
-        "quote":"οἰκοδομήσω μου τὴν ἐκκλησίαν",
-        "term":"ἐκκλησίαν",
-        "passage":"Mt16.18",
-        "en":"Jesus speaks of building a community he calls his own.",
-        "pt":"Jesus fala de edificar uma comunidade que chama de sua."
+        "ref": {
+          "en": "Matthew 16:18 · Koine Greek",
+          "pt": "Mateus 16:18 · Grego koiné"
+        },
+        "quote": "οἰκοδομήσω μου τὴν ἐκκλησίαν",
+        "term": "ἐκκλησίαν",
+        "passage": "Mt16.18",
+        "en": "Jesus speaks of building a community he calls his own.",
+        "pt": "Jesus fala de edificar uma comunidade que chama de sua."
       },
       {
-        "ref":{"en":"Greek Constitution · Article 3 · 2019 text","pt":"Constituição grega · Artigo 3º · Texto de 2019"},
-        "quote":"Η Ορθόδοξη Εκκλησία της Ελλάδας",
-        "term":"Εκκλησία",
-        "language":"el",
-        "url":"https://www.hellenicparliament.gr/UserFiles/8c3e9046-78fb-48f4-bd82-bbba28ca1ef5/2019_%CE%A3%CE%A5%CE%9D%CE%A4%CE%91%CE%93%CE%9C%CE%91_12.3_21_2020_%CE%A4%CE%95%CE%9B%CE%99%CE%9A%CE%9F.pdf#page=28",
-        "en":"The constitution names the Orthodox Church of Greece and describes its governance.",
-        "pt":"A Constituição cita a Igreja Ortodoxa da Grécia e descreve como ela é governada."
+        "ref": {
+          "en": "Greek Constitution · Article 3 · 2019 text",
+          "pt": "Constituição grega · Artigo 3º · Texto de 2019"
+        },
+        "quote": "Η Ορθόδοξη Εκκλησία της Ελλάδας",
+        "term": "Εκκλησία",
+        "language": "el",
+        "url": "https://www.hellenicparliament.gr/UserFiles/8c3e9046-78fb-48f4-bd82-bbba28ca1ef5/2019_%CE%A3%CE%A5%CE%9D%CE%A4%CE%91%CE%93%CE%9C%CE%91_12.3_21_2020_%CE%A4%CE%95%CE%9B%CE%99%CE%9A%CE%9F.pdf#page=28",
+        "en": "The constitution names the Orthodox Church of Greece and describes its governance.",
+        "pt": "A Constituição cita a Igreja Ortodoxa da Grécia e descreve como ela é governada."
       }
     ],
-    "en":"Two uses already coexist in the New Testament. Genre matters here too. A history, a Gospel and a constitution describe different kinds of groups. These examples cannot date the disappearance of a sense.",
-    "pt":"Dois usos já coexistem no Novo Testamento. O gênero textual também importa. Um relato histórico, um evangelho e uma constituição descrevem grupos diferentes. Esses exemplos não permitem datar o desaparecimento de um sentido."
+    "en": "Two uses already coexist in the New Testament. Genre matters here too. A history, a Gospel and a constitution describe different kinds of groups. These examples cannot date the disappearance of a sense.",
+    "pt": "Dois usos já coexistem no Novo Testamento. O gênero textual também importa. Um relato histórico, um evangelho e uma constituição descrevem grupos diferentes. Esses exemplos não permitem datar o desaparecimento de um sentido."
+  },
+  "god": {
+    "title": {
+      "en": "YHWH, Adonai and adoni · What is written?",
+      "pt": "YHWH, Adonai e adoni · O que está escrito?"
+    },
+    "examples": [
+      {
+        "ref": {
+          "en": "Psalm 110:1",
+          "pt": "Salmos 110:1"
+        },
+        "passage": "Ps110.1",
+        "quote": "לְדָוִ֗ד מִ֫זְמ֥וֹר נְאֻ֤ם יְהוָ֨ה ׀ לַֽאדֹנִ֗י שֵׁ֥ב לִֽימִינִ֑י עַד־אָשִׁ֥ית אֹ֝יְבֶ֗יךָ הֲדֹ֣ם לְרַגְלֶֽיךָ׃",
+        "term": "יְהוָ֨ה",
+        "language": "he",
+        "en": "YHWH speaks to “my lord” (adoni). In Jewish liturgical reading, the reader may say Adonai where the text has YHWH.",
+        "pt": "YHWH se dirige a “meu senhor” (adoni). Na leitura litúrgica judaica, pode-se dizer Adonai onde está escrito YHWH.",
+        "url": "https://biblehub.com/interlinear/psalms/110-1.htm"
+      },
+      {
+        "ref": {
+          "en": "Psalm 110:5",
+          "pt": "Salmos 110:5"
+        },
+        "language": "he",
+        "term": "אֲדֹנָ֥י",
+        "passage": "Ps110.5",
+        "quote": "אֲדֹנָ֥י עַל־יְמִֽינְךָ֑ מָחַ֖ץ בְּיוֹם־אַפּ֣וֹ מְלָכִֽים׃",
+        "en": "Here the Hebrew text actually spells out Adonai. Compare the first word with the highlighted name in verse 1.",
+        "pt": "Aqui o hebraico traz a palavra Adonai. Compare a primeira palavra com o nome destacado no versículo 1.",
+        "url": "https://biblehub.com/interlinear/psalms/110-5.htm"
+      },
+      {
+        "ref": {
+          "en": "Acts 2:34",
+          "pt": "Atos 2:34"
+        },
+        "passage": "Ac2.34",
+        "quote": "οὐ γὰρ Δαυὶδ ἀνέβη εἰς τοὺς οὐρανούς, λέγει δὲ αὐτός· Εἶπεν ὁ κύριος τῷ κυρίῳ μου· Κάθου ἐκ δεξιῶν μου,",
+        "term": "κύριος",
+        "language": "grc",
+        "en": "The Greek quotation uses kyrios for the speaker and kyriō for the one addressed. The chart follows the speaker.",
+        "pt": "Na citação grega, kyrios indica quem fala e kyriō, a quem se dirige. O gráfico acompanha quem fala."
+      },
+      {
+        "ref": {
+          "en": "Latin Psalm 109:1 · Clementine Vulgate",
+          "pt": "Salmo 109:1 em latim · Vulgata Clementina"
+        },
+        "passage": "Ps110.1",
+        "edition": "VulgClementine",
+        "term": "Dominus",
+        "language": "la",
+        "quote": "Dixit Dominus Domino meo: Sede a dextris meis,",
+        "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=VulgClementine",
+        "en": "The Latin uses Dominus for the speaker and Domino meo for “to my lord”. The numbering differs from the Hebrew.",
+        "pt": "O latim usa Dominus para quem fala e Domino meo para “ao meu senhor”. A numeração difere da hebraica."
+      }
+    ],
+    "en": "In 2008 the Vatican directed Catholic liturgical translators to use the local equivalent of “Lord” for YHWH. The rule concerns worship. Earlier translations already used this convention.",
+    "pt": "Em 2008, o Vaticano orientou os tradutores da liturgia católica a usar o equivalente de “Senhor” para YHWH. A orientação vale para a liturgia. Traduções mais antigas já seguiam essa prática.",
+    "sources": [
+      {
+        "title": "Sefaria · The Tetragrammaton",
+        "url": "https://www.sefaria.org/Genesis.2.7?lang2=en&namedEntity=the-tetragrammaton&namedEntityText=%D7%99%D7%94%D7%95%D7%94&with=Lexicon"
+      },
+      {
+        "title": "USCCB · The Name of God in the Liturgy · 2008",
+        "url": "https://www.usccb.org/prayer-and-worship/the-mass/frequently-asked-questions/the-name-of-god-in-the-liturgy"
+      }
+    ]
+  },
+  "christ": {
+    "title": {
+      "en": "A title, a name or an honorific?",
+      "pt": "Título, nome ou forma de tratamento?"
+    },
+    "examples": [
+      {
+        "ref": {
+          "en": "John 1:41",
+          "pt": "João 1:41"
+        },
+        "passage": "Jn1.41",
+        "quote": "εὑρίσκει οὗτος πρῶτον τὸν ἀδελφὸν τὸν ἴδιον Σίμωνα καὶ λέγει αὐτῷ· Εὑρήκαμεν τὸν Μεσσίαν (ὅ ἐστιν μεθερμηνευόμενον χριστός).",
+        "term": "Μεσσίαν",
+        "language": "grc",
+        "en": "John supplies a translation within the sentence. The chart tracks the word he explains, Messias. His explanation is Christos.",
+        "pt": "João oferece uma tradução na própria frase. O gráfico acompanha a palavra que ele explica, Messias. A explicação é Christos."
+      },
+      {
+        "ref": {
+          "en": "Romans 1:1",
+          "pt": "Romanos 1:1"
+        },
+        "passage": "Ro1.1",
+        "quote": "Παῦλος δοῦλος Χριστοῦ Ἰησοῦ, κλητὸς ἀπόστολος, ἀφωρισμένος εἰς εὐαγγέλιον θεοῦ",
+        "term": "Χριστοῦ",
+        "language": "grc",
+        "en": "The Greek edition used here places Christ before Jesus. Read the opening of the letter aloud in both orders. Does the emphasis change?",
+        "pt": "Nesta edição grega, Cristo vem antes de Jesus. Leia o início da carta em voz alta nas duas ordens. A ênfase muda?"
+      }
+    ],
+    "en": "The Catholic Catechism (§436) explains why “Christ” became a name for Jesus in Catholic teaching. Matthew Novenson argues that Paul used it as an honorific. These readings address different questions. Neither establishes when ordinary speakers changed their usage.",
+    "pt": "O Catecismo da Igreja Católica (§436) explica por que “Cristo” se tornou nome de Jesus na doutrina católica. Matthew Novenson propõe que Paulo usava o termo como título honorífico. As leituras tratam de questões distintas e não datam uma mudança na fala cotidiana.",
+    "sources": [
+      {
+        "title": "Catechism of the Catholic Church · §436",
+        "url": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_two/article_2/ii_christ.html"
+      },
+      {
+        "title": "Matthew V. Novenson · Christ among the Messiahs · 2012",
+        "url": "https://academic.oup.com/book/8707"
+      }
+    ]
   }
 }

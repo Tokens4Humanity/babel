@@ -5528,5 +5528,4409 @@
         }
       }
     }
+  },
+  "Ps110.1": {
+    "candidates": {
+      "VulgClementine": [
+        {
+          "word": "Dixit",
+          "offset": 15,
+          "cos": 0.21165
+        },
+        {
+          "word": "meo",
+          "offset": 36,
+          "cos": 0.19682
+        },
+        {
+          "word": "David",
+          "offset": 8,
+          "cos": 0.18258
+        }
+      ],
+      "Wycliffe": [
+        {
+          "word": "Dauith",
+          "offset": 56,
+          "cos": 0.1402
+        },
+        {
+          "word": "seide",
+          "offset": 73,
+          "cos": 0.10601
+        },
+        {
+          "word": "title",
+          "offset": 5,
+          "cos": 0.09863
+        }
+      ],
+      "Geneva1599": [
+        {
+          "word": "said",
+          "offset": 28,
+          "cos": 0.43074
+        },
+        {
+          "word": "David",
+          "offset": 12,
+          "cos": 0.13858
+        },
+        {
+          "word": "The",
+          "offset": 19,
+          "cos": 0.10655
+        }
+      ],
+      "DRC": [
+        {
+          "word": "said",
+          "offset": 28,
+          "cos": 0.39021
+        },
+        {
+          "word": "to",
+          "offset": 33,
+          "cos": 0.18301
+        },
+        {
+          "word": "David",
+          "offset": 12,
+          "cos": 0.14701
+        }
+      ],
+      "KJV": [
+        {
+          "word": "said",
+          "offset": 27,
+          "cos": 0.40474
+        },
+        {
+          "word": "David",
+          "offset": 11,
+          "cos": 0.1375
+        },
+        {
+          "word": "I",
+          "offset": 79,
+          "cos": 0.10072
+        }
+      ],
+      "RV": [
+        {
+          "word": "saith",
+          "offset": 9,
+          "cos": 0.29923
+        },
+        {
+          "word": "LORD",
+          "offset": 4,
+          "cos": 0.13623
+        },
+        {
+          "word": "The",
+          "offset": 0,
+          "cos": 0.13549
+        }
+      ],
+      "ASV": [
+        {
+          "word": "Jehovah",
+          "offset": 18,
+          "cos": 0.26233
+        },
+        {
+          "word": "saith",
+          "offset": 26,
+          "cos": 0.17682
+        },
+        {
+          "word": "David",
+          "offset": 11,
+          "cos": 0.1532
+        }
+      ],
+      "WEB": [
+        {
+          "word": "says",
+          "offset": 7,
+          "cos": 0.32134
+        },
+        {
+          "word": "to",
+          "offset": 12,
+          "cos": 0.29758
+        },
+        {
+          "word": "Yahweh",
+          "offset": 0,
+          "cos": 0.15583
+        }
+      ],
+      "PorAlmeida1911": [
+        {
+          "word": "Disse",
+          "offset": 0,
+          "cos": 0.39574
+        },
+        {
+          "word": "ao",
+          "offset": 15,
+          "cos": 0.37127
+        },
+        {
+          "word": "o",
+          "offset": 6,
+          "cos": 0.18993
+        }
+      ],
+      "PorBLivre": [
+        {
+          "word": "disse",
+          "offset": 24,
+          "cos": 0.48236
+        },
+        {
+          "word": "O",
+          "offset": 15,
+          "cos": 0.24338
+        },
+        {
+          "word": "a",
+          "offset": 30,
+          "cos": 0.22826
+        }
+      ],
+      "PorNVA": [
+        {
+          "word": "disse",
+          "offset": 22,
+          "cos": 0.39923
+        },
+        {
+          "word": "ao",
+          "offset": 28,
+          "cos": 0.27051
+        },
+        {
+          "word": "Yahweh",
+          "offset": 15,
+          "cos": 0.1535
+        }
+      ],
+      "PorAlmeida": [
+        {
+          "word": "disse",
+          "offset": 25,
+          "cos": 0.42385
+        },
+        {
+          "word": "JEHOVAH",
+          "offset": 17,
+          "cos": 0.16438
+        },
+        {
+          "word": "David",
+          "offset": 10,
+          "cos": 0.15152
+        }
+      ],
+      "PorFigueiredo": [
+        {
+          "word": "disse",
+          "offset": 9,
+          "cos": 0.38399
+        },
+        {
+          "word": "ao",
+          "offset": 15,
+          "cos": 0.31102
+        },
+        {
+          "word": "O",
+          "offset": 0,
+          "cos": 0.15037
+        }
+      ]
+    },
+    "distances": {
+      "Wycliffe": {
+        "Wycliffe": 0.0,
+        "Geneva1599": 0.07333,
+        "DRC": 0.07079,
+        "KJV": 0.07532,
+        "RV": 0.0987,
+        "ASV": 0.18262,
+        "WEB": 0.18135
+      },
+      "Geneva1599": {
+        "Wycliffe": 0.07333,
+        "Geneva1599": 0.0,
+        "DRC": 0.01744,
+        "KJV": 0.01021,
+        "RV": 0.04705,
+        "ASV": 0.13378,
+        "WEB": 0.1202
+      },
+      "DRC": {
+        "Wycliffe": 0.07079,
+        "Geneva1599": 0.01744,
+        "DRC": 0.0,
+        "KJV": 0.0171,
+        "RV": 0.06031,
+        "ASV": 0.12789,
+        "WEB": 0.12427
+      },
+      "KJV": {
+        "Wycliffe": 0.07532,
+        "Geneva1599": 0.01021,
+        "DRC": 0.0171,
+        "KJV": 0.0,
+        "RV": 0.04262,
+        "ASV": 0.11222,
+        "WEB": 0.10167
+      },
+      "RV": {
+        "Wycliffe": 0.0987,
+        "Geneva1599": 0.04705,
+        "DRC": 0.06031,
+        "KJV": 0.04262,
+        "RV": 0.0,
+        "ASV": 0.13933,
+        "WEB": 0.08226
+      },
+      "ASV": {
+        "Wycliffe": 0.18262,
+        "Geneva1599": 0.13378,
+        "DRC": 0.12789,
+        "KJV": 0.11222,
+        "RV": 0.13933,
+        "ASV": 0.0,
+        "WEB": 0.08678
+      },
+      "WEB": {
+        "Wycliffe": 0.18135,
+        "Geneva1599": 0.1202,
+        "DRC": 0.12427,
+        "KJV": 0.10167,
+        "RV": 0.08226,
+        "ASV": 0.08678,
+        "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.05601,
+        "PorNVA": 0.10578
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.05601,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.05972
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.10578,
+        "PorBLivre": 0.05972,
+        "PorNVA": 0.0
+      }
+    },
+    "control": {
+      "Wycliffe": {
+        "Wycliffe": 0.0,
+        "Geneva1599": 0.07957,
+        "DRC": 0.08075,
+        "KJV": 0.07724,
+        "RV": 0.08586,
+        "ASV": 0.0849,
+        "WEB": 0.10604
+      },
+      "Geneva1599": {
+        "Wycliffe": 0.07957,
+        "Geneva1599": 0.0,
+        "DRC": 0.02181,
+        "KJV": 0.01102,
+        "RV": 0.03481,
+        "ASV": 0.02516,
+        "WEB": 0.04713
+      },
+      "DRC": {
+        "Wycliffe": 0.08075,
+        "Geneva1599": 0.02181,
+        "DRC": 0.0,
+        "KJV": 0.02078,
+        "RV": 0.04168,
+        "ASV": 0.03666,
+        "WEB": 0.048
+      },
+      "KJV": {
+        "Wycliffe": 0.07724,
+        "Geneva1599": 0.01102,
+        "DRC": 0.02078,
+        "KJV": 0.0,
+        "RV": 0.02522,
+        "ASV": 0.02219,
+        "WEB": 0.03676
+      },
+      "RV": {
+        "Wycliffe": 0.08586,
+        "Geneva1599": 0.03481,
+        "DRC": 0.04168,
+        "KJV": 0.02522,
+        "RV": 0.0,
+        "ASV": 0.03693,
+        "WEB": 0.02698
+      },
+      "ASV": {
+        "Wycliffe": 0.0849,
+        "Geneva1599": 0.02516,
+        "DRC": 0.03666,
+        "KJV": 0.02219,
+        "RV": 0.03693,
+        "ASV": 0.0,
+        "WEB": 0.03851
+      },
+      "WEB": {
+        "Wycliffe": 0.10604,
+        "Geneva1599": 0.04713,
+        "DRC": 0.048,
+        "KJV": 0.03676,
+        "RV": 0.02698,
+        "ASV": 0.03851,
+        "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.03454,
+        "PorNVA": 0.04522
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.03454,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.01894
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.04522,
+        "PorBLivre": 0.01894,
+        "PorNVA": 0.0
+      }
+    },
+    "verse": {
+      "distances": {
+        "PorAlmeida1911": {
+          "PorAlmeida1911": 0.0,
+          "PorBLivre": 0.05448,
+          "PorNVA": 0.12157,
+          "PorAlmeida": 0.10002,
+          "PorFigueiredo": 0.04023
+        },
+        "PorBLivre": {
+          "PorAlmeida1911": 0.05448,
+          "PorBLivre": 0.0,
+          "PorNVA": 0.07787,
+          "PorAlmeida": 0.07096,
+          "PorFigueiredo": 0.08756
+        },
+        "PorNVA": {
+          "PorAlmeida1911": 0.12157,
+          "PorBLivre": 0.07787,
+          "PorNVA": 0.0,
+          "PorAlmeida": 0.05135,
+          "PorFigueiredo": 0.13092
+        },
+        "PorAlmeida": {
+          "PorAlmeida1911": 0.10002,
+          "PorBLivre": 0.07096,
+          "PorNVA": 0.05135,
+          "PorAlmeida": 0.0,
+          "PorFigueiredo": 0.10681
+        },
+        "PorFigueiredo": {
+          "PorAlmeida1911": 0.04023,
+          "PorBLivre": 0.08756,
+          "PorNVA": 0.13092,
+          "PorAlmeida": 0.10681,
+          "PorFigueiredo": 0.0
+        }
+      },
+      "control": {
+        "PorAlmeida1911": {
+          "PorAlmeida1911": 0.0,
+          "PorBLivre": 0.03876,
+          "PorNVA": 0.04655,
+          "PorAlmeida": 0.04121,
+          "PorFigueiredo": 0.02636
+        },
+        "PorBLivre": {
+          "PorAlmeida1911": 0.03876,
+          "PorBLivre": 0.0,
+          "PorNVA": 0.01466,
+          "PorAlmeida": 0.02793,
+          "PorFigueiredo": 0.052
+        },
+        "PorNVA": {
+          "PorAlmeida1911": 0.04655,
+          "PorBLivre": 0.01466,
+          "PorNVA": 0.0,
+          "PorAlmeida": 0.0293,
+          "PorFigueiredo": 0.05881
+        },
+        "PorAlmeida": {
+          "PorAlmeida1911": 0.04121,
+          "PorBLivre": 0.02793,
+          "PorNVA": 0.0293,
+          "PorAlmeida": 0.0,
+          "PorFigueiredo": 0.05391
+        },
+        "PorFigueiredo": {
+          "PorAlmeida1911": 0.02636,
+          "PorBLivre": 0.052,
+          "PorNVA": 0.05881,
+          "PorAlmeida": 0.05391,
+          "PorFigueiredo": 0.0
+        }
+      }
+    }
+  },
+  "Ps110.5": {
+    "candidates": {
+      "VulgClementine": [
+        {
+          "word": "dextris",
+          "offset": 10,
+          "cos": 0.15477
+        },
+        {
+          "word": "a",
+          "offset": 8,
+          "cos": 0.14939
+        },
+        {
+          "word": "Dominus",
+          "offset": 0,
+          "cos": 0.09263
+        }
+      ],
+      "Wycliffe": [
+        {
+          "word": "riyt",
+          "offset": 16,
+          "cos": 0.2066
+        },
+        {
+          "word": "thi",
+          "offset": 12,
+          "cos": 0.12697
+        },
+        {
+          "word": "side",
+          "offset": 21,
+          "cos": 0.11917
+        }
+      ],
+      "Geneva1599": [
+        {
+          "word": "is",
+          "offset": 15,
+          "cos": 0.22666
+        },
+        {
+          "word": "The",
+          "offset": 0,
+          "cos": 0.18674
+        },
+        {
+          "word": "Lord",
+          "offset": 4,
+          "cos": 0.11827
+        }
+      ],
+      "DRC": [
+        {
+          "word": "The",
+          "offset": 0,
+          "cos": 0.18946
+        },
+        {
+          "word": "Lord",
+          "offset": 4,
+          "cos": 0.14337
+        },
+        {
+          "word": "right",
+          "offset": 16,
+          "cos": 0.13693
+        }
+      ],
+      "KJV": [
+        {
+          "word": "The",
+          "offset": 0,
+          "cos": 0.19592
+        },
+        {
+          "word": "Lord",
+          "offset": 4,
+          "cos": 0.12328
+        },
+        {
+          "word": "right",
+          "offset": 16,
+          "cos": 0.11465
+        }
+      ],
+      "RV": [
+        {
+          "word": "The",
+          "offset": 0,
+          "cos": 0.19592
+        },
+        {
+          "word": "Lord",
+          "offset": 4,
+          "cos": 0.12328
+        },
+        {
+          "word": "right",
+          "offset": 16,
+          "cos": 0.11465
+        }
+      ],
+      "ASV": [
+        {
+          "word": "The",
+          "offset": 0,
+          "cos": 0.219
+        },
+        {
+          "word": "Lord",
+          "offset": 4,
+          "cos": 0.12509
+        },
+        {
+          "word": "right",
+          "offset": 16,
+          "cos": 0.11253
+        }
+      ],
+      "WEB": [
+        {
+          "word": "The",
+          "offset": 0,
+          "cos": 0.11081
+        },
+        {
+          "word": "your",
+          "offset": 15,
+          "cos": 0.09715
+        },
+        {
+          "word": "is",
+          "offset": 9,
+          "cos": 0.09268
+        }
+      ],
+      "PorAlmeida1911": [
+        {
+          "word": "O",
+          "offset": 0,
+          "cos": 0.16798
+        },
+        {
+          "word": "Senhor",
+          "offset": 2,
+          "cos": 0.10954
+        },
+        {
+          "word": "á",
+          "offset": 10,
+          "cos": 0.09948
+        }
+      ],
+      "PorBLivre": [
+        {
+          "word": "O",
+          "offset": 0,
+          "cos": 0.16583
+        },
+        {
+          "word": "direita",
+          "offset": 20,
+          "cos": 0.11766
+        },
+        {
+          "word": "Senhor",
+          "offset": 2,
+          "cos": 0.09639
+        }
+      ],
+      "PorNVA": [
+        {
+          "word": "O",
+          "offset": 0,
+          "cos": 0.15465
+        },
+        {
+          "word": "Senhor",
+          "offset": 2,
+          "cos": 0.08988
+        },
+        {
+          "word": "direita",
+          "offset": 25,
+          "cos": 0.07905
+        }
+      ],
+      "PorAlmeida": [
+        {
+          "word": "O",
+          "offset": 0,
+          "cos": 0.20706
+        },
+        {
+          "word": "Senhor",
+          "offset": 2,
+          "cos": 0.12238
+        },
+        {
+          "word": "á",
+          "offset": 14,
+          "cos": 0.10859
+        }
+      ],
+      "PorFigueiredo": [
+        {
+          "word": "O",
+          "offset": 0,
+          "cos": 0.15012
+        },
+        {
+          "word": "Senhor",
+          "offset": 2,
+          "cos": 0.13056
+        },
+        {
+          "word": "direita",
+          "offset": 24,
+          "cos": 0.11156
+        }
+      ]
+    },
+    "distances": {
+      "Wycliffe": {
+        "Wycliffe": 0.0,
+        "Geneva1599": 0.03934,
+        "DRC": 0.03617,
+        "KJV": 0.03837,
+        "RV": 0.03912,
+        "ASV": 0.05153,
+        "WEB": 0.06182
+      },
+      "Geneva1599": {
+        "Wycliffe": 0.03934,
+        "Geneva1599": 0.0,
+        "DRC": 0.02542,
+        "KJV": 0.01819,
+        "RV": 0.02437,
+        "ASV": 0.03502,
+        "WEB": 0.0472
+      },
+      "DRC": {
+        "Wycliffe": 0.03617,
+        "Geneva1599": 0.02542,
+        "DRC": 0.0,
+        "KJV": 0.01247,
+        "RV": 0.01344,
+        "ASV": 0.03036,
+        "WEB": 0.04047
+      },
+      "KJV": {
+        "Wycliffe": 0.03837,
+        "Geneva1599": 0.01819,
+        "DRC": 0.01247,
+        "KJV": 0.0,
+        "RV": 0.0092,
+        "ASV": 0.02186,
+        "WEB": 0.03855
+      },
+      "RV": {
+        "Wycliffe": 0.03912,
+        "Geneva1599": 0.02437,
+        "DRC": 0.01344,
+        "KJV": 0.0092,
+        "RV": 0.0,
+        "ASV": 0.02111,
+        "WEB": 0.0354
+      },
+      "ASV": {
+        "Wycliffe": 0.05153,
+        "Geneva1599": 0.03502,
+        "DRC": 0.03036,
+        "KJV": 0.02186,
+        "RV": 0.02111,
+        "ASV": 0.0,
+        "WEB": 0.02438
+      },
+      "WEB": {
+        "Wycliffe": 0.06182,
+        "Geneva1599": 0.0472,
+        "DRC": 0.04047,
+        "KJV": 0.03855,
+        "RV": 0.0354,
+        "ASV": 0.02438,
+        "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.01611,
+        "PorNVA": 0.02334
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.01611,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.02259
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.02334,
+        "PorBLivre": 0.02259,
+        "PorNVA": 0.0
+      }
+    },
+    "control": {
+      "Wycliffe": {
+        "Wycliffe": 0.0,
+        "Geneva1599": 0.05798,
+        "DRC": 0.05299,
+        "KJV": 0.05854,
+        "RV": 0.05461,
+        "ASV": 0.06601,
+        "WEB": 0.07441
+      },
+      "Geneva1599": {
+        "Wycliffe": 0.05798,
+        "Geneva1599": 0.0,
+        "DRC": 0.03537,
+        "KJV": 0.02508,
+        "RV": 0.0276,
+        "ASV": 0.03215,
+        "WEB": 0.04416
+      },
+      "DRC": {
+        "Wycliffe": 0.05299,
+        "Geneva1599": 0.03537,
+        "DRC": 0.0,
+        "KJV": 0.01486,
+        "RV": 0.01412,
+        "ASV": 0.03022,
+        "WEB": 0.0419
+      },
+      "KJV": {
+        "Wycliffe": 0.05854,
+        "Geneva1599": 0.02508,
+        "DRC": 0.01486,
+        "KJV": 0.0,
+        "RV": 0.01115,
+        "ASV": 0.02004,
+        "WEB": 0.03414
+      },
+      "RV": {
+        "Wycliffe": 0.05461,
+        "Geneva1599": 0.0276,
+        "DRC": 0.01412,
+        "KJV": 0.01115,
+        "RV": 0.0,
+        "ASV": 0.01991,
+        "WEB": 0.03085
+      },
+      "ASV": {
+        "Wycliffe": 0.06601,
+        "Geneva1599": 0.03215,
+        "DRC": 0.03022,
+        "KJV": 0.02004,
+        "RV": 0.01991,
+        "ASV": 0.0,
+        "WEB": 0.02828
+      },
+      "WEB": {
+        "Wycliffe": 0.07441,
+        "Geneva1599": 0.04416,
+        "DRC": 0.0419,
+        "KJV": 0.03414,
+        "RV": 0.03085,
+        "ASV": 0.02828,
+        "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.01971,
+        "PorNVA": 0.02681
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.01971,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.02594
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.02681,
+        "PorBLivre": 0.02594,
+        "PorNVA": 0.0
+      }
+    },
+    "verse": {
+      "distances": {
+        "PorAlmeida1911": {
+          "PorAlmeida1911": 0.0,
+          "PorBLivre": 0.01001,
+          "PorNVA": 0.01524,
+          "PorAlmeida": 0.02136,
+          "PorFigueiredo": 0.03337
+        },
+        "PorBLivre": {
+          "PorAlmeida1911": 0.01001,
+          "PorBLivre": 0.0,
+          "PorNVA": 0.01472,
+          "PorAlmeida": 0.02144,
+          "PorFigueiredo": 0.02879
+        },
+        "PorNVA": {
+          "PorAlmeida1911": 0.01524,
+          "PorBLivre": 0.01472,
+          "PorNVA": 0.0,
+          "PorAlmeida": 0.02516,
+          "PorFigueiredo": 0.0255
+        },
+        "PorAlmeida": {
+          "PorAlmeida1911": 0.02136,
+          "PorBLivre": 0.02144,
+          "PorNVA": 0.02516,
+          "PorAlmeida": 0.0,
+          "PorFigueiredo": 0.03405
+        },
+        "PorFigueiredo": {
+          "PorAlmeida1911": 0.03337,
+          "PorBLivre": 0.02879,
+          "PorNVA": 0.0255,
+          "PorAlmeida": 0.03405,
+          "PorFigueiredo": 0.0
+        }
+      },
+      "control": {
+        "PorAlmeida1911": {
+          "PorAlmeida1911": 0.0,
+          "PorBLivre": 0.01682,
+          "PorNVA": 0.01919,
+          "PorAlmeida": 0.03103,
+          "PorFigueiredo": 0.03651
+        },
+        "PorBLivre": {
+          "PorAlmeida1911": 0.01682,
+          "PorBLivre": 0.0,
+          "PorNVA": 0.02244,
+          "PorAlmeida": 0.02542,
+          "PorFigueiredo": 0.02746
+        },
+        "PorNVA": {
+          "PorAlmeida1911": 0.01919,
+          "PorBLivre": 0.02244,
+          "PorNVA": 0.0,
+          "PorAlmeida": 0.03203,
+          "PorFigueiredo": 0.03021
+        },
+        "PorAlmeida": {
+          "PorAlmeida1911": 0.03103,
+          "PorBLivre": 0.02542,
+          "PorNVA": 0.03203,
+          "PorAlmeida": 0.0,
+          "PorFigueiredo": 0.03518
+        },
+        "PorFigueiredo": {
+          "PorAlmeida1911": 0.03651,
+          "PorBLivre": 0.02746,
+          "PorNVA": 0.03021,
+          "PorAlmeida": 0.03518,
+          "PorFigueiredo": 0.0
+        }
+      }
+    }
+  },
+  "Ac2.34": {
+    "candidates": {
+      "VulgClementine": [
+        {
+          "word": "Dominus",
+          "offset": 58,
+          "cos": 0.20686
+        },
+        {
+          "word": "ipse",
+          "offset": 46,
+          "cos": 0.1162
+        },
+        {
+          "word": "meis",
+          "offset": 93,
+          "cos": 0.08162
+        }
+      ],
+      "Wycliffe": [
+        {
+          "word": "The",
+          "offset": 49,
+          "cos": 0.37725
+        },
+        {
+          "word": "Lord",
+          "offset": 53,
+          "cos": 0.26617
+        },
+        {
+          "word": "Lord",
+          "offset": 70,
+          "cos": 0.2581
+        }
+      ],
+      "Tyndale": [
+        {
+          "word": "my",
+          "offset": 71,
+          "cos": 0.16713
+        },
+        {
+          "word": "he",
+          "offset": 42,
+          "cos": 0.16314
+        },
+        {
+          "word": "The",
+          "offset": 52,
+          "cos": 0.16247
+        }
+      ],
+      "Geneva1599": [
+        {
+          "word": "The",
+          "offset": 53,
+          "cos": 0.31917
+        },
+        {
+          "word": "Lord",
+          "offset": 73,
+          "cos": 0.21175
+        },
+        {
+          "word": "Lord",
+          "offset": 57,
+          "cos": 0.16394
+        }
+      ],
+      "DRC": [
+        {
+          "word": "The",
+          "offset": 57,
+          "cos": 0.20702
+        },
+        {
+          "word": "Lord",
+          "offset": 77,
+          "cos": 0.15114
+        },
+        {
+          "word": "my",
+          "offset": 74,
+          "cos": 0.13218
+        }
+      ],
+      "KJV": [
+        {
+          "word": "The",
+          "offset": 66,
+          "cos": 0.26132
+        },
+        {
+          "word": "Lord",
+          "offset": 88,
+          "cos": 0.17094
+        },
+        {
+          "word": "my",
+          "offset": 85,
+          "cos": 0.16388
+        }
+      ],
+      "RV": [
+        {
+          "word": "The",
+          "offset": 63,
+          "cos": 0.25845
+        },
+        {
+          "word": "Lord",
+          "offset": 85,
+          "cos": 0.17717
+        },
+        {
+          "word": "my",
+          "offset": 82,
+          "cos": 0.17287
+        }
+      ],
+      "ASV": [
+        {
+          "word": "The",
+          "offset": 63,
+          "cos": 0.25845
+        },
+        {
+          "word": "Lord",
+          "offset": 85,
+          "cos": 0.17717
+        },
+        {
+          "word": "my",
+          "offset": 82,
+          "cos": 0.17287
+        }
+      ],
+      "WEB": [
+        {
+          "word": "Lord",
+          "offset": 84,
+          "cos": 0.14393
+        },
+        {
+          "word": "Lord",
+          "offset": 68,
+          "cos": 0.1254
+        },
+        {
+          "word": "my",
+          "offset": 81,
+          "cos": 0.1242
+        }
+      ],
+      "PorAlmeida1911": [
+        {
+          "word": "Senhor",
+          "offset": 50,
+          "cos": 0.13876
+        },
+        {
+          "word": "Senhor",
+          "offset": 64,
+          "cos": 0.13726
+        },
+        {
+          "word": "o",
+          "offset": 48,
+          "cos": 0.11356
+        }
+      ],
+      "PorBLivre": [
+        {
+          "word": "ele",
+          "offset": 41,
+          "cos": 0.18562
+        },
+        {
+          "word": "Senhor",
+          "offset": 71,
+          "cos": 0.18144
+        },
+        {
+          "word": "o",
+          "offset": 56,
+          "cos": 0.16684
+        }
+      ],
+      "PorNVA": [
+        {
+          "word": "O",
+          "offset": 46,
+          "cos": 0.19314
+        },
+        {
+          "word": "Senhor",
+          "offset": 68,
+          "cos": 0.13846
+        },
+        {
+          "word": "ele",
+          "offset": 36,
+          "cos": 0.13468
+        }
+      ],
+      "PorAlmeida": [
+        {
+          "word": "Senhor",
+          "offset": 66,
+          "cos": 0.2407
+        },
+        {
+          "word": "Senhor",
+          "offset": 53,
+          "cos": 0.1875
+        },
+        {
+          "word": "o",
+          "offset": 51,
+          "cos": 0.14205
+        }
+      ],
+      "PorFigueiredo": [
+        {
+          "word": "Senhor",
+          "offset": 75,
+          "cos": 0.16345
+        },
+        {
+          "word": "O",
+          "offset": 53,
+          "cos": 0.12948
+        },
+        {
+          "word": "Senhor",
+          "offset": 55,
+          "cos": 0.12696
+        }
+      ]
+    },
+    "distances": {
+      "Wycliffe": {
+        "Wycliffe": 0.0,
+        "Tyndale": 0.11224,
+        "Geneva1599": 0.04132,
+        "DRC": 0.06199,
+        "KJV": 0.06977,
+        "RV": 0.05537,
+        "ASV": 0.06118,
+        "WEB": 0.05944
+      },
+      "Tyndale": {
+        "Wycliffe": 0.11224,
+        "Tyndale": 0.0,
+        "Geneva1599": 0.09958,
+        "DRC": 0.09985,
+        "KJV": 0.09877,
+        "RV": 0.10114,
+        "ASV": 0.10739,
+        "WEB": 0.10018
+      },
+      "Geneva1599": {
+        "Wycliffe": 0.04132,
+        "Tyndale": 0.09958,
+        "Geneva1599": 0.0,
+        "DRC": 0.03379,
+        "KJV": 0.03586,
+        "RV": 0.02676,
+        "ASV": 0.03204,
+        "WEB": 0.03741
+      },
+      "DRC": {
+        "Wycliffe": 0.06199,
+        "Tyndale": 0.09985,
+        "Geneva1599": 0.03379,
+        "DRC": 0.0,
+        "KJV": 0.01236,
+        "RV": 0.00989,
+        "ASV": 0.0146,
+        "WEB": 0.0189
+      },
+      "KJV": {
+        "Wycliffe": 0.06977,
+        "Tyndale": 0.09877,
+        "Geneva1599": 0.03586,
+        "DRC": 0.01236,
+        "KJV": 0.0,
+        "RV": 0.00886,
+        "ASV": 0.01039,
+        "WEB": 0.01813
+      },
+      "RV": {
+        "Wycliffe": 0.05537,
+        "Tyndale": 0.10114,
+        "Geneva1599": 0.02676,
+        "DRC": 0.00989,
+        "KJV": 0.00886,
+        "RV": 0.0,
+        "ASV": 0.00921,
+        "WEB": 0.01265
+      },
+      "ASV": {
+        "Wycliffe": 0.06118,
+        "Tyndale": 0.10739,
+        "Geneva1599": 0.03204,
+        "DRC": 0.0146,
+        "KJV": 0.01039,
+        "RV": 0.00921,
+        "ASV": 0.0,
+        "WEB": 0.0142
+      },
+      "WEB": {
+        "Wycliffe": 0.05944,
+        "Tyndale": 0.10018,
+        "Geneva1599": 0.03741,
+        "DRC": 0.0189,
+        "KJV": 0.01813,
+        "RV": 0.01265,
+        "ASV": 0.0142,
+        "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.02049,
+        "PorNVA": 0.03117
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.02049,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.01715
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.03117,
+        "PorBLivre": 0.01715,
+        "PorNVA": 0.0
+      }
+    },
+    "control": {
+      "Wycliffe": {
+        "Wycliffe": 0.0,
+        "Tyndale": 0.05739,
+        "Geneva1599": 0.04636,
+        "DRC": 0.06866,
+        "KJV": 0.06723,
+        "RV": 0.06443,
+        "ASV": 0.0631,
+        "WEB": 0.06688
+      },
+      "Tyndale": {
+        "Wycliffe": 0.05739,
+        "Tyndale": 0.0,
+        "Geneva1599": 0.04214,
+        "DRC": 0.05583,
+        "KJV": 0.04941,
+        "RV": 0.05146,
+        "ASV": 0.05446,
+        "WEB": 0.04905
+      },
+      "Geneva1599": {
+        "Wycliffe": 0.04636,
+        "Tyndale": 0.04214,
+        "Geneva1599": 0.0,
+        "DRC": 0.03741,
+        "KJV": 0.03577,
+        "RV": 0.03227,
+        "ASV": 0.03684,
+        "WEB": 0.03884
+      },
+      "DRC": {
+        "Wycliffe": 0.06866,
+        "Tyndale": 0.05583,
+        "Geneva1599": 0.03741,
+        "DRC": 0.0,
+        "KJV": 0.01632,
+        "RV": 0.01181,
+        "ASV": 0.01535,
+        "WEB": 0.02704
+      },
+      "KJV": {
+        "Wycliffe": 0.06723,
+        "Tyndale": 0.04941,
+        "Geneva1599": 0.03577,
+        "DRC": 0.01632,
+        "KJV": 0.0,
+        "RV": 0.0095,
+        "ASV": 0.01368,
+        "WEB": 0.02491
+      },
+      "RV": {
+        "Wycliffe": 0.06443,
+        "Tyndale": 0.05146,
+        "Geneva1599": 0.03227,
+        "DRC": 0.01181,
+        "KJV": 0.0095,
+        "RV": 0.0,
+        "ASV": 0.01074,
+        "WEB": 0.02189
+      },
+      "ASV": {
+        "Wycliffe": 0.0631,
+        "Tyndale": 0.05446,
+        "Geneva1599": 0.03684,
+        "DRC": 0.01535,
+        "KJV": 0.01368,
+        "RV": 0.01074,
+        "ASV": 0.0,
+        "WEB": 0.02209
+      },
+      "WEB": {
+        "Wycliffe": 0.06688,
+        "Tyndale": 0.04905,
+        "Geneva1599": 0.03884,
+        "DRC": 0.02704,
+        "KJV": 0.02491,
+        "RV": 0.02189,
+        "ASV": 0.02209,
+        "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.02157,
+        "PorNVA": 0.03029
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.02157,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.0201
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.03029,
+        "PorBLivre": 0.0201,
+        "PorNVA": 0.0
+      }
+    },
+    "verse": {
+      "distances": {
+        "PorAlmeida1911": {
+          "PorAlmeida1911": 0.0,
+          "PorBLivre": 0.01789,
+          "PorNVA": 0.01635,
+          "PorAlmeida": 0.02237,
+          "PorFigueiredo": 0.02909
+        },
+        "PorBLivre": {
+          "PorAlmeida1911": 0.01789,
+          "PorBLivre": 0.0,
+          "PorNVA": 0.01626,
+          "PorAlmeida": 0.03123,
+          "PorFigueiredo": 0.04615
+        },
+        "PorNVA": {
+          "PorAlmeida1911": 0.01635,
+          "PorBLivre": 0.01626,
+          "PorNVA": 0.0,
+          "PorAlmeida": 0.03964,
+          "PorFigueiredo": 0.03791
+        },
+        "PorAlmeida": {
+          "PorAlmeida1911": 0.02237,
+          "PorBLivre": 0.03123,
+          "PorNVA": 0.03964,
+          "PorAlmeida": 0.0,
+          "PorFigueiredo": 0.03196
+        },
+        "PorFigueiredo": {
+          "PorAlmeida1911": 0.02909,
+          "PorBLivre": 0.04615,
+          "PorNVA": 0.03791,
+          "PorAlmeida": 0.03196,
+          "PorFigueiredo": 0.0
+        }
+      },
+      "control": {
+        "PorAlmeida1911": {
+          "PorAlmeida1911": 0.0,
+          "PorBLivre": 0.01577,
+          "PorNVA": 0.01493,
+          "PorAlmeida": 0.02257,
+          "PorFigueiredo": 0.02262
+        },
+        "PorBLivre": {
+          "PorAlmeida1911": 0.01577,
+          "PorBLivre": 0.0,
+          "PorNVA": 0.01622,
+          "PorAlmeida": 0.02841,
+          "PorFigueiredo": 0.0339
+        },
+        "PorNVA": {
+          "PorAlmeida1911": 0.01493,
+          "PorBLivre": 0.01622,
+          "PorNVA": 0.0,
+          "PorAlmeida": 0.0336,
+          "PorFigueiredo": 0.0291
+        },
+        "PorAlmeida": {
+          "PorAlmeida1911": 0.02257,
+          "PorBLivre": 0.02841,
+          "PorNVA": 0.0336,
+          "PorAlmeida": 0.0,
+          "PorFigueiredo": 0.02638
+        },
+        "PorFigueiredo": {
+          "PorAlmeida1911": 0.02262,
+          "PorBLivre": 0.0339,
+          "PorNVA": 0.0291,
+          "PorAlmeida": 0.02638,
+          "PorFigueiredo": 0.0
+        }
+      }
+    }
+  },
+  "Ps82.1": {
+    "candidates": {
+      "VulgClementine": [
+        {
+          "word": "deos",
+          "offset": 62,
+          "cos": 0.2975
+        },
+        {
+          "word": "deorum",
+          "offset": 39,
+          "cos": 0.23795
+        },
+        {
+          "word": "Deus",
+          "offset": 15,
+          "cos": 0.2318
+        }
+      ],
+      "Wycliffe": [
+        {
+          "word": "God",
+          "offset": 52,
+          "cos": 0.28494
+        },
+        {
+          "word": "oon",
+          "offset": 17,
+          "cos": 0.185
+        },
+        {
+          "word": "goddis",
+          "offset": 108,
+          "cos": 0.173
+        }
+      ],
+      "Geneva1599": [
+        {
+          "word": "gods",
+          "offset": 62,
+          "cos": 0.42143
+        },
+        {
+          "word": "gods",
+          "offset": 86,
+          "cos": 0.35485
+        },
+        {
+          "word": "God",
+          "offset": 29,
+          "cos": 0.30457
+        }
+      ],
+      "DRC": [
+        {
+          "word": "gods",
+          "offset": 57,
+          "cos": 0.39243
+        },
+        {
+          "word": "them",
+          "offset": 89,
+          "cos": 0.3289
+        },
+        {
+          "word": "gods",
+          "offset": 105,
+          "cos": 0.30388
+        }
+      ],
+      "KJV": [
+        {
+          "word": "gods",
+          "offset": 87,
+          "cos": 0.33518
+        },
+        {
+          "word": "God",
+          "offset": 18,
+          "cos": 0.28539
+        },
+        {
+          "word": "mighty",
+          "offset": 58,
+          "cos": 0.15091
+        }
+      ],
+      "RV": [
+        {
+          "word": "gods",
+          "offset": 62,
+          "cos": 0.30908
+        },
+        {
+          "word": "God",
+          "offset": 0,
+          "cos": 0.23737
+        },
+        {
+          "word": "God",
+          "offset": 36,
+          "cos": 0.22299
+        }
+      ],
+      "ASV": [
+        {
+          "word": "gods",
+          "offset": 80,
+          "cos": 0.32755
+        },
+        {
+          "word": "God",
+          "offset": 54,
+          "cos": 0.30078
+        },
+        {
+          "word": "God",
+          "offset": 18,
+          "cos": 0.25947
+        }
+      ],
+      "WEB": [
+        {
+          "word": "gods",
+          "offset": 56,
+          "cos": 0.34718
+        },
+        {
+          "word": "God",
+          "offset": 0,
+          "cos": 0.28496
+        },
+        {
+          "word": "He",
+          "offset": 36,
+          "cos": 0.10813
+        }
+      ],
+      "PorAlmeida1911": [
+        {
+          "word": "deuses",
+          "offset": 58,
+          "cos": 0.20753
+        },
+        {
+          "word": "Deus",
+          "offset": 0,
+          "cos": 0.20458
+        },
+        {
+          "word": "poderosos",
+          "offset": 29,
+          "cos": 0.11514
+        }
+      ],
+      "PorBLivre": [
+        {
+          "word": "Deus",
+          "offset": 16,
+          "cos": 0.26662
+        },
+        {
+          "word": "deuses",
+          "offset": 76,
+          "cos": 0.24305
+        },
+        {
+          "word": "poderosos",
+          "offset": 45,
+          "cos": 0.18968
+        }
+      ],
+      "PorNVA": [
+        {
+          "word": "deuses",
+          "offset": 68,
+          "cos": 0.31883
+        },
+        {
+          "word": "divina",
+          "offset": 37,
+          "cos": 0.30583
+        },
+        {
+          "word": "Deus",
+          "offset": 16,
+          "cos": 0.29968
+        }
+      ],
+      "PorAlmeida": [
+        {
+          "word": "Deuses",
+          "offset": 69,
+          "cos": 0.26735
+        },
+        {
+          "word": "Deus",
+          "offset": 45,
+          "cos": 0.26587
+        },
+        {
+          "word": "Deus",
+          "offset": 17,
+          "cos": 0.25201
+        }
+      ],
+      "PorFigueiredo": [
+        {
+          "word": "Deos",
+          "offset": 0,
+          "cos": 0.20926
+        },
+        {
+          "word": "elles",
+          "offset": 81,
+          "cos": 0.1766
+        },
+        {
+          "word": "deoses",
+          "offset": 55,
+          "cos": 0.14069
+        }
+      ]
+    },
+    "distances": {
+      "Wycliffe": {
+        "Wycliffe": 0.0,
+        "Geneva1599": 0.03656,
+        "DRC": 0.04979,
+        "KJV": 0.04162,
+        "RV": 0.05412,
+        "ASV": 0.05086,
+        "WEB": 0.05568
+      },
+      "Geneva1599": {
+        "Wycliffe": 0.03656,
+        "Geneva1599": 0.0,
+        "DRC": 0.02778,
+        "KJV": 0.01921,
+        "RV": 0.03964,
+        "ASV": 0.02348,
+        "WEB": 0.04074
+      },
+      "DRC": {
+        "Wycliffe": 0.04979,
+        "Geneva1599": 0.02778,
+        "DRC": 0.0,
+        "KJV": 0.01511,
+        "RV": 0.02926,
+        "ASV": 0.01771,
+        "WEB": 0.04691
+      },
+      "KJV": {
+        "Wycliffe": 0.04162,
+        "Geneva1599": 0.01921,
+        "DRC": 0.01511,
+        "KJV": 0.0,
+        "RV": 0.02463,
+        "ASV": 0.01052,
+        "WEB": 0.03798
+      },
+      "RV": {
+        "Wycliffe": 0.05412,
+        "Geneva1599": 0.03964,
+        "DRC": 0.02926,
+        "KJV": 0.02463,
+        "RV": 0.0,
+        "ASV": 0.01817,
+        "WEB": 0.03122
+      },
+      "ASV": {
+        "Wycliffe": 0.05086,
+        "Geneva1599": 0.02348,
+        "DRC": 0.01771,
+        "KJV": 0.01052,
+        "RV": 0.01817,
+        "ASV": 0.0,
+        "WEB": 0.04536
+      },
+      "WEB": {
+        "Wycliffe": 0.05568,
+        "Geneva1599": 0.04074,
+        "DRC": 0.04691,
+        "KJV": 0.03798,
+        "RV": 0.03122,
+        "ASV": 0.04536,
+        "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.03539,
+        "PorNVA": 0.04925
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.03539,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.03137
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.04925,
+        "PorBLivre": 0.03137,
+        "PorNVA": 0.0
+      }
+    },
+    "control": {
+      "Wycliffe": {
+        "Wycliffe": 0.0,
+        "Geneva1599": 0.05295,
+        "DRC": 0.06292,
+        "KJV": 0.05702,
+        "RV": 0.07364,
+        "ASV": 0.0662,
+        "WEB": 0.08138
+      },
+      "Geneva1599": {
+        "Wycliffe": 0.05295,
+        "Geneva1599": 0.0,
+        "DRC": 0.03993,
+        "KJV": 0.02369,
+        "RV": 0.04445,
+        "ASV": 0.0262,
+        "WEB": 0.06078
+      },
+      "DRC": {
+        "Wycliffe": 0.06292,
+        "Geneva1599": 0.03993,
+        "DRC": 0.0,
+        "KJV": 0.02868,
+        "RV": 0.05106,
+        "ASV": 0.02554,
+        "WEB": 0.07958
+      },
+      "KJV": {
+        "Wycliffe": 0.05702,
+        "Geneva1599": 0.02369,
+        "DRC": 0.02868,
+        "KJV": 0.0,
+        "RV": 0.03023,
+        "ASV": 0.01119,
+        "WEB": 0.05806
+      },
+      "RV": {
+        "Wycliffe": 0.07364,
+        "Geneva1599": 0.04445,
+        "DRC": 0.05106,
+        "KJV": 0.03023,
+        "RV": 0.0,
+        "ASV": 0.02644,
+        "WEB": 0.04066
+      },
+      "ASV": {
+        "Wycliffe": 0.0662,
+        "Geneva1599": 0.0262,
+        "DRC": 0.02554,
+        "KJV": 0.01119,
+        "RV": 0.02644,
+        "ASV": 0.0,
+        "WEB": 0.06373
+      },
+      "WEB": {
+        "Wycliffe": 0.08138,
+        "Geneva1599": 0.06078,
+        "DRC": 0.07958,
+        "KJV": 0.05806,
+        "RV": 0.04066,
+        "ASV": 0.06373,
+        "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.03801,
+        "PorNVA": 0.05485
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.03801,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.04602
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.05485,
+        "PorBLivre": 0.04602,
+        "PorNVA": 0.0
+      }
+    },
+    "verse": {
+      "distances": {
+        "PorAlmeida1911": {
+          "PorAlmeida1911": 0.0,
+          "PorBLivre": 0.02146,
+          "PorNVA": 0.04333,
+          "PorAlmeida": 0.05766,
+          "PorFigueiredo": 0.10102
+        },
+        "PorBLivre": {
+          "PorAlmeida1911": 0.02146,
+          "PorBLivre": 0.0,
+          "PorNVA": 0.03624,
+          "PorAlmeida": 0.05296,
+          "PorFigueiredo": 0.10368
+        },
+        "PorNVA": {
+          "PorAlmeida1911": 0.04333,
+          "PorBLivre": 0.03624,
+          "PorNVA": 0.0,
+          "PorAlmeida": 0.05081,
+          "PorFigueiredo": 0.10675
+        },
+        "PorAlmeida": {
+          "PorAlmeida1911": 0.05766,
+          "PorBLivre": 0.05296,
+          "PorNVA": 0.05081,
+          "PorAlmeida": 0.0,
+          "PorFigueiredo": 0.10426
+        },
+        "PorFigueiredo": {
+          "PorAlmeida1911": 0.10102,
+          "PorBLivre": 0.10368,
+          "PorNVA": 0.10675,
+          "PorAlmeida": 0.10426,
+          "PorFigueiredo": 0.0
+        }
+      },
+      "control": {
+        "PorAlmeida1911": {
+          "PorAlmeida1911": 0.0,
+          "PorBLivre": 0.03425,
+          "PorNVA": 0.05918,
+          "PorAlmeida": 0.06729,
+          "PorFigueiredo": 0.06373
+        },
+        "PorBLivre": {
+          "PorAlmeida1911": 0.03425,
+          "PorBLivre": 0.0,
+          "PorNVA": 0.04176,
+          "PorAlmeida": 0.05378,
+          "PorFigueiredo": 0.08167
+        },
+        "PorNVA": {
+          "PorAlmeida1911": 0.05918,
+          "PorBLivre": 0.04176,
+          "PorNVA": 0.0,
+          "PorAlmeida": 0.04776,
+          "PorFigueiredo": 0.0604
+        },
+        "PorAlmeida": {
+          "PorAlmeida1911": 0.06729,
+          "PorBLivre": 0.05378,
+          "PorNVA": 0.04776,
+          "PorAlmeida": 0.0,
+          "PorFigueiredo": 0.07172
+        },
+        "PorFigueiredo": {
+          "PorAlmeida1911": 0.06373,
+          "PorBLivre": 0.08167,
+          "PorNVA": 0.0604,
+          "PorAlmeida": 0.07172,
+          "PorFigueiredo": 0.0
+        }
+      }
+    }
+  },
+  "Jn1.1": {
+    "candidates": {
+      "VulgClementine": [
+        {
+          "word": "Deus",
+          "offset": 55,
+          "cos": 0.5359
+        },
+        {
+          "word": "Deum",
+          "offset": 46,
+          "cos": 0.42821
+        },
+        {
+          "word": "Verbum",
+          "offset": 29,
+          "cos": 0.328
+        }
+      ],
+      "Wycliffe": [
+        {
+          "word": "God",
+          "offset": 51,
+          "cos": 0.51059
+        },
+        {
+          "word": "God",
+          "offset": 60,
+          "cos": 0.47241
+        },
+        {
+          "word": "bigynnyng",
+          "offset": 7,
+          "cos": 0.29877
+        }
+      ],
+      "Tyndale": [
+        {
+          "word": "God",
+          "offset": 78,
+          "cos": 0.50633
+        },
+        {
+          "word": "God",
+          "offset": 55,
+          "cos": 0.50385
+        },
+        {
+          "word": "worde",
+          "offset": 26,
+          "cos": 0.33799
+        }
+      ],
+      "Geneva1599": [
+        {
+          "word": "God",
+          "offset": 55,
+          "cos": 0.56015
+        },
+        {
+          "word": "God",
+          "offset": 78,
+          "cos": 0.55303
+        },
+        {
+          "word": "Word",
+          "offset": 41,
+          "cos": 0.37725
+        }
+      ],
+      "DRC": [
+        {
+          "word": "God",
+          "offset": 53,
+          "cos": 0.57333
+        },
+        {
+          "word": "God",
+          "offset": 75,
+          "cos": 0.56101
+        },
+        {
+          "word": "Word",
+          "offset": 25,
+          "cos": 0.386
+        }
+      ],
+      "KJV": [
+        {
+          "word": "God",
+          "offset": 75,
+          "cos": 0.58403
+        },
+        {
+          "word": "God",
+          "offset": 53,
+          "cos": 0.56514
+        },
+        {
+          "word": "Word",
+          "offset": 39,
+          "cos": 0.36726
+        }
+      ],
+      "RV": [
+        {
+          "word": "God",
+          "offset": 75,
+          "cos": 0.58403
+        },
+        {
+          "word": "God",
+          "offset": 53,
+          "cos": 0.56514
+        },
+        {
+          "word": "Word",
+          "offset": 39,
+          "cos": 0.36726
+        }
+      ],
+      "ASV": [
+        {
+          "word": "God",
+          "offset": 75,
+          "cos": 0.58403
+        },
+        {
+          "word": "God",
+          "offset": 53,
+          "cos": 0.56514
+        },
+        {
+          "word": "Word",
+          "offset": 39,
+          "cos": 0.36726
+        }
+      ],
+      "WEB": [
+        {
+          "word": "God",
+          "offset": 75,
+          "cos": 0.58403
+        },
+        {
+          "word": "God",
+          "offset": 53,
+          "cos": 0.56514
+        },
+        {
+          "word": "Word",
+          "offset": 39,
+          "cos": 0.36726
+        }
+      ],
+      "PorAlmeida1911": [
+        {
+          "word": "Deus",
+          "offset": 47,
+          "cos": 0.5127
+        },
+        {
+          "word": "Deus",
+          "offset": 67,
+          "cos": 0.5124
+        },
+        {
+          "word": "Verbo",
+          "offset": 19,
+          "cos": 0.46526
+        }
+      ],
+      "PorBLivre": [
+        {
+          "word": "Deus",
+          "offset": 78,
+          "cos": 0.55347
+        },
+        {
+          "word": "Deus",
+          "offset": 56,
+          "cos": 0.51116
+        },
+        {
+          "word": "Palavra",
+          "offset": 19,
+          "cos": 0.34992
+        }
+      ],
+      "PorNVA": [
+        {
+          "word": "Deus",
+          "offset": 93,
+          "cos": 0.52979
+        },
+        {
+          "word": "Deus",
+          "offset": 71,
+          "cos": 0.505
+        },
+        {
+          "word": "Palavra",
+          "offset": 28,
+          "cos": 0.31229
+        }
+      ],
+      "PorAlmeida": [
+        {
+          "word": "Deus",
+          "offset": 78,
+          "cos": 0.54799
+        },
+        {
+          "word": "Deus",
+          "offset": 56,
+          "cos": 0.54427
+        },
+        {
+          "word": "Palavra",
+          "offset": 19,
+          "cos": 0.31591
+        }
+      ],
+      "PorFigueiredo": [
+        {
+          "word": "Deos",
+          "offset": 47,
+          "cos": 0.53412
+        },
+        {
+          "word": "Deos",
+          "offset": 67,
+          "cos": 0.50679
+        },
+        {
+          "word": "Verbo",
+          "offset": 19,
+          "cos": 0.43054
+        }
+      ]
+    },
+    "distances": {
+      "Wycliffe": {
+        "Wycliffe": 0.0,
+        "Tyndale": 0.06187,
+        "Geneva1599": 0.05635,
+        "DRC": 0.05939,
+        "KJV": 0.0575,
+        "RV": 0.0575,
+        "ASV": 0.0575,
+        "WEB": 0.0575
+      },
+      "Tyndale": {
+        "Wycliffe": 0.06187,
+        "Tyndale": 0.0,
+        "Geneva1599": 0.01695,
+        "DRC": 0.01712,
+        "KJV": 0.01618,
+        "RV": 0.01618,
+        "ASV": 0.01618,
+        "WEB": 0.01618
+      },
+      "Geneva1599": {
+        "Wycliffe": 0.05635,
+        "Tyndale": 0.01695,
+        "Geneva1599": 0.0,
+        "DRC": 0.00705,
+        "KJV": 0.00583,
+        "RV": 0.00583,
+        "ASV": 0.00583,
+        "WEB": 0.00583
+      },
+      "DRC": {
+        "Wycliffe": 0.05939,
+        "Tyndale": 0.01712,
+        "Geneva1599": 0.00705,
+        "DRC": 0.0,
+        "KJV": 0.00367,
+        "RV": 0.00367,
+        "ASV": 0.00367,
+        "WEB": 0.00367
+      },
+      "KJV": {
+        "Wycliffe": 0.0575,
+        "Tyndale": 0.01618,
+        "Geneva1599": 0.00583,
+        "DRC": 0.00367,
+        "KJV": 0.0,
+        "RV": 0.0,
+        "ASV": 0.0,
+        "WEB": 0.0
+      },
+      "RV": {
+        "Wycliffe": 0.0575,
+        "Tyndale": 0.01618,
+        "Geneva1599": 0.00583,
+        "DRC": 0.00367,
+        "KJV": 0.0,
+        "RV": 0.0,
+        "ASV": 0.0,
+        "WEB": 0.0
+      },
+      "ASV": {
+        "Wycliffe": 0.0575,
+        "Tyndale": 0.01618,
+        "Geneva1599": 0.00583,
+        "DRC": 0.00367,
+        "KJV": 0.0,
+        "RV": 0.0,
+        "ASV": 0.0,
+        "WEB": 0.0
+      },
+      "WEB": {
+        "Wycliffe": 0.0575,
+        "Tyndale": 0.01618,
+        "Geneva1599": 0.00583,
+        "DRC": 0.00367,
+        "KJV": 0.0,
+        "RV": 0.0,
+        "ASV": 0.0,
+        "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.03716,
+        "PorNVA": 0.04241
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.03716,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.01144
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.04241,
+        "PorBLivre": 0.01144,
+        "PorNVA": 0.0
+      }
+    },
+    "control": {
+      "Wycliffe": {
+        "Wycliffe": 0.0,
+        "Tyndale": 0.03981,
+        "Geneva1599": 0.0384,
+        "DRC": 0.04007,
+        "KJV": 0.03619,
+        "RV": 0.03619,
+        "ASV": 0.03619,
+        "WEB": 0.03619
+      },
+      "Tyndale": {
+        "Wycliffe": 0.03981,
+        "Tyndale": 0.0,
+        "Geneva1599": 0.01569,
+        "DRC": 0.01332,
+        "KJV": 0.01492,
+        "RV": 0.01492,
+        "ASV": 0.01492,
+        "WEB": 0.01492
+      },
+      "Geneva1599": {
+        "Wycliffe": 0.0384,
+        "Tyndale": 0.01569,
+        "Geneva1599": 0.0,
+        "DRC": 0.00772,
+        "KJV": 0.00568,
+        "RV": 0.00568,
+        "ASV": 0.00568,
+        "WEB": 0.00568
+      },
+      "DRC": {
+        "Wycliffe": 0.04007,
+        "Tyndale": 0.01332,
+        "Geneva1599": 0.00772,
+        "DRC": 0.0,
+        "KJV": 0.00537,
+        "RV": 0.00537,
+        "ASV": 0.00537,
+        "WEB": 0.00537
+      },
+      "KJV": {
+        "Wycliffe": 0.03619,
+        "Tyndale": 0.01492,
+        "Geneva1599": 0.00568,
+        "DRC": 0.00537,
+        "KJV": 0.0,
+        "RV": 0.0,
+        "ASV": 0.0,
+        "WEB": 0.0
+      },
+      "RV": {
+        "Wycliffe": 0.03619,
+        "Tyndale": 0.01492,
+        "Geneva1599": 0.00568,
+        "DRC": 0.00537,
+        "KJV": 0.0,
+        "RV": 0.0,
+        "ASV": 0.0,
+        "WEB": 0.0
+      },
+      "ASV": {
+        "Wycliffe": 0.03619,
+        "Tyndale": 0.01492,
+        "Geneva1599": 0.00568,
+        "DRC": 0.00537,
+        "KJV": 0.0,
+        "RV": 0.0,
+        "ASV": 0.0,
+        "WEB": 0.0
+      },
+      "WEB": {
+        "Wycliffe": 0.03619,
+        "Tyndale": 0.01492,
+        "Geneva1599": 0.00568,
+        "DRC": 0.00537,
+        "KJV": 0.0,
+        "RV": 0.0,
+        "ASV": 0.0,
+        "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.04132,
+        "PorNVA": 0.04463
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.04132,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.01192
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.04463,
+        "PorBLivre": 0.01192,
+        "PorNVA": 0.0
+      }
+    },
+    "verse": {
+      "distances": {
+        "PorAlmeida1911": {
+          "PorAlmeida1911": 0.0,
+          "PorBLivre": 0.03551,
+          "PorNVA": 0.03867,
+          "PorAlmeida": 0.03355,
+          "PorFigueiredo": 0.0321
+        },
+        "PorBLivre": {
+          "PorAlmeida1911": 0.03551,
+          "PorBLivre": 0.0,
+          "PorNVA": 0.01235,
+          "PorAlmeida": 0.00288,
+          "PorFigueiredo": 0.05517
+        },
+        "PorNVA": {
+          "PorAlmeida1911": 0.03867,
+          "PorBLivre": 0.01235,
+          "PorNVA": 0.0,
+          "PorAlmeida": 0.01517,
+          "PorFigueiredo": 0.05734
+        },
+        "PorAlmeida": {
+          "PorAlmeida1911": 0.03355,
+          "PorBLivre": 0.00288,
+          "PorNVA": 0.01517,
+          "PorAlmeida": 0.0,
+          "PorFigueiredo": 0.05646
+        },
+        "PorFigueiredo": {
+          "PorAlmeida1911": 0.0321,
+          "PorBLivre": 0.05517,
+          "PorNVA": 0.05734,
+          "PorAlmeida": 0.05646,
+          "PorFigueiredo": 0.0
+        }
+      },
+      "control": {
+        "PorAlmeida1911": {
+          "PorAlmeida1911": 0.0,
+          "PorBLivre": 0.03686,
+          "PorNVA": 0.03785,
+          "PorAlmeida": 0.03375,
+          "PorFigueiredo": 0.00797
+        },
+        "PorBLivre": {
+          "PorAlmeida1911": 0.03686,
+          "PorBLivre": 0.0,
+          "PorNVA": 0.01518,
+          "PorAlmeida": 0.00518,
+          "PorFigueiredo": 0.03986
+        },
+        "PorNVA": {
+          "PorAlmeida1911": 0.03785,
+          "PorBLivre": 0.01518,
+          "PorNVA": 0.0,
+          "PorAlmeida": 0.01693,
+          "PorFigueiredo": 0.04207
+        },
+        "PorAlmeida": {
+          "PorAlmeida1911": 0.03375,
+          "PorBLivre": 0.00518,
+          "PorNVA": 0.01693,
+          "PorAlmeida": 0.0,
+          "PorFigueiredo": 0.03635
+        },
+        "PorFigueiredo": {
+          "PorAlmeida1911": 0.00797,
+          "PorBLivre": 0.03986,
+          "PorNVA": 0.04207,
+          "PorAlmeida": 0.03635,
+          "PorFigueiredo": 0.0
+        }
+      }
+    }
+  },
+  "Ps2.2": {
+    "candidates": {
+      "VulgClementine": [
+        {
+          "word": "christum",
+          "offset": 87,
+          "cos": 0.13731
+        },
+        {
+          "word": "Dominum",
+          "offset": 66,
+          "cos": 0.10448
+        },
+        {
+          "word": "ejus",
+          "offset": 96,
+          "cos": 0.09264
+        }
+      ],
+      "Wycliffe": [
+        {
+          "word": "his",
+          "offset": 90,
+          "cos": 0.31509
+        },
+        {
+          "word": "the",
+          "offset": 70,
+          "cos": 0.19052
+        },
+        {
+          "word": "Crist",
+          "offset": 94,
+          "cos": 0.14417
+        }
+      ],
+      "Geneva1599": [
+        {
+          "word": "his",
+          "offset": 109,
+          "cos": 0.27359
+        },
+        {
+          "word": "the",
+          "offset": 87,
+          "cos": 0.1637
+        },
+        {
+          "word": "Christ",
+          "offset": 113,
+          "cos": 0.12573
+        }
+      ],
+      "DRC": [
+        {
+          "word": "his",
+          "offset": 93,
+          "cos": 0.27537
+        },
+        {
+          "word": "the",
+          "offset": 71,
+          "cos": 0.21944
+        },
+        {
+          "word": "Christ",
+          "offset": 97,
+          "cos": 0.14146
+        }
+      ],
+      "KJV": [
+        {
+          "word": "his",
+          "offset": 107,
+          "cos": 0.31146
+        },
+        {
+          "word": "the",
+          "offset": 85,
+          "cos": 0.15002
+        },
+        {
+          "word": "and",
+          "offset": 95,
+          "cos": 0.12304
+        }
+      ],
+      "RV": [
+        {
+          "word": "his",
+          "offset": 107,
+          "cos": 0.28239
+        },
+        {
+          "word": "the",
+          "offset": 85,
+          "cos": 0.16136
+        },
+        {
+          "word": "and",
+          "offset": 95,
+          "cos": 0.12246
+        }
+      ],
+      "ASV": [
+        {
+          "word": "his",
+          "offset": 106,
+          "cos": 0.27938
+        },
+        {
+          "word": "and",
+          "offset": 94,
+          "cos": 0.12226
+        },
+        {
+          "word": "themselves",
+          "offset": 27,
+          "cos": 0.11095
+        }
+      ],
+      "WEB": [
+        {
+          "word": "his",
+          "offset": 103,
+          "cos": 0.29112
+        },
+        {
+          "word": "Yahweh",
+          "offset": 83,
+          "cos": 0.11009
+        },
+        {
+          "word": "and",
+          "offset": 91,
+          "cos": 0.1039
+        }
+      ],
+      "PorAlmeida1911": [
+        {
+          "word": "seu",
+          "offset": 93,
+          "cos": 0.29203
+        },
+        {
+          "word": "o",
+          "offset": 73,
+          "cos": 0.14354
+        },
+        {
+          "word": "o",
+          "offset": 91,
+          "cos": 0.10515
+        }
+      ],
+      "PorBLivre": [
+        {
+          "word": "seu",
+          "offset": 98,
+          "cos": 0.29586
+        },
+        {
+          "word": "SENHOR",
+          "offset": 81,
+          "cos": 0.12802
+        },
+        {
+          "word": "e",
+          "offset": 89,
+          "cos": 0.11811
+        }
+      ],
+      "PorNVA": [
+        {
+          "word": "Messias",
+          "offset": 104,
+          "cos": 0.38244
+        },
+        {
+          "word": "Seu",
+          "offset": 100,
+          "cos": 0.27882
+        },
+        {
+          "word": "e",
+          "offset": 89,
+          "cos": 0.11644
+        }
+      ],
+      "PorAlmeida": [
+        {
+          "word": "seu",
+          "offset": 92,
+          "cos": 0.26529
+        },
+        {
+          "word": "JEHOVAH",
+          "offset": 74,
+          "cos": 0.11015
+        },
+        {
+          "word": "e",
+          "offset": 83,
+          "cos": 0.06683
+        }
+      ],
+      "PorFigueiredo": [
+        {
+          "word": "seu",
+          "offset": 98,
+          "cos": 0.27362
+        },
+        {
+          "word": "o",
+          "offset": 77,
+          "cos": 0.13542
+        },
+        {
+          "word": "o",
+          "offset": 96,
+          "cos": 0.10543
+        }
+      ]
+    },
+    "distances": {
+      "Wycliffe": {
+        "Wycliffe": 0.0,
+        "Geneva1599": 0.18828,
+        "DRC": 0.18451,
+        "KJV": 0.31955,
+        "RV": 0.31895,
+        "ASV": 0.32484,
+        "WEB": 0.32345
+      },
+      "Geneva1599": {
+        "Wycliffe": 0.18828,
+        "Geneva1599": 0.0,
+        "DRC": 0.03436,
+        "KJV": 0.16764,
+        "RV": 0.17749,
+        "ASV": 0.19122,
+        "WEB": 0.2011
+      },
+      "DRC": {
+        "Wycliffe": 0.18451,
+        "Geneva1599": 0.03436,
+        "DRC": 0.0,
+        "KJV": 0.18212,
+        "RV": 0.18009,
+        "ASV": 0.18726,
+        "WEB": 0.19592
+      },
+      "KJV": {
+        "Wycliffe": 0.31955,
+        "Geneva1599": 0.16764,
+        "DRC": 0.18212,
+        "KJV": 0.0,
+        "RV": 0.02428,
+        "ASV": 0.05733,
+        "WEB": 0.06427
+      },
+      "RV": {
+        "Wycliffe": 0.31895,
+        "Geneva1599": 0.17749,
+        "DRC": 0.18009,
+        "KJV": 0.02428,
+        "RV": 0.0,
+        "ASV": 0.04182,
+        "WEB": 0.05235
+      },
+      "ASV": {
+        "Wycliffe": 0.32484,
+        "Geneva1599": 0.19122,
+        "DRC": 0.18726,
+        "KJV": 0.05733,
+        "RV": 0.04182,
+        "ASV": 0.0,
+        "WEB": 0.05344
+      },
+      "WEB": {
+        "Wycliffe": 0.32345,
+        "Geneva1599": 0.2011,
+        "DRC": 0.19592,
+        "KJV": 0.06427,
+        "RV": 0.05235,
+        "ASV": 0.05344,
+        "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.08631,
+        "PorNVA": 0.19622
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.08631,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.18411
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.19622,
+        "PorBLivre": 0.18411,
+        "PorNVA": 0.0
+      }
+    },
+    "control": {
+      "Wycliffe": {
+        "Wycliffe": 0.0,
+        "Geneva1599": 0.08837,
+        "DRC": 0.0678,
+        "KJV": 0.09455,
+        "RV": 0.0922,
+        "ASV": 0.09598,
+        "WEB": 0.09192
+      },
+      "Geneva1599": {
+        "Wycliffe": 0.08837,
+        "Geneva1599": 0.0,
+        "DRC": 0.05616,
+        "KJV": 0.03315,
+        "RV": 0.04689,
+        "ASV": 0.05287,
+        "WEB": 0.05288
+      },
+      "DRC": {
+        "Wycliffe": 0.0678,
+        "Geneva1599": 0.05616,
+        "DRC": 0.0,
+        "KJV": 0.05466,
+        "RV": 0.0538,
+        "ASV": 0.0531,
+        "WEB": 0.05362
+      },
+      "KJV": {
+        "Wycliffe": 0.09455,
+        "Geneva1599": 0.03315,
+        "DRC": 0.05466,
+        "KJV": 0.0,
+        "RV": 0.02254,
+        "ASV": 0.03911,
+        "WEB": 0.04188
+      },
+      "RV": {
+        "Wycliffe": 0.0922,
+        "Geneva1599": 0.04689,
+        "DRC": 0.0538,
+        "KJV": 0.02254,
+        "RV": 0.0,
+        "ASV": 0.02367,
+        "WEB": 0.02415
+      },
+      "ASV": {
+        "Wycliffe": 0.09598,
+        "Geneva1599": 0.05287,
+        "DRC": 0.0531,
+        "KJV": 0.03911,
+        "RV": 0.02367,
+        "ASV": 0.0,
+        "WEB": 0.02129
+      },
+      "WEB": {
+        "Wycliffe": 0.09192,
+        "Geneva1599": 0.05288,
+        "DRC": 0.05362,
+        "KJV": 0.04188,
+        "RV": 0.02415,
+        "ASV": 0.02129,
+        "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.04272,
+        "PorNVA": 0.06033
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.04272,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.03266
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.06033,
+        "PorBLivre": 0.03266,
+        "PorNVA": 0.0
+      }
+    },
+    "verse": {
+      "distances": {
+        "PorAlmeida1911": {
+          "PorAlmeida1911": 0.0,
+          "PorBLivre": 0.04973,
+          "PorNVA": 0.12813,
+          "PorAlmeida": 0.0347,
+          "PorFigueiredo": 0.14475
+        },
+        "PorBLivre": {
+          "PorAlmeida1911": 0.04973,
+          "PorBLivre": 0.0,
+          "PorNVA": 0.1175,
+          "PorAlmeida": 0.05598,
+          "PorFigueiredo": 0.1669
+        },
+        "PorNVA": {
+          "PorAlmeida1911": 0.12813,
+          "PorBLivre": 0.1175,
+          "PorNVA": 0.0,
+          "PorAlmeida": 0.12969,
+          "PorFigueiredo": 0.15363
+        },
+        "PorAlmeida": {
+          "PorAlmeida1911": 0.0347,
+          "PorBLivre": 0.05598,
+          "PorNVA": 0.12969,
+          "PorAlmeida": 0.0,
+          "PorFigueiredo": 0.15984
+        },
+        "PorFigueiredo": {
+          "PorAlmeida1911": 0.14475,
+          "PorBLivre": 0.1669,
+          "PorNVA": 0.15363,
+          "PorAlmeida": 0.15984,
+          "PorFigueiredo": 0.0
+        }
+      },
+      "control": {
+        "PorAlmeida1911": {
+          "PorAlmeida1911": 0.0,
+          "PorBLivre": 0.02148,
+          "PorNVA": 0.03454,
+          "PorAlmeida": 0.03232,
+          "PorFigueiredo": 0.03107
+        },
+        "PorBLivre": {
+          "PorAlmeida1911": 0.02148,
+          "PorBLivre": 0.0,
+          "PorNVA": 0.02585,
+          "PorAlmeida": 0.04311,
+          "PorFigueiredo": 0.03805
+        },
+        "PorNVA": {
+          "PorAlmeida1911": 0.03454,
+          "PorBLivre": 0.02585,
+          "PorNVA": 0.0,
+          "PorAlmeida": 0.04505,
+          "PorFigueiredo": 0.05429
+        },
+        "PorAlmeida": {
+          "PorAlmeida1911": 0.03232,
+          "PorBLivre": 0.04311,
+          "PorNVA": 0.04505,
+          "PorAlmeida": 0.0,
+          "PorFigueiredo": 0.04957
+        },
+        "PorFigueiredo": {
+          "PorAlmeida1911": 0.03107,
+          "PorBLivre": 0.03805,
+          "PorNVA": 0.05429,
+          "PorAlmeida": 0.04957,
+          "PorFigueiredo": 0.0
+        }
+      }
+    }
+  },
+  "Ac4.26": {
+    "candidates": {
+      "VulgClementine": [
+        {
+          "word": "Christum",
+          "offset": 87,
+          "cos": 0.2965
+        },
+        {
+          "word": "adversus",
+          "offset": 57,
+          "cos": 0.17604
+        },
+        {
+          "word": "principes",
+          "offset": 27,
+          "cos": 0.1655
+        }
+      ],
+      "Wycliffe": [
+        {
+          "word": "Crist",
+          "offset": 100,
+          "cos": 0.46612
+        },
+        {
+          "word": "princis",
+          "offset": 36,
+          "cos": 0.23429
+        },
+        {
+          "word": "Kyngis",
+          "offset": 0,
+          "cos": 0.22578
+        }
+      ],
+      "Tyndale": [
+        {
+          "word": "Christ",
+          "offset": 96,
+          "cos": 0.37029
+        },
+        {
+          "word": "rulars",
+          "offset": 40,
+          "cos": 0.25051
+        },
+        {
+          "word": "stode",
+          "offset": 23,
+          "cos": 0.1538
+        }
+      ],
+      "Geneva1599": [
+        {
+          "word": "Christ",
+          "offset": 97,
+          "cos": 0.42058
+        },
+        {
+          "word": "rulers",
+          "offset": 42,
+          "cos": 0.35452
+        },
+        {
+          "word": "Lord",
+          "offset": 75,
+          "cos": 0.26668
+        }
+      ],
+      "DRC": [
+        {
+          "word": "Christ",
+          "offset": 93,
+          "cos": 0.42915
+        },
+        {
+          "word": "princes",
+          "offset": 41,
+          "cos": 0.32816
+        },
+        {
+          "word": "Lord",
+          "offset": 80,
+          "cos": 0.24899
+        }
+      ],
+      "KJV": [
+        {
+          "word": "Christ",
+          "offset": 105,
+          "cos": 0.40568
+        },
+        {
+          "word": "rulers",
+          "offset": 41,
+          "cos": 0.35357
+        },
+        {
+          "word": "Lord",
+          "offset": 83,
+          "cos": 0.23933
+        }
+      ],
+      "RV": [
+        {
+          "word": "rulers",
+          "offset": 56,
+          "cos": 0.3228
+        },
+        {
+          "word": "Anointed",
+          "offset": 121,
+          "cos": 0.31762
+        },
+        {
+          "word": "Lord",
+          "offset": 99,
+          "cos": 0.24372
+        }
+      ],
+      "ASV": [
+        {
+          "word": "rulers",
+          "offset": 56,
+          "cos": 0.3228
+        },
+        {
+          "word": "Anointed",
+          "offset": 121,
+          "cos": 0.31762
+        },
+        {
+          "word": "Lord",
+          "offset": 99,
+          "cos": 0.24372
+        }
+      ],
+      "WEB": [
+        {
+          "word": "Christ",
+          "offset": 101,
+          "cos": 0.35869
+        },
+        {
+          "word": "rulers",
+          "offset": 45,
+          "cos": 0.28789
+        },
+        {
+          "word": "Lord",
+          "offset": 79,
+          "cos": 0.21685
+        }
+      ],
+      "PorAlmeida1911": [
+        {
+          "word": "Ungido",
+          "offset": 98,
+          "cos": 0.29006
+        },
+        {
+          "word": "principes",
+          "offset": 37,
+          "cos": 0.28219
+        },
+        {
+          "word": "Senhor",
+          "offset": 76,
+          "cos": 0.2421
+        }
+      ],
+      "PorBLivre": [
+        {
+          "word": "Ungido",
+          "offset": 113,
+          "cos": 0.30114
+        },
+        {
+          "word": "príncipes",
+          "offset": 37,
+          "cos": 0.24149
+        },
+        {
+          "word": "Senhor",
+          "offset": 90,
+          "cos": 0.24138
+        }
+      ],
+      "PorNVA": [
+        {
+          "word": "Ungido",
+          "offset": 91,
+          "cos": 0.28717
+        },
+        {
+          "word": "governantes",
+          "offset": 36,
+          "cos": 0.2392
+        },
+        {
+          "word": "contra",
+          "offset": 78,
+          "cos": 0.19404
+        }
+      ],
+      "PorAlmeida": [
+        {
+          "word": "Principes",
+          "offset": 50,
+          "cos": 0.29036
+        },
+        {
+          "word": "ungido",
+          "offset": 110,
+          "cos": 0.264
+        },
+        {
+          "word": "Senhor",
+          "offset": 89,
+          "cos": 0.25724
+        }
+      ],
+      "PorFigueiredo": [
+        {
+          "word": "Christo",
+          "offset": 104,
+          "cos": 0.398
+        },
+        {
+          "word": "Principes",
+          "offset": 37,
+          "cos": 0.23108
+        },
+        {
+          "word": "Conselho",
+          "offset": 63,
+          "cos": 0.18947
+        }
+      ]
+    },
+    "distances": {
+      "Wycliffe": {
+        "Wycliffe": 0.0,
+        "Tyndale": 0.15141,
+        "Geneva1599": 0.15068,
+        "DRC": 0.14822,
+        "KJV": 0.14785,
+        "RV": 0.31322,
+        "ASV": 0.31614,
+        "WEB": 0.15288
+      },
+      "Tyndale": {
+        "Wycliffe": 0.15141,
+        "Tyndale": 0.0,
+        "Geneva1599": 0.04199,
+        "DRC": 0.0448,
+        "KJV": 0.04213,
+        "RV": 0.24772,
+        "ASV": 0.25087,
+        "WEB": 0.05084
+      },
+      "Geneva1599": {
+        "Wycliffe": 0.15068,
+        "Tyndale": 0.04199,
+        "Geneva1599": 0.0,
+        "DRC": 0.02523,
+        "KJV": 0.01849,
+        "RV": 0.21968,
+        "ASV": 0.22281,
+        "WEB": 0.03094
+      },
+      "DRC": {
+        "Wycliffe": 0.14822,
+        "Tyndale": 0.0448,
+        "Geneva1599": 0.02523,
+        "DRC": 0.0,
+        "KJV": 0.01839,
+        "RV": 0.21248,
+        "ASV": 0.22094,
+        "WEB": 0.03249
+      },
+      "KJV": {
+        "Wycliffe": 0.14785,
+        "Tyndale": 0.04213,
+        "Geneva1599": 0.01849,
+        "DRC": 0.01839,
+        "KJV": 0.0,
+        "RV": 0.2187,
+        "ASV": 0.22133,
+        "WEB": 0.02046
+      },
+      "RV": {
+        "Wycliffe": 0.31322,
+        "Tyndale": 0.24772,
+        "Geneva1599": 0.21968,
+        "DRC": 0.21248,
+        "KJV": 0.2187,
+        "RV": 0.0,
+        "ASV": 0.01355,
+        "WEB": 0.21576
+      },
+      "ASV": {
+        "Wycliffe": 0.31614,
+        "Tyndale": 0.25087,
+        "Geneva1599": 0.22281,
+        "DRC": 0.22094,
+        "KJV": 0.22133,
+        "RV": 0.01355,
+        "ASV": 0.0,
+        "WEB": 0.21608
+      },
+      "WEB": {
+        "Wycliffe": 0.15288,
+        "Tyndale": 0.05084,
+        "Geneva1599": 0.03094,
+        "DRC": 0.03249,
+        "KJV": 0.02046,
+        "RV": 0.21576,
+        "ASV": 0.21608,
+        "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.04214,
+        "PorNVA": 0.04545
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.04214,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.02469
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.04545,
+        "PorBLivre": 0.02469,
+        "PorNVA": 0.0
+      }
+    },
+    "control": {
+      "Wycliffe": {
+        "Wycliffe": 0.0,
+        "Tyndale": 0.05406,
+        "Geneva1599": 0.06039,
+        "DRC": 0.06399,
+        "KJV": 0.06493,
+        "RV": 0.07068,
+        "ASV": 0.07213,
+        "WEB": 0.08822
+      },
+      "Tyndale": {
+        "Wycliffe": 0.05406,
+        "Tyndale": 0.0,
+        "Geneva1599": 0.04604,
+        "DRC": 0.05265,
+        "KJV": 0.04984,
+        "RV": 0.05569,
+        "ASV": 0.05425,
+        "WEB": 0.06253
+      },
+      "Geneva1599": {
+        "Wycliffe": 0.06039,
+        "Tyndale": 0.04604,
+        "Geneva1599": 0.0,
+        "DRC": 0.0353,
+        "KJV": 0.02423,
+        "RV": 0.0363,
+        "ASV": 0.03463,
+        "WEB": 0.04309
+      },
+      "DRC": {
+        "Wycliffe": 0.06399,
+        "Tyndale": 0.05265,
+        "Geneva1599": 0.0353,
+        "DRC": 0.0,
+        "KJV": 0.02702,
+        "RV": 0.02104,
+        "ASV": 0.02539,
+        "WEB": 0.04256
+      },
+      "KJV": {
+        "Wycliffe": 0.06493,
+        "Tyndale": 0.04984,
+        "Geneva1599": 0.02423,
+        "DRC": 0.02702,
+        "KJV": 0.0,
+        "RV": 0.02925,
+        "ASV": 0.02848,
+        "WEB": 0.02639
+      },
+      "RV": {
+        "Wycliffe": 0.07068,
+        "Tyndale": 0.05569,
+        "Geneva1599": 0.0363,
+        "DRC": 0.02104,
+        "KJV": 0.02925,
+        "RV": 0.0,
+        "ASV": 0.01085,
+        "WEB": 0.04291
+      },
+      "ASV": {
+        "Wycliffe": 0.07213,
+        "Tyndale": 0.05425,
+        "Geneva1599": 0.03463,
+        "DRC": 0.02539,
+        "KJV": 0.02848,
+        "RV": 0.01085,
+        "ASV": 0.0,
+        "WEB": 0.04049
+      },
+      "WEB": {
+        "Wycliffe": 0.08822,
+        "Tyndale": 0.06253,
+        "Geneva1599": 0.04309,
+        "DRC": 0.04256,
+        "KJV": 0.02639,
+        "RV": 0.04291,
+        "ASV": 0.04049,
+        "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.02325,
+        "PorNVA": 0.03685
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.02325,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.02889
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.03685,
+        "PorBLivre": 0.02889,
+        "PorNVA": 0.0
+      }
+    },
+    "verse": {
+      "distances": {
+        "PorAlmeida1911": {
+          "PorAlmeida1911": 0.0,
+          "PorBLivre": 0.03993,
+          "PorNVA": 0.06788,
+          "PorAlmeida": 0.04296,
+          "PorFigueiredo": 0.13689
+        },
+        "PorBLivre": {
+          "PorAlmeida1911": 0.03993,
+          "PorBLivre": 0.0,
+          "PorNVA": 0.06181,
+          "PorAlmeida": 0.05468,
+          "PorFigueiredo": 0.15522
+        },
+        "PorNVA": {
+          "PorAlmeida1911": 0.06788,
+          "PorBLivre": 0.06181,
+          "PorNVA": 0.0,
+          "PorAlmeida": 0.08052,
+          "PorFigueiredo": 0.17753
+        },
+        "PorAlmeida": {
+          "PorAlmeida1911": 0.04296,
+          "PorBLivre": 0.05468,
+          "PorNVA": 0.08052,
+          "PorAlmeida": 0.0,
+          "PorFigueiredo": 0.14799
+        },
+        "PorFigueiredo": {
+          "PorAlmeida1911": 0.13689,
+          "PorBLivre": 0.15522,
+          "PorNVA": 0.17753,
+          "PorAlmeida": 0.14799,
+          "PorFigueiredo": 0.0
+        }
+      },
+      "control": {
+        "PorAlmeida1911": {
+          "PorAlmeida1911": 0.0,
+          "PorBLivre": 0.01649,
+          "PorNVA": 0.03175,
+          "PorAlmeida": 0.02031,
+          "PorFigueiredo": 0.02643
+        },
+        "PorBLivre": {
+          "PorAlmeida1911": 0.01649,
+          "PorBLivre": 0.0,
+          "PorNVA": 0.03668,
+          "PorAlmeida": 0.02225,
+          "PorFigueiredo": 0.03082
+        },
+        "PorNVA": {
+          "PorAlmeida1911": 0.03175,
+          "PorBLivre": 0.03668,
+          "PorNVA": 0.0,
+          "PorAlmeida": 0.03989,
+          "PorFigueiredo": 0.051
+        },
+        "PorAlmeida": {
+          "PorAlmeida1911": 0.02031,
+          "PorBLivre": 0.02225,
+          "PorNVA": 0.03989,
+          "PorAlmeida": 0.0,
+          "PorFigueiredo": 0.03211
+        },
+        "PorFigueiredo": {
+          "PorAlmeida1911": 0.02643,
+          "PorBLivre": 0.03082,
+          "PorNVA": 0.051,
+          "PorAlmeida": 0.03211,
+          "PorFigueiredo": 0.0
+        }
+      }
+    }
+  },
+  "Jn1.41": {
+    "candidates": {
+      "VulgClementine": [
+        {
+          "word": "Messiam",
+          "offset": 64,
+          "cos": 0.42934
+        },
+        {
+          "word": "Simonem",
+          "offset": 32,
+          "cos": 0.34837
+        },
+        {
+          "word": "Christus",
+          "offset": 96,
+          "cos": 0.16318
+        }
+      ],
+      "Wycliffe": [
+        {
+          "word": "Messias",
+          "offset": 74,
+          "cos": 0.49927
+        },
+        {
+          "word": "Symount",
+          "offset": 29,
+          "cos": 0.35577
+        },
+        {
+          "word": "seie",
+          "offset": 94,
+          "cos": 0.25893
+        }
+      ],
+      "Tyndale": [
+        {
+          "word": "Messias",
+          "offset": 75,
+          "cos": 0.50936
+        },
+        {
+          "word": "Simon",
+          "offset": 28,
+          "cos": 0.30969
+        },
+        {
+          "word": "sayde",
+          "offset": 44,
+          "cos": 0.14076
+        }
+      ],
+      "Geneva1599": [
+        {
+          "word": "Messias",
+          "offset": 80,
+          "cos": 0.51189
+        },
+        {
+          "word": "Simon",
+          "offset": 28,
+          "cos": 0.30924
+        },
+        {
+          "word": "Christ",
+          "offset": 122,
+          "cos": 0.2082
+        }
+      ],
+      "DRC": [
+        {
+          "word": "Messias",
+          "offset": 71,
+          "cos": 0.58133
+        },
+        {
+          "word": "Simon",
+          "offset": 29,
+          "cos": 0.35103
+        },
+        {
+          "word": "Christ",
+          "offset": 113,
+          "cos": 0.26014
+        }
+      ],
+      "KJV": [
+        {
+          "word": "Messias",
+          "offset": 78,
+          "cos": 0.57436
+        },
+        {
+          "word": "Simon",
+          "offset": 33,
+          "cos": 0.35368
+        },
+        {
+          "word": "Christ",
+          "offset": 120,
+          "cos": 0.27446
+        }
+      ],
+      "RV": [
+        {
+          "word": "Messiah",
+          "offset": 78,
+          "cos": 0.47734
+        },
+        {
+          "word": "Simon",
+          "offset": 33,
+          "cos": 0.34236
+        },
+        {
+          "word": "Christ",
+          "offset": 116,
+          "cos": 0.2671
+        }
+      ],
+      "ASV": [
+        {
+          "word": "Messiah",
+          "offset": 78,
+          "cos": 0.47734
+        },
+        {
+          "word": "Simon",
+          "offset": 33,
+          "cos": 0.34236
+        },
+        {
+          "word": "Christ",
+          "offset": 116,
+          "cos": 0.2671
+        }
+      ],
+      "WEB": [
+        {
+          "word": "Messiah",
+          "offset": 75,
+          "cos": 0.42191
+        },
+        {
+          "word": "Simon",
+          "offset": 32,
+          "cos": 0.32303
+        },
+        {
+          "word": "Christ",
+          "offset": 115,
+          "cos": 0.23398
+        }
+      ],
+      "PorAlmeida1911": [
+        {
+          "word": "Messias",
+          "offset": 65,
+          "cos": 0.53569
+        },
+        {
+          "word": "Simão",
+          "offset": 32,
+          "cos": 0.41933
+        },
+        {
+          "word": "Christo",
+          "offset": 94,
+          "cos": 0.20235
+        }
+      ],
+      "PorBLivre": [
+        {
+          "word": "Messias",
+          "offset": 66,
+          "cos": 0.54883
+        },
+        {
+          "word": "Simão",
+          "offset": 32,
+          "cos": 0.42532
+        },
+        {
+          "word": "Cristo",
+          "offset": 93,
+          "cos": 0.21872
+        }
+      ],
+      "PorNVA": [
+        {
+          "word": "Messias",
+          "offset": 77,
+          "cos": 0.5453
+        },
+        {
+          "word": "Simão",
+          "offset": 42,
+          "cos": 0.41967
+        },
+        {
+          "word": "Cristo",
+          "offset": 112,
+          "cos": 0.34819
+        }
+      ],
+      "PorAlmeida": [
+        {
+          "word": "Messias",
+          "offset": 60,
+          "cos": 0.4833
+        },
+        {
+          "word": "Christo",
+          "offset": 89,
+          "cos": 0.19682
+        },
+        {
+          "word": "irmaõ",
+          "offset": 26,
+          "cos": 0.15255
+        }
+      ],
+      "PorFigueiredo": [
+        {
+          "word": "Messias",
+          "offset": 72,
+          "cos": 0.54126
+        },
+        {
+          "word": "Simão",
+          "offset": 36,
+          "cos": 0.39125
+        },
+        {
+          "word": "Christo",
+          "offset": 99,
+          "cos": 0.1933
+        }
+      ]
+    },
+    "distances": {
+      "Wycliffe": {
+        "Wycliffe": 0.0,
+        "Tyndale": 0.07623,
+        "Geneva1599": 0.0707,
+        "DRC": 0.06713,
+        "KJV": 0.07103,
+        "RV": 0.10087,
+        "ASV": 0.10087,
+        "WEB": 0.09715
+      },
+      "Tyndale": {
+        "Wycliffe": 0.07623,
+        "Tyndale": 0.0,
+        "Geneva1599": 0.02625,
+        "DRC": 0.04666,
+        "KJV": 0.04512,
+        "RV": 0.07906,
+        "ASV": 0.07906,
+        "WEB": 0.07458
+      },
+      "Geneva1599": {
+        "Wycliffe": 0.0707,
+        "Tyndale": 0.02625,
+        "Geneva1599": 0.0,
+        "DRC": 0.03967,
+        "KJV": 0.03454,
+        "RV": 0.06844,
+        "ASV": 0.06844,
+        "WEB": 0.06539
+      },
+      "DRC": {
+        "Wycliffe": 0.06713,
+        "Tyndale": 0.04666,
+        "Geneva1599": 0.03967,
+        "DRC": 0.0,
+        "KJV": 0.01428,
+        "RV": 0.04638,
+        "ASV": 0.04638,
+        "WEB": 0.04463
+      },
+      "KJV": {
+        "Wycliffe": 0.07103,
+        "Tyndale": 0.04512,
+        "Geneva1599": 0.03454,
+        "DRC": 0.01428,
+        "KJV": 0.0,
+        "RV": 0.04818,
+        "ASV": 0.04818,
+        "WEB": 0.04547
+      },
+      "RV": {
+        "Wycliffe": 0.10087,
+        "Tyndale": 0.07906,
+        "Geneva1599": 0.06844,
+        "DRC": 0.04638,
+        "KJV": 0.04818,
+        "RV": 0.0,
+        "ASV": 0.0,
+        "WEB": 0.01308
+      },
+      "ASV": {
+        "Wycliffe": 0.10087,
+        "Tyndale": 0.07906,
+        "Geneva1599": 0.06844,
+        "DRC": 0.04638,
+        "KJV": 0.04818,
+        "RV": 0.0,
+        "ASV": 0.0,
+        "WEB": 0.01308
+      },
+      "WEB": {
+        "Wycliffe": 0.09715,
+        "Tyndale": 0.07458,
+        "Geneva1599": 0.06539,
+        "DRC": 0.04463,
+        "KJV": 0.04547,
+        "RV": 0.01308,
+        "ASV": 0.01308,
+        "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.01141,
+        "PorNVA": 0.0164
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.01141,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.01471
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.0164,
+        "PorBLivre": 0.01471,
+        "PorNVA": 0.0
+      }
+    },
+    "control": {
+      "Wycliffe": {
+        "Wycliffe": 0.0,
+        "Tyndale": 0.05953,
+        "Geneva1599": 0.05816,
+        "DRC": 0.05773,
+        "KJV": 0.0717,
+        "RV": 0.06372,
+        "ASV": 0.06372,
+        "WEB": 0.07501
+      },
+      "Tyndale": {
+        "Wycliffe": 0.05953,
+        "Tyndale": 0.0,
+        "Geneva1599": 0.01964,
+        "DRC": 0.03152,
+        "KJV": 0.03573,
+        "RV": 0.03493,
+        "ASV": 0.03493,
+        "WEB": 0.04675
+      },
+      "Geneva1599": {
+        "Wycliffe": 0.05816,
+        "Tyndale": 0.01964,
+        "Geneva1599": 0.0,
+        "DRC": 0.02609,
+        "KJV": 0.02709,
+        "RV": 0.02833,
+        "ASV": 0.02833,
+        "WEB": 0.03732
+      },
+      "DRC": {
+        "Wycliffe": 0.05773,
+        "Tyndale": 0.03152,
+        "Geneva1599": 0.02609,
+        "DRC": 0.0,
+        "KJV": 0.01014,
+        "RV": 0.00994,
+        "ASV": 0.00994,
+        "WEB": 0.01529
+      },
+      "KJV": {
+        "Wycliffe": 0.0717,
+        "Tyndale": 0.03573,
+        "Geneva1599": 0.02709,
+        "DRC": 0.01014,
+        "KJV": 0.0,
+        "RV": 0.00869,
+        "ASV": 0.00869,
+        "WEB": 0.01295
+      },
+      "RV": {
+        "Wycliffe": 0.06372,
+        "Tyndale": 0.03493,
+        "Geneva1599": 0.02833,
+        "DRC": 0.00994,
+        "KJV": 0.00869,
+        "RV": 0.0,
+        "ASV": 0.0,
+        "WEB": 0.01387
+      },
+      "ASV": {
+        "Wycliffe": 0.06372,
+        "Tyndale": 0.03493,
+        "Geneva1599": 0.02833,
+        "DRC": 0.00994,
+        "KJV": 0.00869,
+        "RV": 0.0,
+        "ASV": 0.0,
+        "WEB": 0.01387
+      },
+      "WEB": {
+        "Wycliffe": 0.07501,
+        "Tyndale": 0.04675,
+        "Geneva1599": 0.03732,
+        "DRC": 0.01529,
+        "KJV": 0.01295,
+        "RV": 0.01387,
+        "ASV": 0.01387,
+        "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.0122,
+        "PorNVA": 0.01461
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.0122,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.01801
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.01461,
+        "PorBLivre": 0.01801,
+        "PorNVA": 0.0
+      }
+    },
+    "verse": {
+      "distances": {
+        "PorAlmeida1911": {
+          "PorAlmeida1911": 0.0,
+          "PorBLivre": 0.01875,
+          "PorNVA": 0.01686,
+          "PorAlmeida": 0.04754,
+          "PorFigueiredo": 0.01292
+        },
+        "PorBLivre": {
+          "PorAlmeida1911": 0.01875,
+          "PorBLivre": 0.0,
+          "PorNVA": 0.03001,
+          "PorAlmeida": 0.05731,
+          "PorFigueiredo": 0.02488
+        },
+        "PorNVA": {
+          "PorAlmeida1911": 0.01686,
+          "PorBLivre": 0.03001,
+          "PorNVA": 0.0,
+          "PorAlmeida": 0.0537,
+          "PorFigueiredo": 0.01817
+        },
+        "PorAlmeida": {
+          "PorAlmeida1911": 0.04754,
+          "PorBLivre": 0.05731,
+          "PorNVA": 0.0537,
+          "PorAlmeida": 0.0,
+          "PorFigueiredo": 0.04817
+        },
+        "PorFigueiredo": {
+          "PorAlmeida1911": 0.01292,
+          "PorBLivre": 0.02488,
+          "PorNVA": 0.01817,
+          "PorAlmeida": 0.04817,
+          "PorFigueiredo": 0.0
+        }
+      },
+      "control": {
+        "PorAlmeida1911": {
+          "PorAlmeida1911": 0.0,
+          "PorBLivre": 0.01311,
+          "PorNVA": 0.01991,
+          "PorAlmeida": 0.0402,
+          "PorFigueiredo": 0.01159
+        },
+        "PorBLivre": {
+          "PorAlmeida1911": 0.01311,
+          "PorBLivre": 0.0,
+          "PorNVA": 0.02258,
+          "PorAlmeida": 0.04589,
+          "PorFigueiredo": 0.0171
+        },
+        "PorNVA": {
+          "PorAlmeida1911": 0.01991,
+          "PorBLivre": 0.02258,
+          "PorNVA": 0.0,
+          "PorAlmeida": 0.05424,
+          "PorFigueiredo": 0.01615
+        },
+        "PorAlmeida": {
+          "PorAlmeida1911": 0.0402,
+          "PorBLivre": 0.04589,
+          "PorNVA": 0.05424,
+          "PorAlmeida": 0.0,
+          "PorFigueiredo": 0.04377
+        },
+        "PorFigueiredo": {
+          "PorAlmeida1911": 0.01159,
+          "PorBLivre": 0.0171,
+          "PorNVA": 0.01615,
+          "PorAlmeida": 0.04377,
+          "PorFigueiredo": 0.0
+        }
+      }
+    }
+  },
+  "Ro1.1": {
+    "candidates": {
+      "VulgClementine": [
+        {
+          "word": "Christi",
+          "offset": 20,
+          "cos": 0.51272
+        },
+        {
+          "word": "Jesu",
+          "offset": 15,
+          "cos": 0.50509
+        },
+        {
+          "word": "servus",
+          "offset": 8,
+          "cos": 0.20364
+        }
+      ],
+      "Wycliffe": [
+        {
+          "word": "Crist",
+          "offset": 28,
+          "cos": 0.43543
+        },
+        {
+          "word": "Jhesu",
+          "offset": 22,
+          "cos": 0.37208
+        },
+        {
+          "word": "God",
+          "offset": 83,
+          "cos": 0.27486
+        }
+      ],
+      "Tyndale": [
+        {
+          "word": "Christ",
+          "offset": 26,
+          "cos": 0.56461
+        },
+        {
+          "word": "Iesus",
+          "offset": 20,
+          "cos": 0.42837
+        },
+        {
+          "word": "God",
+          "offset": 95,
+          "cos": 0.29543
+        }
+      ],
+      "Geneva1599": [
+        {
+          "word": "Christ",
+          "offset": 24,
+          "cos": 0.57245
+        },
+        {
+          "word": "Iesus",
+          "offset": 18,
+          "cos": 0.44289
+        },
+        {
+          "word": "God",
+          "offset": 91,
+          "cos": 0.30981
+        }
+      ],
+      "DRC": [
+        {
+          "word": "Christ",
+          "offset": 25,
+          "cos": 0.58632
+        },
+        {
+          "word": "Jesus",
+          "offset": 19,
+          "cos": 0.52238
+        },
+        {
+          "word": "God",
+          "offset": 87,
+          "cos": 0.30961
+        }
+      ],
+      "KJV": [
+        {
+          "word": "Christ",
+          "offset": 25,
+          "cos": 0.58821
+        },
+        {
+          "word": "Jesus",
+          "offset": 19,
+          "cos": 0.52597
+        },
+        {
+          "word": "God",
+          "offset": 87,
+          "cos": 0.31119
+        }
+      ],
+      "RV": [
+        {
+          "word": "Christ",
+          "offset": 25,
+          "cos": 0.58821
+        },
+        {
+          "word": "Jesus",
+          "offset": 19,
+          "cos": 0.52597
+        },
+        {
+          "word": "God",
+          "offset": 87,
+          "cos": 0.31119
+        }
+      ],
+      "ASV": [
+        {
+          "word": "Christ",
+          "offset": 25,
+          "cos": 0.58821
+        },
+        {
+          "word": "Jesus",
+          "offset": 19,
+          "cos": 0.52597
+        },
+        {
+          "word": "God",
+          "offset": 87,
+          "cos": 0.31119
+        }
+      ],
+      "WEB": [
+        {
+          "word": "Christ",
+          "offset": 25,
+          "cos": 0.58837
+        },
+        {
+          "word": "Jesus",
+          "offset": 19,
+          "cos": 0.53296
+        },
+        {
+          "word": "God",
+          "offset": 89,
+          "cos": 0.33441
+        }
+      ],
+      "PorAlmeida1911": [
+        {
+          "word": "Jesus",
+          "offset": 16,
+          "cos": 0.48009
+        },
+        {
+          "word": "Christo",
+          "offset": 22,
+          "cos": 0.43934
+        },
+        {
+          "word": "Deus",
+          "offset": 83,
+          "cos": 0.2669
+        }
+      ],
+      "PorBLivre": [
+        {
+          "word": "Cristo",
+          "offset": 16,
+          "cos": 0.51506
+        },
+        {
+          "word": "Jesus",
+          "offset": 23,
+          "cos": 0.46866
+        },
+        {
+          "word": "Deus",
+          "offset": 86,
+          "cos": 0.28345
+        }
+      ],
+      "PorNVA": [
+        {
+          "word": "Cristo",
+          "offset": 22,
+          "cos": 0.50449
+        },
+        {
+          "word": "Jesus",
+          "offset": 16,
+          "cos": 0.4723
+        },
+        {
+          "word": "Deus",
+          "offset": 86,
+          "cos": 0.26909
+        }
+      ],
+      "PorAlmeida": [
+        {
+          "word": "Jesu",
+          "offset": 12,
+          "cos": 0.4862
+        },
+        {
+          "word": "Christo",
+          "offset": 17,
+          "cos": 0.46229
+        },
+        {
+          "word": "Deus",
+          "offset": 75,
+          "cos": 0.29394
+        }
+      ],
+      "PorFigueiredo": [
+        {
+          "word": "Jesu",
+          "offset": 16,
+          "cos": 0.47598
+        },
+        {
+          "word": "Christo",
+          "offset": 21,
+          "cos": 0.46875
+        },
+        {
+          "word": "Deos",
+          "offset": 78,
+          "cos": 0.25261
+        }
+      ]
+    },
+    "distances": {
+      "Wycliffe": {
+        "Wycliffe": 0.0,
+        "Tyndale": 0.11979,
+        "Geneva1599": 0.11934,
+        "DRC": 0.12638,
+        "KJV": 0.1216,
+        "RV": 0.12724,
+        "ASV": 0.12695,
+        "WEB": 0.13305
+      },
+      "Tyndale": {
+        "Wycliffe": 0.11979,
+        "Tyndale": 0.0,
+        "Geneva1599": 0.01543,
+        "DRC": 0.02774,
+        "KJV": 0.02692,
+        "RV": 0.02618,
+        "ASV": 0.02767,
+        "WEB": 0.03101
+      },
+      "Geneva1599": {
+        "Wycliffe": 0.11934,
+        "Tyndale": 0.01543,
+        "Geneva1599": 0.0,
+        "DRC": 0.03401,
+        "KJV": 0.01189,
+        "RV": 0.01583,
+        "ASV": 0.01766,
+        "WEB": 0.01961
+      },
+      "DRC": {
+        "Wycliffe": 0.12638,
+        "Tyndale": 0.02774,
+        "Geneva1599": 0.03401,
+        "DRC": 0.0,
+        "KJV": 0.02996,
+        "RV": 0.0287,
+        "ASV": 0.02604,
+        "WEB": 0.03265
+      },
+      "KJV": {
+        "Wycliffe": 0.1216,
+        "Tyndale": 0.02692,
+        "Geneva1599": 0.01189,
+        "DRC": 0.02996,
+        "KJV": 0.0,
+        "RV": 0.00493,
+        "ASV": 0.00532,
+        "WEB": 0.00904
+      },
+      "RV": {
+        "Wycliffe": 0.12724,
+        "Tyndale": 0.02618,
+        "Geneva1599": 0.01583,
+        "DRC": 0.0287,
+        "KJV": 0.00493,
+        "RV": 0.0,
+        "ASV": 0.00304,
+        "WEB": 0.0074
+      },
+      "ASV": {
+        "Wycliffe": 0.12695,
+        "Tyndale": 0.02767,
+        "Geneva1599": 0.01766,
+        "DRC": 0.02604,
+        "KJV": 0.00532,
+        "RV": 0.00304,
+        "ASV": 0.0,
+        "WEB": 0.00776
+      },
+      "WEB": {
+        "Wycliffe": 0.13305,
+        "Tyndale": 0.03101,
+        "Geneva1599": 0.01961,
+        "DRC": 0.03265,
+        "KJV": 0.00904,
+        "RV": 0.0074,
+        "ASV": 0.00776,
+        "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.03119,
+        "PorNVA": 0.03836
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.03119,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.01337
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.03836,
+        "PorBLivre": 0.01337,
+        "PorNVA": 0.0
+      }
+    },
+    "control": {
+      "Wycliffe": {
+        "Wycliffe": 0.0,
+        "Tyndale": 0.04294,
+        "Geneva1599": 0.05248,
+        "DRC": 0.04858,
+        "KJV": 0.05532,
+        "RV": 0.04479,
+        "ASV": 0.05251,
+        "WEB": 0.05552
+      },
+      "Tyndale": {
+        "Wycliffe": 0.04294,
+        "Tyndale": 0.0,
+        "Geneva1599": 0.01883,
+        "DRC": 0.03162,
+        "KJV": 0.03533,
+        "RV": 0.02871,
+        "ASV": 0.03352,
+        "WEB": 0.03521
+      },
+      "Geneva1599": {
+        "Wycliffe": 0.05248,
+        "Tyndale": 0.01883,
+        "Geneva1599": 0.0,
+        "DRC": 0.03651,
+        "KJV": 0.02217,
+        "RV": 0.02689,
+        "ASV": 0.02924,
+        "WEB": 0.02971
+      },
+      "DRC": {
+        "Wycliffe": 0.04858,
+        "Tyndale": 0.03162,
+        "Geneva1599": 0.03651,
+        "DRC": 0.0,
+        "KJV": 0.02569,
+        "RV": 0.02096,
+        "ASV": 0.02388,
+        "WEB": 0.02931
+      },
+      "KJV": {
+        "Wycliffe": 0.05532,
+        "Tyndale": 0.03533,
+        "Geneva1599": 0.02217,
+        "DRC": 0.02569,
+        "KJV": 0.0,
+        "RV": 0.0108,
+        "ASV": 0.0106,
+        "WEB": 0.01562
+      },
+      "RV": {
+        "Wycliffe": 0.04479,
+        "Tyndale": 0.02871,
+        "Geneva1599": 0.02689,
+        "DRC": 0.02096,
+        "KJV": 0.0108,
+        "RV": 0.0,
+        "ASV": 0.0065,
+        "WEB": 0.01079
+      },
+      "ASV": {
+        "Wycliffe": 0.05251,
+        "Tyndale": 0.03352,
+        "Geneva1599": 0.02924,
+        "DRC": 0.02388,
+        "KJV": 0.0106,
+        "RV": 0.0065,
+        "ASV": 0.0,
+        "WEB": 0.01208
+      },
+      "WEB": {
+        "Wycliffe": 0.05552,
+        "Tyndale": 0.03521,
+        "Geneva1599": 0.02971,
+        "DRC": 0.02931,
+        "KJV": 0.01562,
+        "RV": 0.01079,
+        "ASV": 0.01208,
+        "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.01691,
+        "PorNVA": 0.01631
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.01691,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.01722
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.01631,
+        "PorBLivre": 0.01722,
+        "PorNVA": 0.0
+      }
+    },
+    "verse": {
+      "distances": {
+        "PorAlmeida1911": {
+          "PorAlmeida1911": 0.0,
+          "PorBLivre": 0.03051,
+          "PorNVA": 0.03662,
+          "PorAlmeida": 0.01577,
+          "PorFigueiredo": 0.01487
+        },
+        "PorBLivre": {
+          "PorAlmeida1911": 0.03051,
+          "PorBLivre": 0.0,
+          "PorNVA": 0.01215,
+          "PorAlmeida": 0.04285,
+          "PorFigueiredo": 0.03221
+        },
+        "PorNVA": {
+          "PorAlmeida1911": 0.03662,
+          "PorBLivre": 0.01215,
+          "PorNVA": 0.0,
+          "PorAlmeida": 0.04685,
+          "PorFigueiredo": 0.02956
+        },
+        "PorAlmeida": {
+          "PorAlmeida1911": 0.01577,
+          "PorBLivre": 0.04285,
+          "PorNVA": 0.04685,
+          "PorAlmeida": 0.0,
+          "PorFigueiredo": 0.02248
+        },
+        "PorFigueiredo": {
+          "PorAlmeida1911": 0.01487,
+          "PorBLivre": 0.03221,
+          "PorNVA": 0.02956,
+          "PorAlmeida": 0.02248,
+          "PorFigueiredo": 0.0
+        }
+      },
+      "control": {
+        "PorAlmeida1911": {
+          "PorAlmeida1911": 0.0,
+          "PorBLivre": 0.01987,
+          "PorNVA": 0.01123,
+          "PorAlmeida": 0.01697,
+          "PorFigueiredo": 0.01726
+        },
+        "PorBLivre": {
+          "PorAlmeida1911": 0.01987,
+          "PorBLivre": 0.0,
+          "PorNVA": 0.01552,
+          "PorAlmeida": 0.03096,
+          "PorFigueiredo": 0.03034
+        },
+        "PorNVA": {
+          "PorAlmeida1911": 0.01123,
+          "PorBLivre": 0.01552,
+          "PorNVA": 0.0,
+          "PorAlmeida": 0.02177,
+          "PorFigueiredo": 0.01824
+        },
+        "PorAlmeida": {
+          "PorAlmeida1911": 0.01697,
+          "PorBLivre": 0.03096,
+          "PorNVA": 0.02177,
+          "PorAlmeida": 0.0,
+          "PorFigueiredo": 0.01932
+        },
+        "PorFigueiredo": {
+          "PorAlmeida1911": 0.01726,
+          "PorBLivre": 0.03034,
+          "PorNVA": 0.01824,
+          "PorAlmeida": 0.01932,
+          "PorFigueiredo": 0.0
+        }
+      }
+    }
   }
 }

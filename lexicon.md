@@ -1,13 +1,13 @@
-# Reading five concepts in context
+# Reading seven concepts in context
 
-These notes cover five word families or comparison groups across eleven passages. The short readings in `lexicon.json` are editorial interpretations in English and Brazilian Portuguese. They are open to revision. Each section below links the evidence for its claims. Sources consulted on 25 December 2026.
+These notes cover seven word families or comparison groups across twenty passages. The short readings in `lexicon.json` are editorial interpretations in English and Brazilian Portuguese. They are open to revision. Each section below links the evidence for its claims. Sources consulted on 25 December 2026.
 
 **How to use the evidence.** Look up the inflected form first. Compare the same verse across editions before comparing different passages. When several words translate one term, retain the whole phrase. Keep quoted material separate from independent examples.
 
 - Liddell, Scott and Jones (LSJ), the intermediate Liddell and Scott, and Lewis and Short appear via Perseus Scaife ATLAS. They document usage across literary works and periods. A classical example identifies a possible sense. It takes contextual evidence to assign it to a biblical passage.
 - Thayer’s Greek lexicon and the Brown–Driver–Briggs Hebrew lexicon appear via Bible Hub. Their readings reflect historical scholarship. Bible Hub’s interlinear pages help locate forms, while edition-specific spellings and variants belong to the separate textual record.
 - Each English comparison uses a transcription of Noah Webster’s 1828 *American Dictionary of the English Language* and the online *Merriam-Webster* entry. Both reflect editorial choices. Two dictionary entries cannot establish word frequencies, a change date, the intentions of a translator or the experience of a reader in 1611.
-- The Portuguese series offers [five choices](docs/PORTUGUESE.md) across the eleven passages. The dictionary comparison concerns English. The historical spellings and the reader’s modern glosses are kept separate.
+- The Portuguese series offers [five choices](docs/PORTUGUESE.md) across the twenty passages. The dictionary comparison concerns English. The historical spellings and the reader’s modern glosses are kept separate.
 
 **Como ler as fontes.** Consulte a forma da palavra no versículo e depois compare as traduções da mesma passagem. Os dicionários registram sentidos possíveis em épocas distintas. Os comentários em português explicam os exemplos em inglês. Para estudar a evolução do português, seria preciso consultar também traduções e dicionários históricos da língua portuguesa.
 
@@ -81,3 +81,39 @@ Compare Webster’s senses 1–3 with Merriam-Webster 1 and 2. Code references t
 - [Bible Hub · Acts 19:32](https://biblehub.com/interlinear/acts/19-32.htm)
 - [Webster (1828) · church](https://webstersdictionary1828.com/Dictionary/church)
 - [Merriam-Webster · church](https://www.merriam-webster.com/dictionary/church)
+
+## God · Divine names and titles
+
+In Psalm 110:1 we follow YHWH, the speaker, and in Acts 2:34 the first kyrios of the quotation. The second Hebrew expression in verse 1 is laʾdoni (“to my lord”). Psalm 110:5 has the distinct written form Adonai. We select the first Elohim of Psalm 82:1 and the first inflected form of theos in John 1:1, the object of the preposition. We exclude later matches from the highlights and scores. The 2008 Catholic directive concerns liturgical usage. Earlier sources already show this rendering.
+
+Webster’s 1828 entry explains why LORD can stand for the divine name. Merriam-Webster also lists religious uses of “lord”. Digital transcriptions can lose the distinction between capitals and small capitals.
+
+- [USCCB · The Name of God in the Liturgy · 2008](https://www.usccb.org/prayer-and-worship/the-mass/frequently-asked-questions/the-name-of-god-in-the-liturgy)
+- [Sefaria · The Tetragrammaton](https://www.sefaria.org/Genesis.2.7?lang2=en&namedEntity=the-tetragrammaton&namedEntityText=%D7%99%D7%94%D7%95%D7%94&with=Lexicon)
+- [Psalm 110:1 · YHWH and adoni](https://biblehub.com/interlinear/psalms/110-1.htm)
+- [Psalm 110:5 · Adonai](https://biblehub.com/interlinear/psalms/110-5.htm)
+- [H136 · אֲדֹנָי](https://biblehub.com/hebrew/136.htm)
+- [Psalm 110 and Acts 2 · USCCB](https://bible.usccb.org/bible/psalms/110)
+- [Psalm 82:1 · Hebrew](https://biblehub.com/interlinear/psalms/82-1.htm)
+- [H3068 · יהוה](https://biblehub.com/hebrew/3068.htm)
+- [G2962 · κύριος](https://biblehub.com/greek/2962.htm)
+- [H430 · אֱלֹהִים](https://biblehub.com/hebrew/430.htm)
+- [G2316 · θεός](https://biblehub.com/greek/2316.htm)
+- [Webster · 1828 · lord](https://webstersdictionary1828.com/Dictionary/lord)
+- [Merriam-Webster · lord](https://www.merriam-webster.com/dictionary/lord)
+
+## Christ · Anointing, title and name
+
+We align the title of Psalm 2:2 with the corresponding term in Acts 4:26. John 1:41 follows Messias, the expression John explains. The explanatory Christos remains visible in context. Romans 1:1 follows Christos next to Jesus. Word order can reflect a different Greek text. The Catholic Catechism explains a faith tradition, while Novenson offers an interpretation of Pauline usage. Neither supplies a date when all readers began treating Christ as a name.
+
+Webster in 1828 explains “Christ” through anointing. Merriam-Webster also records “Christ Jesus”. Dictionary entries alone cannot tell us when readers began hearing the title as a name.
+
+- [Catechism of the Catholic Church · §436](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_two/article_2/ii_christ.html)
+- [Matthew V. Novenson · Christ among the Messiahs · 2012](https://academic.oup.com/book/8707)
+- [Psalm 2 and Acts 4 · USCCB](https://bible.usccb.org/bible/psalms/2)
+- [John 1:41 · Greek](https://biblehub.com/interlinear/john/1-41.htm)
+- [H4899 · מָשִׁיחַ](https://biblehub.com/hebrew/4899.htm)
+- [G5547 · Χριστός](https://biblehub.com/greek/5547.htm)
+- [G3323 · Μεσσίας](https://biblehub.com/greek/3323.htm)
+- [Webster · 1828 · Christ](https://webstersdictionary1828.com/Dictionary/christ)
+- [Merriam-Webster · Christ](https://www.merriam-webster.com/dictionary/Christ)

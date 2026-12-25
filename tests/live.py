@@ -14,7 +14,7 @@ for path in sorted(root.rglob("*")):
         assert response.headers["X-Content-Type-Options"] == "nosniff", url
         print("Verified", url)
 
-for item in ("README.md", "data/passages.json", "docs/METHOD.md", "scripts/bundle.py",
+for item in ("README.md", "manuscripts.md", "research/editions/61-Mt.txt", "data/passages.json", "docs/METHOD.md", "scripts/bundle.py",
              "private/README.md", "raw/review/phone.png", "wrangler.jsonc", "_headers"):
     try:
         with urlopen(host + item, timeout=20):
