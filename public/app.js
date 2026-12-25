@@ -241,7 +241,6 @@ function nav() {
     books: T("Books", "Livros"),
     manuscripts: T("Manuscripts", "Manuscritos"),
     evidence: T("Evidence", "Evidências"),
-    origins: T("Origins", "Origens"),
     connections: T("Cross-references", "Referências cruzadas"),
     church: T("Church", "Igreja"),
     prayers: T("Prayers", "Orações"),
@@ -1305,6 +1304,7 @@ function sources() {
       "Uma cópia posterior pode preservar uma leitura mais antiga. Datar um manuscrito fornece informações sobre aquela cópia, sem dizer quem copiou quem.",
     ) +
     "</p>" +
+    '<p><a href="#origins">' + T("Archive · How the Bible took shape","Arquivo · Formação da Bíblia") + '</a></p>' +
     refs(methodLinks.slice(0, 1)) +
     '<p class="lead">' +
     T(

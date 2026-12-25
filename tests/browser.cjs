@@ -302,6 +302,7 @@ fs.mkdirSync(out, { recursive: true });
       await p.locator("#reveal").waitFor();
       if (i === 0) await shot("john");
     }
+    await p.locator('nav a[href="#sources"]').click();
     await p.locator('a[href="#origins"]').click();
     await p.locator(".entry summary").first().click();
     await shot("origins");

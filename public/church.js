@@ -55,30 +55,12 @@ const Church = (() => {
       pic = key === "curia" ? "office0" : key;
     return `<article class="church-profile">${r.leader ? photo(pic, r.leader) : ""}<div><h3>${tr(r.role)}</h3>${r.leader ? `<b>${r.leader}</b>` : ""}<p>${tr(r.text)}</p>${credits(r, [pic])}</div></article>`;
   }
-  const link = (to, key, name, role) =>
-    `<a href="#church/${to}">${photo(key, name)}<strong>${safe(name)}</strong><span>${safe(role)}</span></a>`;
-  function branch(id, selected) {
-    const r = roles()[id],
-      p = parishes().find((x) => x.id === selected),
-      [, person, pic] = p.staff[0];
-    return `<div class="local-see">${link("diocese/" + id, id, r.leader, tr(r.role))}${link("parish/" + selected, photos()[pic] ? pic : p.id, person, p.name + " · " + p.city)}</div>`;
-  }
   const stamp = () =>
     T(
       "Directory snapshot · 25 December 2026",
       "Diretório em 25 de dezembro de 2026",
     );
-  function overview() {
-    return `<div class="church-tree">
- <div class="pontiff">${link("pope", "leo", tr(roles().leo.role), roles().leo.leader)}</div>
- <div class="church-lines">
- <div class="ministry">${link("curia", "office0", T("Roman Curia", "Cúria Romana"), tr(roles().curia.role) + " · Pietro Parolin")}</div>
- ${branch("atl", "ihm")}${branch("sj", "mogi")}
- <div class="ministry">${link("counsel", "cardinals", T("College of Cardinals", "Colégio Cardinalício"), T("Dean", "Decano") + " · Luis Antonio Tagle")}</div>
- </div></div>
- <p class="directory-note">${stamp()}. ${T("Follow either bishop to local parishes. Dotted lines indicate service or counsel. Each bishop governs his own diocese.", "Siga um dos bispos até as paróquias. Linhas pontilhadas indicam serviço ou consulta. Cada bispo governa sua diocese.")}</p>
- ${profile("local")}${profile("language")}<a href="#prayers">${T("Trace the history of prayers", "Conheça a história das orações")} →</a>`;
-  }
+  const overview = () => Organization.html();
   function ministryName(s) {
     return T(
       s,
@@ -174,6 +156,7 @@ const Church = (() => {
       p = parishes().find((x) => x.id === id);
     const tabsList = [
       ["", T("Organization", "Organização")],
+      ["changes", T("Personnel changes", "Movimentações")],
       ["world", T("World directory", "Diretório mundial")],
       ["curia", T("Roman Curia", "Cúria Romana")],
       ["counsel", T("Advisory bodies", "Consulta")],
@@ -181,6 +164,8 @@ const Church = (() => {
       ["history", T("History", "História")],
     ];
     const content = new Map([
+      ["changes", overview],
+      ["chart", overview],
       [
         "pope",
         () =>
@@ -223,11 +208,12 @@ const Church = (() => {
     ]);
     const active =
       view === "see" ? "world" : tabsList.find(([k]) => k === view)?.[0] || "";
-    return `<section class="block liturgy faith"><h1>${T("The Catholic Church", "A Igreja Católica")}</h1>${tabs("church", tabsList, active)}
- ${active === "" && content.has(view) ? `<p><a href="#church">← ${tabsList[0][1]}</a></p>` : ""}
+    return `<section class="block liturgy faith ${["", "chart", "changes", undefined].includes(view) ? "org-page" : ""}"><h1>${T("The Catholic Church", "A Igreja Católica")}</h1>${tabs("church", tabsList, active)}
+ ${view !== "chart" && active === "" && content.has(view) ? `<p><a href="#church">← ${tabsList[0][1]}</a></p>` : ""}
  ${(content.get(view) || overview)()}</section>`;
   }
   function bind() {
+    if ($("#organization")) return Organization.bind();
     const input = $("#directory");
     if (!input) return;
     const [view, id] = route(),
@@ -335,5 +321,5 @@ const Church = (() => {
     },
     true,
   );
-  return { prayers, html, bind };
+  return { prayers, html, bind, photo, profile, ministryName };
 })();

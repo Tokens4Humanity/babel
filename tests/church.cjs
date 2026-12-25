@@ -66,25 +66,22 @@ const home =
       await p.goto(home + "?lang=" + lang + "#church", {
         waitUntil: "domcontentloaded",
       });
-      await p.waitForSelector(".pontiff");
-      await p
-        .waitForFunction(
-          () =>
-            [...document.querySelectorAll(".church-tree img")].every(
-              (i) => i.complete,
-            ),
-          null,
-          { timeout: 5500 },
-        )
-        .catch(() => {});
-      console.log(
-        width,
-        "portraits",
-        await p
-          .locator(".church-tree img")
-          .evaluateAll((imgs) => imgs.map((i) => i.naturalWidth)),
+      await p.waitForSelector(".org-pope");
+      assert.equal(await p.locator(".org-head").count(), 7);
+      assert.equal(
+        await p.locator("#num-names").textContent(),
+        lang === "pt" ? "6.173" : "6,173",
       );
       await shot("tree");
+      await p.locator(".org-pope").click();
+      await p.locator(".org-modal .move-record").first().waitFor();
+      await shot("person");
+      await p.locator(".org-close").click();
+      await p.locator("[data-branch=r4]").first().click();
+      await shot("region");
+      await p.locator(".org-search input").fill("Immaculate Heart of Mary");
+      await p.locator("#org-matches [data-branch=local-ihm]").click();
+      await shot("parishbranch");
       await click("church/parish/ihm");
       await p.getByText("David Joseph DesPres", { exact: true }).waitFor();
       await shot("ihm");
@@ -100,6 +97,11 @@ const home =
       await p.getByText("João Paulo Ferreira Ielo", { exact: true }).waitFor();
       await p.waitForTimeout(400);
       await shot("mogi");
+      await click("church/changes");
+      await p.selectOption("#notice-type", "transfer");
+      await p.fill("#notice-q", "DesPres");
+      await p.locator(".notice-row").first().waitFor();
+      await shot("transfer");
       await click("church/world");
       await p.selectOption("#region", "South America");
       await p.fill("#directory", "sao joao da boa vista");

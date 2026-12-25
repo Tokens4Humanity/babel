@@ -85,17 +85,16 @@ const home =
       assert.equal(await p.locator(".entry").count(), 10);
       await p.locator('nav [href="#connections"]').click();
       await p.locator('.section-switch [href="#interpret"]').click();
-      assert.equal(await p.locator("nav a").count(), 10);
+      assert.equal(await p.locator("nav a").count(), 9);
       await p.waitForSelector("#answers");
       await shot("readings");
-      await p.selectOption("#minimum", "10");
-      assert.equal(await p.locator("#answers article").count(), 0);
-      await p.selectOption("#minimum", "0");
+      assert.equal(await p.locator("#minimum").count(),0);
+      await p.locator("#reading .citations summary").click();
       assert.equal(await p.locator("#answers article").count(), 3);
       await p.fill("#quote-search", lang === "pt" ? "Joao 1,1" : "John 1:1");
       await p.locator("#found a").click();
       await p.waitForURL(/interpret\/john\/1\/1/);
-      await p.waitForSelector('a[href*="questions/13375"]');
+      await p.waitForSelector('a[href*="questions/13375"]',{state:'attached'});
       assert.equal(await p.locator("#answers article").count(), 2);
       await p.fill(
         "#quote-search",

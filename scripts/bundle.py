@@ -98,4 +98,24 @@ def build():
         assert x['en'] and x['pt'] if 'en' in x else x['title']['en'] and x['title']['pt']
         assert all(s['url'].startswith('http') and s['title'] for s in x['sources'])
     return 'window.BABEL='+json.dumps(db,ensure_ascii=False,separators=(',',':'))+';\n'
-if __name__=='__main__':Path('public/library.js').write_text(build())
+
+def personnel():
+    import datetime
+    roster,cardinals,changes=[read("data/church-"+k) for k in ("roster","cardinals","changes")]
+    assert len({c["url"] for c in cardinals})==len(cardinals)
+    assert all(c["image"].startswith("https://press.vatican.va/") for c in cardinals)
+    assert sorted(row[-1] for row in roster["people"].values() if row[-1] is not None)==list(range(len(cardinals)))
+    for k,events in roster["events"].items():
+        assert k in roster["people"]
+        for date,action,office,page in events:
+            d=datetime.date.fromisoformat(date+"-01" if len(date)==7 else date)
+            assert page=="b"+str(d.year)+("" if d.month==1 else chr(96+d.month)) and action
+    for r in changes:
+        datetime.date.fromisoformat(r['date'])
+        assert r["person"] and r["url"].startswith("https://") and r["note"]["en"] and r["note"]["pt"]
+    content=dict(**roster,cardinals=cardinals,changes=changes)
+    return 'window.PERSONNEL='+json.dumps(content,ensure_ascii=False,separators=(',',':'))+';\n'
+
+if __name__=='__main__':
+    Path('public/library.js').write_text(build())
+    Path('public/personnel.js').write_text(personnel())

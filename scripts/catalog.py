@@ -210,6 +210,42 @@ def catalog():
         add(link(" · ".join(case["refs"]),case["thread"])+" · "+" · ".join(link(a["name"],a["url"])+" ("+a["license"]+")" for a in case["answers"]))
     add("## Church and prayers")
     add("[Coverage, dated appointments and rights](docs/CHURCH.md) · [Worldwide index](data/church-atlas.json) · [Extraction](scripts/atlas.py) · [Wikipedia contributors, adapted under CC BY-SA 4.0]("+read("data/church-atlas.json")["source"]+")")
+    add("### Personnel directory and careers")
+    add("[Personnel snapshot](data/church-roster.json) · [Directory extractor](scripts/roster.py) · [Identity mapping](data/church-identity.json) · [2024 global pastoral workforce and clergy totals](https://www.vaticannews.va/en/vatican-city/news/2026-03/new-data-from-annuario-pontificio-2026-shows-catholics-growing.html)")
+    roster = read("data/church-roster.json")
+    hierarchy = "https://www.catholic-hierarchy.org/"
+    add(link("David M. Cheney · Catholic-Hierarchy · Living directory",hierarchy+"bishop/ll.html")+" · "+f"{len(roster['people']):,} directory identifiers. The source page key and data date are preserved in the snapshot.")
+    page_dates = {}
+    for page,date in roster["pages"].items():
+        page_dates.setdefault(date,[]).append(link(page,hierarchy+"bishop/"+page+".html"))
+    for date,links in page_dates.items():
+        add(date+" · "+" · ".join(links))
+    months = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
+    career_pages = {}
+    for page in sorted({event[3] for events in roster["events"].values() for event in events}):
+        year = page[1:5]
+        month = months["abcdefghijkl".index(page[5:] or "a")]
+        career_pages.setdefault(year,[]).append(link(month,hierarchy+"events/"+page+".html"))
+    add("Catholic-Hierarchy monthly indexes. Each career event stores the key of its source page.")
+    for year,links in career_pages.items():
+        add("**"+year+"** · "+" · ".join(links))
+    add("### College of Cardinals")
+    add("[Cardinal records](data/church-cardinals.json) · [Importer and title corrections](scripts/cardinals.py) · [Holy See Press Office roster](https://press.vatican.va/content/salastampa/en/documentation/card_bio_typed.html) · [Electors](https://press.vatican.va/content/salastampa/en/documentation/card_bio_typed/card_bio_ele.html) · [Non-electors](https://press.vatican.va/content/salastampa/en/documentation/card_bio_typed/card_bio_non.html) · [Official totals](https://press.vatican.va/content/salastampa/en/documentation/cardinali---statistiche/composizione-per-area.html)")
+    for elector,group in ((True,"Electors"),(False,"Non-electors")):
+        add("#### "+group)
+        add("\n".join("- "+link(r["name"],r["url"])+" · "+r["country"]+(" · "+link("Portrait",r["image"]) if r["image"] else "") for r in read("data/church-cardinals.json") if r["elector"] is elector))
+    add("### Personnel notices")
+    add("[Decisions and dates](data/church-changes.json) · [Selection rules and extraction](scripts/appointments.py) · [How to interpret changes of office](docs/CHURCH.md#changes-of-office)")
+    notices = {}
+    for record in read("data/church-changes.json"):
+        key = (record["date"],record["url"])
+        entry = record["person"]+" ("+record["type"].replace("-"," ")+")"
+        if record.get("effective"):
+            entry += " · effective "+record["effective"]
+        if record.get("previousURL"):
+            entry += " · "+link("Prior role",record["previousURL"])
+        notices.setdefault(key,[]).append(entry)
+    add("\n".join("- "+link(date,url)+" · "+", ".join(entries) for (date,url),entries in notices.items()))
     for key,label in (("prayers-liturgy","Liturgical texts"),("prayers-devotion","Devotions"),("church-history","Institutional history"),("church-roles","Roles"),("curia","Roman Curia"),("east","Eastern Catholic Churches"),("church-parishes","Local ministries")):
         add("### "+link(label,"data/"+key+".json"))
         rows=read("data/"+key+".json")
@@ -261,7 +297,7 @@ def catalog():
         add("\n".join("- "+link(str(p.relative_to(ROOT)),str(p.relative_to(ROOT))) for p in files))
     add("## Additional references and reuse terms")
     seen = set(re.findall(r"\]\((https?://[^)]+)\)", "\n".join(out)))
-    for doc in ("docs/SOURCES.md","docs/PORTUGUESE.md","docs/METHOD.md","docs/READINGS.md","docs/RECEPTION.md","film/README.md","lexicon.md"):
+    for doc in ("docs/SOURCES.md","docs/PORTUGUESE.md","docs/METHOD.md","docs/READINGS.md","docs/RECEPTION.md","docs/CHURCH.md","film/README.md","lexicon.md"):
         items = []
         for title,url in re.findall(r"\[([^\]\n]+)\]\((https?://[^)\s]+)\)",(ROOT/doc).read_text()):
             if url not in seen:

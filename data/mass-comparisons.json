@@ -1,0 +1,512 @@
+[
+  {
+    "id": "opening-amen",
+    "title": {
+      "en": "Who says the first Amen?",
+      "pt": "Quem diz o primeiro amém?"
+    },
+    "before": {
+      "year": "1844",
+      "role": "Priest",
+      "words": "Amen.",
+      "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_330",
+      "locator": "Gahan · Method of Serving at Mass · p. 330"
+    },
+    "after": {
+      "year": "2011",
+      "role": "People",
+      "words": "Amen.",
+      "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf#page=1",
+      "locator": "England & Wales · MCW · PDF 1 · Sign of the Cross"
+    },
+    "why": {
+      "en": "Gahan prints the Amen in the priest’s opening line, while the modern order makes it the people’s answer.",
+      "pt": "Gahan inclui o amém na fala inicial do padre, enquanto a ordem atual o atribui à assembleia."
+    },
+    "rule": {
+      "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html",
+      "locator": "GIRM · 124"
+    }
+  },
+  {
+    "id": "confession-address",
+    "title": {
+      "en": "Whom do we address in confession?",
+      "pt": "A quem dirigimos a confissão?"
+    },
+    "before": {
+      "year": "1844",
+      "role": "Server",
+      "words": "et tibi pater",
+      "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_331",
+      "locator": "Gahan · Method of Serving at Mass · p. 331"
+    },
+    "after": {
+      "year": "2011",
+      "role": "All",
+      "words": "and to you, my brothers and sisters",
+      "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf#page=1",
+      "locator": "England & Wales · MCN · PDF 1 · Penitential Act · I"
+    },
+    "why": {
+      "en": "Gahan’s server addresses the priest after the priest’s own confession, while in this modern option everyone confesses together and addresses the others.",
+      "pt": "O coroinha de Gahan se dirige ao padre após a confissão dele, enquanto nesta opção atual todos confessam juntos e se dirigem uns aos outros."
+    },
+    "rule": {
+      "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html",
+      "locator": "GIRM · 51"
+    }
+  },
+  {
+    "id": "epistle-response",
+    "title": {
+      "en": "After the reading",
+      "pt": "Depois da leitura"
+    },
+    "before": {
+      "year": "1844",
+      "role": "Server",
+      "words": "Deo gratias",
+      "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_332",
+      "locator": "Gahan · Method of Serving at Mass · p. 332"
+    },
+    "after": {
+      "year": "2011",
+      "role": "People",
+      "words": "Thanks be to God.",
+      "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf#page=2",
+      "locator": "England & Wales · MCW · PDF 2 · The Liturgy of the Word · readings"
+    },
+    "why": {
+      "en": "The answer taught to one server after the Epistle is now assigned to the congregation after the reading.",
+      "pt": "A resposta ensinada a um coroinha depois da Epístola cabe hoje à assembleia após a leitura."
+    },
+    "rule": {
+      "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html",
+      "locator": "GIRM · 128"
+    }
+  },
+  {
+    "id": "offering-response",
+    "title": {
+      "en": "Accepting the sacrifice",
+      "pt": "Acolhida do sacrifício"
+    },
+    "before": {
+      "year": "1844",
+      "role": "Server",
+      "words": "Suscipiat Dominus sacrificium",
+      "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_332",
+      "locator": "Gahan · Method of Serving at Mass · p. 332"
+    },
+    "after": {
+      "year": "2024",
+      "role": "People",
+      "words": "Suscipiat Dominus sacrificium",
+      "url": "https://www.vatican.va/news_services/liturgy/libretti/2024/20241224-libretto-natale-notte.pdf#page=38",
+      "locator": "Vatican · 24 XII 2024 · p. 75 · Super oblata"
+    },
+    "why": {
+      "en": "The Latin opening remains the same, but the assembly takes the part printed for the server in Gahan.",
+      "pt": "A abertura em latim permanece igual, mas a assembleia assume a resposta que Gahan atribui ao coroinha."
+    },
+    "rule": {
+      "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html",
+      "locator": "GIRM · 146"
+    }
+  },
+  {
+    "id": "preface-response",
+    "title": {
+      "en": "Before the preface",
+      "pt": "Antes do prefácio"
+    },
+    "before": {
+      "year": "1844",
+      "role": "Server",
+      "words": "Dignum et justum est.",
+      "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_333",
+      "locator": "Gahan · Method of Serving at Mass · p. 333"
+    },
+    "after": {
+      "year": "2024",
+      "role": "People",
+      "words": "Dignum et iustum est.",
+      "url": "https://www.vatican.va/news_services/liturgy/libretti/2024/20241224-libretto-natale-notte.pdf#page=39",
+      "locator": "Vatican · 24 XII 2024 · p. 77 · Præfatio"
+    },
+    "why": {
+      "en": "The congregation gives the server’s reply in this papal Mass, and the change from j to i is a spelling difference.",
+      "pt": "Nesta missa papal a assembleia dá a resposta do coroinha, e a troca de j por i é uma diferença de grafia."
+    },
+    "rule": {
+      "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html",
+      "locator": "GIRM · 148"
+    }
+  },
+  {
+    "id": "pater-ending",
+    "title": {
+      "en": "The last petition of the Our Father",
+      "pt": "O último pedido do Pai-nosso"
+    },
+    "before": {
+      "year": "1844",
+      "role": "Server",
+      "words": "Sed libera nos a malo.",
+      "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_333",
+      "locator": "Gahan · Method of Serving at Mass · p. 333"
+    },
+    "after": {
+      "year": "2024",
+      "role": "All",
+      "words": "sed libera nos a malo.",
+      "url": "https://www.vatican.va/news_services/liturgy/libretti/2024/20241224-libretto-natale-notte.pdf#page=45",
+      "locator": "Vatican · 24 XII 2024 · p. 89 · Pater noster"
+    },
+    "why": {
+      "en": "In Gahan the server completes the priest’s prayer, while here celebrant and people say the whole prayer together.",
+      "pt": "Em Gahan o coroinha completa a oração do padre, enquanto aqui celebrante e assembleia rezam juntos do começo ao fim."
+    },
+    "rule": {
+      "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html",
+      "locator": "GIRM · 152"
+    }
+  },
+  {
+    "id": "dismissal-order",
+    "title": {
+      "en": "The dismissal moves",
+      "pt": "A despedida muda de lugar"
+    },
+    "before": {
+      "year": "1844",
+      "role": "Priest",
+      "words": "Ite, missa est",
+      "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_334",
+      "locator": "Gahan · Method of Serving at Mass · p. 334"
+    },
+    "after": {
+      "year": "2024",
+      "role": "Deacon",
+      "words": "Ite, missa est.",
+      "url": "https://www.vatican.va/news_services/liturgy/libretti/2024/20241224-libretto-natale-notte.pdf#page=53",
+      "locator": "Vatican · 24 XII 2024 · p. 105 · Il diacono"
+    },
+    "why": {
+      "en": "Gahan places the priest’s dismissal before the blessing, while at this papal Mass a deacon gives it afterwards.",
+      "pt": "Gahan situa a despedida do padre antes da bênção, enquanto nesta missa papal um diácono a faz depois."
+    },
+    "rule": {
+      "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html",
+      "locator": "GIRM · 167–169, 185"
+    }
+  },
+  {
+    "id": "altar-psalm",
+    "title": {
+      "en": "From the altar steps to a greeting",
+      "pt": "Dos degraus do altar à saudação"
+    },
+    "before": {
+      "year": "1962",
+      "role": "Priest",
+      "words": "Introíbo ad altáre Dei.",
+      "url": "https://media.churchmusicassociation.org/pdf/missale62.pdf#page=297",
+      "locator": "Missale Romanum · §§ 1013–1014 · Ordo Missæ"
+    },
+    "after": {
+      "year": "2011",
+      "role": "Priest",
+      "words": "The Lord be with you.",
+      "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf#page=1",
+      "locator": "England & Wales · MCN · PDF 1 · Greeting · III"
+    },
+    "why": {
+      "en": "The 1962 priest begins an antiphon before Psalm 42, while the revised opening proceeds from the sign of the cross to a greeting such as this one.",
+      "pt": "Em 1962 o padre inicia uma antífona antes do Salmo 42, enquanto a abertura reformada passa do sinal da cruz a uma saudação como esta."
+    },
+    "rule": {
+      "url": "https://origin.ewtn.com/catholicism/library/inter-oecumenici--instruction-on-implementing-the-constitution-on-sacred-liturgy-28955",
+      "locator": "Inter Oecumenici · 48 c · 7 III 1965"
+    }
+  },
+  {
+    "id": "kyrie-count",
+    "title": {
+      "en": "How many times is the Kyrie said?",
+      "pt": "Quantas vezes se diz o Kyrie?"
+    },
+    "before": {
+      "year": "1962",
+      "role": "Priest",
+      "words": "Kýrie, eléison.",
+      "url": "https://media.churchmusicassociation.org/pdf/missale62.pdf#page=298",
+      "locator": "Missale Romanum · p. 217 · § 1024"
+    },
+    "after": {
+      "year": "2011",
+      "role": "People",
+      "words": "Kyrie, eleison.",
+      "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf#page=1",
+      "locator": "England & Wales · MCW · PDF 1 · Kyrie · first response"
+    },
+    "why": {
+      "en": "The 1962 order alternates three groups of three invocations, while the revised order normally pairs each call with one answer and allows more repetitions.",
+      "pt": "A ordem de 1962 alterna três grupos de três invocações, enquanto a atual normalmente dá uma resposta a cada invocação e permite mais repetições."
+    },
+    "rule": {
+      "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html",
+      "locator": "GIRM · 52"
+    }
+  },
+  {
+    "id": "mysterium",
+    "title": {
+      "en": "The mystery of faith",
+      "pt": "O mistério da fé"
+    },
+    "before": {
+      "year": "1962",
+      "role": "Priest",
+      "words": "mystérium fídei:",
+      "url": "https://media.churchmusicassociation.org/pdf/missale62.pdf#page=388",
+      "locator": "Missale Romanum · p. 307 · § 1104"
+    },
+    "after": {
+      "year": "2024",
+      "role": "Priest",
+      "words": "Mysterium fidei.",
+      "url": "https://www.vatican.va/news_services/liturgy/libretti/2024/20241224-libretto-natale-notte.pdf#page=42",
+      "locator": "Vatican · 24 XII 2024 · p. 83 · Prex eucharistica III"
+    },
+    "why": {
+      "en": "Paul VI moved these words out of the formula over the chalice so the priest could use them to introduce the people’s acclamation.",
+      "pt": "Paulo VI retirou essas palavras da fórmula sobre o cálice para que o padre introduzisse com elas a aclamação da assembleia."
+    },
+    "rule": {
+      "url": "https://www.vatican.va/content/paul-vi/en/apost_constitutions/documents/hf_p-vi_apc_19690403_missale-romanum.html",
+      "locator": "Missale Romanum · 3 IV 1969 · MYSTERIUM FIDEI"
+    }
+  },
+  {
+    "id": "non-sum-dignus",
+    "title": {
+      "en": "Before receiving Communion",
+      "pt": "Antes de comungar"
+    },
+    "before": {
+      "year": "1962",
+      "role": "Priest",
+      "words": "Dómine, non sum dignus",
+      "url": "https://media.churchmusicassociation.org/pdf/missale62.pdf#page=65",
+      "locator": "Missale Romanum · p. LXIII · Ritus servandus X, 6"
+    },
+    "after": {
+      "year": "2024",
+      "role": "All",
+      "words": "Domine, non sum dignus",
+      "url": "https://www.vatican.va/news_services/liturgy/libretti/2024/20241224-libretto-natale-notte.pdf#page=49",
+      "locator": "Vatican · 24 XII 2024 · p. 97 · Ad communionem"
+    },
+    "why": {
+      "en": "The older rubric directs the priest to repeat the prayer three times before distributing Communion, while the Vatican booklet prints it once for celebrant and people together.",
+      "pt": "A rubrica antiga manda o padre repetir a oração três vezes antes de distribuir a comunhão, enquanto o livreto do Vaticano a traz uma vez para o celebrante e a assembleia juntos."
+    },
+    "rule": {
+      "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html",
+      "locator": "GIRM · 157"
+    }
+  },
+  {
+    "id": "communion-amen",
+    "title": {
+      "en": "An Amen passes to the communicant",
+      "pt": "O amém passa a quem comunga"
+    },
+    "before": {
+      "year": "1962",
+      "role": "Priest",
+      "words": "Amen.",
+      "url": "https://media.churchmusicassociation.org/pdf/missale62.pdf#page=65",
+      "locator": "Missale Romanum · p. LXIII · Ritus servandus X, 6"
+    },
+    "after": {
+      "year": "1965",
+      "role": "People",
+      "words": "Amen",
+      "url": "https://origin.ewtn.com/catholicism/library/inter-oecumenici--instruction-on-implementing-the-constitution-on-sacred-liturgy-28955",
+      "locator": "Inter Oecumenici · 48 i · 7 III 1965"
+    },
+    "why": {
+      "en": "From March 1965 the person receiving Communion answered Amen to the shorter formula instead of the priest ending his longer formula with it.",
+      "pt": "A partir de março de 1965 quem comunga responde amém à fórmula breve, enquanto antes o próprio padre terminava com essa palavra a fórmula mais longa."
+    }
+  },
+  {
+    "id": "last-gospel",
+    "title": {
+      "en": "The Gospel after the blessing",
+      "pt": "O Evangelho depois da bênção"
+    },
+    "before": {
+      "year": "1962",
+      "role": "Priest",
+      "words": "In princípio erat Verbum",
+      "url": "https://media.churchmusicassociation.org/pdf/missale62.pdf#page=408",
+      "locator": "Missale Romanum · p. 327 · § 1139 · Ioann. 1"
+    },
+    "after": {
+      "year": "2011",
+      "role": "People",
+      "words": "Thanks be to God.",
+      "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf#page=1",
+      "locator": "England & Wales · MCW · PDF 1 · Dismissal"
+    },
+    "why": {
+      "en": "The older order usually continued with John’s prologue after the blessing, but the 1965 reform dropped this last Gospel and the modern dialogue ends with the reply to the dismissal.",
+      "pt": "A ordem antiga geralmente prosseguia após a bênção com o prólogo de João, mas a reforma de 1965 suprimiu o último Evangelho e o diálogo atual termina com a resposta à despedida."
+    },
+    "rule": {
+      "url": "https://origin.ewtn.com/catholicism/library/inter-oecumenici--instruction-on-implementing-the-constitution-on-sacred-liturgy-28955",
+      "locator": "Inter Oecumenici · 48 j · 7 III 1965"
+    }
+  },
+  {
+    "id": "english-spirit",
+    "title": {
+      "en": "The reply to the greeting",
+      "pt": "A resposta à saudação"
+    },
+    "before": {
+      "year": "1973",
+      "role": "People",
+      "words": "And also with you.",
+      "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass/and-with-your-spirit",
+      "locator": "USCCB · Dominus vobiscum · Q&A 1"
+    },
+    "after": {
+      "year": "2011",
+      "role": "People",
+      "words": "And with your spirit.",
+      "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass/and-with-your-spirit",
+      "locator": "USCCB · Dominus vobiscum · Q&A 1"
+    },
+    "why": {
+      "en": "The revised English names the spirit explicitly, bringing the reply closer to the Latin spiritu.",
+      "pt": "O inglês revisto menciona explicitamente o espírito e aproxima a resposta do latim spiritu."
+    },
+    "rule": {
+      "url": "https://www.liturgyoffice.org.uk/Missal/Text/Compare-3-Peoples.pdf#page=1",
+      "locator": "1973 · 2002 · 2010 · Greeting"
+    }
+  },
+  {
+    "id": "english-credo",
+    "title": {
+      "en": "One voice in a shared Creed",
+      "pt": "Uma voz no Credo comum"
+    },
+    "before": {
+      "year": "1973",
+      "role": "All",
+      "words": "We believe",
+      "url": "https://www.liturgyoffice.org.uk/Missal/Text/Compare-3-Peoples.pdf#page=4",
+      "locator": "England & Wales · PDF 4 · Nicene Creed · 1973"
+    },
+    "after": {
+      "year": "2011",
+      "role": "All",
+      "words": "I believe",
+      "url": "https://www.liturgyoffice.org.uk/Missal/Text/Compare-3-Peoples.pdf#page=4",
+      "locator": "England & Wales · PDF 4 · Nicene Creed · 2010"
+    },
+    "why": {
+      "en": "The assembly still professes the Creed together, but each speaker now uses the singular of the Latin Credo.",
+      "pt": "A assembleia continua a professar o Credo em conjunto, mas agora cada pessoa usa o singular do latim Credo."
+    },
+    "rule": {
+      "url": "https://www.usccb.org/resources/the%20roman%20missal.pdf#page=2",
+      "locator": "USCCB · I believe"
+    }
+  },
+  {
+    "id": "english-being",
+    "title": {
+      "en": "How the Creed speaks of the Son",
+      "pt": "Como o Credo fala do Filho"
+    },
+    "before": {
+      "year": "1973",
+      "role": "All",
+      "words": "of one Being",
+      "url": "https://www.liturgyoffice.org.uk/Missal/Text/Compare-3-Peoples.pdf#page=5",
+      "locator": "England & Wales · PDF 5 · Nicene Creed · 1973"
+    },
+    "after": {
+      "year": "2011",
+      "role": "All",
+      "words": "consubstantial",
+      "url": "https://www.liturgyoffice.org.uk/Missal/Text/Compare-3-Peoples.pdf#page=5",
+      "locator": "England & Wales · PDF 5 · Nicene Creed · 2010"
+    },
+    "why": {
+      "en": "The English revision uses a technical term closer to the Latin consubstantialem for the Son’s relation to the Father.",
+      "pt": "A revisão inglesa usa um termo técnico mais próximo do latim consubstantialem para a relação do Filho com o Pai."
+    },
+    "rule": {
+      "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass/liturgy-of-the-word/consubstantial-with-the-father",
+      "locator": "USCCB · Consubstantial with the Father"
+    }
+  },
+  {
+    "id": "english-holy-church",
+    "title": {
+      "en": "One adjective returns",
+      "pt": "A volta de um adjetivo"
+    },
+    "before": {
+      "year": "1973",
+      "role": "People",
+      "words": "his Church.",
+      "url": "https://www.liturgyoffice.org.uk/Missal/Text/Compare-3-Peoples.pdf#page=7",
+      "locator": "England & Wales · PDF 7 · Orate fratres · 1973"
+    },
+    "after": {
+      "year": "2011",
+      "role": "People",
+      "words": "his holy Church.",
+      "url": "https://www.liturgyoffice.org.uk/Missal/Text/Compare-3-Peoples.pdf#page=7",
+      "locator": "England & Wales · PDF 7 · Orate fratres · 2010"
+    },
+    "why": {
+      "en": "The revised response gives the Latin adjective sanctæ an explicit English counterpart.",
+      "pt": "A resposta revista dá um equivalente explícito em inglês ao adjetivo latino sanctæ."
+    }
+  },
+  {
+    "id": "english-hosts",
+    "title": {
+      "en": "The title in the Sanctus",
+      "pt": "O título no Santo"
+    },
+    "before": {
+      "year": "1973",
+      "role": "All",
+      "words": "God of power and might",
+      "url": "https://www.liturgyoffice.org.uk/Missal/Text/Compare-3-Peoples.pdf#page=8",
+      "locator": "England & Wales · PDF 8 · Sanctus · 1973"
+    },
+    "after": {
+      "year": "2011",
+      "role": "All",
+      "words": "God of hosts",
+      "url": "https://www.liturgyoffice.org.uk/Missal/Text/Compare-3-Peoples.pdf#page=8",
+      "locator": "England & Wales · PDF 8 · Sanctus · 2010"
+    },
+    "why": {
+      "en": "The Latin Sabaoth stays in place while English moves from a description of divine power to the image of heavenly armies.",
+      "pt": "O latim conserva Sabaoth, enquanto o inglês passa de uma descrição do poder divino à imagem dos exércitos celestes."
+    }
+  }
+]
