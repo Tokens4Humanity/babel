@@ -35,7 +35,7 @@ except RuntimeError as err:
     assert 'mismatch' in str(err)
 else:
     raise AssertionError("Mismatched transcript accepted")
-for f in Path("public/voices").glob("*.wav"):
+for f in Path("research/voices/v1").glob("*.wav"):
     assert any(f.stem in scene for scene in LINES["scenes"].values())
     with wave.open(str(f)) as w:
         assert w.getparams()[:3]==(2,2,24000) and w.getnframes()>24000

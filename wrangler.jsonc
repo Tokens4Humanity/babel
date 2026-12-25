@@ -8,7 +8,8 @@
     "not_found_handling": "none",
     "binding": "ASSETS",
     "run_worker_first": [
-      "/Babel.mp4", "/voices/*"
+      "/Babel.mp4",
+      "/api/speech/*"
     ]
   },
   "routes": [
@@ -20,5 +21,23 @@
   "main": "scripts/video.mjs",
   "vars": {
     "FILM_BYTES": "22854219"
-  }
+  },
+  "ratelimits": [
+    {
+      "name": "VOICE_LIMIT",
+      "namespace_id": "80411",
+      "simple": {
+        "limit": 35,
+        "period": 60
+      }
+    },
+    {
+      "name": "VOICE_TOTAL",
+      "namespace_id": "80412",
+      "simple": {
+        "limit": 100,
+        "period": 60
+      }
+    }
+  ]
 }

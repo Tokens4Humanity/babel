@@ -3,7 +3,8 @@ from pathlib import Path
 import json
 import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from bundle import build
+from bundle import build,personnel
+assert Path("public/personnel.js").read_text()==personnel()
 
 assert Path("public/library.js").read_text() == build(), "Rebuild library.js with scripts/bundle.py"
 db = json.loads(build()[len("window.BABEL="):-2])

@@ -1,4 +1,4 @@
-import sizes from "./media-sizes.mjs";
+import { speech } from "./speech.mjs";
 // Some static asset responses ignore Range, so browsers cannot seek in an MP4.
 // Support a single byte range without buffering the video in Worker memory.
 export function interval(header, size) {
@@ -41,17 +41,11 @@ function slice(body, start, end) {
 
 export default {
   async fetch(request, env) {
-    const asset = await env.ASSETS.fetch(request);
     const path = new URL(request.url).pathname;
-    const film = path === "/Babel.mp4";
-    if (
-      (!film && !/^\/voices\/[a-z0-9-]+\.(mp3|wav)$/.test(path)) ||
-      asset.status !== 200
-    )
-      return asset;
-    const size = Number(
-      asset.headers.get("content-length") || (film ? env.FILM_BYTES : sizes[path]),
-    );
+    if (path.startsWith("/api/speech/")) return speech(request, env);
+    const asset = await env.ASSETS.fetch(request);
+    if (path !== "/Babel.mp4" || asset.status !== 200) return asset;
+    const size = Number(asset.headers.get("content-length") || env.FILM_BYTES);
     if (!size) return asset;
     const headers = new Headers(asset.headers);
     headers.set("Accept-Ranges", "bytes");

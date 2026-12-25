@@ -4,7 +4,7 @@ from pathlib import Path
 def read(name):return json.loads(Path(name+'.json').read_text())
 def build():
     db={k:read(k) for k in ('history','lexicon','witnesses')}
-    for k in ('passages','analysis','editions','audit','folios','glosses','usage','series','evidence','books-ot','books-nt','collections','openings','psalm','book-dates','book-evidence','authors','interpretations','mass-voices','dialogue-times'):db[k]=read('data/'+k)
+    for k in ('passages','analysis','editions','audit','folios','glosses','usage','series','evidence','books-ot','books-nt','collections','openings','psalm','book-dates','book-evidence','authors','interpretations','rites','mass-comparisons'):db[k]=read('data/'+k)
     for key in ('church-history','church-atlas','church-photos','church-parishes','curia','east','prayers-devotion','prayers-liturgy','church-roles'):
         db[key]=read('data/'+key)
     for key in ('church-history','church-parishes','curia','east','prayers-devotion','prayers-liturgy','church-roles'):
@@ -29,12 +29,12 @@ def build():
         for row in db[key]:
             assert all(row[field][lang].strip() for lang in ('en','pt') for field in fields)
             assert row['sources'] and all(s['url'].startswith('https://') and s['title'] for s in row['sources'])
-    for key in ('gahan','gahan-ordinary'):
-        db[key]=Path('public/'+key+'.txt').read_text()
-    voices=db["mass-voices"]
-    voices["ready"]=[k for k,parts in voices["scenes"].items()
-                     if all(Path("public/voices/"+part+".wav").is_file() for part in parts)]
-    assert all(r["scene"] in voices["scenes"] for r in db["mass-order"] if "scene" in r)
+    for r in db['rites']:
+        assert r['sources'] and r['lines'] and 1<=r['part']<=4
+        for role,words in r['lines']+r['before']:
+            assert role in ('Priest','People','Reader','Deacon','All','Server','Communicant','Minister') and 0<len(words)<=360
+    for r in db['mass-comparisons']:
+        assert all(r[k]['words'] and r[k]['url'].startswith('https://') for k in ('before','after'))
     books = set(db['books-ot']) | set(db['books-nt'])
     assert db['authors'].keys()==books
     for k,item in db['authors'].items():

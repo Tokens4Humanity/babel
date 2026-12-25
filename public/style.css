@@ -2773,3 +2773,52 @@ nav a{height:33px;font-size:12px}
 .church-lines{row-gap:0}
 .church-lines .ministry{grid-row:span 2}
 @media(max-width:760px){.church-lines .ministry{margin-top:24px}}
+
+.rite-player{max-width:950px;margin:32px auto}
+.rite-player .reading-tabs{margin-top:12px}
+.rite-context,.rite-meta,.change-list details,.speech-bar small{color:var(--muted);font-size:14px}
+.speech-bar,.rite-title,.rite-meta,.part-links{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.speech-bar{position:sticky;top:0;background:#fff;z-index:3;border-bottom:1px solid var(--hair);padding:12px 0;margin-top:12px}
+.rite-player button,.rite-player summary{color:var(--blue);font:500 14px/1.45 Inter}
+.speech-bar small{margin-left:auto;font-size:12px}
+#speech-stop{color:#993c3c}
+#speech-status:empty,#speech-status:empty+#speech-stop{display:none}
+#speech-status{font-size:13px;color:var(--muted)}
+.rite-part{scroll-margin:72px}
+.rite-part h2,.change-list h2{margin:32px 0 10px;font-size:30px}
+.ritual,.rite-change{border-top:1px solid var(--hair);padding:20px 0}
+.rite-title{justify-content:space-between;margin-bottom:8px}
+.rite-title h3,.rite-change h3{margin:0;font:550 16px/1.4 Inter}
+.rite-player .rite-line{display:grid;grid-template-columns:110px 1fr 20px;align-items:baseline;gap:12px;padding:8px 6px;width:100%;text-align:left;color:var(--ink);font:22px/1.35 var(--serif);border-radius:4px}
+.rite-line svg{color:var(--blue);align-self:center}
+.rite-line>span:first-child{font:500 14px Inter;color:var(--muted)}
+.rite-line.speaking,.rite-line:hover{background:#edf3ff}
+.rite-line.speaking>span:first-child,.rite-line.speaking svg{color:var(--blue)}
+.rite-player [aria-pressed=true]:not(.rite-line){text-decoration:underline;text-underline-offset:4px}
+.rite-meta{margin-top:8px;align-items:baseline}
+.rite-meta details,.rite-player details.citations{margin:0}
+.rite-meta details[open]{width:100%}
+.rite-player summary{font-size:13px;font-weight:450}
+.prior-script{padding:14px;background:#f6f7fa;margin-top:10px}
+.change-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:16px 0}
+.compare-half{padding:12px;background:#f6f8fb;min-width:0}
+.compare-half+.compare-half{background:#f1f6fc}
+.compare-half b{font-weight:550;font-size:14px;color:var(--blue)}
+.compare-half .rite-line{grid-template-columns:1fr 20px;gap:5px;padding:6px 0}
+.compare-half .rite-line>span:first-child{grid-column:span 2}
+.rite-change p{font-size:15px;max-width:76ch;margin:12px 0}
+@media(max-width:600px){
+.rite-player{margin:22px 0}
+.rite-player .reading-tabs{gap:6px 16px}
+.rite-player .rite-line{grid-template-columns:74px 1fr 18px;font-size:19px;gap:5px;padding:9px 0}
+.rite-line>span:first-child{font-size:12px}
+.rite-part h2,.change-list h2{font-size:25px;margin-top:25px}
+.rite-player .part-links{gap:6px 16px}
+.rite-player .part-links button{font-size:13px}
+.rite-player .compare-half .rite-line{grid-template-columns:1fr 16px;font-size:18px;overflow-wrap:anywhere}
+.change-pair{gap:6px}
+.compare-half{padding:10px}
+.speech-bar{gap:6px 12px}
+#speech-status:not(:empty)~small{display:none}
+.prior-script{padding:8px}
+}

@@ -31,70 +31,63 @@ const home =
         );
       };
       await p.goto(home + "?lang=" + lang + "#homily");
-      await p.waitForSelector(".entry");
+      await p.waitForSelector(".ritual");
       await shot("homily");
-      assert.equal(await p.locator(".entry").count(), 12);
+      assert.equal(await p.locator(".rite-current [data-speech]").count(), 81);
+      assert.equal(await p.locator(".ritual").count(), 35);
+      assert.equal(await p.locator(".rite-earlier [data-speech]").count(), 43);
+      await p
+        .locator(".rite-meta details:not(.citations) summary")
+        .nth(1)
+        .click();
+      await shot("prior");
+      if (process.env.LIVE_SPEECH && width === 1280) {
+        for (const key of [
+          "rite-3-lines-0",
+          "rite-4-lines-1",
+          "rite-40-lines-0",
+        ]) {
+          const line = p.locator('[data-speech="' + key + '"]');
+          await line.click();
+          await p.waitForFunction(
+            () =>
+              document.querySelector("#speech-status").textContent ===
+              "Playing",
+            null,
+            { timeout: 35000 },
+          );
+          await shot("play-" + key);
+          await p.waitForFunction(
+            () => !document.querySelector("#speech-status").textContent,
+            null,
+            { timeout: 15000 },
+          );
+        }
+      }
       const tab = async (key) =>
         p.locator('.reading-tabs [href="#homily/' + key + '"]').click();
-      await tab("order");
-      await p.waitForSelector(".spoken-scene");
-      assert.equal(await p.locator(".spoken-scene").count(), 14);
-      await shot("voices");
-      const play = async (selector) => {
-        await p.locator(selector).first().click();
-        await p.waitForFunction(() => {
-          const a = document.querySelector(".spoken audio");
-          return a && !a.paused && a.currentTime > 0.15 && !a.error;
-        });
-        assert((await p.locator(".speaking").count()) === 1);
-      };
-      await play("#whole");
-      await shot("listening");
-      await play('[data-scene="greeting"]');
-      await p.waitForFunction(() =>
-        document.querySelector("[data-line=r0].speaking"),
-      );
-      await play('[data-line="r0"]');
-      await p.waitForFunction(
-        () => document.querySelector(".spoken audio").ended,
-      );
-      assert.equal(await p.locator(".spoken [role=status]").innerText(), "");
-      await tab("guide");
-      await p.waitForSelector(".exchange");
-      assert.equal(await p.locator(".exchange").count(), 52);
-      await shot("order");
-      await p.locator('[data-jump="1"]').click();
-      await p
-        .locator(".exchange")
-        .nth(17)
-        .evaluate((x) => x.scrollIntoView());
-      await shot("homily-reply");
       await tab("history");
-      await p.waitForSelector(".entry");
+      await p.waitForSelector(".rite-change");
+      assert.equal(await p.locator(".rite-change").count(), 18);
       await shot("history");
-      await tab("1844");
-      await p.waitForSelector(".response");
-      assert.equal(await p.locator(".response").count(), 53);
-      await shot("clerk");
-      await p.locator('a[href$="/ordinary"]').click();
-      await p.waitForSelector('a[href="gahan-ordinary.txt"]');
-      await shot("ordinary");
-      await tab("texts");
+      await tab("preaching");
       await p.waitForSelector(".entry");
-      await shot("texts");
-      assert.equal(await p.locator(".entry").count(), 10);
+      assert.equal(await p.locator(".entry").count(), 12);
+      await shot("preaching");
       await p.locator('nav [href="#connections"]').click();
       await p.locator('.section-switch [href="#interpret"]').click();
       assert.equal(await p.locator("nav a").count(), 9);
       await p.waitForSelector("#answers");
       await shot("readings");
-      assert.equal(await p.locator("#minimum").count(),0);
+      assert.equal(await p.locator("#minimum").count(), 0);
       await p.locator("#reading .citations summary").click();
       assert.equal(await p.locator("#answers article").count(), 3);
       await p.fill("#quote-search", lang === "pt" ? "Joao 1,1" : "John 1:1");
       await p.locator("#found a").click();
       await p.waitForURL(/interpret\/john\/1\/1/);
-      await p.waitForSelector('a[href*="questions/13375"]',{state:'attached'});
+      await p.waitForSelector('a[href*="questions/13375"]', {
+        state: "attached",
+      });
       assert.equal(await p.locator("#answers article").count(), 2);
       await p.fill(
         "#quote-search",

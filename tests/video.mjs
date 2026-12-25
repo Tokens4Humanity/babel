@@ -27,7 +27,7 @@ const env = {
     },
   },
 };
-for (const media of ["Babel.mp4", "voices/dialogue.mp3", "voices/r0.wav"])
+for (const media of ["Babel.mp4"])
   for (const [range, status, expected] of [
     ["0-0", 206, "a"],
     ["6-", 206, "ghi"],

@@ -7,7 +7,7 @@ import imageio_ffmpeg
 import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
-ASSETS = ROOT/"public/voices"
+ASSETS = ROOT/"research/voices/v1"
 order = json.loads((ROOT/"data/mass-order.json").read_text())
 scenes = json.loads((ROOT/"data/mass-voices.json").read_text())["scenes"]
 rate = 24000
@@ -36,4 +36,3 @@ for scene in dict.fromkeys(used):
     render(scene,scenes[scene])
 timeline = render('dialogue',[line for scene in used for line in scenes[scene]])
 (ROOT/"data/dialogue-times.json").write_text(json.dumps(timeline,indent=2)+'\n')
-(ROOT/"scripts/media-sizes.mjs").write_text("export default "+json.dumps({"/voices/"+p.name:p.stat().st_size for p in sorted(ASSETS.glob("*.*"))},indent=2)+";\n")

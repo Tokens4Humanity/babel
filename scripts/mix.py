@@ -9,7 +9,7 @@ from voice import LINES, ROOT, ROLES, requests, MODEL, archived
 
 RATE = 24000
 FOLDER = ROOT / "raw/voices/realtime"
-DEST = ROOT / "public/voices"
+DEST = ROOT / "research/voices/v1"
 
 
 def take(role, index):

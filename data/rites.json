@@ -1,0 +1,1473 @@
+[
+  {
+    "step": 3,
+    "title": {
+      "en": "Sign of the cross",
+      "pt": "Sinal da cruz"
+    },
+    "part": 1,
+    "lines": [
+      [
+        "Priest",
+        "In the name of the Father, and of the Son, and of the Holy Spirit."
+      ],
+      [
+        "People",
+        "Amen."
+      ]
+    ],
+    "before": [
+      [
+        "Priest",
+        "In nomine Patris, et Filii, et Spiritus Sancti. Amen."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "USCCB · Order of Mass",
+        "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass"
+      },
+      {
+        "title": "Roman Missal · Sign of the cross",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf"
+      },
+      {
+        "title": "GIRM §§ 50, 124",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Gahan · 1844 · Ordinary",
+        "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340"
+      }
+    ]
+  },
+  {
+    "step": 4,
+    "title": {
+      "en": "Greeting",
+      "pt": "Saudação"
+    },
+    "part": 1,
+    "lines": [
+      [
+        "Priest",
+        "The Lord be with you."
+      ],
+      [
+        "People",
+        "And with your spirit."
+      ]
+    ],
+    "before": [
+      [
+        "Priest",
+        "The Lord be with you:"
+      ],
+      [
+        "Server",
+        "And with thy spirit."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Roman Missal · Greeting",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf"
+      },
+      {
+        "title": "GIRM §§ 50, 124",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Gahan · 1844 · Ordinary",
+        "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340"
+      }
+    ]
+  },
+  {
+    "step": 5,
+    "title": {
+      "en": "Penitential Act · Form B",
+      "pt": "Ato penitencial · Forma B"
+    },
+    "part": 1,
+    "lines": [
+      [
+        "Priest",
+        "Have mercy on us, O Lord."
+      ],
+      [
+        "People",
+        "For we have sinned against you."
+      ],
+      [
+        "Priest",
+        "Show us, O Lord, your mercy."
+      ],
+      [
+        "People",
+        "And grant us your salvation."
+      ],
+      [
+        "Priest",
+        "May almighty God have mercy on us, forgive us our sins, and bring us to everlasting life."
+      ],
+      [
+        "People",
+        "Amen."
+      ]
+    ],
+    "before": [
+      [
+        "Priest",
+        "Show us thy mercy, O Lord."
+      ],
+      [
+        "Server",
+        "And grant us thy salvation."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "USCCB · Order of Mass",
+        "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass"
+      },
+      {
+        "title": "Roman Missal · Penitential Act · Form B",
+        "url": "https://www.usccb.org/resources/newsletter-2015-04-and-05.pdf#page=6"
+      },
+      {
+        "title": "GIRM §§ 51, 125",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Gahan · 1844 · Ordinary",
+        "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340"
+      }
+    ]
+  },
+  {
+    "step": 7,
+    "title": {
+      "en": "Kyrie",
+      "pt": "Senhor, tende piedade"
+    },
+    "part": 1,
+    "lines": [
+      [
+        "Priest",
+        "Lord, have mercy."
+      ],
+      [
+        "People",
+        "Lord, have mercy."
+      ],
+      [
+        "Priest",
+        "Christ, have mercy."
+      ],
+      [
+        "People",
+        "Christ, have mercy."
+      ],
+      [
+        "Priest",
+        "Lord, have mercy."
+      ],
+      [
+        "People",
+        "Lord, have mercy."
+      ]
+    ],
+    "before": [],
+    "sources": [
+      {
+        "title": "USCCB · Words of the assembly",
+        "url": "https://www.usccb.org/committees/divine-worship/policies/mass-settings-texts"
+      },
+      {
+        "title": "USCCB · Order of Mass",
+        "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass"
+      },
+      {
+        "title": "Roman Missal · Kyrie",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf"
+      },
+      {
+        "title": "GIRM §§ 52, 125",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "step": 8,
+    "title": {
+      "en": "Gloria · opening",
+      "pt": "Glória · início"
+    },
+    "part": 1,
+    "lines": [
+      [
+        "All",
+        "Glory to God in the highest, and on earth peace to people of good will."
+      ]
+    ],
+    "before": [
+      [
+        "Priest",
+        "Glory be to God on high, and on earth peace to men of good will."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "USCCB · Words of the assembly",
+        "url": "https://www.usccb.org/committees/divine-worship/policies/mass-settings-texts"
+      },
+      {
+        "title": "Roman Missal · Gloria · opening",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf"
+      },
+      {
+        "title": "GIRM §§ 53, 126",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Gahan · 1844 · Ordinary",
+        "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340"
+      }
+    ]
+  },
+  {
+    "step": 9,
+    "title": {
+      "en": "Collect · invitation",
+      "pt": "Oração coleta · convite"
+    },
+    "part": 1,
+    "lines": [
+      [
+        "Priest",
+        "Let us pray."
+      ]
+    ],
+    "before": [],
+    "sources": [
+      {
+        "title": "USCCB · Order of Mass",
+        "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass"
+      },
+      {
+        "title": "Roman Missal · Collect",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf"
+      },
+      {
+        "title": "GIRM §§ 54, 127",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "step": 10,
+    "title": {
+      "en": "First reading · conclusion",
+      "pt": "Primeira leitura · final"
+    },
+    "part": 2,
+    "lines": [
+      [
+        "Reader",
+        "The word of the Lord."
+      ],
+      [
+        "People",
+        "Thanks be to God."
+      ]
+    ],
+    "before": [
+      [
+        "Server",
+        "Thanks be to God."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "USCCB · Order of Mass",
+        "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass"
+      },
+      {
+        "title": "Roman Missal · First reading",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf"
+      },
+      {
+        "title": "GIRM §§ 43, 55–59, 128",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Gahan · 1844 · Ordinary",
+        "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340"
+      }
+    ]
+  },
+  {
+    "step": 12,
+    "title": {
+      "en": "Second reading · conclusion",
+      "pt": "Segunda leitura · final"
+    },
+    "part": 2,
+    "lines": [
+      [
+        "Reader",
+        "The word of the Lord."
+      ],
+      [
+        "People",
+        "Thanks be to God."
+      ]
+    ],
+    "before": [],
+    "sources": [
+      {
+        "title": "USCCB · Order of Mass",
+        "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass"
+      },
+      {
+        "title": "Roman Missal · Second reading",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf"
+      },
+      {
+        "title": "GIRM §§ 57–59, 130, 357",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "step": 14,
+    "title": {
+      "en": "Gospel acclamation",
+      "pt": "Aclamação ao Evangelho"
+    },
+    "part": 2,
+    "lines": [
+      [
+        "All",
+        "Alleluia."
+      ]
+    ],
+    "before": [],
+    "sources": [
+      {
+        "title": "Roman Missal · Gospel acclamation",
+        "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass/liturgy-of-the-word"
+      },
+      {
+        "title": "GIRM §§ 62–63, 131",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "step": 15,
+    "title": {
+      "en": "Preparing the Gospel",
+      "pt": "Preparação para o Evangelho"
+    },
+    "part": 2,
+    "lines": [
+      [
+        "Deacon",
+        "Your blessing, Father."
+      ],
+      [
+        "Priest",
+        "May the Lord be in your heart and on your lips, that you may proclaim his Gospel worthily and well, in the name of the Father and of the Son and of the Holy Spirit."
+      ],
+      [
+        "Deacon",
+        "Amen."
+      ]
+    ],
+    "before": [],
+    "sources": [
+      {
+        "title": "USCCB · Deacon at Mass",
+        "url": "https://www.usccb.org/prayer-and-worship/the-mass/the-deacon-at-mass"
+      },
+      {
+        "title": "Mass · Blessing before the Gospel",
+        "url": "https://www.liturgies.net/Liturgies/Catholic/roman_missal/roman_missal_order_of_mass.htm"
+      },
+      {
+        "title": "Roman Missal · Preparing the Gospel",
+        "url": "https://www.usccb.org/resources/world-meeting-families-2015-congress-liturgies.pdf"
+      },
+      {
+        "title": "GIRM §§ 132–133, 175",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "step": 16,
+    "title": {
+      "en": "Gospel · John",
+      "pt": "Evangelho · João"
+    },
+    "part": 2,
+    "lines": [
+      [
+        "Deacon",
+        "The Lord be with you."
+      ],
+      [
+        "People",
+        "And with your spirit."
+      ],
+      [
+        "Deacon",
+        "A reading from the holy Gospel according to John."
+      ],
+      [
+        "People",
+        "Glory to you, O Lord."
+      ]
+    ],
+    "before": [
+      [
+        "Priest",
+        "The Lord be with you:"
+      ],
+      [
+        "Server",
+        "And with thy spirit."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "USCCB · Order of Mass",
+        "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass"
+      },
+      {
+        "title": "Roman Missal · Gospel · John",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/Word-bookmark.pdf"
+      },
+      {
+        "title": "GIRM §§ 60, 134, 175",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Gahan · 1844 · Ordinary",
+        "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340"
+      }
+    ]
+  },
+  {
+    "step": 17,
+    "title": {
+      "en": "After the Gospel",
+      "pt": "Depois do Evangelho"
+    },
+    "part": 2,
+    "lines": [
+      [
+        "Deacon",
+        "The Gospel of the Lord."
+      ],
+      [
+        "People",
+        "Praise to you, Lord Jesus Christ."
+      ]
+    ],
+    "before": [
+      [
+        "Server",
+        "Praise be to thee, O Christ."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Roman Missal · After the Gospel",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf"
+      },
+      {
+        "title": "GIRM §§ 60, 134, 175",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Gahan · 1844 · Ordinary",
+        "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340"
+      }
+    ]
+  },
+  {
+    "step": 19,
+    "title": {
+      "en": "Apostles’ Creed · opening",
+      "pt": "Símbolo dos Apóstolos · início"
+    },
+    "part": 2,
+    "lines": [
+      [
+        "All",
+        "I believe in God, the Father almighty, Creator of heaven and earth."
+      ]
+    ],
+    "before": [],
+    "sources": [
+      {
+        "title": "USCCB · Order of Mass",
+        "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass"
+      },
+      {
+        "title": "Roman Missal · Apostles’ Creed · opening",
+        "url": "https://www.usccb.org/prayers/apostles-creed"
+      },
+      {
+        "title": "GIRM §§ 67–68, 137",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "step": 20,
+    "title": {
+      "en": "Universal Prayer",
+      "pt": "Oração dos fiéis"
+    },
+    "part": 2,
+    "lines": [
+      [
+        "Deacon",
+        "Let us pray to the Lord."
+      ],
+      [
+        "People",
+        "Lord, hear our prayer."
+      ]
+    ],
+    "before": [],
+    "sources": [
+      {
+        "title": "Roman Missal · Universal Prayer",
+        "url": "https://www.usccb.org/resources/world-meeting-families-2015-congress-liturgies.pdf"
+      },
+      {
+        "title": "GIRM §§ 69–71, 138, 177",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "step": 23,
+    "title": {
+      "en": "Bread and wine · opening and response",
+      "pt": "Pão e vinho · início e resposta"
+    },
+    "part": 3,
+    "lines": [
+      [
+        "Priest",
+        "Blessed are you, Lord God of all creation,"
+      ],
+      [
+        "People",
+        "Blessed be God for ever."
+      ]
+    ],
+    "before": [
+      [
+        "Priest",
+        "Accept, O holy Father, almighty and eternal God, this unspotted host, which I, thy unworthy servant, offer unto thee, my living and true God, for my own innumerable sins,"
+      ],
+      [
+        "Priest",
+        "offences, and negligences, and for all here present, as also for all faithful Christians, both living and dead, that it may avail both me and them unto eternal life. Amen."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "USCCB · Order of Mass",
+        "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass"
+      },
+      {
+        "title": "Roman Missal · Bread and wine · opening and response",
+        "url": "https://www.usccb.org/resources/world-meeting-families-2015-congress-liturgies.pdf#page=307"
+      },
+      {
+        "title": "GIRM §§ 141–143, 178",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Gahan · 1844 · Ordinary",
+        "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340"
+      }
+    ]
+  },
+  {
+    "step": "water",
+    "title": {
+      "en": "Water and wine · quietly",
+      "pt": "Água e vinho · em voz baixa"
+    },
+    "part": 3,
+    "lines": [
+      [
+        "Deacon",
+        "By the mystery of this water and wine may we come to share in the divinity of Christ who humbled himself to share in our humanity."
+      ]
+    ],
+    "before": [
+      [
+        "Priest",
+        "O God, who, in creating human nature, hast wonderfully dignified it, and still more wonderfully reformed it, grant that, by the mystery of this water and wine, we may be made partakers of his divinity,"
+      ],
+      [
+        "Priest",
+        "who vouchsafed to become partaker of our humanity, namely, Jesus Christ our Lord, thy Son, who, with thee, in the unity of the Holy Ghost, liveth and reigneth God, for ever and ever. Amen."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Order of Mass · Water and wine · quietly",
+        "url": "https://smc.catholic.org.hk/en/order_of_mass/"
+      },
+      {
+        "title": "GIRM §§ 141–143, 178",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Gahan · 1844 · Ordinary",
+        "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340"
+      }
+    ]
+  },
+  {
+    "step": 24,
+    "title": {
+      "en": "Prayer of humility · opening",
+      "pt": "Oração de humildade · início"
+    },
+    "part": 3,
+    "lines": [
+      [
+        "Priest",
+        "With humble spirit and contrite heart may we be accepted by you, O Lord,"
+      ]
+    ],
+    "before": [
+      [
+        "Priest",
+        "Accept us, O Lord, in the spirit of humility, and contrition of heart; and grant that the sacrifice which we offer this day in thy sight, may be pleasing to thee, O Lord God."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Order of Mass · Prayer of humility · opening",
+        "url": "https://www.catholicbishops.ie/wp-content/uploads/2011/02/Order-of-Mass.pdf#page=11"
+      },
+      {
+        "title": "GIRM §§ 75, 143–144",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Gahan · 1844 · Ordinary",
+        "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340"
+      }
+    ]
+  },
+  {
+    "step": 25,
+    "title": {
+      "en": "Washing of hands · quietly",
+      "pt": "Lavabo · em voz baixa"
+    },
+    "part": 3,
+    "lines": [
+      [
+        "Priest",
+        "Wash me, O Lord, from my iniquity and cleanse me from my sin."
+      ]
+    ],
+    "before": [
+      [
+        "Priest",
+        "I will wash my hands among the innocent; and go up to thy altar, O Lord, that I may hear the voice of praise: and publish all thy wonderful works."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Order of Mass · Washing of hands · quietly",
+        "url": "https://parish.rcdow.org.uk/letchworth/wp-content/uploads/sites/57/2021/01/14-February-2021-6th-Sunday-in-OT.pdf#page=8"
+      },
+      {
+        "title": "GIRM §§ 76, 145",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Gahan · 1844 · Ordinary",
+        "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340"
+      }
+    ]
+  },
+  {
+    "step": 26,
+    "title": {
+      "en": "Invitation to pray",
+      "pt": "Convite à oração"
+    },
+    "part": 3,
+    "lines": [
+      [
+        "Priest",
+        "Pray, brethren, that my sacrifice and yours may be acceptable to God, the almighty Father."
+      ],
+      [
+        "People",
+        "May the Lord accept the sacrifice at your hands for the praise and glory of his name, for our good and the good of all his holy Church."
+      ]
+    ],
+    "before": [
+      [
+        "Priest",
+        "Brethren, pray that my sacrifice and yours may be acceptable in the sight of God the Father Almighty."
+      ],
+      [
+        "Server",
+        "May the Lord receive the sacrifice from thy hands, to the praise and glory of his own name, and to our benefit, and that of all his holy church."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "USCCB · Order of Mass",
+        "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass"
+      },
+      {
+        "title": "Roman Missal · Invitation to pray",
+        "url": "https://www.usccb.org/resources/LibrettoMessaConclusiva.pdf#page=42"
+      },
+      {
+        "title": "GIRM §§ 77, 146",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Gahan · 1844 · Ordinary",
+        "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340"
+      }
+    ]
+  },
+  {
+    "step": 27,
+    "title": {
+      "en": "Prayer over the offerings · response",
+      "pt": "Oração sobre as oferendas · resposta"
+    },
+    "part": 3,
+    "lines": [
+      [
+        "People",
+        "Amen."
+      ]
+    ],
+    "before": [],
+    "sources": [
+      {
+        "title": "Roman Missal · Prayer over the offerings",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/EP2-A4.pdf"
+      },
+      {
+        "title": "GIRM §§ 77, 146",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "step": 28,
+    "title": {
+      "en": "Preface dialogue",
+      "pt": "Diálogo do prefácio"
+    },
+    "part": 3,
+    "lines": [
+      [
+        "Priest",
+        "The Lord be with you."
+      ],
+      [
+        "People",
+        "And with your spirit."
+      ],
+      [
+        "Priest",
+        "Lift up your hearts."
+      ],
+      [
+        "People",
+        "We lift them up to the Lord."
+      ],
+      [
+        "Priest",
+        "Let us give thanks to the Lord our God."
+      ],
+      [
+        "People",
+        "It is right and just."
+      ]
+    ],
+    "before": [
+      [
+        "Priest",
+        "The Lord be with you:"
+      ],
+      [
+        "Server",
+        "And with thy spirit."
+      ],
+      [
+        "Priest",
+        "Raise up your hearts on high."
+      ],
+      [
+        "Server",
+        "We have raised them to the Lord."
+      ],
+      [
+        "Priest",
+        "Let us give thanks to the Lord our God."
+      ],
+      [
+        "Server",
+        "It is meet and just."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "USCCB · Order of Mass",
+        "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass"
+      },
+      {
+        "title": "Roman Missal · Preface dialogue",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/EP2-A4.pdf"
+      },
+      {
+        "title": "GIRM §§ 78, 147–148",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Gahan · 1844 · Ordinary",
+        "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340"
+      }
+    ]
+  },
+  {
+    "step": 30,
+    "title": {
+      "en": "Holy, Holy, Holy",
+      "pt": "Santo"
+    },
+    "part": 3,
+    "lines": [
+      [
+        "All",
+        "Holy, Holy, Holy Lord God of hosts. Heaven and earth are full of your glory. Hosanna in the highest."
+      ],
+      [
+        "All",
+        "Blessed is he who comes in the name of the Lord. Hosanna in the highest."
+      ]
+    ],
+    "before": [
+      [
+        "Priest",
+        "Holy, Holy, Holy, is the Lord God of Hosts. The heavens and the earth are full of thy glory. Hosanna to him who is on high. Blessed is he who cometh in the name of the Lord. Hosanna to him who is on high."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "USCCB · Words of the assembly",
+        "url": "https://www.usccb.org/committees/divine-worship/policies/mass-settings-texts"
+      },
+      {
+        "title": "USCCB · Order of Mass",
+        "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass"
+      },
+      {
+        "title": "Roman Missal · Holy, Holy, Holy",
+        "url": "https://www.vatican.va/news_services/liturgy/libretti/2015/20150112-19-messale_srilanka-filippine.pdf"
+      },
+      {
+        "title": "GIRM §§ 79b, 148",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Gahan · 1844 · Ordinary",
+        "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340"
+      }
+    ]
+  },
+  {
+    "step": 32,
+    "title": {
+      "en": "Institution · two openings",
+      "pt": "Instituição · dois inícios"
+    },
+    "part": 3,
+    "lines": [
+      [
+        "Priest",
+        "Take this, all of you, and eat of it,"
+      ],
+      [
+        "Priest",
+        "Take this, all of you, and drink from it,"
+      ]
+    ],
+    "before": [
+      [
+        "Priest",
+        "Take, and eat ye all of this, for THIS IS MY BODY."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "USCCB · Order of Mass",
+        "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass"
+      },
+      {
+        "title": "Roman Missal · Institution · two openings",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/EP2-A4.pdf"
+      },
+      {
+        "title": "GIRM §§ 79d, 147, 150, 274",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Gahan · 1844 · Ordinary",
+        "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340"
+      }
+    ]
+  },
+  {
+    "step": 33,
+    "title": {
+      "en": "Mystery of faith",
+      "pt": "Mistério da fé"
+    },
+    "part": 3,
+    "lines": [
+      [
+        "Priest",
+        "The mystery of faith."
+      ],
+      [
+        "People",
+        "Save us, Saviour of the world, for by your Cross and Resurrection you have set us free."
+      ]
+    ],
+    "before": [],
+    "sources": [
+      {
+        "title": "USCCB · Words of the assembly",
+        "url": "https://www.usccb.org/committees/divine-worship/policies/mass-settings-texts"
+      },
+      {
+        "title": "USCCB · Order of Mass",
+        "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass"
+      },
+      {
+        "title": "Roman Missal · Mystery of faith",
+        "url": "https://www.vatican.va/news_services/liturgy/libretti/2015/20150112-19-messale_srilanka-filippine.pdf"
+      },
+      {
+        "title": "GIRM §§ 147, 151",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "step": 36,
+    "title": {
+      "en": "Doxology · opening and response",
+      "pt": "Doxologia · início e resposta"
+    },
+    "part": 3,
+    "lines": [
+      [
+        "Priest",
+        "Through him, and with him, and in him,"
+      ],
+      [
+        "People",
+        "Amen."
+      ]
+    ],
+    "before": [
+      [
+        "Priest",
+        "For ever and ever,"
+      ],
+      [
+        "Server",
+        "Amen."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "USCCB · Order of Mass",
+        "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass"
+      },
+      {
+        "title": "Roman Missal · Doxology · opening and response",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/EP2-A4.pdf"
+      },
+      {
+        "title": "GIRM §§ 79h, 151, 180, 236",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Gahan · 1844 · Ordinary",
+        "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340"
+      }
+    ]
+  },
+  {
+    "step": 37,
+    "title": {
+      "en": "Lord’s Prayer",
+      "pt": "Pai-nosso"
+    },
+    "part": 3,
+    "lines": [
+      [
+        "Priest",
+        "At the Saviour’s command and formed by divine teaching, we dare to say:"
+      ],
+      [
+        "All",
+        "Our Father, who art in heaven, hallowed be thy name; thy kingdom come, thy will be done on earth as it is in heaven."
+      ],
+      [
+        "All",
+        "Give us this day our daily bread, and forgive us our trespasses, as we forgive those who trespass against us; and lead us not into temptation, but deliver us from evil."
+      ]
+    ],
+    "before": [
+      [
+        "Server",
+        "But deliver us from evil."
+      ],
+      [
+        "Priest",
+        "Amen."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "USCCB · Order of Mass",
+        "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass"
+      },
+      {
+        "title": "Roman Missal · Lord’s Prayer",
+        "url": "https://www.usccb.org/prayers/our-father"
+      },
+      {
+        "title": "GIRM §§ 81, 152",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Gahan · 1844 · Ordinary",
+        "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340"
+      }
+    ]
+  },
+  {
+    "step": 38,
+    "title": {
+      "en": "Deliverance · opening and response",
+      "pt": "Livrai-nos · início e resposta"
+    },
+    "part": 3,
+    "lines": [
+      [
+        "Priest",
+        "Deliver us, Lord, we pray, from every evil,"
+      ],
+      [
+        "People",
+        "For the kingdom, the power and the glory are yours now and for ever."
+      ]
+    ],
+    "before": [
+      [
+        "Priest",
+        "Deliver us we beseech thee, O Lord, from all evils, past, present, and to come."
+      ],
+      [
+        "Priest",
+        "World without end."
+      ],
+      [
+        "Server",
+        "Amen."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "USCCB · Order of Mass",
+        "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass"
+      },
+      {
+        "title": "Roman Missal · Deliverance · opening and response",
+        "url": "https://www.usccb.org/resources/world-meeting-families-2015-congress-liturgies.pdf"
+      },
+      {
+        "title": "GIRM §§ 81, 153",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Gahan · 1844 · Ordinary",
+        "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340"
+      }
+    ]
+  },
+  {
+    "step": 39,
+    "title": {
+      "en": "Greeting of peace",
+      "pt": "Saudação da paz"
+    },
+    "part": 3,
+    "lines": [
+      [
+        "Priest",
+        "The peace of the Lord be with you always."
+      ],
+      [
+        "People",
+        "And with your spirit."
+      ]
+    ],
+    "before": [
+      [
+        "Priest",
+        "May the peace of the Lord be always with you;"
+      ],
+      [
+        "Server",
+        "And with thy spirit."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "USCCB · Order of Mass",
+        "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass"
+      },
+      {
+        "title": "Roman Missal · Greeting of peace",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf"
+      },
+      {
+        "title": "GIRM §§ 82, 154",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Gahan · 1844 · Ordinary",
+        "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340"
+      }
+    ]
+  },
+  {
+    "step": 40,
+    "title": {
+      "en": "Sign of peace",
+      "pt": "Gesto da paz"
+    },
+    "part": 3,
+    "lines": [
+      [
+        "Deacon",
+        "Let us offer each other the sign of peace."
+      ]
+    ],
+    "before": [],
+    "sources": [
+      {
+        "title": "USCCB · Order of Mass",
+        "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass"
+      },
+      {
+        "title": "Roman Missal · Sign of peace",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf"
+      },
+      {
+        "title": "GIRM §§ 82, 154, 181",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "step": 41,
+    "title": {
+      "en": "Breaking of bread and Lamb of God",
+      "pt": "Fração do pão e Cordeiro de Deus"
+    },
+    "part": 3,
+    "lines": [
+      [
+        "All",
+        "Lamb of God, you take away the sins of the world, have mercy on us."
+      ],
+      [
+        "All",
+        "Lamb of God, you take away the sins of the world, have mercy on us."
+      ],
+      [
+        "All",
+        "Lamb of God, you take away the sins of the world, grant us peace."
+      ]
+    ],
+    "before": [
+      [
+        "Priest",
+        "Lamb of God, who takest away the sins of the world, have mercy on us."
+      ],
+      [
+        "Priest",
+        "Lamb of God who takest away the sins of the world, have mercy on us."
+      ],
+      [
+        "Priest",
+        "Lamb of God who takest away the sins of the world, give us peace."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "USCCB · Words of the assembly",
+        "url": "https://www.usccb.org/committees/divine-worship/policies/mass-settings-texts"
+      },
+      {
+        "title": "USCCB · Order of Mass",
+        "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass"
+      },
+      {
+        "title": "Roman Missal · Breaking of bread and Lamb of God",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf"
+      },
+      {
+        "title": "GIRM §§ 83, 155",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Gahan · 1844 · Ordinary",
+        "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340"
+      }
+    ]
+  },
+  {
+    "step": 42,
+    "title": {
+      "en": "Invitation to Communion",
+      "pt": "Convite à Comunhão"
+    },
+    "part": 3,
+    "lines": [
+      [
+        "Priest",
+        "Behold the Lamb of God, behold him who takes away the sins of the world. Blessed are those called to the supper of the Lamb."
+      ],
+      [
+        "All",
+        "Lord, I am not worthy that you should enter under my roof, but only say the word and my soul shall be healed."
+      ]
+    ],
+    "before": [
+      [
+        "Priest",
+        "Lord, I am not worthy that thou shouldst enter under my roof; speak only the word, and my soul shall be healed."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "USCCB · Order of Mass",
+        "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass"
+      },
+      {
+        "title": "Roman Missal · Invitation to Communion",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf"
+      },
+      {
+        "title": "GIRM §§ 84, 156–157",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Gahan · 1844 · Ordinary",
+        "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340"
+      }
+    ]
+  },
+  {
+    "step": 44,
+    "title": {
+      "en": "Receiving Communion",
+      "pt": "Recepção da Comunhão"
+    },
+    "part": 3,
+    "lines": [
+      [
+        "Minister",
+        "The Body of Christ."
+      ],
+      [
+        "Communicant",
+        "Amen."
+      ],
+      [
+        "Minister",
+        "The Blood of Christ."
+      ],
+      [
+        "Communicant",
+        "Amen."
+      ]
+    ],
+    "before": [],
+    "sources": [
+      {
+        "title": "USCCB · Order of Mass",
+        "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass"
+      },
+      {
+        "title": "Roman Missal · Receiving Communion",
+        "url": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-4"
+      },
+      {
+        "title": "GIRM §§ 160–162, 182, 286–287",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      }
+    ]
+  },
+  {
+    "step": 47,
+    "title": {
+      "en": "Prayer after Communion · invitation",
+      "pt": "Oração depois da Comunhão · convite"
+    },
+    "part": 3,
+    "lines": [
+      [
+        "Priest",
+        "Let us pray."
+      ]
+    ],
+    "before": [
+      [
+        "Priest",
+        "Let us pray."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Roman Missal · Prayer after Communion",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf"
+      },
+      {
+        "title": "GIRM §§ 89, 165",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Gahan · 1844 · Ordinary",
+        "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340"
+      }
+    ]
+  },
+  {
+    "step": 49,
+    "title": {
+      "en": "Blessing",
+      "pt": "Bênção final"
+    },
+    "part": 4,
+    "lines": [
+      [
+        "Priest",
+        "The Lord be with you."
+      ],
+      [
+        "People",
+        "And with your spirit."
+      ],
+      [
+        "Priest",
+        "May almighty God bless you, the Father, and the Son, and the Holy Spirit."
+      ],
+      [
+        "People",
+        "Amen."
+      ]
+    ],
+    "before": [
+      [
+        "Priest",
+        "May almighty God, the Father, Son, and Holy Ghost, bless you. Amen."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "USCCB · Order of Mass",
+        "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass"
+      },
+      {
+        "title": "Roman Missal · Blessing",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf"
+      },
+      {
+        "title": "GIRM §§ 90b, 167, 185",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Gahan · 1844 · Ordinary",
+        "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340"
+      }
+    ]
+  },
+  {
+    "step": 50,
+    "title": {
+      "en": "Dismissal",
+      "pt": "Despedida"
+    },
+    "part": 4,
+    "lines": [
+      [
+        "Deacon",
+        "Go in peace."
+      ],
+      [
+        "People",
+        "Thanks be to God."
+      ]
+    ],
+    "before": [
+      [
+        "Priest",
+        "Depart, the Mass is finished."
+      ],
+      [
+        "Server",
+        "Thanks be to God."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Roman Missal · Dismissal",
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf"
+      },
+      {
+        "title": "GIRM §§ 90c, 168, 185",
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html"
+      },
+      {
+        "title": "Gahan · 1844 · Ordinary",
+        "url": "https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340"
+      }
+    ]
+  }
+]

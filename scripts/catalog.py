@@ -26,7 +26,6 @@ def checksum_list():
     for folder in (ARCHIVE, ROOT / "data"):
         files.update(p for p in folder.rglob("*") if p.is_file() and p.name != ".DS_Store")
     files.update((ROOT/"public").glob("gahan*.txt"))
-    files.update((ROOT/"public/voices").glob("*.*"))
     files.discard(CHECKSUMS)
     files.update(ROOT / p for p in ("lexicon.json", "history.json", "witnesses.json", "film/mark.jpg"))
     files.update((ROOT / "public/assets").glob("*.jpg"))
@@ -265,8 +264,14 @@ def catalog():
         for e in read("data/"+key+".json"):
             table.append("| "+e.get("date",e.get("role"))["en"]+" | "+e["title"]["en"]+" | "+book_citations(e)+" |")
         add("\n".join(table))
-    add("[Speech cues](data/mass-voices.json) · "+book_citations(read("data/mass-voices.json")))
-    add("[Play the exchanges](https://babel.tokens4humanity.com/#homily/order/audio) · [Approved dry voice tracks](research/voices/) · [Request and audio checksums](research/voices/takes.json) · [Public stereo mixes](public/voices/) · [Generation](scripts/voice.py) · [Mix](scripts/mix.py)")
+    add("### Spoken rites and variants")
+    add("[Script](data/rites.json) · [Comparison records](data/mass-comparisons.json) · [On-demand generation](scripts/speech.mjs) · [Playback and synchronization](public/voices.js) · [Methods](docs/RECEPTION.md#audio)")
+    for r in read("data/rites.json"):
+        add("**"+r['title']['en']+"** · "+book_citations(r))
+    for r in read("data/mass-comparisons.json"):
+        add("**"+r['title']['en']+"** · "+" · ".join(link(x["locator"],x["url"]) for x in (r["before"],r["after"],r.get("rule")) if x))
+    add("[Original cue manifest](data/mass-voices.json) · "+book_citations(read("data/mass-voices.json")))
+    add("[Archive of dry takes](research/voices/) · [Request and audio checksums](research/voices/takes.json) · [Former mixes](research/voices/v1/) · [Original generation](scripts/voice.py) · [Original mix](scripts/mix.py)")
     add("## Bible cross-references")
     add("[How to review a link](docs/REVIEW.md) · [Citation queue](research/review/citation-queue.csv)")
     add("[Directions](data/citations.json) · [Evidence categories](data/relations.json)")

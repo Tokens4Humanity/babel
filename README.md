@@ -18,11 +18,11 @@ The [Authors index](https://babel.tokens4humanity.com/#authors) under Books sepa
 
 The [Interpretations view](https://babel.tokens4humanity.com/#interpret) in Cross-references finds a verse by address or phrase. Five initial discussions compare community readings, with links to each argument and its votes.
 
-[Church](https://babel.tokens4humanity.com/#church) traces Catholic governance from Rome to local ministry in [Atlanta](https://babel.tokens4humanity.com/#church/parish/ihm) and [Mogi Guaçu](https://babel.tokens4humanity.com/#church/parish/mogi). Explore [institutional history](https://babel.tokens4humanity.com/#church/history) and the [world directory](https://babel.tokens4humanity.com/#church/world). [Sources and coverage](docs/CHURCH.md)
+[Church](https://babel.tokens4humanity.com/#church) connects 6,173 indexed people across six continents and central offices. Explore a diocese, open a career record or compare [personnel changes](https://babel.tokens4humanity.com/#church/changes) with their dated notices. The [world directory](https://babel.tokens4humanity.com/#church/world) indexes jurisdictions separately. [Sources and coverage](docs/CHURCH.md)
 
 [Prayers](https://babel.tokens4humanity.com/#prayers) compares early witnesses, authorship, use and revisions across ten prayers, creeds and devotions.
 
-[Homily](https://babel.tokens4humanity.com/#homily) follows preaching and congregational responses across centuries. Follow [a Mass step by step](https://babel.tokens4humanity.com/#homily/guide), [listen to the responses](https://babel.tokens4humanity.com/#homily/order/audio), [read a server’s part in 1844](https://babel.tokens4humanity.com/#homily/1844) or [compare published services](https://babel.tokens4humanity.com/#homily/texts). [Methods and limitations](docs/RECEPTION.md)
+[Homily](https://babel.tokens4humanity.com/#homily) follows spoken exchanges from the opening rites to dismissal. Hear a line on demand, follow an exchange, or [compare the words and speakers](https://babel.tokens4humanity.com/#homily/history) across editions. The [history of preaching](https://babel.tokens4humanity.com/#homily/preaching) is separate. [Methods and limitations](docs/RECEPTION.md)
 
 [Cross-references](https://babel.tokens4humanity.com/#connections) opens with all 314,921 distinct links across 1,189 chapters. Exact reverse links count once. [Matthew 4:4 cites Deuteronomy 8:3](https://babel.tokens4humanity.com/#connections/matt/4/4/deut) whichever passage you start from. Select a chapter or an arc to read the passages together. Try [Genesis 1:1 and John 1:1–3](https://babel.tokens4humanity.com/#connections/gen/1/1/john). [How the map works](docs/CONNECTIONS.md) · [Full-resolution chart](public/assets/connections.png)
 

@@ -2487,9 +2487,119 @@ October 2018 · A month of prayer for the Church · [Holy See Press Office · Co
 | 1866 translation | Byzantine Orthodox · Divine Liturgy of St John Chrysostom | [J. Masters · Liturgy of the Catechumens and Liturgy of the Faithful, 1866](https://en.wikisource.org/wiki/Service_of_the_Divine_and_Sacred_Liturgy_of_our_Holy_Father_John_Chrysostom/Liturgy) · [J. Masters · London title page, 1866](https://en.wikisource.org/wiki/Service_of_the_Divine_and_Sacred_Liturgy_of_our_Holy_Father_John_Chrysostom) |
 | 1962 Missal | Roman Catholic · Latin Mass | [Una Voce America · Low Mass, 1945 hand missal with 1962 variants](https://unavoce.org/resources/latin-english-text-for-mass/) · [Maternal Heart · Latin–English Ordinary of the Mass, 1962 · PDF](https://maternalheart.org/library/missal.pdf) · [Project Liturgy · 1962 Order of Mass, Latin and English](https://projectliturgy.org/mass-guide-tlm) |
 
-[Speech cues](data/mass-voices.json) · [Order of Mass · Greeting and readings](https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf) · [Order of Mass · Gospel, invitation and dismissal](https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf) · [Eucharistic Prayer II · Preface dialogue](https://www.liturgyoffice.org.uk/Missal/Text/EP2-A4.pdf) · [USCCB · GIRM §161 · Communion](https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-4)
+### Spoken rites and variants
 
-[Play the exchanges](https://babel.tokens4humanity.com/#homily/order/audio) · [Approved dry voice tracks](research/voices/) · [Request and audio checksums](research/voices/takes.json) · [Public stereo mixes](public/voices/) · [Generation](scripts/voice.py) · [Mix](scripts/mix.py)
+[Script](data/rites.json) · [Comparison records](data/mass-comparisons.json) · [On-demand generation](scripts/speech.mjs) · [Playback and synchronization](public/voices.js) · [Methods](docs/RECEPTION.md#audio)
+
+**Sign of the cross** · [USCCB · Order of Mass](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass) · [Roman Missal · Sign of the cross](https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf) · [GIRM §§ 50, 124](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Gahan · 1844 · Ordinary](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340)
+
+**Greeting** · [Roman Missal · Greeting](https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf) · [GIRM §§ 50, 124](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Gahan · 1844 · Ordinary](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340)
+
+**Penitential Act · Form B** · [USCCB · Order of Mass](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass) · [Roman Missal · Penitential Act · Form B](https://www.usccb.org/resources/newsletter-2015-04-and-05.pdf#page=6) · [GIRM §§ 51, 125](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Gahan · 1844 · Ordinary](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340)
+
+**Kyrie** · [USCCB · Words of the assembly](https://www.usccb.org/committees/divine-worship/policies/mass-settings-texts) · [USCCB · Order of Mass](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass) · [Roman Missal · Kyrie](https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf) · [GIRM §§ 52, 125](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html)
+
+**Gloria · opening** · [USCCB · Words of the assembly](https://www.usccb.org/committees/divine-worship/policies/mass-settings-texts) · [Roman Missal · Gloria · opening](https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf) · [GIRM §§ 53, 126](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Gahan · 1844 · Ordinary](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340)
+
+**Collect · invitation** · [USCCB · Order of Mass](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass) · [Roman Missal · Collect](https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf) · [GIRM §§ 54, 127](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html)
+
+**First reading · conclusion** · [USCCB · Order of Mass](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass) · [Roman Missal · First reading](https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf) · [GIRM §§ 43, 55–59, 128](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Gahan · 1844 · Ordinary](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340)
+
+**Second reading · conclusion** · [USCCB · Order of Mass](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass) · [Roman Missal · Second reading](https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf) · [GIRM §§ 57–59, 130, 357](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html)
+
+**Gospel acclamation** · [Roman Missal · Gospel acclamation](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass/liturgy-of-the-word) · [GIRM §§ 62–63, 131](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html)
+
+**Preparing the Gospel** · [USCCB · Deacon at Mass](https://www.usccb.org/prayer-and-worship/the-mass/the-deacon-at-mass) · [Mass · Blessing before the Gospel](https://www.liturgies.net/Liturgies/Catholic/roman_missal/roman_missal_order_of_mass.htm) · [Roman Missal · Preparing the Gospel](https://www.usccb.org/resources/world-meeting-families-2015-congress-liturgies.pdf) · [GIRM §§ 132–133, 175](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html)
+
+**Gospel · John** · [USCCB · Order of Mass](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass) · [Roman Missal · Gospel · John](https://www.liturgyoffice.org.uk/Missal/Text/Word-bookmark.pdf) · [GIRM §§ 60, 134, 175](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Gahan · 1844 · Ordinary](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340)
+
+**After the Gospel** · [Roman Missal · After the Gospel](https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf) · [GIRM §§ 60, 134, 175](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Gahan · 1844 · Ordinary](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340)
+
+**Apostles’ Creed · opening** · [USCCB · Order of Mass](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass) · [Roman Missal · Apostles’ Creed · opening](https://www.usccb.org/prayers/apostles-creed) · [GIRM §§ 67–68, 137](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html)
+
+**Universal Prayer** · [Roman Missal · Universal Prayer](https://www.usccb.org/resources/world-meeting-families-2015-congress-liturgies.pdf) · [GIRM §§ 69–71, 138, 177](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html)
+
+**Bread and wine · opening and response** · [USCCB · Order of Mass](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass) · [Roman Missal · Bread and wine · opening and response](https://www.usccb.org/resources/world-meeting-families-2015-congress-liturgies.pdf#page=307) · [GIRM §§ 141–143, 178](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Gahan · 1844 · Ordinary](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340)
+
+**Water and wine · quietly** · [Order of Mass · Water and wine · quietly](https://smc.catholic.org.hk/en/order_of_mass/) · [GIRM §§ 141–143, 178](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Gahan · 1844 · Ordinary](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340)
+
+**Prayer of humility · opening** · [Order of Mass · Prayer of humility · opening](https://www.catholicbishops.ie/wp-content/uploads/2011/02/Order-of-Mass.pdf#page=11) · [GIRM §§ 75, 143–144](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Gahan · 1844 · Ordinary](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340)
+
+**Washing of hands · quietly** · [Order of Mass · Washing of hands · quietly](https://parish.rcdow.org.uk/letchworth/wp-content/uploads/sites/57/2021/01/14-February-2021-6th-Sunday-in-OT.pdf#page=8) · [GIRM §§ 76, 145](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Gahan · 1844 · Ordinary](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340)
+
+**Invitation to pray** · [USCCB · Order of Mass](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass) · [Roman Missal · Invitation to pray](https://www.usccb.org/resources/LibrettoMessaConclusiva.pdf#page=42) · [GIRM §§ 77, 146](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Gahan · 1844 · Ordinary](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340)
+
+**Prayer over the offerings · response** · [Roman Missal · Prayer over the offerings](https://www.liturgyoffice.org.uk/Missal/Text/EP2-A4.pdf) · [GIRM §§ 77, 146](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html)
+
+**Preface dialogue** · [USCCB · Order of Mass](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass) · [Roman Missal · Preface dialogue](https://www.liturgyoffice.org.uk/Missal/Text/EP2-A4.pdf) · [GIRM §§ 78, 147–148](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Gahan · 1844 · Ordinary](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340)
+
+**Holy, Holy, Holy** · [USCCB · Words of the assembly](https://www.usccb.org/committees/divine-worship/policies/mass-settings-texts) · [USCCB · Order of Mass](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass) · [Roman Missal · Holy, Holy, Holy](https://www.vatican.va/news_services/liturgy/libretti/2015/20150112-19-messale_srilanka-filippine.pdf) · [GIRM §§ 79b, 148](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Gahan · 1844 · Ordinary](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340)
+
+**Institution · two openings** · [USCCB · Order of Mass](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass) · [Roman Missal · Institution · two openings](https://www.liturgyoffice.org.uk/Missal/Text/EP2-A4.pdf) · [GIRM §§ 79d, 147, 150, 274](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Gahan · 1844 · Ordinary](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340)
+
+**Mystery of faith** · [USCCB · Words of the assembly](https://www.usccb.org/committees/divine-worship/policies/mass-settings-texts) · [USCCB · Order of Mass](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass) · [Roman Missal · Mystery of faith](https://www.vatican.va/news_services/liturgy/libretti/2015/20150112-19-messale_srilanka-filippine.pdf) · [GIRM §§ 147, 151](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html)
+
+**Doxology · opening and response** · [USCCB · Order of Mass](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass) · [Roman Missal · Doxology · opening and response](https://www.liturgyoffice.org.uk/Missal/Text/EP2-A4.pdf) · [GIRM §§ 79h, 151, 180, 236](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Gahan · 1844 · Ordinary](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340)
+
+**Lord’s Prayer** · [USCCB · Order of Mass](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass) · [Roman Missal · Lord’s Prayer](https://www.usccb.org/prayers/our-father) · [GIRM §§ 81, 152](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Gahan · 1844 · Ordinary](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340)
+
+**Deliverance · opening and response** · [USCCB · Order of Mass](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass) · [Roman Missal · Deliverance · opening and response](https://www.usccb.org/resources/world-meeting-families-2015-congress-liturgies.pdf) · [GIRM §§ 81, 153](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Gahan · 1844 · Ordinary](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340)
+
+**Greeting of peace** · [USCCB · Order of Mass](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass) · [Roman Missal · Greeting of peace](https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf) · [GIRM §§ 82, 154](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Gahan · 1844 · Ordinary](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340)
+
+**Sign of peace** · [USCCB · Order of Mass](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass) · [Roman Missal · Sign of peace](https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf) · [GIRM §§ 82, 154, 181](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html)
+
+**Breaking of bread and Lamb of God** · [USCCB · Words of the assembly](https://www.usccb.org/committees/divine-worship/policies/mass-settings-texts) · [USCCB · Order of Mass](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass) · [Roman Missal · Breaking of bread and Lamb of God](https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf) · [GIRM §§ 83, 155](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Gahan · 1844 · Ordinary](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340)
+
+**Invitation to Communion** · [USCCB · Order of Mass](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass) · [Roman Missal · Invitation to Communion](https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf) · [GIRM §§ 84, 156–157](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Gahan · 1844 · Ordinary](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340)
+
+**Receiving Communion** · [USCCB · Order of Mass](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass) · [Roman Missal · Receiving Communion](https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-4) · [GIRM §§ 160–162, 182, 286–287](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html)
+
+**Prayer after Communion · invitation** · [Roman Missal · Prayer after Communion](https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf) · [GIRM §§ 89, 165](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Gahan · 1844 · Ordinary](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340)
+
+**Blessing** · [USCCB · Order of Mass](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass) · [Roman Missal · Blessing](https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf) · [GIRM §§ 90b, 167, 185](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Gahan · 1844 · Ordinary](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340)
+
+**Dismissal** · [Roman Missal · Dismissal](https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf) · [GIRM §§ 90c, 168, 185](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Gahan · 1844 · Ordinary](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340)
+
+**Who says the first Amen?** · [Gahan · Method of Serving at Mass · p. 330](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_330) · [England & Wales · MCW · PDF 1 · Sign of the Cross](https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf#page=1) · [GIRM · 124](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html)
+
+**Whom do we address in confession?** · [Gahan · Method of Serving at Mass · p. 331](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_331) · [England & Wales · MCN · PDF 1 · Penitential Act · I](https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf#page=1) · [GIRM · 51](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html)
+
+**After the reading** · [Gahan · Method of Serving at Mass · p. 332](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_332) · [England & Wales · MCW · PDF 2 · The Liturgy of the Word · readings](https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf#page=2) · [GIRM · 128](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html)
+
+**Accepting the sacrifice** · [Gahan · Method of Serving at Mass · p. 332](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_332) · [Vatican · 24 XII 2024 · p. 75 · Super oblata](https://www.vatican.va/news_services/liturgy/libretti/2024/20241224-libretto-natale-notte.pdf#page=38) · [GIRM · 146](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html)
+
+**Before the preface** · [Gahan · Method of Serving at Mass · p. 333](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_333) · [Vatican · 24 XII 2024 · p. 77 · Præfatio](https://www.vatican.va/news_services/liturgy/libretti/2024/20241224-libretto-natale-notte.pdf#page=39) · [GIRM · 148](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html)
+
+**The last petition of the Our Father** · [Gahan · Method of Serving at Mass · p. 333](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_333) · [Vatican · 24 XII 2024 · p. 89 · Pater noster](https://www.vatican.va/news_services/liturgy/libretti/2024/20241224-libretto-natale-notte.pdf#page=45) · [GIRM · 152](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html)
+
+**The dismissal moves** · [Gahan · Method of Serving at Mass · p. 334](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_334) · [Vatican · 24 XII 2024 · p. 105 · Il diacono](https://www.vatican.va/news_services/liturgy/libretti/2024/20241224-libretto-natale-notte.pdf#page=53) · [GIRM · 167–169, 185](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html)
+
+**From the altar steps to a greeting** · [Missale Romanum · §§ 1013–1014 · Ordo Missæ](https://media.churchmusicassociation.org/pdf/missale62.pdf#page=297) · [England & Wales · MCN · PDF 1 · Greeting · III](https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf#page=1) · [Inter Oecumenici · 48 c · 7 III 1965](https://origin.ewtn.com/catholicism/library/inter-oecumenici--instruction-on-implementing-the-constitution-on-sacred-liturgy-28955)
+
+**How many times is the Kyrie said?** · [Missale Romanum · p. 217 · § 1024](https://media.churchmusicassociation.org/pdf/missale62.pdf#page=298) · [England & Wales · MCW · PDF 1 · Kyrie · first response](https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf#page=1) · [GIRM · 52](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html)
+
+**The mystery of faith** · [Missale Romanum · p. 307 · § 1104](https://media.churchmusicassociation.org/pdf/missale62.pdf#page=388) · [Vatican · 24 XII 2024 · p. 83 · Prex eucharistica III](https://www.vatican.va/news_services/liturgy/libretti/2024/20241224-libretto-natale-notte.pdf#page=42) · [Missale Romanum · 3 IV 1969 · MYSTERIUM FIDEI](https://www.vatican.va/content/paul-vi/en/apost_constitutions/documents/hf_p-vi_apc_19690403_missale-romanum.html)
+
+**Before receiving Communion** · [Missale Romanum · p. LXIII · Ritus servandus X, 6](https://media.churchmusicassociation.org/pdf/missale62.pdf#page=65) · [Vatican · 24 XII 2024 · p. 97 · Ad communionem](https://www.vatican.va/news_services/liturgy/libretti/2024/20241224-libretto-natale-notte.pdf#page=49) · [GIRM · 157](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html)
+
+**An Amen passes to the communicant** · [Missale Romanum · p. LXIII · Ritus servandus X, 6](https://media.churchmusicassociation.org/pdf/missale62.pdf#page=65) · [Inter Oecumenici · 48 i · 7 III 1965](https://origin.ewtn.com/catholicism/library/inter-oecumenici--instruction-on-implementing-the-constitution-on-sacred-liturgy-28955)
+
+**The Gospel after the blessing** · [Missale Romanum · p. 327 · § 1139 · Ioann. 1](https://media.churchmusicassociation.org/pdf/missale62.pdf#page=408) · [England & Wales · MCW · PDF 1 · Dismissal](https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf#page=1) · [Inter Oecumenici · 48 j · 7 III 1965](https://origin.ewtn.com/catholicism/library/inter-oecumenici--instruction-on-implementing-the-constitution-on-sacred-liturgy-28955)
+
+**The reply to the greeting** · [USCCB · Dominus vobiscum · Q&A 1](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass/and-with-your-spirit) · [USCCB · Dominus vobiscum · Q&A 1](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass/and-with-your-spirit) · [1973 · 2002 · 2010 · Greeting](https://www.liturgyoffice.org.uk/Missal/Text/Compare-3-Peoples.pdf#page=1)
+
+**One voice in a shared Creed** · [England & Wales · PDF 4 · Nicene Creed · 1973](https://www.liturgyoffice.org.uk/Missal/Text/Compare-3-Peoples.pdf#page=4) · [England & Wales · PDF 4 · Nicene Creed · 2010](https://www.liturgyoffice.org.uk/Missal/Text/Compare-3-Peoples.pdf#page=4) · [USCCB · I believe](https://www.usccb.org/resources/the%20roman%20missal.pdf#page=2)
+
+**How the Creed speaks of the Son** · [England & Wales · PDF 5 · Nicene Creed · 1973](https://www.liturgyoffice.org.uk/Missal/Text/Compare-3-Peoples.pdf#page=5) · [England & Wales · PDF 5 · Nicene Creed · 2010](https://www.liturgyoffice.org.uk/Missal/Text/Compare-3-Peoples.pdf#page=5) · [USCCB · Consubstantial with the Father](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass/liturgy-of-the-word/consubstantial-with-the-father)
+
+**One adjective returns** · [England & Wales · PDF 7 · Orate fratres · 1973](https://www.liturgyoffice.org.uk/Missal/Text/Compare-3-Peoples.pdf#page=7) · [England & Wales · PDF 7 · Orate fratres · 2010](https://www.liturgyoffice.org.uk/Missal/Text/Compare-3-Peoples.pdf#page=7)
+
+**The title in the Sanctus** · [England & Wales · PDF 8 · Sanctus · 1973](https://www.liturgyoffice.org.uk/Missal/Text/Compare-3-Peoples.pdf#page=8) · [England & Wales · PDF 8 · Sanctus · 2010](https://www.liturgyoffice.org.uk/Missal/Text/Compare-3-Peoples.pdf#page=8)
+
+[Original cue manifest](data/mass-voices.json) · [Order of Mass · Greeting and readings](https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf) · [Order of Mass · Gospel, invitation and dismissal](https://www.liturgyoffice.org.uk/Missal/Text/MCW.pdf) · [Eucharistic Prayer II · Preface dialogue](https://www.liturgyoffice.org.uk/Missal/Text/EP2-A4.pdf) · [USCCB · GIRM §161 · Communion](https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-chapter-4)
+
+[Archive of dry takes](research/voices/) · [Request and audio checksums](research/voices/takes.json) · [Former mixes](research/voices/v1/) · [Original generation](scripts/voice.py) · [Original mix](scripts/mix.py)
 
 ## Bible cross-references
 
@@ -2831,6 +2941,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [data/prayers-liturgy.json](data/prayers-liturgy.json)
 - [data/psalm.json](data/psalm.json)
 - [data/relations.json](data/relations.json)
+- [data/rites.json](data/rites.json)
 - [data/series.json](data/series.json)
 - [data/services-historical.json](data/services-historical.json)
 - [data/services-modern.json](data/services-modern.json)
@@ -2870,6 +2981,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [tests/explore.cjs](tests/explore.cjs)
 - [tests/live.py](tests/live.py)
 - [tests/new.cjs](tests/new.cjs)
+- [tests/speech.mjs](tests/speech.mjs)
 - [tests/video.mjs](tests/video.mjs)
 - [tests/voices.py](tests/voices.py)
 
@@ -2953,15 +3065,12 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [answer](https://api.stackexchange.com/docs/types/answer)
 - [the five questions](https://api.stackexchange.com/2.3/questions/165;63937;81512;13375;8331/answers?site=hermeneutics&sort=votes&order=desc&pagesize=100)
 - [Stack Exchange licensing](https://stackoverflow.com/help/licensing)
-- [the history of preaching](https://babel.tokens4humanity.com/#homily)
-- [the Roman order](https://babel.tokens4humanity.com/#homily/guide)
-- [the history of replies](https://babel.tokens4humanity.com/#homily/history)
+- [Spoken Mass](https://babel.tokens4humanity.com/#homily)
+- [Before and after](https://babel.tokens4humanity.com/#homily/history)
+- [The homily](https://babel.tokens4humanity.com/#homily/preaching)
 - [scan](https://archive.org/details/CompleteManualOfCatholicPiety/page/n5)
-- [service directory](https://babel.tokens4humanity.com/#homily/texts)
 - [OpenRouter Realtime](https://openrouter.ai/docs/guides/overview/multimodal/realtime)
-- [OpenAI GPT-Realtime 2.1 Mini](https://openrouter.ai/openai/gpt-realtime-2.1-mini)
-- [OpenAI Realtime](https://developers.openai.com/api/docs/guides/realtime-conversations)
-- [spoken excerpts](https://babel.tokens4humanity.com/#homily/order)
+- [Rate limits](https://developers.cloudflare.com/workers/runtime-apis/bindings/rate-limit/)
 
 [docs/CHURCH.md](docs/CHURCH.md)
 

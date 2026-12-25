@@ -112,6 +112,7 @@ const home =
         await shot("citation");
       }
       await p.locator('.passage-pair [href="#interpret/matt/4/4"]').click();
+      await p.locator("#reading .citations summary").click();
       await p.waitForSelector('a[href*="questions/63937"]');
       assert.equal(
         await p.locator("nav a.on").getAttribute("href"),
