@@ -1,0 +1,44 @@
+# Contribute to Babel
+
+Anyone can start with one passage and one question. Readers, translators, historians and programmers all have a place here. No academic credentials or coding experience are needed to [open an issue](https://github.com/Tokens4Humanity/babel/issues/new/choose).
+
+## Suggest a new study
+
+Tell us which text you want to explore, where to start reading and why the question matters today. A photograph, shelfmark, catalog entry or link to a trustworthy edition helps another person follow your lead. If you have only the question, bring it anyway.
+
+For example, compare two translations of 仁 in the *Analects*. Which words do they use, and what would a leader do differently under each reading? A proposal can cover a scripture, a philosophical dialogue, a legal text or a tradition we have yet to consider.
+
+## Challenge a reading
+
+1. Identify the passage and edition. A page, folio, column or verse number helps.
+2. Describe what you see in the source. Identify a later correction separately. Flag any letters you have supplied or expanded.
+3. Give your interpretation and the strongest alternative you know. Tell us which evidence would help decide between them.
+4. Link sources and note their reuse terms. If a scan cannot be redistributed, cite the catalog record instead. Keep personal notes and confidential material out of public issues and pull requests.
+
+We welcome disagreement. Be specific about the evidence and respectful of the people and communities who read these texts. An AI suggestion can be a question worth investigating. Please identify the tool and check the wording against a cited source.
+
+## Change the project
+
+Fork the repository, create a branch, and open a pull request describing what you changed and how you checked it. Small corrections are welcome.
+
+| Change | Where to start |
+| --- | --- |
+| A manuscript reading or gloss | [witnesses.json](witnesses.json) and [the reading notes](docs/READINGS.md) |
+| A date or historical claim | [history.json](history.json) and [history.md](history.md) |
+| A word or alternative meaning | [lexicon.json](lexicon.json) and [lexicon.md](lexicon.md) |
+| A highlighted phrase | [alignments.tsv](data/alignments.tsv), [method](docs/METHOD.md) and [analysis script](scripts/measure.py) |
+| A new source or different tradition | [Source register](docs/SOURCES.md), [input manifest](data/inputs.json) and [extractor](scripts/extract.py) |
+| A visual or interaction change | [public/](public/) and [browser checks](tests/browser.cjs) |
+
+Keep the wording of quotations intact. Supply both interface translations when possible, or flag where you need help. Record every source next to the claim it supports. If a new text uses a different way of locating passages, describe that convention instead of forcing it into biblical chapter and verse numbers.
+
+Run these commands from the repository root after changing editorial data.
+
+~~~sh
+python3 scripts/bundle.py
+python3 tests/check.py
+~~~
+
+Commit the regenerated public/library.js with its inputs. For changes to passages or alignments, first [rerun the analysis](README.md#reproduce-the-study). Update the sample checks when extending coverage. For interface changes, test the affected interactions and attach desktop and phone screenshots. You can open public/index.html directly without Cloudflare access.
+
+All committed files are public. Keep restricted working notes in the ignored private/ directory and downloaded source archives in raw/. Review the public bundle before submitting. The contributor workflow needs no deployment credentials.

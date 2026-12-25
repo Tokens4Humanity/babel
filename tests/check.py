@@ -5,7 +5,7 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from bundle import build
 
-assert Path("library.js").read_text() == build(), "Rebuild library.js with scripts/bundle.py"
+assert Path("public/library.js").read_text() == build(), "Rebuild library.js with scripts/bundle.py"
 db = json.loads(build()[len("window.BABEL="):-2])
 rows = {p["id"]: p for p in db["passages"]}
 assert len(rows) == 11 and len(db["witnesses"]) == 3

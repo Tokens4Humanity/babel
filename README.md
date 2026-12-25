@@ -10,12 +10,16 @@ Our first study follows five concepts across 11 passages and examines three plac
 
 ## What we might study next
 
-- **[The Qur’an](https://corpus.quran.com/translation.jsp?chapter=4&verse=135)** · How have translators conveyed the demand for justice in 4:135 when telling the truth could harm someone in your own family?
-- **[The Bhagavad Gita](https://heritage.iitk.ac.in/SBG/2.47)** · How do different translations of 2.47 shape the way we understand our responsibility for the work we do and the results we cannot control?
+- **[The Quran](https://corpus.quran.com/translation.jsp?chapter=4&verse=135)** · How have translators conveyed the demand for justice in 4:135 when telling the truth could harm someone in your own family?
+- **[The Analects of Confucius](https://plato.stanford.edu/entries/confucius/)** · What changes when translators render 仁 (*rén*) as “benevolence” or “humaneness”? What would each reading ask of a leader?
+
+## Help shape Babel
+
+Anyone can [suggest a manuscript, question a translation or share a source](https://github.com/Tokens4Humanity/babel/issues/new/choose). You can start with one passage and a question. The [contribution guide](CONTRIBUTING.md) explains how to add a reading, document uncertainty or propose a study from another tradition.
 
 ## Explore the Bible study
 
-[Download the repository](https://github.com/Tokens4Humanity/babel/archive/refs/heads/main.zip), unzip it and open **index.html** in a browser. The study runs offline. The [source register](docs/SOURCES.md) documents the editions and evidence behind it.
+**[Open Babel](https://babel.tokens4humanity.com/)** or [download the repository](https://github.com/Tokens4Humanity/babel/archive/refs/heads/main.zip), unzip it and open **public/index.html** in a browser. The study runs offline. The [source register](docs/SOURCES.md) documents the editions and evidence behind it.
 
 ![Babel compares three terms across Geneva, the King James Version and the World English Bible](docs/preview.png)
 
@@ -32,6 +36,10 @@ Our first study follows five concepts across 11 passages and examines three plac
 - [History](history.md) separates milestones from modern electronic editions. [Lexicon](lexicon.md) records alternative interpretations and compares dictionary entries from 1828 and today.
 - [Sources and licenses](docs/SOURCES.md) document text, images, fonts, model and transformations. [Method](docs/METHOD.md) describes the calculations, known mistakes and a protocol for independent review.
 - This is a purposive pilot. It cannot date a doctrinal shift, measure its prevalence, reconstruct a family tree or establish a translator’s motives. The examples, glosses and annotations were assembled with AI assistance. They await independent specialist review.
+
+## Where the work lives
+
+Only [public/](public/) is served at [babel.tokens4humanity.com](https://babel.tokens4humanity.com/). The repository includes the [passages and annotations](data/), [research notes](docs/), [analysis scripts](scripts/) and [tests](tests/). Anyone can inspect the published evidence or reproduce the study. See [deployment notes](docs/DEPLOYMENT.md) for the release process.
 
 ## Reproduce the study
 
@@ -54,7 +62,7 @@ python3 -m venv .venv
 .venv/bin/python tests/check.py
 ~~~
 
-The fetch script checks all 18 digests. eBible regenerates archives, so the script stops on upstream changes. The checked-in passage files are sufficient to rerun measurements with just the model and tokenizer in raw/. Regenerate library.js after changing data. To exercise the UI with Google Chrome installed, run `npm install --no-save --package-lock=false playwright`, then `node tests/browser.cjs`. Screenshots go to raw/review/.
+The fetch script checks all 18 digests. eBible regenerates archives, so the script stops on upstream changes. The checked-in passage files are sufficient to rerun measurements with just the model and tokenizer in raw/. Regenerate public/library.js after changing data. To exercise the UI with Google Chrome installed, run `npm install --no-save --package-lock=false playwright`, then `node tests/browser.cjs`. Screenshots go to raw/review/.
 
 ## Extending Babel
 

@@ -767,6 +767,17 @@ function sources() {
     ) +
     "</p>" +
     refs(methodLinks.slice(0, 1)) +
+    '<p class="lead">' +
+    T(
+      "Have a different reading or a manuscript to suggest?",
+      "Quer propor outra leitura ou sugerir um manuscrito?",
+    ) +
+    " " +
+    out(
+      "https://github.com/Tokens4Humanity/babel/blob/main/CONTRIBUTING.md",
+      T("Contribute to Babel", "Contribua com o Babel"),
+    ) +
+    "</p>" +
     "</div>" +
     section(
       "<h2>" +
@@ -825,6 +836,7 @@ function modal(title, content) {
 }
 function render() {
   nav();
+  $("#created").textContent = T("Created by", "Criado por");
   $("main").innerHTML = (
     { translations, manuscripts, origins, sources }[page()] || translations
   )();

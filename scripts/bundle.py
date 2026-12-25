@@ -28,4 +28,4 @@ def build():
         assert x['en'] and x['pt'] if 'en' in x else x['title']['en'] and x['title']['pt']
         assert all(s['url'].startswith('http') and s['title'] for s in x['sources'])
     return 'window.BABEL='+json.dumps(db,ensure_ascii=False,separators=(',',':'))+';\n'
-if __name__=='__main__':Path('library.js').write_text(build())
+if __name__=='__main__':Path('public/library.js').write_text(build())

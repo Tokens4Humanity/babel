@@ -11,7 +11,7 @@ fs.mkdirSync(out, { recursive: true });
     p.setDefaultTimeout(4500);
     const errors = [];
     p.on("pageerror", (e) => errors.push(String(e)));
-    await p.goto(pathToFileURL(process.cwd() + "/index.html").href);
+    await p.goto(process.env.BABEL_URL || pathToFileURL(process.cwd() + "/public/index.html").href);
     await p.evaluate(() => document.fonts.ready);
     const shot = async (n) => {
       await p.waitForTimeout(100);
@@ -31,7 +31,15 @@ fs.mkdirSync(out, { recursive: true });
     const select = (a, v) =>
       p.locator('select[data-act="' + a + '"]').selectOption(v);
     const top = () => p.evaluate(() => window.scrollTo(0, 0));
+    const footer = async (label, name) => {
+      const link = p.getByRole("link", {name: label + " Tokens4Humanity"});
+      assert.equal(await link.getAttribute("href"), "https://tokens4humanity.com/");
+      await link.scrollIntoViewIfNeeded();
+      await shot(name);
+      await top();
+    };
     await shot("front");
+    await footer("Created by", "footer");
     await act("node:KJV:0,1,2");
     await p.locator("dialog button").last().click();
     assert((await p.locator("#compare").innerText()).includes("Psalm"));
@@ -69,6 +77,7 @@ fs.mkdirSync(out, { recursive: true });
     await act("pt");
     await p.locator('a[href="#manuscripts"]').click();
     await shot("mark");
+    await footer("Criado por", "footer-pt");
     for (const i of [2, 0, 1]) {
       await act("w:" + i);
       await act("spaces");
@@ -82,6 +91,7 @@ fs.mkdirSync(out, { recursive: true });
     await shot("origins");
     await p.locator('a[href="#sources"]').click();
     await shot("sources");
+    await p.locator('a[href$="/CONTRIBUTING.md"]').waitFor();
     await p.locator('nav a[href="#translations"]').click();
     await p.setViewportSize({ width: 375, height: 812 });
     for (const k of ["hell", "metanoia", "pistis", "hamartia", "ekklesia"]) {
@@ -92,6 +102,7 @@ fs.mkdirSync(out, { recursive: true });
     await act("en");
     await act("concept:hell");
     await shot("phone");
+    await footer("Created by", "footer-phone");
     assert.deepEqual(errors, []);
     console.log("Browser checks passed");
   } finally {

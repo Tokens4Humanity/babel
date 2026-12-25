@@ -136,7 +136,7 @@ nav a:hover {
   color: #c3cad4;
 }
 main {
-  padding-bottom: 100px;
+  padding-bottom: 50px;
 }
 h1,
 h2,
@@ -757,4 +757,30 @@ strong {
     max-width: 43%;
     font-size: clamp(12px, 3.55vw, 16px);
   }
+}
+
+#creator {
+  display: flex;
+  justify-content: center;
+  font-size: 13px;
+  font-weight: 430;
+  padding: 12px 0 24px;
+}
+#creator a {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #596579;
+  text-decoration: none;
+  padding: 5px 0;
+}
+#creator a:hover {
+  color: var(--blue);
+}
+.tokens {
+  display: block;
+  width: 130px;
+  height: 13px;
+  background: url(assets/tokens.webp) center / 114% no-repeat;
+  filter: contrast(2.2) brightness(1.45);
 }
