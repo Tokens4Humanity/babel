@@ -98,13 +98,16 @@ assert.equal(calls, 0);
 const res = await speech(request(line), env);
 assert.equal(res.status, 200);
 assert.equal(res.headers.get("cache-control"), "no-store");
-assert.equal((await res.json()).pcm.length, 2);
-assert.deepEqual(voices, ["verse", "marin"]);
+assert.equal((await res.json()).pcm.length, 1);
+assert.deepEqual(voices, ["marin"]);
+const all = await speech(request("rite-14-lines-0"), env);
+assert.equal((await all.json()).pcm.length, 1);
+assert.deepEqual(voices, ["marin", "marin"]);
 badTake = "marin";
 const retried = await speech(request(line), env);
-assert.equal((await retried.json()).pcm.length, 2);
-assert.deepEqual(voices.slice(2), ["verse", "marin", "marin"]);
-assert.equal(calls, 5);
+assert.equal((await retried.json()).pcm.length, 1);
+assert.deepEqual(voices.slice(2), ["marin", "marin"]);
+assert.equal(calls, 4);
 for (const [id, voice, end] of [
   ["rite-32-lines-0", "cedar", /given up for you\.$/],
   ["rite-32-lines-1", "cedar", /Do this in memory of me\.$/],
@@ -121,5 +124,5 @@ mismatch = "Take this, all of you, and eat of it,";
 assert.equal((await speech(request("rite-32-lines-0"), env)).status, 502);
 assert.equal((await speech(request("rite-19-lines-0-2"), env)).status, 404);
 console.log(
-  "Live voice guard, transcript, complete sentences and duet retries passed",
+  "Live voice guard, transcript, complete sentences and single-voice retries passed",
 );

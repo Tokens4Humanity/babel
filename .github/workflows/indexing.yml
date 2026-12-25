@@ -1,0 +1,35 @@
+name: Page indexing
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  indexing:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check each revision and the combined result
+        env:
+          BEFORE: ${{ github.event.before || github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
+        run: |
+          set -eu
+          check_commit() {
+            echo "Checking $1"
+            local dir
+            dir=$(mktemp -d)
+            git archive "$1" public data history.json lexicon.json witnesses.json scripts/bundle.py scripts/pages.mjs scripts/page.html wrangler.jsonc | tar -x -C "$dir"
+            (cd "$dir" && python3 scripts/bundle.py --check && node scripts/pages.mjs --check)
+            rm -rf "$dir"
+          }
+          if git cat-file -e "$BEFORE^{commit}" 2>/dev/null; then
+            for revision in $(git rev-list --reverse "$BEFORE..$HEAD_SHA"); do
+              if [ "$revision" != "$GITHUB_SHA" ]; then check_commit "$revision"; fi
+            done
+          fi
+          check_commit "$GITHUB_SHA"

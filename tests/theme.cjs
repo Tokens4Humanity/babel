@@ -65,7 +65,7 @@ require("node:fs").mkdirSync("raw/review", { recursive: true });
           "church",
           "church/history",
         ]) {
-          await p.evaluate((t) => (location.hash = t), tab);
+          await p.evaluate((t) => Site.visit("/" + t), tab);
           await p.waitForTimeout(120);
           if (tab === "church") await p.waitForSelector(".org-pope");
           await check(true);

@@ -1,3 +1,4 @@
+const pageURL = require("./path.cjs");
 const { chromium } = require("playwright"),
   assert = require("node:assert/strict");
 const home =
@@ -53,17 +54,17 @@ const home =
       };
       const click = async (href) => {
         await p
-          .locator('a[href="#' + href + '"]')
+          .locator('a[href="/' + href + '"]')
           .first()
           .click();
-        await p.waitForFunction((h) => location.hash === "#" + h, href);
+        await p.waitForFunction((h) => Site.path() === "/" + h, href);
         await p.waitForTimeout(80);
       };
       const go = async (h) => {
-        await p.evaluate((h) => (location.hash = h), h);
+        await p.evaluate((h) => Site.visit("/" + h), h);
         await p.waitForTimeout(120);
       };
-      await p.goto(home + "?lang=" + lang + "#church", {
+      await p.goto(pageURL(home, "/church", lang), {
         waitUntil: "domcontentloaded",
       });
       await p.waitForSelector(".org-pope");
@@ -113,7 +114,7 @@ const home =
       await click("church/diocese/atl");
       await p.fill("#directory", "carlos gustavo");
       assert(
-        await p.locator('#church-results a[href="#church/parish/ihm"]').count(),
+        await p.locator('#church-results a[href="/church/parish/ihm"]').count(),
       );
       await shot("atlanta");
       await go("church/diocese/sj");
@@ -130,7 +131,7 @@ const home =
       await click("church");
       assert.equal(await p.locator(".church-page .reading-tabs a").count(), 3);
       await p.locator(".org-search input").fill("sao joao da boa vista");
-      await p.locator('#org-matches a[href="#church/see/1534"]').waitFor();
+      await p.locator('#org-matches a[href="/church/see/1534"]').waitFor();
       await p.locator(".org-search input").fill("");
       await p.locator('[data-branch="east"]').first().click();
       await shot("eastern");
@@ -164,7 +165,7 @@ const home =
       await p.fill("#directory", "sao joao da boa vista");
       await shot("world");
       await p.locator(".world-record a").first().click();
-      await p.locator('.faith h2 + p a[href="#church/diocese/sj"]').waitFor();
+      await p.locator('.faith h2 + p a[href="/church/diocese/sj"]').waitFor();
       await shot("see");
       for (const [name, count] of [
         ["curia", 26],

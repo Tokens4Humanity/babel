@@ -6,7 +6,7 @@ A handwritten page, a printed edition and an electronic transcription answer dif
 
 ## Psalm 110 in Hebrew and Greek
 
-[Compare the pages](https://babel.tokens4humanity.com/#manuscripts/psalm-110) · [Readings and coordinates](data/psalm.json) · [Research notes](lexicon.md#can-kyrios-identify-the-hebrew-word)
+[Compare the pages](https://babel.tokens4humanity.com/manuscripts/psalm-110) · [Readings and coordinates](data/psalm.json) · [Research notes](lexicon.md#can-kyrios-identify-the-hebrew-word)
 
 [Aleppo page](public/assets/aleppo-ps110.jpg) · [Complete Aleppo Psalms scan](research/scans/Aleppo-HighRes3-Ketuvim2-Psalms.pdf) · [Sinaiticus page](public/assets/sinaiticus-ps109.jpg) · [Lake facsimile, full volume](https://archive.org/details/per_the-ancient-biblical-manuscripts_codex-sinaiticus-the-ol_helen-and-kirsopp-lake)
 
@@ -181,7 +181,7 @@ The [lexicon notes](lexicon.md) explain the proposed senses. [Usage examples](da
 
 ### Hell · γέεννα · ᾅδης · שְׁאוֹל
 
-[Compare](https://babel.tokens4humanity.com/?topic=hell) · Matthew 5:22, Acts 2:27, Psalm 16:10
+[Compare](https://babel.tokens4humanity.com/) · Matthew 5:22, Acts 2:27, Psalm 16:10
 
 - [LSJ · γέεννα](https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionaries.v1%3Alsj-n21721/)
 - [Thayer · ᾅδης](https://biblehub.com/thayers/86.htm)
@@ -194,7 +194,7 @@ The [lexicon notes](lexicon.md) explain the proposed senses. [Usage examples](da
 
 ### Repentance · μετάνοια · μετανοέω
 
-[Compare](https://babel.tokens4humanity.com/?topic=metanoia) · Matthew 3:2, Matthew 3:8
+[Compare](https://babel.tokens4humanity.com/translations/metanoia) · Matthew 3:2, Matthew 3:8
 
 - [LSJ · μετάνοια](https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionaries.v1%3Alsj-n66831/)
 - [LSJ · μετανοέω](https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionaries.v1%3Alsj-n66828/)
@@ -208,7 +208,7 @@ The [lexicon notes](lexicon.md) explain the proposed senses. [Usage examples](da
 
 ### Faith · πίστις
 
-[Compare](https://babel.tokens4humanity.com/?topic=pistis) · Romans 3:22, Galatians 2:16
+[Compare](https://babel.tokens4humanity.com/translations/pistis) · Romans 3:22, Galatians 2:16
 
 - [LSJ · πίστις](https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionaries.v1%3Alsj-n83319/)
 - [NET Bible · Galatians 2:16, note 4](https://www.biblegateway.com/passage/?search=Galatians+2%3A16&version=NET)
@@ -219,7 +219,7 @@ The [lexicon notes](lexicon.md) explain the proposed senses. [Usage examples](da
 
 ### Sin · ἁμαρτία
 
-[Compare](https://babel.tokens4humanity.com/?topic=hamartia) · John 1:29, Romans 6:23
+[Compare](https://babel.tokens4humanity.com/translations/hamartia) · John 1:29, Romans 6:23
 
 - [LSJ · ἁμαρτία](https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionaries.v1%3Alsj-n4965/)
 - [LSJ · ἁμαρτάνω](https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionaries.v1%3Alsj-n4958/)
@@ -231,7 +231,7 @@ The [lexicon notes](lexicon.md) explain the proposed senses. [Usage examples](da
 
 ### Church · ἐκκλησία
 
-[Compare](https://babel.tokens4humanity.com/?topic=ekklesia) · Matthew 16:18, Acts 19:32
+[Compare](https://babel.tokens4humanity.com/translations/ekklesia) · Matthew 16:18, Acts 19:32
 
 - [Liddell & Scott · ἐκκλησία](https://atlas.perseus.tufts.edu/dictionaries/entry/urn%3Acite2%3Ascaife-viewer%3Adictionary-entries.atlas_v1%3Amiddle-liddell.perseus-eng2-n10100/)
 - [Thayer · ἐκκλησία](https://biblehub.com/thayers/1577.htm)
@@ -244,7 +244,7 @@ The [lexicon notes](lexicon.md) explain the proposed senses. [Usage examples](da
 
 ### God · יהוה · אֲדֹנָי · κύριος · אֱלֹהִים · θεός
 
-[Compare](https://babel.tokens4humanity.com/?topic=god) · Psalm 110:1, Psalm 110:5, Acts 2:34, Psalm 82:1, John 1:1
+[Compare](https://babel.tokens4humanity.com/translations/god) · Psalm 110:1, Psalm 110:5, Acts 2:34, Psalm 82:1, John 1:1
 
 - [USCCB · The Name of God in the Liturgy · 2008](https://www.usccb.org/prayer-and-worship/the-mass/frequently-asked-questions/the-name-of-god-in-the-liturgy)
 - [Sefaria · The Tetragrammaton](https://www.sefaria.org/Genesis.2.7?lang2=en&namedEntity=the-tetragrammaton&namedEntityText=%D7%99%D7%94%D7%95%D7%94&with=Lexicon)
@@ -263,7 +263,7 @@ The [lexicon notes](lexicon.md) explain the proposed senses. [Usage examples](da
 
 ### Christ · מָשִׁיחַ · Χριστός · Μεσσίας
 
-[Compare](https://babel.tokens4humanity.com/?topic=christ) · Psalm 2:2, Acts 4:26, John 1:41, Romans 1:1
+[Compare](https://babel.tokens4humanity.com/translations/christ) · Psalm 2:2, Acts 4:26, John 1:41, Romans 1:1
 
 - [Catechism of the Catholic Church · §436](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_two/article_2/ii_christ.html)
 - [Matthew V. Novenson · Christ among the Messiahs · 2012](https://academic.oup.com/book/8707)
@@ -428,7 +428,7 @@ The tiny Rylands fragment P52 preserves parts of John 18. Handwriting gives a br
 | [Sirach](https://bible.usccb.org/bible/sirach/0) | Ben Sira teaches his students about friendship, the use of wealth and responsibilities to family. |  |
 | [Baruch](https://bible.usccb.org/bible/baruch/0) | Prayers of Jewish exiles in Babylon accompany poems about wisdom and words of comfort for Jerusalem. |  |
 | [Matthew](https://bible.usccb.org/bible/matthew/0) | Matthew connects Jesus’ life and teaching with Israel’s scriptures through five major discourses. |  |
-| [Mark](https://bible.usccb.org/bible/mark/0) | Mark follows Jesus toward Jerusalem as his disciples struggle to understand why he must suffer. | [Mark 16 · Codex Sinaiticus](https://babel.tokens4humanity.com/#manuscripts) |
+| [Mark](https://bible.usccb.org/bible/mark/0) | Mark follows Jesus toward Jerusalem as his disciples struggle to understand why he must suffer. | [Mark 16 · Codex Sinaiticus](https://babel.tokens4humanity.com/manuscripts) |
 | [Luke](https://bible.usccb.org/bible/luke/0) | Luke tells how Jesus brings Israel’s hope of salvation to the poor and to outsiders. |  |
 | [John](https://bible.usccb.org/bible/john/0) | John uses signs and conversations to explore who Jesus is and what believing in him means. |  |
 | [Acts](https://bible.usccb.org/bible/acts/0) | Acts traces the spread of the message about Jesus from Jerusalem to Rome through Peter and Paul. | [Acts 7:45 · Greek](https://biblehub.com/lexicon/acts/7-45.htm) |
@@ -2505,7 +2505,7 @@ October 2018 · A month of prayer for the Church · [Holy See Press Office · Co
 
 ### Spoken rites and variants
 
-[Script](data/rites.json) · [Comparison records](data/mass-comparisons.json) · [On-demand generation](scripts/speech.mjs) · [Playback and synchronization](public/voices.js) · [Methods](docs/RECEPTION.md#audio)
+[Script](data/rites.json) · [Comparison records](data/mass-comparisons.json) · [On-demand generation](scripts/speech.mjs) · [Single-voice playback](public/voices.js) · [Methods](docs/RECEPTION.md#audio)
 
 **Sign of the cross** · [USCCB · Order of Mass](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass) · [Roman Missal · Sign of the cross](https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf) · [GIRM §§ 50, 124](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Gahan · 1844 · Ordinary](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_340)
 
@@ -2729,7 +2729,7 @@ E · jer.31.31 / heb.9.15 · [Bible Gateway · Jeremiah 31:31 · Hebrews 9:15 (K
 
 E · ps.23.1 / john.10.11 · [Bible Gateway · Psalm 23:1 · John 10:11 (KJV)](https://www.biblegateway.com/passage/?search=Psalm+23%3A1%2CJohn+10%3A11&version=KJV)
 
-[Interactive map](https://babel.tokens4humanity.com/#connections) · [Method and credits](docs/CONNECTIONS.md) · [Full-resolution chart](public/assets/connections.png)
+[Interactive map](https://babel.tokens4humanity.com/connections) · [Method and credits](docs/CONNECTIONS.md) · [Full-resolution chart](public/assets/connections.png)
 
 [OpenBible.info](https://www.openbible.info/labs/cross-references/) · [Original download](https://a.openbible.info/data/cross-references.zip) · [Archived ZIP](research/connections/openbible.zip) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Babel counts 314,921 distinct links from the 344,799 directed records in the 21 December 2026 snapshot. Exact reverse pairs count once. The [Harrison and Römhild graphic](https://www.chrisharrison.net/index.php/Visualizations/BibleViz) uses a separate list of 63,779 references.
 
@@ -3003,8 +3003,10 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [tests/connections.cjs](tests/connections.cjs)
 - [tests/contrast.cjs](tests/contrast.cjs)
 - [tests/explore.cjs](tests/explore.cjs)
+- [tests/indexing.cjs](tests/indexing.cjs)
 - [tests/live.py](tests/live.py)
 - [tests/new.cjs](tests/new.cjs)
+- [tests/path.cjs](tests/path.cjs)
 - [tests/player.cjs](tests/player.cjs)
 - [tests/speech.mjs](tests/speech.mjs)
 - [tests/theme.cjs](tests/theme.cjs)
@@ -3066,8 +3068,8 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [Tokens4Humanity](https://tokens4humanity.com/)
 - [Geowatch](https://geo.tokens4humanity.com/)
 - [wordmark](https://geo.tokens4humanity.com/tokens.webp)
-- [Books](https://babel.tokens4humanity.com/#books)
-- [Evidence](https://babel.tokens4humanity.com/#evidence)
+- [Books](https://babel.tokens4humanity.com/books)
+- [Evidence](https://babel.tokens4humanity.com/evidence)
 - [Psalms PDF](https://upload.wikimedia.org/wikipedia/commons/e/e0/Aleppo-HighRes3-Ketuvim2-Psalms.pdf)
 - [scan n354](https://archive.org/download/per_the-ancient-biblical-manuscripts_codex-sinaiticus-the-ol_helen-and-kirsopp-lake/page/n354.jpg?scale=6)
 
@@ -3086,30 +3088,30 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 
 [docs/RECEPTION.md](docs/RECEPTION.md)
 
-- [Authors](https://babel.tokens4humanity.com/#authors)
-- [Search](https://babel.tokens4humanity.com/#interpret)
+- [Authors](https://babel.tokens4humanity.com/authors)
+- [Search](https://babel.tokens4humanity.com/interpret)
 - [Stack Exchange API](https://api.stackexchange.com/docs/answers-on-questions)
 - [answer](https://api.stackexchange.com/docs/types/answer)
 - [the five questions](https://api.stackexchange.com/2.3/questions/165;63937;81512;13375;8331/answers?site=hermeneutics&sort=votes&order=desc&pagesize=100)
 - [Stack Exchange licensing](https://stackoverflow.com/help/licensing)
-- [Spoken Mass](https://babel.tokens4humanity.com/#homily)
-- [Before and after](https://babel.tokens4humanity.com/#homily/history)
-- [The homily](https://babel.tokens4humanity.com/#homily/preaching)
+- [Spoken Mass](https://babel.tokens4humanity.com/homily)
+- [Before and after](https://babel.tokens4humanity.com/homily/history)
+- [The homily](https://babel.tokens4humanity.com/homily/preaching)
 - [scan](https://archive.org/details/CompleteManualOfCatholicPiety/page/n5)
 - [OpenRouter Realtime](https://openrouter.ai/docs/guides/overview/multimodal/realtime)
 - [Rate limits](https://developers.cloudflare.com/workers/runtime-apis/bindings/rate-limit/)
 
 [docs/CHURCH.md](docs/CHURCH.md)
 
-- [organization chart](https://babel.tokens4humanity.com/#church)
-- [History](https://babel.tokens4humanity.com/#church/history)
-- [Papal authority](https://babel.tokens4humanity.com/#church/history/pope)
-- [Participation](https://babel.tokens4humanity.com/#church/history/participation)
+- [organization chart](https://babel.tokens4humanity.com/church)
+- [History](https://babel.tokens4humanity.com/church/history)
+- [Papal authority](https://babel.tokens4humanity.com/church/history/pope)
+- [Participation](https://babel.tokens4humanity.com/church/history/participation)
 - [individual reference](https://www.catholic-hierarchy.org/bishop/baba.html)
 - [Saint Mary Major](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2025/07/04/0475/00872.html)
 - [papal preacher](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2024/11/09/241109c.html)
 - [Bombay](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2025/01/25/250125f.pdf#page=2)
-- [João Paulo Ferreira Ielo](https://babel.tokens4humanity.com/#church/person/local-joao_paulo_ferreira_ielo)
+- [João Paulo Ferreira Ielo](https://babel.tokens4humanity.com/church/person/local-joao_paulo_ferreira_ielo)
 
 [film/README.md](film/README.md)
 

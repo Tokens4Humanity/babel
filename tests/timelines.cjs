@@ -1,3 +1,4 @@
+const pageURL = require("./path.cjs");
 const { chromium } = require("playwright");
 const assert = require("node:assert/strict");
 const home =
@@ -19,7 +20,7 @@ require("node:fs").mkdirSync("raw/review", { recursive: true });
       const errors = [];
       p.on("pageerror", (e) => errors.push(e.message));
       p.setDefaultTimeout(5000);
-      await p.goto(home + "?lang=" + lang + "#origins", {
+      await p.goto(pageURL(home, "/origins", lang), {
         waitUntil: "domcontentloaded",
       });
       const shot = async (n) => {
@@ -45,7 +46,7 @@ require("node:fs").mkdirSync("raw/review", { recursive: true });
         ].map((k) => "prayers/" + k),
       ]) {
         await p.evaluate((t) => {
-          location.hash = t;
+          Site.visit("/" + t);
         }, t);
         await p.waitForTimeout(100);
         await p.waitForSelector(".history-pair");

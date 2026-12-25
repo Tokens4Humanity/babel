@@ -5,14 +5,14 @@ const Church = (() => {
     photos = () => records("photos"),
     parishes = () => records("parishes"),
     atlas = () => records("atlas");
-  const route = () => location.hash.split("/").slice(1);
+  const route = () => Site.parts().slice(1);
   const safe = (s) =>
     String(s)
       .replaceAll("&", "&amp;")
       .replaceAll("<", "&lt;")
       .replaceAll(">", "&gt;");
   const tabs = (base, list, selected) =>
-    `<div class="reading-tabs">${list.map(([id, name]) => `<a href="#${base}${id ? "/" + id : ""}" ${id === selected ? 'aria-current="page"' : ""}>${name}</a>`).join("")}</div>`;
+    `<div class="reading-tabs">${list.map(([id, name]) => `<a href="/${base}${id && id !== "pater" ? "/" + id : ""}" ${id === selected ? 'aria-current="page"' : ""}>${name}</a>`).join("")}</div>`;
   function prayers() {
     const all = [...db["prayers-liturgy"], ...db["prayers-devotion"]],
       r = all.find((p) => p.id === route()[0]) || all[0];
@@ -25,7 +25,7 @@ const Church = (() => {
  <div class="prayer-origin"><div><h3>${T("Earliest evidence", "Primeiros registros")}</h3><p>${tr(r.origin)}</p></div><div><h3>${T("Authorship", "Autoria")}</h3><p>${tr(r.author)}</p></div><div><h3>${T("Why it was used", "Por que se rezava")}</h3><p>${tr(r.purpose)}</p></div></div>
  ${refs(r.sources)}</details>
  ${Timeline.archive(r.id, r.events)}
- ${profile("language")}<a href="#church/curia">${T("Explore the Roman Curia", "Explorar a Cúria Romana")} →</a></section>`;
+ ${profile("language")}<a href="/church/curia">${T("Explore the Roman Curia", "Explorar a Cúria Romana")} →</a></section>`;
   }
   function photo(key, name, wide = false) {
     const url = photos()[key]?.image;
@@ -79,7 +79,7 @@ const Church = (() => {
   }
   function parish(p) {
     const r = roles()[p.see];
-    return `<a class="to-see" href="#church/diocese/${p.see}">← ${tr(r.role)} · ${r.leader}</a>
+    return `<a class="to-see" href="/church/diocese/${p.see}">← ${tr(r.role)} · ${r.leader}</a>
  <div class="parish-place">${photos()[p.id] ? photo(p.id, p.name, true) : ""}<div><h2>${safe(p.name)}</h2>${safe(p.city)} · ${stamp()}</div></div>
  <div class="staff-grid">${p.staff.map(staffLine).join("") || T("No names listed in this record.", "Sem nomes neste registro.")}</div>
  ${p.id === "ihm" ? `<p>${T("Atlanta’s directory already lists David DesPres in Smyrna. The appointment takes effect on 1 January 2027, when Jorge I. Camas, CJM, is due to take up the vicar’s post here.", "O diretório de Atlanta já indica David DesPres em Smyrna. A transferência entra em vigor em 1º de janeiro de 2027, quando Jorge I. Camas, CJM, deve assumir como vigário aqui.")}</p>` : ""}
@@ -125,11 +125,11 @@ const Church = (() => {
     const regions = [...new Set(atlas().groups.map((g) => g[0]))];
     const all = T("All regions", "Todas as regiões");
     return `<p>${T("Browse the geographic index by its English titles. Some jurisdictions appear in several lists. Groupings help navigation and do not establish authority or current appointments.", "Pesquise no índice geográfico pelos títulos em inglês. Algumas jurisdições aparecem em várias listas. Os grupos ajudam na navegação e não comprovam autoridade nem nomeações atuais.")}</p>
- <p><a href="#church/diocese/atl">Atlanta</a> · <a href="#church/diocese/sj">São João da Boa Vista</a></p>
+ <p><a href="/church/diocese/atl">Atlanta</a> · <a href="/church/diocese/sj">São João da Boa Vista</a></p>
  ${attributions()}${search(T("See or country", "Sede ou país"), `<select aria-label="${all}" id="region"><option value="">${all}</option>${regions.map((s) => `<option value="${s}">${region(s)}</option>`).join("")}</select><select id="district" aria-label="${T("Group", "Grupo")}"></select>`)}`;
   }
   const worldLink = (i) =>
-    `<a href="#church/see/${i}">${safe(atlas().rows[i][1])} →</a>`;
+    `<a href="/church/see/${Site.see[i]}">${safe(atlas().rows[i][1])} →</a>`;
   const localId = (r) =>
     ({
       Roman_Catholic_Archdiocese_of_Atlanta: "atl",
@@ -142,9 +142,9 @@ const Church = (() => {
       [area, group] = a.groups[g],
       local = localId(r);
     const sub = a.rows.flatMap((x, j) => (x[3] === i ? [worldLink(j)] : []));
-    return `<a href="#church/world">← ${region(area)} · ${safe(group)}</a>
+    return `<a href="/church/world">← ${region(area)} · ${safe(group)}</a>
  <h2>${safe(title)}</h2>
- ${local ? `<p><a href="#church/diocese/${local}">${T("Bishop and local parishes", "Bispo e paróquias locais")} →</a></p>` : ""}
+ ${local ? `<p><a href="/church/diocese/${local}">${T("Bishop and local parishes", "Bispo e paróquias locais")} →</a></p>` : ""}
  ${out("https://en.wikipedia.org/wiki/" + encodeURIComponent(slug), T("Open article", "Abrir artigo"))}
  ${parent === null ? "" : `<h3>${T("Listed under", "Listado em")}</h3>${worldLink(parent)}`}
  ${sub.length ? `<h3>${T("Filed here in the index", "Neste grupo do índice")}</h3><div class="see-list">${sub.join("")}</div>` : ""}
@@ -164,7 +164,7 @@ const Church = (() => {
       records("history"),
       topics,
       Timeline.article,
-      "#church/history",
+      "/church/history",
     );
   }
 
@@ -221,8 +221,16 @@ const Church = (() => {
       ],
     ]);
     const active = tabsList.find(([k]) => k === view)?.[0] || "";
-    return `<section class="block liturgy faith church-page ${["", "chart", "changes", "person", undefined].includes(view) ? "org-page" : ""}"><h1>${T("The Catholic Church", "A Igreja Católica")}</h1>${tabs("church", tabsList, active)}
- ${!["chart", "person"].includes(view) && active === "" && content.has(view) ? `<p><a href="#church">← ${tabsList[0][1]}</a></p>` : ""}
+    const heading =
+      !view || view === "chart" || view === "person"
+        ? T("The Church Org Chart", "Organograma da Igreja")
+        : view === "changes"
+          ? T("Church Personnel Changes", "Movimentações na Igreja")
+          : view === "history"
+            ? T("Church History", "História da Igreja")
+            : T("The Catholic Church", "A Igreja Católica");
+    return `<section class="block liturgy faith church-page ${["", "chart", "changes", "person", undefined].includes(view) ? "org-page" : ""}"><h1>${heading}</h1>${tabs("church", tabsList, active)}
+ ${!["chart", "person"].includes(view) && active === "" && content.has(view) ? `<p><a href="/church">← ${tabsList[0][1]}</a></p>` : ""}
  ${(content.get(view) || overview)()}</section>`;
   }
   function bind() {
@@ -281,7 +289,7 @@ const Church = (() => {
           )
           .map(
             (p) => () =>
-              `<a class="clergy-line" href="#church/parish/${p.id}">${photo(photos()[p.staff[0]?.[2]] ? p.staff[0][2] : p.id, p.name)}<div><b>${safe(p.name)} →</b><span>${safe([p.city, p.staff[0]?.[1]].filter(Boolean).join(" · "))}</span></div></a>`,
+              `<a class="clergy-line" href="/church/parish/${p.id}">${photo(photos()[p.staff[0]?.[2]] ? p.staff[0][2] : p.id, p.name)}<div><b>${safe(p.name)} →</b><span>${safe([p.city, p.staff[0]?.[1]].filter(Boolean).join(" · "))}</span></div></a>`,
           );
       } else {
         list = db[view]

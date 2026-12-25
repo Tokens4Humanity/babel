@@ -1,3 +1,4 @@
+const pageURL = require("./path.cjs");
 const { chromium } = require("playwright");
 const { pathToFileURL } = require("node:url");
 const assert = require("node:assert/strict");
@@ -31,7 +32,7 @@ const home =
           n + width,
         );
       };
-      await p.goto(home + "?lang=" + lang + "#evidence");
+      await p.goto(pageURL(home, "/evidence", lang));
       await p.waitForSelector(".papyrus img");
       assert(
         await p.locator(".papyrus img").evaluate((x) => x.naturalWidth === 600),
@@ -48,7 +49,7 @@ const home =
         .first()
         .evaluate((x) => x.scrollIntoView());
       await shot("trail");
-      await p.locator("nav a[href='#books']").click();
+      await p.locator("nav a[href='/books']").click();
       await p.waitForSelector(".book-group");
       await shot("books");
       assert.equal(await p.locator(".book-group a").count(), 24);
@@ -62,7 +63,7 @@ const home =
       await p.locator("#find-book").fill("xyz");
       assert(await p.locator(".book-scroll p").isVisible());
       await p.locator("#find-book").fill("");
-      await p.locator('a[href="#books/tanakh/dan"]').click();
+      await p.locator('a[href="/books/tanakh/dan"]').click();
       await p.waitForSelector(".book-trail .carbon");
       assert.match(await p.locator(".book-trail .carbon").innerText(), /4Q114/);
       assert.match(
@@ -93,14 +94,14 @@ const home =
         ["protestant", 66],
         ["catholic", 73],
       ]) {
-        await p.locator('.shelf a[href^="#books/' + code + '"]').click();
+        await p.locator('.shelf a[href^="/books/' + code + '"]').click();
         await p.waitForFunction(
           (count) =>
             document.querySelectorAll(".book-group a").length === count,
           n,
         );
         if (code === "tanakh") {
-          await p.locator('a[href="#books/tanakh/twelve"]').click();
+          await p.locator('a[href="/books/tanakh/twelve"]').click();
           await p.waitForSelector(".book-parts");
           assert.equal(await p.locator(".book-parts a").count(), 12);
           await p.locator(".book-parts a").last().click();
@@ -123,18 +124,13 @@ const home =
         const failed = await p.evaluate(async () => {
           const failures = [];
           for (const id of Object.keys(window.BABEL["book-dates"])) {
-            const path = "#books/catholic/" + id;
-            if (location.hash !== path) {
-              await new Promise((resolve) => {
-                window.addEventListener("hashchange", resolve, { once: true });
-                location.hash = path;
-              });
-            }
+            const path = "/books/catholic/" + id;
+            if (Site.path() !== path) Site.visit(path);
             const current = document.querySelector(
               ".book-group [aria-current]",
             );
             if (
-              current.hash !== path ||
+              current.pathname !== path ||
               current.firstElementChild.textContent !==
                 document.querySelector("#book-detail h2").textContent ||
               !document.querySelector(
@@ -150,7 +146,7 @@ const home =
         });
         assert.deepEqual(failed, []);
       }
-      await p.locator('a[href="#books/catholic/tob"]').click();
+      await p.locator('a[href="/books/catholic/tob"]').click();
       await p.waitForFunction(
         () => document.querySelectorAll(".opening").length === 3,
       );
@@ -159,7 +155,7 @@ const home =
       await p.locator('[data-act="openingSeries"]').selectOption("pt");
       assert.equal(await p.locator(".opening").count(), 0);
       if (width <= 700) await p.locator(".back-index").click();
-      await p.locator('a[href="#books/catholic/dan"]').click();
+      await p.locator('a[href="/books/catholic/dan"]').click();
       await p.waitForFunction(
         () =>
           document.querySelector("#book-detail h2").textContent === "Daniel",
@@ -169,13 +165,13 @@ const home =
       await shot("dan");
       await p.locator('[data-act="openingSeries"]').selectOption("en");
       assert.equal(await p.locator(".opening").count(), 5);
-      await p.locator("nav a[href='#evidence']").click();
+      await p.locator("nav a[href='/evidence']").click();
       await p.locator(".trail .explore-link").click();
       await p.waitForSelector(".usage[open]");
       assert.equal(await p.locator(".usage article").count(), 4);
       await p.locator(".usage").evaluate((x) => x.scrollIntoView());
       await shot("christ-detail");
-      await p.goto(home + "?lang=" + lang + "&topic=god");
+      await p.goto(pageURL(home, "/translations/god", lang));
       await p.locator(".explore-link").first().click();
       await p.waitForSelector(".psalm");
       for (const [i, word] of ["YHWH", "la’adoni", "Adonai"].entries()) {

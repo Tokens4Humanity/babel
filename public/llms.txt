@@ -1,0 +1,18 @@
+# Babel
+
+> Open research from Tokens4Humanity on how manuscripts and their meanings changed over time. Current research covers the Bible and its reception.
+
+## Explore
+
+- [Research pages](https://babel.tokens4humanity.com/pages)
+- [Canonical sitemap](https://babel.tokens4humanity.com/sitemap.xml)
+- [Sources and manuscripts](https://github.com/Tokens4Humanity/babel/blob/main/manuscripts.md)
+- [Research methods](https://github.com/Tokens4Humanity/babel/blob/main/docs/METHOD.md)
+
+## Contributing to Babel
+
+Use stable page paths and reserve fragments for anchors within a page. Provide source-backed HTML, a distinct title and description, a canonical URL and matching social metadata. Regenerate the sitemap with node scripts/pages.mjs and run node scripts/pages.mjs --check before every commit.
+
+- [Contributor instructions](https://github.com/Tokens4Humanity/babel/blob/main/AGENTS.md)
+- [Page indexing skill](https://github.com/Tokens4Humanity/babel/blob/main/.agents/skills/babel-indexing/SKILL.md)
+- [Repository](https://github.com/Tokens4Humanity/babel)

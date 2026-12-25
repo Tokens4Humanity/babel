@@ -1,0 +1,4 @@
+interface:
+  display_name: "Babel page indexing"
+  short_description: "Check public URLs, metadata and the Babel sitemap"
+  default_prompt: "Use $babel-indexing to verify that this change keeps all Babel pages discoverable and their metadata accurate."

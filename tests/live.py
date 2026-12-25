@@ -1,25 +1,33 @@
 """Verify the deployed static release and the boundary of the public directory."""
 from pathlib import Path
-from urllib.error import HTTPError
-from urllib.request import urlopen
+from concurrent.futures import ThreadPoolExecutor
+from subprocess import check_output
 
 host = "https://babel.tokens4humanity.com/"
 root = Path("public")
-for path in sorted(root.rglob("*")):
-    if not path.is_file() or path.name == "_headers":
-        continue
-    url = host if path.name == "index.html" else host + path.relative_to(root).as_posix()
-    with urlopen(url, timeout=20) as response:
-        assert response.status == 200 and response.read() == path.read_bytes(), url
-        assert response.headers["X-Content-Type-Options"] == "nosniff", url
-        print("Verified", url)
+# Verify shared assets and representative routes. The offline build checks every page.
+def check(name, path=None):
+    raw = check_output(["curl", "-sS", "--max-time", "50", "--retry", "2",
+                        "--suppress-connect-headers", "-D", "-", host+name])
+    head, body = raw.split(b"\r\n\r\n", 1)
+    status = int(head.split()[1])
+    if path:
+        assert status == 200 and body == path.read_bytes(), name
+        assert b"x-content-type-options: nosniff" in head.lower(), name
+    else:
+        assert status == 404, name
+    print(status, name)
 
-for item in ("README.md", "manuscripts.md", "research/editions/61-Mt.txt", "data/passages.json", "docs/METHOD.md", "scripts/bundle.py",
-             "private/README.md", "raw/review/phone.png", "wrangler.jsonc", "_headers"):
-    try:
-        with urlopen(host + item, timeout=20):
-            raise AssertionError(f"Unexpected public path {item}")
-    except HTTPError as error:
-        if error.code != 404:
-            raise
-        print("404", item)
+assets = {path.relative_to(root).as_posix():path for path in root.rglob("*")
+          if path.is_file() and path.suffix != ".html" and path.name not in ("_headers","_redirects")}
+assets[""] = root/"index.html"
+for name in ("church","church/changes","church/history/pope","church/person/local-joao_paulo_ferreira_ielo",
+             "translations/god","connections/gen","authors/dan","books/catholic/dan","prayers/rosary",
+             "manuscripts/psalm-110","homily","interpret/john/1/1","pages"):
+    assets[name] = root/(name+".html")
+for name in ("README.md","manuscripts.md","research/editions/61-Mt.txt","data/passages.json",
+             "docs/METHOD.md","scripts/bundle.py","private/README.md","raw/review/phone.png",
+             "wrangler.jsonc","_headers","_redirects","books/not-a-book","church/person/unknown"):
+    assets[name] = None
+with ThreadPoolExecutor(4) as pool:
+    list(pool.map(check, assets.keys(), assets.values()))

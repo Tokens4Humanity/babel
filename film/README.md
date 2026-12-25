@@ -38,7 +38,7 @@ The two examples below supplement the film. They are outside the twenty passages
 
 - **1:39–1:46.** [1 Thessalonians 4:15](https://biblehub.com/1_thessalonians/4-15.htm). The older sense of “prevent” is “go before.” The American Standard Version uses “precede.” Compare [Webster, 1828](https://webstersdictionary1828.com/Dictionary/prevent), senses 1 and 6, with [Merriam-Webster](https://www.merriam-webster.com/dictionary/prevent).
 - **1:46–1:53.** [Philippians 1:27](https://biblehub.com/philippians/1-27.htm). [Webster, 1828](https://webstersdictionary1828.com/Dictionary/conversation) quotes this passage under conduct. [Merriam-Webster](https://www.merriam-webster.com/dictionary/conversation) marks that sense obsolete.
-- **1:53–2:08.** [Explore the pages](https://babel.tokens4humanity.com/#manuscripts) or [contribute a reading](https://github.com/Tokens4Humanity/babel).
+- **1:53–2:08.** [Explore the pages](https://babel.tokens4humanity.com/manuscripts) or [contribute a reading](https://github.com/Tokens4Humanity/babel).
 
 Sources checked 25 December 2026. [Font credits and terms](../docs/SOURCES.md#model-and-visual-material) include Source Serif 4. The system fonts used for rendering were Helvetica Neue and Times New Roman.
 

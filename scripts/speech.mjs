@@ -16,6 +16,8 @@ for (const r of comparisons)
     lines.set(r.id + "-" + side, [r[side].role, r[side].words]);
 const roles = {
   Priest: "cedar",
+  People: "marin",
+  All: "marin",
   Deacon: "echo",
   Reader: "marin",
   Minister: "cedar",
@@ -139,7 +141,8 @@ export async function speech(request, env) {
   if (!env.OPENROUTER_API_KEY || !env.VOICE_LIMIT || !env.VOICE_TOTAL)
     return result({}, 503);
   const [role, words] = line,
-    voices = roles[role] ? [roles[role]] : ["verse", "marin"];
+    voice = roles[role];
+  if (!voice) return result({}, 503);
   const ip = request.headers.get("CF-Connecting-IP") || "unknown";
   if (
     !(await env.VOICE_LIMIT.limit({ key: ip })).success ||
@@ -147,8 +150,7 @@ export async function speech(request, env) {
   )
     return result({}, 429);
   const start = Date.now();
-  // A transient failure in one part must not regenerate its successful partner.
-  const take = async (voice) => {
+  const take = async () => {
     try {
       return await speak(env.OPENROUTER_API_KEY, voice, words, role);
     } catch (e) {
@@ -165,9 +167,9 @@ export async function speech(request, env) {
     }
   };
   try {
-    const pcm = await Promise.all(voices.map(take));
+    const pcm = [await take()];
     return result(
-      { pcm, group: pcm.length === 2, rate: 24000 },
+      { pcm, group: false, rate: 24000 },
       200,
       "generation;dur=" + (Date.now() - start),
     );

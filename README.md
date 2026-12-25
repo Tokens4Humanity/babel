@@ -10,30 +10,32 @@ We’re tracing how the Bible has changed over the centuries and what its earlie
 
 Our translation research follows seven concepts across 20 passages. The manuscript viewer also examines three Greek variants and a psalm in two languages. When translators used “hell” for *Gehenna*, *Hades* and *Sheol*, which distinctions could readers still hear?
 
-[God](https://babel.tokens4humanity.com/?topic=god) follows YHWH, Adonai, Kyrios, Elohim and Theos. Compare the written name in Psalm 110:1 with the title in verse 5. [Christ](https://babel.tokens4humanity.com/?topic=christ) compares a king’s anointing in Psalm 2 with the quotation in Acts and the use of Christ alongside Jesus in Romans. Both topics distinguish religious teaching from evidence for how people understood the words.
+[God](https://babel.tokens4humanity.com/translations/god) follows YHWH, Adonai, Kyrios, Elohim and Theos. Compare the written name in Psalm 110:1 with the title in verse 5. [Christ](https://babel.tokens4humanity.com/translations/christ) compares a king’s anointing in Psalm 2 with the quotation in Acts and the use of Christ alongside Jesus in Romans. Both topics distinguish religious teaching from evidence for how people understood the words.
 
-[Books](https://babel.tokens4humanity.com/#books) charts proposed dates for 73 books across four collections. Select [Daniel](https://babel.tokens4humanity.com/#books/tanakh/dan) to compare a historical argument with radiocarbon measurements, or [Esther](https://babel.tokens4humanity.com/#books/catholic/esth) to see how communities differed over its status. Each entry links to dating research, manuscript folios and historical lists. [How to read the dates](docs/CHRONOLOGY.md) · [Sources by book](manuscripts.md#dating-the-books)
+[Books](https://babel.tokens4humanity.com/books) charts proposed dates for 73 books across four collections. Select [Daniel](https://babel.tokens4humanity.com/books/tanakh/dan) to compare a historical argument with radiocarbon measurements, or [Esther](https://babel.tokens4humanity.com/books/catholic/esth) to see how communities differed over its status. Each entry links to dating research, manuscript folios and historical lists. [How to read the dates](docs/CHRONOLOGY.md) · [Sources by book](manuscripts.md#dating-the-books)
 
-The [Authors index](https://babel.tokens4humanity.com/#authors) under Books separates traditional attributions from what each of the 73 books says about itself and how researchers assess the evidence.
+The [Authors index](https://babel.tokens4humanity.com/authors) under Books separates traditional attributions from what each of the 73 books says about itself and how researchers assess the evidence.
 
-The [Interpretations view](https://babel.tokens4humanity.com/#interpret) in Cross-references finds a verse by address or phrase. Five initial discussions compare community readings, with links to each argument and its votes.
+The [Interpretations view](https://babel.tokens4humanity.com/interpret) in Cross-references finds a verse by address or phrase. Five initial discussions compare community readings, with links to each argument and its votes.
 
-[Church](https://babel.tokens4humanity.com/#church) connects 6,173 indexed people across six continents and central offices. Explore a diocese, open a career record or compare [personnel changes](https://babel.tokens4humanity.com/#church/changes) with their dated notices. Chart search also covers the [world directory](https://babel.tokens4humanity.com/#church/world). [History](https://babel.tokens4humanity.com/#church/history) compares dated accounts of how the Church made decisions and who held authority. [Sources and coverage](docs/CHURCH.md)
+[The Church Org Chart](https://babel.tokens4humanity.com/church) connects 6,173 indexed people across six continents and central offices. Explore a diocese, open a career record or compare [personnel changes](https://babel.tokens4humanity.com/church/changes) with their dated notices. Chart search also covers the [world directory](https://babel.tokens4humanity.com/church/world). [History](https://babel.tokens4humanity.com/church/history) compares dated accounts of how the Church made decisions and who held authority. [Sources and coverage](docs/CHURCH.md)
 
-[Prayers](https://babel.tokens4humanity.com/#prayers) compares early witnesses, authorship, use and revisions across ten prayers, creeds and devotions.
+[Prayers](https://babel.tokens4humanity.com/prayers) compares early witnesses, authorship, use and revisions across ten prayers, creeds and devotions.
 
-[Homily](https://babel.tokens4humanity.com/#homily) follows spoken exchanges from the opening rites to dismissal. Hear a line on demand, follow an exchange, or [compare the words and speakers](https://babel.tokens4humanity.com/#homily/history) across editions. The [history of preaching](https://babel.tokens4humanity.com/#homily/preaching) is separate. [Methods and limitations](docs/RECEPTION.md)
+[Homily](https://babel.tokens4humanity.com/homily) follows spoken exchanges from the opening rites to dismissal. Hear a line on demand, follow an exchange, or [compare the words and speakers](https://babel.tokens4humanity.com/homily/history) across editions. The [history of preaching](https://babel.tokens4humanity.com/homily/preaching) is separate. [Methods and limitations](docs/RECEPTION.md)
 
-[Cross-references](https://babel.tokens4humanity.com/#connections) opens with all 314,921 distinct links across 1,189 chapters. Exact reverse links count once. [Matthew 4:4 cites Deuteronomy 8:3](https://babel.tokens4humanity.com/#connections/matt/4/4/deut) whichever passage you start from. Select a chapter or an arc to read the passages together. Try [Genesis 1:1 and John 1:1–3](https://babel.tokens4humanity.com/#connections/gen/1/1/john). [How the map works](docs/CONNECTIONS.md) · [Full-resolution chart](public/assets/connections.png)
+[Cross-references](https://babel.tokens4humanity.com/connections) opens with all 314,921 distinct links across 1,189 chapters. Exact reverse links count once. [Matthew 4:4 cites Deuteronomy 8:3](https://babel.tokens4humanity.com/connections/matt?chapter=4&verse=4&to=deut) whichever passage you start from. Select a chapter or an arc to read the passages together. Try [Genesis 1:1 and John 1:1–3](https://babel.tokens4humanity.com/connections/gen?chapter=1&verse=1&to=john). [How the map works](docs/CONNECTIONS.md) · [Full-resolution chart](public/assets/connections.png)
 
-[Evidence](https://babel.tokens4humanity.com/#evidence) asks what historians can establish about Jesus. Compare the dates of Paul’s letters with a surviving copy of Galatians, expand the scribe’s abbreviations and read the arguments about Josephus and Tacitus.
+[Evidence](https://babel.tokens4humanity.com/evidence) asks what historians can establish about Jesus. Compare the dates of Paul’s letters with a surviving copy of Galatians, expand the scribe’s abbreviations and read the arguments about Josephus and Tacitus.
 
-[Compare Psalm 110 in Hebrew and Greek](https://babel.tokens4humanity.com/#manuscripts/psalm-110). The Greek scribe uses the same abbreviation for two different Hebrew expressions. Which marks distinguish the speaker from the person addressed?
+[Compare Psalm 110 in Hebrew and Greek](https://babel.tokens4humanity.com/manuscripts/psalm-110). The Greek scribe uses the same abbreviation for two different Hebrew expressions. Which marks distinguish the speaker from the person addressed?
 
 ## Future research
 
 - **[The Quran](https://corpus.quran.com/translation.jsp?chapter=4&verse=135)** · How have translators conveyed the demand for justice in 4:135 when telling the truth could harm someone in your own family?
 - **[The Analects of Confucius](https://plato.stanford.edu/entries/confucius/)** · What changes when translators render 仁 (*rén*) as “benevolence” or “humaneness”? What would each reading ask of a leader?
+
+Browse the [page directory](https://babel.tokens4humanity.com/pages), [XML sitemap](https://babel.tokens4humanity.com/sitemap.xml) or [guide for AI readers](https://babel.tokens4humanity.com/llms.txt).
 
 ## Help shape Babel
 
@@ -45,13 +47,13 @@ Anyone can [suggest a manuscript, question a translation or share a source](http
 
 ![Babel compares three terms across Geneva, the King James Version and the World English Bible](docs/preview.png)
 
-[Follow one word in Greek](https://babel.tokens4humanity.com/?topic=ekklesia&usage=el) from Thucydides to the Greek Constitution. Acts and Matthew already show two uses of *ekklēsia*. When reading a passage, select the Greek or Hebrew phrase beside the Latin to see both in context.
+[Follow one word in Greek](https://babel.tokens4humanity.com/translations/ekklesia?usage=el) from Thucydides to the Greek Constitution. Acts and Matthew already show two uses of *ekklēsia*. When reading a passage, select the Greek or Hebrew phrase beside the Latin to see both in context.
 
 [Compare edition series](https://babel.tokens4humanity.com/?editions=pt) or [add a language](docs/LANGUAGES.md). Each series has its own sources, chronology, alignments and interpretation. Switching the interface language preserves the selected editions. The browser preference sets the initial interface, and readers can override it.
 
 ## Read a passage
 
-1. Open [**Manuscripts**](https://babel.tokens4humanity.com/#manuscripts) and choose Mark. Drag the divider over the page to compare the scan with a modern translation, Greek transcription or Latin Vulgate. Look for ΓΑΡ near the top of the second column. Reveal the gloss and the 1550 printed reading. The date of a physical copy cannot establish the date of every reading it contains.
+1. Open [**Manuscripts**](https://babel.tokens4humanity.com/manuscripts) and choose Mark. Drag the divider over the page to compare the scan with a modern translation, Greek transcription or Latin Vulgate. Look for ΓΑΡ near the top of the second column. Reveal the gloss and the 1550 printed reading. The date of a physical copy cannot establish the date of every reading it contains.
 2. In **Translations**, follow *Hades* through Acts 2:27 and *Sheol* through Psalm 16:10. One passage quotes the other. In these examples the KJV uses “hell” twice, while the WEB distinguishes them. Whether a reader imagined one destination is an open question.
 3. Choose **Church**, then Matthew 16:18. Compare the source and KJV. Open **Check the alignment** to see how easily a modern model confuses “gates” and “church” in the same verse.
 4. Choose a heatmap cell to read both verses. Compare the control with the target hidden. A shift in spelling, sentence structure or underlying Greek can change a score even when the sense stays close.

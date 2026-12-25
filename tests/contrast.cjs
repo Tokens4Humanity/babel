@@ -1,3 +1,4 @@
+const pageURL = require("./path.cjs");
 const { chromium } = require("playwright");
 const assert = require("node:assert/strict");
 const home =
@@ -94,7 +95,7 @@ function contrast() {
         viewport: { width, height: 900 },
       });
       const lang = width === 375 ? "pt" : "en";
-      await p.goto(home + "?lang=" + lang + "#church/changes", {
+      await p.goto(pageURL(home, "/church/changes", lang), {
         waitUntil: "domcontentloaded",
       });
       await p.waitForSelector("#notice-type");
@@ -135,7 +136,7 @@ function contrast() {
         "sources",
       ]) {
         await p.evaluate((t) => {
-          location.hash = t;
+          Site.visit("/" + t);
         }, t);
         await p.waitForTimeout(140);
         if (t === "church") await p.waitForSelector(".org-pope");

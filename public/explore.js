@@ -157,7 +157,7 @@ function evidence() {
         ),
       ],
     )}
-    <a class="explore-link" href="?lang=${pt ? "pt" : "en"}&amp;editions=${seriesId}&amp;topic=christ&amp;usage=el#translations">${T("Compare Messiah and Christ", "Comparar Messias e Cristo")} →</a></section>`;
+    <a class="explore-link" href="/translations/christ?usage=el">${T("Compare Messiah and Christ", "Comparar Messias e Cristo")} →</a></section>`;
 }
 
 let byDate = true;
@@ -208,7 +208,7 @@ function bookChart(set, code, active, title, parts) {
           const r = span(k);
           const label = title(k);
           const names = parts(k).map(title);
-          return `<a class="time-row" data-range="${r}" href="#books/${code}/${k}" data-names="${[label, ...names].join("|")}" ${k === active ? 'aria-current="true"' : ""}>
+          return `<a class="time-row" data-range="${r}" href="/books/${code}/${k}" data-names="${[label, ...names].join("|")}" ${k === active ? 'aria-current="true"' : ""}>
           <span>${label}</span>
           <div class="track" aria-hidden="true"><i style="${barStyle(r, nt)}"></i></div>
           <span>${years(r)}</span></a>`;
@@ -237,8 +237,8 @@ function filterBooks(query) {
       a.hidden = !fold(unit).includes(q) && i < 0;
       if (!a.hidden) matches++;
       const part = parts.length > 1 && i >= 0 && !fold(unit).includes(q);
-      const path = a.hash.split("/").slice(0, 3).join("/");
-      const key = db.collections.joined[path.split("/")[2]]?.parts[i];
+      const path = a.pathname.split("/").slice(0, 4).join("/");
+      const key = db.collections.joined[path.split("/")[3]]?.parts[i];
       a.href = part ? path + "/" + key : path;
       a.firstElementChild.textContent = part ? parts[i] + " · " + unit : unit;
       if (parts.length > 1) {
@@ -344,7 +344,7 @@ function bindBookTrail() {
 function books() {
   const { sets, joined, notes } = db.collections;
   const records = { ...db["books-ot"], ...db["books-nt"] };
-  const [, requested, id, sub] = location.hash.split("/");
+  const [, requested, id, sub] = Site.parts();
   const code = Object.hasOwn(sets, requested) ? requested : "tanakh";
   const set = sets[code];
   const units = (s) => s.groups.flatMap((g) => g.books);
@@ -355,8 +355,8 @@ function books() {
   const record = records[key];
   const title = (k) => tr(joined[k] || records[k]);
   const chip = (path, label, selected) =>
-    '<a href="#books/' +
-    path +
+    '<a href="/books/' +
+    path.replace(/\/(\w+)\/\1$/, "/$1") +
     '"' +
     (selected ? ' aria-current="true"' : "") +
     ">" +
@@ -411,15 +411,15 @@ function books() {
     })
     .join("");
   const more = {
-    ps: "#manuscripts/psalm-110",
-    gal: "#evidence",
-    john: "#evidence",
-    jude: "#evidence",
-    acts: "#evidence",
-    "1thess": "#evidence",
-    mark: "#manuscripts",
+    ps: "/manuscripts/psalm-110",
+    gal: "/evidence",
+    john: "/evidence",
+    jude: "/evidence",
+    acts: "/evidence",
+    "1thess": "/evidence",
+    mark: "/manuscripts",
   }[key];
-  return `<div class="block books-top"><div class="book-heading"><h1>${T("Books and authors", "Livros e autores")}</h1><a class="map-preview" href="#connections"><img src="assets/map-preview.png" width="92" height="52" alt=""><span>${T("Cross-references", "Referências cruzadas")} →</span></a></div>
+  return `<div class="block books-top"><div class="book-heading"><h1>${T("Books and authors", "Livros e autores")}</h1><a class="map-preview" href="/connections"><img src="assets/map-preview.png" width="92" height="52" alt=""><span>${T("Cross-references", "Referências cruzadas")} →</span></a></div>
 ${subviews(true, key)}
 <p class="lead">${T("Select a book to compare its traditional author with the evidence for when it was written, copied and accepted as Scripture.", "Escolha um livro para comparar a autoria tradicional com as evidências de quando foi escrito, copiado e aceito como Escritura.")}</p>
 <div class="shelf">${links.join("")}</div></div>
@@ -430,9 +430,9 @@ ${subviews(true, key)}
 <p>${tr(record.about)}</p>
 <div class="byline"><strong>${T("Traditional attribution", "Atribuição tradicional")}</strong> · ${tr(db.authors[key].name)}
 <p>${tr(db.authors[key].assessment)}</p>
-<a class="explore-link book-writer" href="#authors/${key}">${T("Authorship evidence", "Evidências de autoria")} →</a>
+<a class="explore-link book-writer" href="/authors/${key}">${T("Authorship evidence", "Evidências de autoria")} →</a>
 </div>
-${Object.hasOwn(db.openings[key], "KJV") ? `<a class="explore-link" href="#connections/${key}">${T("Map cross-references", "Mapear referências cruzadas")} →</a>` : ""}
+${Object.hasOwn(db.openings[key], "KJV") ? `<a class="explore-link" href="/connections/${key}">${T("Map cross-references", "Mapear referências cruzadas")} →</a>` : ""}
 ${split}
 ${bookTrail(key)}
 <h3>${T("Where this book appears", "Onde o livro aparece")}</h3>

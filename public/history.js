@@ -41,7 +41,7 @@ const Timeline = (() => {
       context:
         e.context ||
         `<p>${tr(e.text)}</p>${refs(e.sources)}
-        ${branch ? `<a class="today" href="#church/chart/${e.chart}">${T("In today’s chart", "No organograma atual")} · ${branch} →</a>` : ""}`,
+        ${branch ? `<a class="today" href="/church/chart/${e.chart}">${T("In today’s chart", "No organograma atual")} · ${branch} →</a>` : ""}`,
     });
   }
   function archive(id, rows, topics) {
@@ -66,7 +66,7 @@ const Timeline = (() => {
   // Bind once after the page is in the DOM. Sorting keeps source disclosures
   // open, and never requires a second click on a native select control.
   function sequence(items, topics, draw = article, base = "") {
-    const path = location.hash.split("/");
+    const path = Site.parts();
     const topic = base ? path[2] : "";
     return `<div class="timeline" data-base="${base}">
        <div class="history-tools">
@@ -82,7 +82,7 @@ const Timeline = (() => {
          .join("")}</select>`
            : ""
        }
-       <select id="history-order" aria-label="${T("Chronological order", "Ordem cronológica")}"><option value="old">${T("Oldest first", "Mais antigos")}</option><option value="new" ${base && path[3] === "new" ? "selected" : ""}>${T("Newest first", "Mais recentes")}</option></select>
+       <select id="history-order" aria-label="${T("Chronological order", "Ordem cronológica")}"><option value="old">${T("Oldest first", "Mais antigos")}</option><option value="new" ${base && Site.params().get("order") === "new" ? "selected" : ""}>${T("Newest first", "Mais recentes")}</option></select>
        </div>
        <div class="timeline-items">${items.map((e) => `<div data-topic="${e.topic || ""}">${draw(e)}</div>`).join("")}</div>
      </div>`;
@@ -103,12 +103,13 @@ const Timeline = (() => {
         ...all.filter((x) => value === "all" || x.dataset.topic === value),
       );
       if (event && root.dataset.base) {
-        const suffix = reverse
-          ? "/" + value + "/new"
-          : value === "all"
-            ? ""
-            : "/" + value;
-        history.replaceState(history.state, "", root.dataset.base + suffix);
+        Site.write(
+          root.dataset.base +
+            (value === "all" ? "" : "/" + value) +
+            (reverse ? "?order=new" : ""),
+          true,
+        );
+        updateMetadata();
       }
     }
     if (topic) topic.onchange = update;

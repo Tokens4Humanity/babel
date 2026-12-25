@@ -2,7 +2,7 @@
 
 ## Reading the chart
 
-Babel’s [organization chart](https://babel.tokens4humanity.com/#church) brings together public personnel directories and dated appointments as of 25 December 2026. A person may appear in several branches. A cardinal can also govern a diocese or lead a Vatican office. An emeritus listing identifies a former post. It gives no authority over the present officeholder.
+Babel’s [organization chart](https://babel.tokens4humanity.com/church) brings together public personnel directories and dated appointments as of 25 December 2026. A person may appear in several branches. A cardinal can also govern a diocese or lead a Vatican office. An emeritus listing identifies a former post. It gives no authority over the present officeholder.
 
 The chart groups people by location and ministry to help readers find them. A region, a country and an episcopal conference can each contain many dioceses. These groupings do not establish who appoints or supervises a particular person. A diocesan bishop has ordinary authority in the diocese and entrusts parish ministry locally. The pope and the college of bishops, the Synod, the Curia and the cardinals exercise different functions. The [roles and primary sources](../data/church-roles.json) include the relevant canons. Canon 838 helps explain who approves translations of liturgical books.
 
@@ -12,7 +12,7 @@ The chart search includes geographic index entries alongside named officeholders
 
 ## Comparing institutional changes
 
-[History](https://babel.tokens4humanity.com/#church/history) groups the evidence into dated pairs. Choose a topic and sort by the later record. Each comparison gives a short answer on either side. Expand the evidence for scope, exceptions and direct links. [Papal authority](https://babel.tokens4humanity.com/#church/history/pope) includes the different roles the decrees of 1059 and 1179 assign to the cardinals. [Participation](https://babel.tokens4humanity.com/#church/history/participation) includes the 2017 change to canon 838 on liturgical translations.
+[History](https://babel.tokens4humanity.com/church/history) groups the evidence into dated pairs. Choose a topic and sort by the later record. Each comparison gives a short answer on either side. Expand the evidence for scope, exceptions and direct links. [Papal authority](https://babel.tokens4humanity.com/church/history/pope) includes the different roles the decrees of 1059 and 1179 assign to the cardinals. [Participation](https://babel.tokens4humanity.com/church/history/participation) includes the 2017 change to canon 838 on liturgical translations.
 
 An earlier account and a later account may concern different communities or kinds of evidence. A letter addressed to one city and a rule written in another cannot establish a date of universal transition. A council can affirm existing practice. Its date alone does not date the origin or enforcement of the practice. The comparison with a present-day chart branch is for navigation only.
 
@@ -60,7 +60,7 @@ Save the HTML of the linked revision and run `python3 scripts/atlas.py path/to/r
 
 Select a name on the chart or in search to isolate the paths recorded for that person. Select the highlighted name again for the career record. The chart opens with the pope as its common point of reference. The lines show directory affiliations, including former offices and parallel roles. They do not prove direct supervision. A listing date records when the source was consulted. It does not date a person’s appointment.
 
-For [João Paulo Ferreira Ielo](https://babel.tokens4humanity.com/#church/person/local-joao_paulo_ferreira_ielo) the local records include the parish, the diocesan curia, the presbyteral council and the college of consultors. The [diocesan directory](https://diocesesaojoao.org.br/padres-diocesanos/) supplies ordination dates for 88 matching priests. The [extractor](../scripts/ordinations.py) uses a full name match within the diocese, ignoring punctuation and accents. These matches need review if names coincide. No birth dates or personal contact details enter the data.
+For [João Paulo Ferreira Ielo](https://babel.tokens4humanity.com/church/person/local-joao_paulo_ferreira_ielo) the local records include the parish, the diocesan curia, the presbyteral council and the college of consultors. The [diocesan directory](https://diocesesaojoao.org.br/padres-diocesanos/) supplies ordination dates for 88 matching priests. The [extractor](../scripts/ordinations.py) uses a full name match within the diocese, ignoring punctuation and accents. These matches need review if names coincide. No birth dates or personal contact details enter the data.
 
 For a fresh extraction, save the [priests](https://diocesesaojoao.org.br/padres-diocesanos/) page as `raw/diocesan-priests.html` and the [curia](https://diocesesaojoao.org.br/curia-diocesana/), [council](https://diocesesaojoao.org.br/conselho-presbiteros/) and [consultors](https://diocesesaojoao.org.br/colegio-consultores/) pages as `raw/curia-diocesana.html`, `raw/conselho-presbiteros.html` and `raw/colegio-consultores.html`. Run `python3 scripts/ordinations.py raw/diocesan-priests.html` and review the matches.
 

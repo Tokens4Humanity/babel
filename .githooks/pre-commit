@@ -1,0 +1,7 @@
+#!/bin/sh
+set -eu
+# Verify what is staged, including partially staged files, without rewriting the index.
+snapshot=$(mktemp -d)
+trap 'rm -rf "$snapshot"' EXIT
+git ls-files -z -- public data history.json lexicon.json witnesses.json scripts/bundle.py scripts/pages.mjs scripts/page.html wrangler.jsonc | git checkout-index --prefix="$snapshot/" -z --stdin
+(cd "$snapshot" && python3 scripts/bundle.py --check && node scripts/pages.mjs --check)

@@ -70,7 +70,7 @@ const Liturgy = (() => {
     );
   }
   function html() {
-    const id = location.hash.split("/")[1],
+    const id = Site.parts()[1],
       key =
         id === "history" || id === "1844" || id === "texts"
           ? "history"
@@ -88,7 +88,7 @@ const Liturgy = (() => {
       T("Eucharist & Communion", "Eucaristia e Comunhão"),
       T("Blessing & dismissal", "Bênção e despedida"),
     ];
-    const tabs = `<div class="reading-tabs">${views.map(([k, n]) => `<a href="#homily/${k}" ${k === key ? 'aria-current="page"' : ""}>${n}</a>`).join("")}</div>`;
+    const tabs = `<div class="reading-tabs">${views.map(([k, n]) => `<a href="/homily${k === "order" ? "" : "/" + k}" ${k === key ? 'aria-current="page"' : ""}>${n}</a>`).join("")}</div>`;
     const title =
       key === "history"
         ? T("How the words changed", "Como as falas mudaram")

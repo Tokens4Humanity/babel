@@ -140,5 +140,10 @@ def personnel():
     return 'window.PERSONNEL='+json.dumps(content,ensure_ascii=False,separators=(',',':'))+';\n'
 
 if __name__=='__main__':
-    Path('public/library.js').write_text(build())
-    Path('public/personnel.js').write_text(personnel())
+    import sys
+    for name, value in (("library", build()), ("personnel", personnel())):
+        path = Path("public") / (name + ".js")
+        if "--check" in sys.argv:
+            assert path.read_text() == value, f"Rebuild {path} with python3 scripts/bundle.py"
+        else:
+            path.write_text(value)

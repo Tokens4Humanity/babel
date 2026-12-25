@@ -11,3 +11,7 @@ corpus-list.json
 .wrangler/
 .dev.vars
 .dev.vars.*
+
+# Prerendered from the research records for Cloudflare. Keep the offline entry page.
+/public/**/*.html
+!/public/index.html

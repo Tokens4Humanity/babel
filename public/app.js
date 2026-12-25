@@ -124,8 +124,14 @@ const short = {
   PorNVA: "NVA",
 };
 const compact = (ed) => short[ed] || ed;
-const palette = ["var(--river-1)", "var(--river-2)", "var(--river-3)", "var(--river-4)", "var(--river-5)"];
-const startTopic = query.get("topic");
+const palette = [
+  "var(--river-1)",
+  "var(--river-2)",
+  "var(--river-3)",
+  "var(--river-4)",
+  "var(--river-5)",
+];
+const startTopic = Site.parts()[1] || query.get("topic");
 let concept = Object.hasOwn(texts(), startTopic) ? startTopic : "hell",
   row = concept === "hell" || concept === "metanoia" ? 1 : 0,
   cols = [...collection().columns],
@@ -135,7 +141,7 @@ let concept = Object.hasOwn(texts(), startTopic) ? startTopic : "hell",
   spaced = false,
   reveal = false;
 const rows = () => db.passages.filter((p) => p.concept === concept);
-const page = () => location.hash.slice(1).split("/")[0] || "translations";
+const page = () => Site.parts()[0] || "translations";
 const refs = (sources) =>
   '<div class="refs">' +
   sources.map(({ url, title }) => out(url, title)).join("") +
@@ -233,9 +239,9 @@ function subviews(books, key) {
         ["connections", T("Map", "Mapa"), !reading],
         ["interpret", T("Interpretations", "Interpretações"), reading],
       ];
-  return `<div class="section-switch">${choices.map(([path, label, on]) => `<a href="#${path}" ${on ? 'aria-current="page"' : ""}>${label}</a>`).join("")}</div>`;
+  return `<div class="section-switch">${choices.map(([path, label, on]) => `<a href="/${path}" ${on ? 'aria-current="page"' : ""}>${label}</a>`).join("")}</div>`;
 }
-function nav() {
+function headerHTML() {
   const pages = {
     translations: T("Translations", "Traduções"),
     books: T("Books", "Livros"),
@@ -253,30 +259,34 @@ function nav() {
       : page() === "interpret"
         ? "connections"
         : page();
-  $("header").innerHTML =
-    '<div class="bar"><a href="#translations" class="brand"><img alt="" src="assets/babel.svg">Babel</a><nav>' +
-    Object.entries(pages)
-      .map(
-        ([k, n]) =>
-          '<a href="#' +
-          k +
-          '" class="' +
-          (current === k ? "on" : "") +
-          '">' +
-          (k === "connections"
-            ? `<span class="wide-ref">${n}</span><span class="short-ref">${T("Connections", "Conexões")}</span>`
-            : n) +
-          "</a>",
-      )
-      .join("") +
-    '</nav><div class="right">' +
-    btn("en", "EN", !pt) +
-    "<span>/</span>" +
-    btn("pt", "PT-BR", pt) +
-    Theme.control(T("Dark mode", "Modo escuro")) +
-    "</div></div>";
+  return Site.resources(
+    '<div class="bar"><a href="/" class="brand"><img alt="" src="assets/babel.svg">Babel</a><nav>' +
+      Object.entries(pages)
+        .map(
+          ([k, n]) =>
+            '<a href="/' +
+            (k === "translations" ? "" : k) +
+            '" class="' +
+            (current === k ? "on" : "") +
+            '">' +
+            (k === "connections"
+              ? `<span class="wide-ref">${n}</span><span class="short-ref">${T("Connections", "Conexões")}</span>`
+              : n) +
+            "</a>",
+        )
+        .join("") +
+      '</nav><div class="right">' +
+      btn("en", "EN", !pt) +
+      "<span>/</span>" +
+      btn("pt", "PT-BR", pt) +
+      Theme.control(T("Dark mode", "Modo escuro")) +
+      "</div></div>",
+  );
+}
+function nav() {
+  $("header").innerHTML = headerHTML();
   document.documentElement.lang = T("en", "pt-BR");
-  document.title = "Babel · " + (pages[current] || pages.translations);
+  updateMetadata();
 }
 const displayTerm = (p) => (pt && p.roman === "Gehenna" ? "Geena" : p.roman);
 function editionSelector() {
@@ -750,7 +760,11 @@ function heatmap() {
                 '<td style="background:color-mix(in srgb,var(--blue) ' +
                 (5 + 92 * amount) +
                 "%,var(--paper));color:" +
-                (amount > 0.765 ? "var(--heat-high)" : amount > 0.59 ? "#000" : "var(--heat-low)") +
+                (amount > 0.765
+                  ? "var(--heat-high)"
+                  : amount > 0.59
+                    ? "#000"
+                    : "var(--heat-low)") +
                 '"><button data-act="heat:' +
                 j +
                 ":" +
@@ -838,7 +852,7 @@ function sourceUsage() {
   if (!item) return "";
   return (
     '<details class="usage"' +
-    (query.get("usage") === "el" && concept === startTopic ? " open" : "") +
+    (Site.params().get("usage") === "el" ? " open" : "") +
     "><summary>" +
     tr(item.title) +
     '</summary><div class="examples">' +
@@ -866,13 +880,18 @@ function sourceUsage() {
     "</details>"
   );
 }
+function tabLink(path, action, label, active) {
+  return `<a href="${path}" data-act="${action}" ${active ? 'class="on" aria-current="page"' : ""}>${label}</a>`;
+}
 function translations() {
   const d = texts(),
     [, title, lead] = d[concept];
   return (
     '<div class="tabs concepts">' +
     Object.keys(d)
-      .map((k) => btn("concept:" + k, d[k][0], k === concept))
+      .map((k) =>
+        tabLink(Site.topic(k), "concept:" + k, d[k][0], k === concept),
+      )
       .join("") +
     "</div><h1>" +
     title +
@@ -881,7 +900,7 @@ function translations() {
     "</p>" +
     sourceUsage() +
     (concept === "god"
-      ? '<a href="#manuscripts/psalm-110" class="explore-link">' +
+      ? '<a href="/manuscripts/psalm-110" class="explore-link">' +
         T(
           "Compare Hebrew and Greek manuscripts",
           "Comparar manuscritos em hebraico e grego",
@@ -889,7 +908,7 @@ function translations() {
         " →</a>"
       : "") +
     (concept === "christ"
-      ? '<a href="#evidence" class="explore-link">' +
+      ? '<a href="/evidence" class="explore-link">' +
         T(
           "What evidence survives for Jesus?",
           "Que evidências temos da existência de Jesus?",
@@ -1134,13 +1153,20 @@ function bindViewer() {
 }
 
 function manuscripts() {
-  const paired = location.hash === "#manuscripts/psalm-110";
+  const paired = Site.path() === "/manuscripts/psalm-110";
   const tabs =
     '<div class="tabs">' +
     db.witnesses
-      .map((x, i) => btn("w:" + i, tr(x.ref), !paired && i === wi))
+      .map((x, i) =>
+        tabLink(Site.witness(x.id), "w:" + i, tr(x.ref), !paired && i === wi),
+      )
       .join("") +
-    btn("psalm", T("Psalm 110", "Salmo 110"), paired) +
+    tabLink(
+      "/manuscripts/psalm-110",
+      "psalm",
+      T("Psalm 110", "Salmo 110"),
+      paired,
+    ) +
     "</div>";
   if (paired) return tabs + psalmComparison();
   const w = db.witnesses[wi];
@@ -1226,10 +1252,10 @@ function origins() {
       "Um manuscrito pode preservar uma leitura mais antiga que a própria cópia. As datas indicam eventos diversos, da composição à publicação.",
     ) +
     "</p></div>" +
-    Timeline.archive("origins",db.history,{
-      texts:T("Early texts","Textos antigos"),
-      editions:T("Translations","Traduções"),
-      revisions:T("Revisions","Revisões")
+    Timeline.archive("origins", db.history, {
+      texts: T("Early texts", "Textos antigos"),
+      editions: T("Translations", "Traduções"),
+      revisions: T("Revisions", "Revisões"),
     })
   );
 }
@@ -1293,7 +1319,9 @@ function sources() {
       "Uma cópia posterior pode preservar uma leitura mais antiga. Datar um manuscrito fornece informações sobre aquela cópia, sem dizer quem copiou quem.",
     ) +
     "</p>" +
-    '<p><a href="#origins">' + T("Archive · How the Bible took shape","Arquivo · Formação da Bíblia") + '</a></p>' +
+    '<p><a href="/origins">' +
+    T("Archive · How the Bible took shape", "Arquivo · Formação da Bíblia") +
+    "</a></p>" +
     refs(methodLinks.slice(0, 1)) +
     '<p class="lead">' +
     T(
@@ -1366,7 +1394,49 @@ function modal(title, content) {
     content;
   d.showModal();
 }
+function pageHTML() {
+  return Site.resources(
+    (
+      {
+        translations,
+        manuscripts,
+        books,
+        connections: ConnectionMap.pageHTML,
+        authors: Authorship.html,
+        interpret: Interpret.html,
+        prayers: Church.prayers,
+        church: Church.html,
+        homily: Liturgy.html,
+        evidence,
+        origins,
+        sources,
+      }[page()] || translations
+    )(),
+  );
+}
+function applyRoute() {
+  const [section, key] = Site.parts();
+  if (page() === "translations") {
+    const next = Object.hasOwn(texts(), key) ? key : "hell";
+    if (concept !== next) {
+      concept = next;
+      row = ["hell", "metanoia"].includes(next) ? 1 : 0;
+      pair = defaultPair(next);
+    }
+  }
+  if (section === "manuscripts" && key !== "psalm-110") {
+    const idx = db.witnesses.findIndex((x) => x.id === key);
+    const next = idx < 0 ? 2 : idx;
+    if (wi !== next) {
+      wi = next;
+      focusVerse = db.folios[db.witnesses[wi].id]?.focus;
+      position = 52;
+      reveal = spaced = false;
+    }
+  }
+}
 function render() {
+  applyRoute();
   MassAudio.stop();
   const authorState = $(".author-list")
     ? { query: $("#find-author").value, y: $(".author-list").scrollTop }
@@ -1375,22 +1445,12 @@ function render() {
   const scroll = prior?.scrollTop;
   nav();
   $("#created").textContent = T("Created by", "Criado por");
-  $("main").innerHTML = (
-    {
-      translations,
-      manuscripts,
-      books,
-      connections: ConnectionMap.pageHTML,
-      authors: Authorship.html,
-      interpret: Interpret.html,
-      prayers: Church.prayers,
-      church: Church.html,
-      homily: Liturgy.html,
-      evidence,
-      origins,
-      sources,
-    }[page()] || translations
-  )();
+  const directoryLink = $("#pages-link");
+  if (Site.local) directoryLink.removeAttribute("href");
+  directoryLink.hidden = Site.local;
+  directoryLink.textContent = T("All pages", "Todas as páginas");
+  if (page() === "pages") return bindDirectory();
+  $("main").innerHTML = pageHTML();
   draw();
   bindViewer();
   Timeline.bind();
@@ -1415,7 +1475,7 @@ function refreshPair(scroll = false) {
   const fallback = defaultPair(concept);
   pair = pair.map((ed) => (rows()[row].verses[ed] ? ed : fallback[0]));
   if (pair[0] === pair[1]) pair[1] = fallback.find((ed) => ed !== pair[0]);
-  el.innerHTML = compare();
+  el.innerHTML = Site.resources(compare());
   if (scroll) el.scrollIntoView({ block: "center" });
 }
 function change(a, value) {
@@ -1485,6 +1545,7 @@ function change(a, value) {
     if (url.searchParams.has("lang") && url.protocol !== "file:") {
       url.searchParams.set("lang", key);
       history.replaceState(history.state, "", url);
+      Site.remember?.();
     }
   }
   if (key === "parallel") {
@@ -1521,21 +1582,15 @@ function change(a, value) {
     cols = [...collection().columns];
     pair = defaultPair(concept);
   }
-  if (key === "concept" || key === "series") {
+  if (key === "series") {
     if (location.protocol !== "file:") {
       const url = new URL(location.href);
       if (seriesId !== defaultSeries)
         url.searchParams.set("editions", seriesId);
       else url.searchParams.delete("editions");
-      if (page() === "translations")
-        url.searchParams.set("topic", key === "concept" ? b : concept);
       history.replaceState(history.state, "", url);
+      Site.remember?.();
     }
-  }
-  if (key === "concept") {
-    concept = b;
-    row = b === "hell" || b === "metanoia" ? 1 : 0;
-    pair = defaultPair(b);
   }
   if (key.startsWith("column")) {
     const i = +key.slice(-1),
@@ -1612,24 +1667,13 @@ function change(a, value) {
     if (position === 0) position = 52;
   }
   if (key === "focusVerse") focusVerse = value;
-  if (key === "psalm") {
-    location.hash = "manuscripts/psalm-110";
-    return;
-  }
   if (key === "psalmLine") {
     psalmLine = Number(b);
-    $(".psalm").outerHTML = psalmComparison();
+    $(".psalm").outerHTML = Site.resources(psalmComparison());
     document
       .querySelector('[data-act="' + a + '"]')
       .focus({ preventScroll: true });
     return;
-  }
-  if (key === "w") {
-    if (location.hash !== "#manuscripts") location.hash = "manuscripts";
-    wi = +b;
-    focusVerse = db.folios[db.witnesses[wi].id]?.focus;
-    position = 52;
-    reveal = spaced = false;
   }
   if (key === "spaces" || key === "continuous") spaced = key === "spaces";
   if (key === "reveal") reveal = !reveal;
@@ -1641,74 +1685,3 @@ function change(a, value) {
   if (key === "reveal" && reveal)
     $("#reveal").scrollIntoView({ block: "center" });
 }
-document.addEventListener("input", (e) => {
-  if (e.target.id === "find-book") filterBooks(e.target.value);
-});
-document.addEventListener("click", (e) => {
-  const book = e.target.closest(".book-group a");
-  if (book && book.hash === location.hash && innerWidth <= 700)
-    $("#book-detail").scrollIntoView();
-  const el = e.target.closest("button[data-act]");
-  if (el) change(el.dataset.act);
-});
-document.addEventListener("change", (e) => {
-  if (e.target.matches("select[data-act]"))
-    change(e.target.dataset.act, e.target.value);
-});
-document.addEventListener("pointerover", (e) => {
-  const n = e.target.closest(".node");
-  if (!$(".chart")) return;
-  const ids = n?.dataset.indices.split(",");
-  document
-    .querySelectorAll("[data-indices]")
-    .forEach((x) =>
-      x.classList.toggle(
-        "dim",
-        !!ids && !ids.some((i) => x.dataset.indices.split(",").includes(i)),
-      ),
-    );
-});
-window.addEventListener("hashchange", (event) => {
-  const previous = new URL(event.oldURL).hash.split("/");
-  render();
-  if (page() === "authors" && location.hash.split("/")[1]) {
-    if (innerWidth <= 700) $("#author-detail").scrollIntoView();
-    else if (previous[0] !== "#authors") window.scrollTo(0, 0);
-    else $(".author-columns").scrollIntoView({ block: "nearest" });
-    return;
-  }
-  if (page() === "books" && location.hash.split("/")[2]) {
-    const switched =
-      previous[0] === "#books" &&
-      (previous[1] || "tanakh") !== $(".book-scroll").dataset.collection;
-    if (innerWidth <= 700)
-      $(switched ? ".shelf" : "#book-detail").scrollIntoView({
-        block: "start",
-      });
-    else $(".shelf").scrollIntoView({ block: "nearest" });
-  } else window.scrollTo(0, 0);
-});
-window.addEventListener("resize", () => {
-  if ($(".diagram")) {
-    $(".diagram").outerHTML = diagram();
-    draw();
-  }
-});
-render();
-document.fonts.ready.then(() => {
-  draw();
-  if (
-    page() === "authors" &&
-    innerWidth <= 700 &&
-    location.hash.split("/")[1] &&
-    !window.scrollY
-  )
-    $("#author-detail").scrollIntoView();
-  if (
-    innerWidth <= 700 &&
-    page() === "books" &&
-    location.hash.split("/")[2] &&
-    !window.scrollY
-  )
-    $("#book-detail").scrollIntoView();
-});

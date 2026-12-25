@@ -67,7 +67,7 @@ def catalog():
     add("Start with [books](#books-and-collections), [historical evidence](#evidence-for-jesus), a [manuscript page](#codex-sinaiticus), a [printed verse](#historical-printings), a [downloadable text](#edition-files) or a [research question](#research-by-topic). [Open Babel](https://babel.tokens4humanity.com/) to compare the readings.")
     add("A handwritten page, a printed edition and an electronic transcription answer different questions. The page links below open the actual images used by Babel. The complete-volume links open the holding archive. See [file checksums](research/SHA256SUMS), [archive notes](research/README.md) and [credits and reuse terms](docs/SOURCES.md).")
     add("## Psalm 110 in Hebrew and Greek")
-    add("[Compare the pages](https://babel.tokens4humanity.com/#manuscripts/psalm-110) · [Readings and coordinates](data/psalm.json) · [Research notes](lexicon.md#can-kyrios-identify-the-hebrew-word)")
+    add("[Compare the pages](https://babel.tokens4humanity.com/manuscripts/psalm-110) · [Readings and coordinates](data/psalm.json) · [Research notes](lexicon.md#can-kyrios-identify-the-hebrew-word)")
     add("[Aleppo page](public/assets/aleppo-ps110.jpg) · [Complete Aleppo Psalms scan](research/scans/Aleppo-HighRes3-Ketuvim2-Psalms.pdf) · [Sinaiticus page](public/assets/sinaiticus-ps109.jpg) · [Lake facsimile, full volume](https://archive.org/details/per_the-ancient-biblical-manuscripts_codex-sinaiticus-the-ol_helen-and-kirsopp-lake)")
     add("\n".join("- "+link(r["title"],r["url"]) for r in read("data/psalm.json")["sources"]))
     add("## Codex Sinaiticus")
@@ -157,7 +157,7 @@ def catalog():
         name = names.get(topic,topic.capitalize())
         item = lexicon[topic]
         add("### "+name+" · "+item["lemma"])
-        add(link("Compare", "https://babel.tokens4humanity.com/?topic="+topic)+" · "+", ".join(p["ref"]["en"] for p in passages if p["concept"]==topic))
+        add(link("Compare", "https://babel.tokens4humanity.com/"+("" if topic=="hell" else "translations/"+topic))+" · "+", ".join(p["ref"]["en"] for p in passages if p["concept"]==topic))
         citations = {s["url"]:s["title"] for s in item["sources"]}
         group = usage.get(topic,{})
         for entry in group.get("examples",[]):
@@ -272,7 +272,7 @@ def catalog():
             table.append("| "+e.get("date",e.get("role"))["en"]+" | "+e["title"]["en"]+" | "+book_citations(e)+" |")
         add("\n".join(table))
     add("### Spoken rites and variants")
-    add("[Script](data/rites.json) · [Comparison records](data/mass-comparisons.json) · [On-demand generation](scripts/speech.mjs) · [Playback and synchronization](public/voices.js) · [Methods](docs/RECEPTION.md#audio)")
+    add("[Script](data/rites.json) · [Comparison records](data/mass-comparisons.json) · [On-demand generation](scripts/speech.mjs) · [Single-voice playback](public/voices.js) · [Methods](docs/RECEPTION.md#audio)")
     for r in read("data/rites.json"):
         add("**"+r['title']['en']+"** · "+book_citations(r))
     for r in read("data/mass-comparisons.json"):
@@ -284,7 +284,7 @@ def catalog():
     add("[Directions](data/citations.json) · [Evidence categories](data/relations.json)")
     for row in read("data/relations.json"):
         add(row["level"]+" · "+row["a"]+" / "+row["b"]+" · "+link(row["title"],row["url"]))
-    add("[Interactive map](https://babel.tokens4humanity.com/#connections) · [Method and credits](docs/CONNECTIONS.md) · [Full-resolution chart](public/assets/connections.png)")
+    add("[Interactive map](https://babel.tokens4humanity.com/connections) · [Method and credits](docs/CONNECTIONS.md) · [Full-resolution chart](public/assets/connections.png)")
     add("[OpenBible.info](https://www.openbible.info/labs/cross-references/) · [Original download](https://a.openbible.info/data/cross-references.zip) · [Archived ZIP](research/connections/openbible.zip) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Babel counts 314,921 distinct links from the 344,799 directed records in the 21 December 2026 snapshot. Exact reverse pairs count once. The [Harrison and Römhild graphic](https://www.chrisharrison.net/index.php/Visualizations/BibleViz) uses a separate list of 63,779 references.")
     add("[King James](research/editions/KJV.json) · [Bíblia Livre](research/editions/PorBLivre.json) · [Packer](scripts/connections.py) · [Renderer](public/arcs.js) · [Interaction](public/connections.js) · [Packed data](public/reference-data.js)")
     add("### Citation direction")

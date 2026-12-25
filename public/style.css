@@ -148,7 +148,7 @@ nav {
 }
 nav a,
 .right button,
-.tabs button,
+.tabs :is(button,a),
 .group button,
 .pick {
   font-size: 14px;
@@ -232,14 +232,14 @@ p + p {
   flex-wrap: wrap;
   margin: 38px 0 24px;
 }
-.tabs button,
+.tabs :is(button,a),
 .group button {
   border: 1px solid var(--hair);
   border-radius: 24px;
   padding: 7px 17px;
   color: var(--secondary);
 }
-.tabs button:hover,
+.tabs :is(button,a):hover,
 .group button:hover {
   border-color: var(--blue);
   color: var(--blue);
@@ -838,7 +838,7 @@ strong {
     gap: 5px;
     margin: 22px 0 18px;
   }
-  .tabs button {
+  .tabs :is(button,a) {
     padding: 6px 11px;
     font-size: 13px;
   }
@@ -977,7 +977,7 @@ strong {
     gap: 6px;
     justify-content: flex-start;
   }
-  .concepts button {
+  .concepts a {
     font-size: 13px;
     padding: 7px 11px;
   }
@@ -993,6 +993,7 @@ strong {
 }
 
 #creator {
+  flex-wrap:wrap; gap:0 24px;
   display: flex;
   justify-content: center;
   font-size: 13px;
@@ -1169,7 +1170,7 @@ strong {
   }
 }
 @media (max-width: 360px) {
-  .concepts button {
+  .concepts a {
     padding-inline: 7px;
     font-size: 12px;
   }
@@ -1503,7 +1504,7 @@ strong {
   .psalm .tabs {
     margin: 18px 0;
   }
-  .psalm .tabs button {
+  .psalm .tabs :is(button,a) {
     padding-inline: 9px;
   }
   .leaves h3 {
@@ -2810,3 +2811,22 @@ select option, input[type="search"], input[type="text"] {
 [data-theme="dark"] :is(select, input):focus-visible {
   outline-color: var(--blue);
 }
+
+.tabs a {text-decoration:none;}
+#creator [hidden], .page-list [hidden], html[lang="en"] .page-list [lang="pt"],html[lang="pt-BR"] .page-list [lang="en"] {display:none;}
+.page-list input {
+  width:100%;
+  max-width:32rem;
+  margin:8px 0 24px;
+  padding:10px 12px;
+  border:1px solid var(--outline);
+  border-radius:6px;
+  font:inherit;
+  background:var(--paper);
+  color:var(--ink);
+}
+.page-list input::placeholder {color:var(--muted);}
+.page-list details {padding:14px 0; border-top:1px solid var(--hair);}
+.page-list summary {font-size:18px;}
+.page-list details div {columns: 2 22rem; column-gap:32px; margin-top:12px;}
+.page-list details a {display:block; break-inside:avoid; padding:5px 0; overflow-wrap:anywhere;}

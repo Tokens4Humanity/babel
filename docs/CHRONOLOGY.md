@@ -1,6 +1,6 @@
 # Dating a biblical book
 
-[Explore the timeline](https://babel.tokens4humanity.com/#books) · [Check the evidence book by book](../manuscripts.md#dating-the-books)
+[Explore the timeline](https://babel.tokens4humanity.com/books) · [Check the evidence book by book](../manuscripts.md#dating-the-books)
 
 When did a book enter the Bible? A work could circulate for centuries before a community recorded its status in a surviving list. Even the boundaries of a work can change. One tradition counts Samuel as a single book, another as two. The project keeps three questions separate.
 

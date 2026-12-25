@@ -8,7 +8,7 @@ const Interpret = (() => {
       .replace(/[^a-z0-9]+/g, " ")
       .trim();
   const book = (k) => db["books-ot"][k] || db["books-nt"][k];
-  const link = (ref) => "#interpret/" + ref.replaceAll(".", "/");
+  const link = (ref) => Site.verse(ref);
   const label = (s, lang = pt ? "pt" : "en") => {
     const [k, c, v] = s.split(".");
     return book(k)[lang] + " " + c + ":" + v;
@@ -62,7 +62,7 @@ ${subviews(false)}
         ? n
         : -1;
     }
-    const req = location.hash.split("/").slice(1).join(".");
+    const req = Site.parts().slice(1).join(".") || Site.params().get("verse");
     const ref = req || "matt.2.15";
     const index = coord(ref);
     field.disabled = false;
@@ -123,11 +123,17 @@ ${subviews(false)}
       );
       return;
     }
+    reading.innerHTML = article(ref, ed);
+    reading.querySelector("blockquote").textContent =
+      lines[index] ||
+      T("No separate verse here.", "Sem versículo separado aqui.");
+  }
+  function article(ref, ed, line = "") {
     const item = db.interpretations.cases.find((x) => x.refs.includes(ref));
     const other = item?.refs.find((k) => k !== ref);
-    reading.innerHTML = `<article><h2>${label(ref)}</h2><blockquote></blockquote>
+    return `<article><h2>${label(ref)}</h2><blockquote>${line}</blockquote>
 <p>${out(sourceURL(ed), pt ? "Bíblia Livre" : "King James Version")}</p>
-<div class="part-links">${other ? `<a href="${link(other)}">${T("Compare", "Compare com")} ${label(other)}</a>` : ""}<a href="#connections/${ref.replaceAll(".", "/")}${other ? "/" + other.split(".")[0] : ""}">${T("Cross-references", "Referências cruzadas")}</a><a href="#authors/${ref.split(".")[0]}">${T("Authorship", "Autoria")}</a></div></article>
+<div class="part-links">${other ? `<a href="${link(other)}">${T("Compare", "Compare com")} ${label(other)}</a>` : ""}<a href="${Site.map(...ref.split("."), other?.split(".")[0]).replaceAll("&", "&amp;")}">${T("Cross-references", "Referências cruzadas")}</a><a href="/authors/${ref.split(".")[0]}">${T("Authorship", "Autoria")}</a></div></article>
 <section><h2>${T("Interpretations", "Interpretações")}</h2>
 ${
   item
@@ -137,9 +143,6 @@ ${
 ${out(item.thread, T("Discussion", "Debate"))}</details>`
     : `<p>${T("No answers reviewed here yet.", "Ainda não há respostas revisadas aqui.")}</p>${out("https://hermeneutics.stackexchange.com/search?q=" + encodeURIComponent(label(ref, "en")), T("Search Biblical Hermeneutics", "Pesquisar no Biblical Hermeneutics"))}`
 }</section>`;
-    reading.querySelector("blockquote").textContent =
-      lines[index] ||
-      T("No separate verse here.", "Sem versículo separado aqui.");
   }
-  return { html, bind };
+  return { html, bind, article };
 })();

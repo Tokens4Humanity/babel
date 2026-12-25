@@ -1,3 +1,4 @@
+const pageURL = require("./path.cjs");
 const { chromium } = require("playwright");
 const assert = require("node:assert/strict");
 const fs = require("node:fs");
@@ -35,18 +36,21 @@ const path = require("node:path");
       await p.route("**/*", (route) => {
         const url = new URL(route.request().url());
         if (url.pathname.startsWith("/api/speech/")) {
-          const group = /rite-(4|19|41)-/.test(url.pathname);
           return route.fulfill({
             json: {
               rate: 24000,
-              group,
-              pcm: group ? [frames, frames] : [frames],
+              group: false,
+              pcm: [frames],
             },
           });
         }
         const file = path.join(
           "public",
-          url.pathname === "/" ? "index.html" : url.pathname,
+          url.pathname === "/"
+            ? "index.html"
+            : url.pathname === "/homily"
+              ? "homily.html"
+              : url.pathname,
         );
         return fs.existsSync(file)
           ? route.fulfill({ path: file })
@@ -68,7 +72,9 @@ const path = require("node:path");
         true,
       );
     });
-    await p.goto(home + "?lang=en#homily", { waitUntil: "domcontentloaded" });
+    await p.goto(pageURL(home, "/homily", "en"), {
+      waitUntil: "domcontentloaded",
+    });
     async function play(id, n = 1, replay = false) {
       const line = p.locator('[data-speech="' + id + '"]');
       const from = await p.evaluate(() => window.starts.length);

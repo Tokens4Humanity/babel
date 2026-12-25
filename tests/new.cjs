@@ -1,3 +1,4 @@
+const pageURL = require("./path.cjs");
 const { chromium } = require("playwright");
 const assert = require("node:assert/strict");
 const { pathToFileURL } = require("node:url");
@@ -30,7 +31,7 @@ const home =
           n + width,
         );
       };
-      await p.goto(home + "?lang=" + lang + "#homily");
+      await p.goto(pageURL(home, "/homily", lang));
       await p.waitForSelector(".ritual");
       await shot("homily");
       assert.equal(await p.locator(".rite-current [data-speech]").count(), 88);
@@ -74,7 +75,7 @@ const home =
         }
       }
       const tab = async (key) =>
-        p.locator('.reading-tabs [href="#homily/' + key + '"]').click();
+        p.locator('.reading-tabs [href="/homily/' + key + '"]').click();
       await tab("history");
       await p.waitForSelector(".rite-change");
       assert.equal(await p.locator(".rite-change").count(), 18);
@@ -86,8 +87,8 @@ const home =
       assert.equal(await p.locator(".history-pair").count(), 8);
       assert.equal(await p.locator(".history-record").count(), 16);
       await shot("preaching");
-      await p.locator('nav [href="#connections"]').click();
-      await p.locator('.section-switch [href="#interpret"]').click();
+      await p.locator('nav [href="/connections"]').click();
+      await p.locator('.section-switch [href="/interpret"]').click();
       assert.equal(await p.locator("nav a").count(), 9);
       await p.waitForSelector("#answers");
       await shot("readings");
@@ -96,7 +97,7 @@ const home =
       assert.equal(await p.locator("#answers article").count(), 3);
       await p.fill("#quote-search", lang === "pt" ? "Joao 1,1" : "John 1:1");
       await p.locator("#found a").click();
-      await p.waitForURL(/interpret\/john\/1\/1/);
+      await p.waitForFunction(() => Site.path() === "/interpret/john/1/1");
       await p.waitForSelector('a[href*="questions/13375"]', {
         state: "attached",
       });
@@ -107,20 +108,20 @@ const home =
       );
       await shot("phrase");
       await p.locator("#found a").first().click();
-      await p.waitForURL(/interpret\/gen\/1\/1/);
-      await p.locator('nav [href="#books"]').click();
-      await p.locator('.section-switch [href^="#authors/"]').click();
+      await p.waitForFunction(() => Site.path() === "/interpret/gen/1/1");
+      await p.locator('nav [href="/books"]').click();
+      await p.locator('.section-switch [href^="/authors/"]').click();
       await p.waitForSelector("#author-detail");
       await shot("author");
       assert.equal(await p.locator(".author-list a").count(), 73);
       await p.fill("#find-author", lang === "pt" ? "romanos" : "romans");
-      await p.locator('.author-list a[href="#authors/rom"]').click();
-      await p.waitForURL(/#authors\/rom/);
+      await p.locator('.author-list a[href="/authors/rom"]').click();
+      await p.waitForFunction(() => Site.path() === "/authors/rom");
       await p.waitForSelector(
-        '.author-list a[aria-current][href="#authors/rom"]',
+        '.author-list a[aria-current][href="/authors/rom"]',
       );
       await shot("romans");
-      await p.locator('nav [href="#connections"]').click();
+      await p.locator('nav [href="/connections"]').click();
       await p.waitForSelector("#xref-until");
       await p.selectOption("#xref-level", "2");
       await p.selectOption("#xref-until", "-500");

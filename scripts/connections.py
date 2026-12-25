@@ -133,7 +133,7 @@ process.stdout.write(Buffer.from(rgb));
         return struct.pack(">I",len(b))+tag+b+struct.pack(">I",zlib.crc32(tag+b))
     pixels = b"".join(b"\x00"+raw[i:i+line] for i in range(0,len(raw),line))
     return (b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR",struct.pack(">IIBBBBB",width,height,8,6,0,0,0)) +
-            chunk(b"tEXt",b"Description\0Babel / Tokens4Humanity. Adapted from OpenBible.info, CC BY 4.0, 2026-12-21. https://babel.tokens4humanity.com/#connections") +
+            chunk(b"tEXt",b"Description\0Babel / Tokens4Humanity. Adapted from OpenBible.info, CC BY 4.0, 2026-12-21. https://babel.tokens4humanity.com/connections") +
             chunk(b"IDAT",zlib.compress(pixels,6))+chunk(b"IEND",b""))
 
 

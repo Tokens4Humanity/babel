@@ -1,3 +1,4 @@
+const pageURL = require("./path.cjs");
 const { chromium } = require("playwright");
 const { pathToFileURL } = require("node:url");
 const assert = require("node:assert/strict");
@@ -58,7 +59,7 @@ fs.mkdirSync(out, { recursive: true });
     await firstColumn.selectOption(priorEdition);
     assert.equal(await p.locator(".series select[data-act=series]").count(), 1);
     assert.equal(await p.locator(".diagram").count(), 1);
-    assert.deepEqual(await p.locator(".concepts button").allTextContents(), [
+    assert.deepEqual(await p.locator(".concepts a").allTextContents(), [
       "Hell",
       "Repentance",
       "Faith",
@@ -257,7 +258,7 @@ fs.mkdirSync(out, { recursive: true });
     await act("pt");
     assert.deepEqual(await editionValues("column"), swapped);
     await select("column0", "PorAlmeida");
-    await p.locator('a[href="#manuscripts"]').click();
+    await p.locator('a[href="/manuscripts"]').click();
     await shot("mark");
     const divider = p.locator(".folio input");
     const bounds = await divider.boundingBox();
@@ -302,11 +303,11 @@ fs.mkdirSync(out, { recursive: true });
       await p.locator("#reveal").waitFor();
       if (i === 0) await shot("john");
     }
-    await p.locator('nav a[href="#sources"]').click();
-    await p.locator('a[href="#origins"]').click();
+    await p.locator('nav a[href="/sources"]').click();
+    await p.locator('a[href="/origins"]').click();
     await p.locator(".history-pair summary").first().click();
     await shot("origins");
-    await p.locator('a[href="#sources"]').click();
+    await p.locator('a[href="/sources"]').click();
     await shot("sources");
     const checkContribution = async (name) => {
       const link = p.getByRole("link", { name, exact: true });
@@ -320,7 +321,7 @@ fs.mkdirSync(out, { recursive: true });
     await checkContribution("Contribute to Babel");
     await shot("sources-en");
     await act("pt");
-    await p.locator('nav a[href="#translations"]').click();
+    await p.locator('nav a[href="/"]').click();
     await p.setViewportSize({ width: 375, height: 812 });
     for (const k of [
       "hell",
@@ -396,9 +397,11 @@ fs.mkdirSync(out, { recursive: true });
       hasTouch: true,
     });
     await phone.goto(
-      (process.env.BABEL_URL ||
-        pathToFileURL(process.cwd() + "/public/index.html").href) +
-        "#manuscripts",
+      pageURL(
+        process.env.BABEL_URL ||
+          pathToFileURL(process.cwd() + "/public/index.html").href,
+        "/manuscripts",
+      ),
     );
     await phone.evaluate(() => document.fonts.ready);
     const slider = phone.locator(".folio input");
@@ -471,9 +474,9 @@ fs.mkdirSync(out, { recursive: true });
         await first.locator('[data-act="pt"]').click();
         await first.reload();
         assert.equal(await language(), "pt-BR");
-        await first.goto(home + "?lang=en#sources");
+        await first.goto(pageURL(home, "/sources", "en"));
         assert.equal(await language(), "en");
-        await first.goto(home + "?lang=pt#translations");
+        await first.goto(pageURL(home, "/", "pt"));
         assert.equal(await language(), "pt-BR");
         await first.locator('[data-act="en"]').click();
         if (process.env.BABEL_URL) {
@@ -482,7 +485,9 @@ fs.mkdirSync(out, { recursive: true });
         }
       }
       if (locale === "pt-PT") {
-        await first.goto(home + "?lang=pt&editions=pt&topic=metanoia");
+        await first.goto(
+          pageURL(home, "/translations/metanoia?editions=pt", "pt"),
+        );
         assert.equal(
           await first.locator('[data-act="column0"]').inputValue(),
           "PorAlmeida",

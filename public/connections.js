@@ -9,7 +9,7 @@ const ConnectionMap = (() => {
         name,
         new Promise((resolve, reject) => {
           const tag = document.createElement("script");
-          tag.src = name + ".js";
+          tag.src = Site.asset(name + ".js");
           tag.onload = resolve;
           tag.onerror = () => {
             files.delete(name);
@@ -23,7 +23,7 @@ const ConnectionMap = (() => {
   function pageHTML() {
     return `<section class="block connections">
       <div class="book-heading"><h1>${T("Bible cross-references", "Referências cruzadas")}</h1>
-      <a href="#books">← ${T("Book timeline", "Cronologia dos livros")}</a></div>
+      <a href="/books">← ${T("Book timeline", "Cronologia dos livros")}</a></div>
       ${subviews(false)}
       <p class="lead">${T("Select an arc to read the linked passages. Longer arcs connect chapters farther apart in the Bible.", "Selecione um arco para ler as passagens. Arcos maiores ligam capítulos mais distantes na Bíblia.")}</p>
       <div id="map-body" aria-busy="true">${T("Loading references…", "Carregando referências…")}</div>
@@ -123,8 +123,11 @@ const ConnectionMap = (() => {
       : data.lengths[ch];
   }
   function parseFilters() {
-    const [, key, chapter, verse, other, index] = location.hash.split("/");
-    const [, , , , , , rating, year] = location.hash.split("/");
+    const key = Site.parts()[1];
+    const q = Site.params();
+    const [chapter, verse, other, index, rating, year] = Site.filters.map((k) =>
+      q.get(k),
+    );
     const level = /^[1-6]$/.test(rating) ? +rating : -1;
     const until = cutoffs.includes(+year) ? +year : -1;
     const book = data.order.indexOf(key),
@@ -155,7 +158,6 @@ const ConnectionMap = (() => {
   function saveFilters() {
     const { book, ch, v, dest, pos } = view;
     const tokens = [
-      "#connections",
       data.order[book] || "",
       ch < 0 ? "" : ch - data.bookStart[book] + 1,
       v < 0 ? "" : v - data.starts[ch] + 1,
@@ -164,12 +166,8 @@ const ConnectionMap = (() => {
       view.level < 0 ? "" : view.level,
       view.until === -1 ? "" : view.until,
     ];
-    const hash = tokens.join("/").replace(/\/+$/, "");
-    history.replaceState(
-      history.state,
-      "",
-      hash === "#connections" ? "#connections/all" : hash,
-    );
+    Site.write(Site.map(...tokens), true);
+    updateMetadata();
   }
   const cutoffs = [-500, -300, -100, 50, 70, 100, 120, 150, 200];
   const levels = () => [
@@ -309,7 +307,7 @@ const ConnectionMap = (() => {
         </div>
       </div>
       <figcaption><span>${T("Data", "Dados")} · ${out("https://www.openbible.info/labs/cross-references/", "OpenBible.info")} · CC BY 4.0</span>
-      <a href="assets/connections.png" download="Babel.png">${T("Download full chart", "Baixar mapa completo")} ↓</a></figcaption></figure>
+      <a href="${Site.asset("assets/connections.png")}" download="Babel.png">${T("Download full chart", "Baixar mapa completo")} ↓</a></figcaption></figure>
       <div id="map-reader"></div>`;
     body.setAttribute("aria-busy", "false");
     body.querySelectorAll(".map-filter select,.scope-filter select").forEach(
@@ -543,7 +541,13 @@ const ConnectionMap = (() => {
         book = bookOf(a);
       const read = document.createElement("a");
       read.className = "explore-link";
-      read.href = `#interpret/${data.order[book]}/${ch - data.bookStart[book] + 1}/${a - data.starts[ch] + 1}`;
+      read.href = Site.verse(
+        [
+          data.order[book],
+          ch - data.bookStart[book] + 1,
+          a - data.starts[ch] + 1,
+        ].join("."),
+      );
       read.textContent =
         T("Interpretations", "Interpretações") +
         (a === b ? "" : " · " + ref(a)) +

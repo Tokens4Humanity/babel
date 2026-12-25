@@ -23,6 +23,12 @@ Lead each history view with a question and two concise, dated readings. Use **Be
 
 Use the [shared timeline](public/history.js) and put the full passage, source links and alternative readings under **Evidence and sources**. The [comparisons](data/history-pairs.json) point to the source records by ID. Keep the pairs in order of the later record and check both sort directions, both themes and narrow screens with [the history tests](tests/timelines.cjs).
 
+## Keep pages discoverable
+
+Use a permanent path for each research page. Reserve fragments for destinations within a page. Describe the specific subject and evidence in the title and description. Follow the [Babel indexing skill](.agents/skills/babel-indexing/SKILL.md) and [release notes](docs/DEPLOYMENT.md#page-indexing).
+
+On a fresh clone, run `git config --local core.hooksPath .githooks` to check staged files before every commit. If you already use custom hooks, call `.githooks/pre-commit` from your existing hook. GitHub also runs the checks on pushes and pull requests.
+
 ## Change the project
 
 Fork the repository, create a branch, and open a pull request describing what you changed and how you checked it. Small corrections are welcome.
@@ -47,6 +53,8 @@ Run these commands from the repository root after changing editorial data.
 ~~~sh
 python3 scripts/bundle.py
 python3 tests/check.py
+node scripts/pages.mjs
+node scripts/pages.mjs --check
 ~~~
 
 Commit the regenerated public/library.js with its inputs. For changes to passages or alignments, first [rerun the analysis](README.md#reproduce-the-research). Update the sample checks when extending coverage. For interface changes, test the affected interactions and attach desktop and phone screenshots. You can open public/index.html directly without Cloudflare access.

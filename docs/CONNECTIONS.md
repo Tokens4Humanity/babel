@@ -1,6 +1,6 @@
 # Bible cross-references
 
-[Explore the map](https://babel.tokens4humanity.com/#connections) · [Genesis 1:1 and John 1:1–3](https://babel.tokens4humanity.com/#connections/gen/1/1/john) · [Download the full chart](../public/assets/connections.png)
+[Explore the map](https://babel.tokens4humanity.com/connections) · [Genesis 1:1 and John 1:1–3](https://babel.tokens4humanity.com/connections/gen?chapter=1&verse=1&to=john) · [Download the full chart](../public/assets/connections.png)
 
 ## Two different datasets
 
@@ -26,7 +26,7 @@ One-way entries in the index can be misleading. Of 31,116 single-verse links fro
 2. Connect the centres of the source and first target chapters with a semicircle. Its radius is half their separation. Color interpolates across a spectral palette by absolute chapter distance. A same-chapter link receives a minimum radius so it can be seen. Ranges stay intact in the reader, even across books.
 3. The rows occupy 143,180 distinct unordered chapter pairs. At each pair, the renderer raises the number of overlapping links to the power 0.9 and accumulates their light. Tone mapping keeps crowded intersections visible. Filters adjust exposure for legibility. Brightness cannot be used to compare counts across views.
 4. For a reciprocal pair, either starting point finds the same result. Only a documented citation receives an arrow from the citing text toward its source. Unresolved pairs default to collection order. The reader sorts by the matching verse and then by its descending vote score. Votes do not determine the geometry. Clicking an overlapping curve opens the first matching record in this order. Use filters and the arrows to reach other rows. Selecting a chapter bar limits the source chapter. The destination filter uses the first verse of the target range.
-5. The URL fragment stores the source book, chapter, verse, destination book and optional zero-based position in the filtered ordering. Empty fields mean all. Positions are specific to the snapshot. For a durable citation, include both verse addresses and the snapshot date.
+5. The URL path identifies the source book. Query parameters store chapter, verse, destination book, optional zero-based position, classification and date filter. Omitted filters mean all. Positions are specific to the snapshot. For a durable citation, include both verse addresses and the snapshot date.
 
 ## Reading editions
 
@@ -46,6 +46,6 @@ The [rasterizer](../public/arcs.js) powers both the interactive canvas and the 3
 
 The [first review](../data/relations.json) classifies 51 pairs. Each has a reason and a source. The starting view shows every link. Individual filters show 37 explicit quotations (A) and three strong parallels (B). Further filters show three possible allusions (C), four links through a person or event (D), and four thematic links (E). These categories describe the relationship. No numerical probability is implied. Selections favor conspicuous examples and cannot estimate proportions across the entire corpus.
 
-Direction and classification have independent evidence. The 76 directed citation checks can overlap the 51 reviewed pairs. They must never be added as independent discoveries. Open [the entire archive](https://babel.tokens4humanity.com/#connections/all) for the broadest view. Legacy links to a specific passage also include unclassified matches. A filtered URL can append a class code and signed year to the five fields described above.
+Direction and classification have independent evidence. The 76 directed citation checks can overlap the 51 reviewed pairs. They must never be added as independent discoveries. Open [the entire archive](https://babel.tokens4humanity.com/connections) for the broadest view. Legacy links to a specific passage also include unclassified matches. A filtered URL can append a class code and signed year to the five fields described above.
 
 The optional year filter compares the upper end of each book’s [estimated composition interval](CHRONOLOGY.md) with the selected year. It cannot date an individual sentence, prove that a copy circulated in that year, or date a relationship recognized by a later reader.
