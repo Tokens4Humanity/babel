@@ -48,6 +48,16 @@ fs.mkdirSync(out, { recursive: true });
       await top();
     };
     await shot("front");
+    // On phones, collapsing browser chrome can fire many resize events.
+    const firstColumn = p.locator("select[data-act=column0]");
+    const priorEdition = await firstColumn.inputValue();
+    await p.evaluate(() => {
+      for (let i = 0; i < 20; i++) window.dispatchEvent(new Event("resize"));
+    });
+    await firstColumn.selectOption({ index: 1 });
+    await firstColumn.selectOption(priorEdition);
+    assert.equal(await p.locator(".series select[data-act=series]").count(), 1);
+    assert.equal(await p.locator(".diagram").count(), 1);
     assert.deepEqual(await p.locator(".concepts button").allTextContents(), [
       "Hell",
       "Repentance",

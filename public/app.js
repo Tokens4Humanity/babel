@@ -277,9 +277,7 @@ function nav() {
   document.title = "Babel · " + (pages[current] || pages.translations);
 }
 const displayTerm = (p) => (pt && p.roman === "Gehenna" ? "Geena" : p.roman);
-function diagram() {
-  const mixed = rows().some((p) => p.source === "WLC");
-  const opts = Object.fromEntries(series().map((e) => [e, E[e][0]]));
+function editionSelector() {
   return (
     '<div class="series">' +
     pick(
@@ -293,7 +291,14 @@ function diagram() {
     (pt && seriesId === "en"
       ? "<span>Tradução livre acima do termo inglês</span>"
       : "") +
-    '</div><div class="diagram' +
+    "</div>"
+  );
+}
+function diagram() {
+  const mixed = rows().some((p) => p.source === "WLC");
+  const opts = Object.fromEntries(series().map((e) => [e, E[e][0]]));
+  return (
+    '<div class="diagram' +
     (cols.length === 4 ? " four" : "") +
     '"><div class="grid heads"><div><div class="pick">' +
     T("Source terms", "Termos") +
@@ -889,6 +894,7 @@ function translations() {
         ) +
         " →</a>"
       : "") +
+    editionSelector() +
     diagram() +
     '<div id="compare">' +
     compare() +
