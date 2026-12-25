@@ -29,10 +29,18 @@ def build():
         for row in db[key]:
             assert all(row[field][lang].strip() for lang in ('en','pt') for field in fields)
             assert row['sources'] and all(s['url'].startswith('https://') and s['title'] for s in row['sources'])
+    events = db['church-history']
+    assert len({e['id'] for e in events}) == len(events)
+    for e in events:
+        assert e['topic'] in ('bishops', 'east', 'pope', 'missions', 'participation')
+        for side in ('before', 'after'):
+            assert all(e[side+field][lang].strip() for lang in ('en','pt') for field in ('Date','Lead',''))
+    assert len({r['step'] for r in db['rites']}) == len(db['rites'])
     for r in db['rites']:
         assert r['sources'] and r['lines'] and 1<=r['part']<=4
         for role,words in r['lines']+r['before']:
-            assert role in ('Priest','People','Reader','Deacon','All','Server','Communicant','Minister') and 0<len(words)<=360
+            assert role in ('Priest','People','Reader','Deacon','All','Server','Communicant','Minister') and all(0<len(part.strip())<=360 for part in words.splitlines())
+        assert all(w.endswith(('.', '?', '!')) or (r['step']==37 and w.endswith(':')) for _,w in r['lines']), r['step']
     for r in db['mass-comparisons']:
         assert all(r[k]['words'] and r[k]['url'].startswith('https://') for k in ('before','after'))
     books = set(db['books-ot']) | set(db['books-nt'])

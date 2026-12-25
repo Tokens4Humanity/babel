@@ -18,7 +18,7 @@ The [Authors index](https://babel.tokens4humanity.com/#authors) under Books sepa
 
 The [Interpretations view](https://babel.tokens4humanity.com/#interpret) in Cross-references finds a verse by address or phrase. Five initial discussions compare community readings, with links to each argument and its votes.
 
-[Church](https://babel.tokens4humanity.com/#church) connects 6,173 indexed people across six continents and central offices. Explore a diocese, open a career record or compare [personnel changes](https://babel.tokens4humanity.com/#church/changes) with their dated notices. The [world directory](https://babel.tokens4humanity.com/#church/world) indexes jurisdictions separately. [Sources and coverage](docs/CHURCH.md)
+[Church](https://babel.tokens4humanity.com/#church) connects 6,173 indexed people across six continents and central offices. Explore a diocese, open a career record or compare [personnel changes](https://babel.tokens4humanity.com/#church/changes) with their dated notices. Chart search also covers the [world directory](https://babel.tokens4humanity.com/#church/world). [History](https://babel.tokens4humanity.com/#church/history) compares dated accounts of how the Church made decisions and who held authority. [Sources and coverage](docs/CHURCH.md)
 
 [Prayers](https://babel.tokens4humanity.com/#prayers) compares early witnesses, authorship, use and revisions across ten prayers, creeds and devotions.
 

@@ -67,7 +67,7 @@ const home =
         waitUntil: "domcontentloaded",
       });
       await p.waitForSelector(".org-pope");
-      assert.equal(await p.locator(".org-head").count(), 7);
+      assert.equal(await p.locator(".org-head").count(), 8);
       assert.equal(
         await p.locator("#num-names").textContent(),
         lang === "pt" ? "6.173" : "6,173",
@@ -102,6 +102,38 @@ const home =
       await p.fill("#notice-q", "DesPres");
       await p.locator(".notice-row").first().waitFor();
       await shot("transfer");
+      await click("church");
+      assert.equal(await p.locator(".church-page .reading-tabs a").count(), 3);
+      await p.locator(".org-search input").fill("sao joao da boa vista");
+      await p.locator('#org-matches a[href="#church/see/1534"]').waitFor();
+      await p.locator(".org-search input").fill("");
+      await p.locator('[data-branch="east"]').first().click();
+      await shot("eastern");
+      assert.equal(
+        await p.locator('#org-sheet [data-branch^="east-"]').count(),
+        23,
+      );
+      await p
+        .locator('#org-sheet [data-branch="east-ukrainian"]')
+        .first()
+        .click();
+      await p.locator("#org-record summary").click();
+      await shot("easternrecord");
+      await go("church/chart/counsel");
+      await p.locator("#org-record summary").waitFor();
+      assert.equal(await p.locator("#org-record p").count(), 3);
+      await shot("advisory");
+      await go("church/chart/curia");
+      assert.equal(
+        await p.locator('#org-sheet button[data-branch^="office"]').count(),
+        26,
+      );
+      await p
+        .locator('#org-sheet button[data-branch="office0"]')
+        .first()
+        .click();
+      await p.locator("#org-record summary").click();
+      await shot("curiarecord");
       await click("church/world");
       await p.selectOption("#region", "South America");
       await p.fill("#directory", "sao joao da boa vista");
@@ -113,14 +145,27 @@ const home =
         ["curia", 26],
         ["east", 23],
       ]) {
-        await click("church/" + name);
+        await go("church/" + name);
         await p.locator(".office summary").first().click();
         assert.equal(await p.locator(".office").count(), count);
         await shot(name);
       }
       await click("church/history");
-      assert.equal(await p.locator(".entry").count(), 20);
+      assert.equal(await p.locator(".church-change").count(), 20);
+      assert.equal(await p.locator(".stage").count(), 40);
       await shot("churchhistory");
+      await p.selectOption("#history-topic", "pope");
+      assert.equal(await p.locator(".church-change").count(), 3);
+      await p.locator("#change-pope-election summary").click();
+      await shot("election");
+      await p.selectOption("#history-order", "new");
+      assert.equal(
+        await p.locator(".church-change").first().getAttribute("id"),
+        "change-infallibility",
+      );
+      await p.locator("#theme-switch").click();
+      await shot("historyfilter");
+      await p.locator("#theme-switch").click();
       await click("prayers");
       await p.locator(".prayer-origin").waitFor();
       await shot("prayer");

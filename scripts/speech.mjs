@@ -5,15 +5,18 @@ import comparisons from "../data/mass-comparisons.json" with { type: "json" };
 const lines = new Map();
 for (const r of rites)
   for (const version of ["lines", "before"])
-    r[version].forEach((line, i) =>
-      lines.set("rite-" + r.step + "-" + version + "-" + i, line),
-    );
+    r[version].forEach(([role, words], i) => {
+      const id = "rite-" + r.step + "-" + version + "-" + i;
+      words
+        .split("\n")
+        .forEach((part, j) => lines.set(j ? id + "-" + j : id, [role, part]));
+    });
 for (const r of comparisons)
   for (const side of ["before", "after"])
     lines.set(r.id + "-" + side, [r[side].role, r[side].words]);
 const roles = {
   Priest: "cedar",
-  Deacon: "ash",
+  Deacon: "echo",
   Reader: "marin",
   Minister: "cedar",
   Server: "echo",
@@ -81,7 +84,7 @@ async function speak(key, voice, words, role) {
       role === "Priest"
         ? "A solemn, warm priest speaking to a congregation."
         : role === "Deacon"
-          ? "A deacon speaking clearly."
+          ? "A deacon reading to a small parish in a warm, natural speaking voice. Measured, unforced, with gentle emphasis and no dramatic pauses."
           : "One calm voice taking part in a spoken Mass.";
     send({
       type: "session.update",
@@ -111,11 +114,12 @@ async function speak(key, voice, words, role) {
     send({ type: "response.create" });
   });
 }
-const result = (data, status = 200) =>
+const result = (data, status = 200, timing = "") =>
   Response.json(data, {
     status,
     headers: {
       "Cache-Control": "no-store",
+      ...(timing ? { "Server-Timing": timing } : {}),
       "X-Content-Type-Options": "nosniff",
       "Cross-Origin-Resource-Policy": "same-origin",
     },
@@ -135,36 +139,50 @@ export async function speech(request, env) {
   if (!env.OPENROUTER_API_KEY || !env.VOICE_LIMIT || !env.VOICE_TOTAL)
     return result({}, 503);
   const [role, words] = line,
-    voices = roles[role] ? [roles[role]] : ["echo", "marin"];
+    voices = roles[role] ? [roles[role]] : ["verse", "marin"];
   const ip = request.headers.get("CF-Connecting-IP") || "unknown";
   if (
     !(await env.VOICE_LIMIT.limit({ key: ip })).success ||
     !(await env.VOICE_TOTAL.limit({ key: "speech" })).success
   )
     return result({}, 429);
-  try {
-    const tracks = await Promise.allSettled(
-      voices.map((v) => speak(env.OPENROUTER_API_KEY, v, words, role)),
-    );
-    const pcm = tracks
-      .filter((t) => t.status === "fulfilled")
-      .map((t) => t.value);
-    if (!pcm.length) {
-      const reason = tracks[0].reason?.message || "";
-      return result(
-        {
-          error:
-            /^(upstream-\d+|provider|mismatch|closed|timeout|incomplete|connection|size|format)$/.test(
-              reason,
-            )
-              ? reason
-              : "unavailable",
-        },
-        502,
-      );
+  const start = Date.now();
+  // A transient failure in one part must not regenerate its successful partner.
+  const take = async (voice) => {
+    try {
+      return await speak(env.OPENROUTER_API_KEY, voice, words, role);
+    } catch (e) {
+      if (
+        !/^(upstream-(429|5\d\d)|connection|closed|mismatch|provider|incomplete)$/.test(
+          e.message,
+        ) ||
+        request.signal.aborted
+      )
+        throw e;
+      if (e.message === "upstream-429")
+        await new Promise((resolve) => setTimeout(resolve, 750));
+      return speak(env.OPENROUTER_API_KEY, voice, words, role);
     }
-    return result({ pcm, group: voices.length > 1, rate: 24000 });
-  } catch {
-    return result({ error: "unavailable" }, 502);
+  };
+  try {
+    const pcm = await Promise.all(voices.map(take));
+    return result(
+      { pcm, group: pcm.length === 2, rate: 24000 },
+      200,
+      "generation;dur=" + (Date.now() - start),
+    );
+  } catch (e) {
+    const reason = e.message;
+    return result(
+      {
+        error:
+          /^(upstream-\d+|provider|mismatch|closed|timeout|incomplete|connection|size|format)$/.test(
+            reason,
+          )
+            ? reason
+            : "unavailable",
+      },
+      reason === "upstream-429" ? 429 : 502,
+    );
   }
 }

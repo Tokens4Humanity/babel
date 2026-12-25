@@ -108,13 +108,13 @@ const MassAudio = (() => {
     return maps;
   }
   // Overlap-add at matching waveform phases. Every voice reaches the same end.
-  function fit(a, n, rate, map) {
+  function fit(a, n, map) {
     if (n < 1800) return a;
     const hop = 480,
       y = new Float32Array(n + hop * 2);
     for (let i = 0; i < n; i += hop) {
       const center = Math.min(
-        a.length - 2 * hop - 35,
+        a.length - 2 * hop,
         map?.[i / hop] ?? Math.round((i * a.length) / n),
       );
       let start = Math.max(0, center),
@@ -122,13 +122,13 @@ const MassAudio = (() => {
       if (i)
         for (
           let k = Math.max(0, center - 144);
-          k < Math.min(a.length - hop * 2 - 35, center + 144);
+          k < Math.min(a.length - hop * 2, center + 144);
           k += 3
         ) {
           let dot = 0,
             power = 0.00001;
           for (let j = 0; j < hop; j += 8) {
-            const x = a[k + Math.floor(j * rate)];
+            const x = a[k + j];
             dot += x * y[i + j];
             power += x * x;
           }
@@ -139,10 +139,7 @@ const MassAudio = (() => {
           }
         }
       for (let j = 0; j < 2 * hop; j++) {
-        const pos = start + j * rate,
-          lo = Math.floor(pos),
-          frac = pos - lo;
-        const v = (a[lo] || 0) * (1 - frac) + (a[lo + 1] || 0) * frac,
+        const v = a[start + j] || 0,
           w = Math.min(1, j / hop);
         y[i + j] = y[i + j] * (1 - w) + v * w;
       }
@@ -156,30 +153,14 @@ const MassAudio = (() => {
     );
     const maps = timing(voices, n);
     const channels = [new Float32Array(n + 400), new Float32Array(n + 400)];
-    // All offsets below 13 ms, with a dry center and no delayed room reflections.
-    const cast = data.group
-      ? [
-          [1, 0, -0.12, 1],
-          [1, 55, 0.12, 1],
-          [0.975, 92, -0.6, 0.38],
-          [1.028, 156, 0.65, 0.38],
-          [1.014, 240, 0.42, 0.33],
-          [0.986, 193, -0.4, 0.33],
-          [1.032, 288, -0.72, 0.24],
-          [0.971, 128, 0.7, 0.24],
-          [0.946, 176, -0.5, 0.47],
-          [1.052, 214, 0.42, 0.47],
-          [1.046, 272, 0.55, 0.44],
-          [0.939, 85, -0.6, 0.44],
-        ]
-      : [[1, 0, 0, 1]];
-    cast.forEach(([rate, offset, pan, gain], i) => {
-      const a = voices[i % voices.length];
-      const track = data.group ? fit(a, n, rate, maps[i % voices.length]) : a;
+    // Use each real-time take once. Both start together at their original pitch.
+    voices.forEach((voice, i) => {
+      const pair = voices.length === 2;
+      const track = pair ? fit(voice, n, maps[i]) : voice;
+      const pan = pair ? (i ? 0.19 : -0.19) : 0;
       channels.forEach((c, j) => {
-        const weight = gain * Math.sqrt(1 + (j ? pan : -pan));
-        for (let k = 0; k < track.length; k++)
-          c[k + offset] += track[k] * weight;
+        const weight = Math.sqrt(1 + (j ? pan : -pan));
+        for (let k = 0; k < track.length; k++) c[k] += track[k] * weight;
       });
     });
     let peak = 0.001,
@@ -202,20 +183,30 @@ const MassAudio = (() => {
     const live = $("#speech-status");
     if (live) live.textContent = "";
   }
-  async function request(id, signal, retried = false) {
+  // Only keep verified audio in the open page. Bound memory on phones.
+  const heard = new Map();
+  let seconds = 0;
+  async function request({ id, key }, signal) {
+    if (heard.has(key)) return heard.get(key);
     const r = await fetch("/api/speech/" + id, {
       method: "POST",
       headers: { "X-Babel-Speech": "1" },
       signal,
       cache: "no-store",
     });
-    if (r.status === 502 && !retried && !signal.aborted)
-      return request(id, signal, true);
     if (!r.ok) throw Error(String(r.status));
     const data = await r.json();
     const tracks = mix(data);
     const b = audio.createBuffer(2, tracks[0].length, data.rate);
     tracks.forEach((a, i) => b.copyToChannel(a, i));
+    if (signal.aborted) throw Error("cancelled");
+    seconds += b.duration;
+    heard.set(key, b);
+    while (seconds > 120 && heard.size) {
+      const oldest = heard.keys().next().value;
+      seconds -= heard.get(oldest).duration;
+      heard.delete(oldest);
+    }
     return b;
   }
   async function play(button, lines) {
@@ -229,32 +220,38 @@ const MassAudio = (() => {
       audio ??= new AudioContext();
       await audio.resume();
       if (session !== current) return;
-      const queue = new Map();
-      const load = (i) => {
-        if (i >= lines.length || queue.has(i)) return;
-        queue.set(
-          i,
-          request(lines[i].dataset.speech, current.controller.signal).catch(
-            (e) => e,
-          ),
-        );
-      };
-      for (let i = 0; i < lines.length; i++) {
-        load(i);
-        load(i + 1);
-        current.line = lines[i];
-        current.line.classList.add("speaking");
-        const bounds = current.line.getBoundingClientRect();
+      // A printed sentence can span several requests. A tap plays all of it.
+      const cues = lines.flatMap((line) =>
+        line
+          .querySelector("[data-words]")
+          .textContent.split("\n")
+          .map((part, j) => ({
+            line,
+            id: line.dataset.speech + (j ? "-" + j : ""),
+            key: line.dataset.role + "\n" + part,
+          })),
+      );
+      const load = (cue) =>
+        request(cue, current.controller.signal).catch((e) => e);
+      let ready = load(cues[0]);
+      for (let i = 0; i < cues.length; i++) {
+        const { line } = cues[i];
+        current.line = line;
+        line.classList.add("speaking");
+        const bounds = line.getBoundingClientRect();
         if (
           lines.length > 1 &&
           (bounds.top < 72 || bounds.bottom > innerHeight - 30)
         )
-          current.line.scrollIntoView({ block: "center", behavior: "smooth" });
+          line.scrollIntoView({ block: "center", behavior: "smooth" });
         live.textContent = T("Generating voice…", "Gerando voz…");
-        const buffer = await queue.get(i);
+        const buffer = await ready;
         if (session !== current) return;
         if (buffer instanceof Error) throw buffer;
-        queue.delete(i);
+        // Start the next request while this audio plays. Two duets at once
+        // could otherwise open four provider connections for one tap.
+        const next = cues[i + 1];
+        if (next) ready = load(next);
         const node = (current.source = audio.createBufferSource());
         node.buffer = buffer;
         node.connect(audio.destination);
@@ -266,7 +263,8 @@ const MassAudio = (() => {
         if (session !== current) return;
         current.line.classList.remove("speaking");
         current.source = null;
-        if (i < lines.length - 1) await new Promise((r) => setTimeout(r, 200));
+        if (next && next.line !== line)
+          await new Promise((r) => setTimeout(r, 200));
         if (session !== current) return;
       }
       stop();

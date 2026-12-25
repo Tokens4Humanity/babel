@@ -124,7 +124,7 @@ const short = {
   PorNVA: "NVA",
 };
 const compact = (ed) => short[ed] || ed;
-const palette = ["#244fbd", "#b64d1a", "#087967", "#834799", "#7d5321"];
+const palette = ["var(--river-1)", "var(--river-2)", "var(--river-3)", "var(--river-4)", "var(--river-5)"];
 const startTopic = query.get("topic");
 let concept = Object.hasOwn(texts(), startTopic) ? startTopic : "hell",
   row = concept === "hell" || concept === "metanoia" ? 1 : 0,
@@ -273,6 +273,7 @@ function nav() {
     btn("en", "EN", !pt) +
     "<span>/</span>" +
     btn("pt", "PT-BR", pt) +
+    Theme.control(T("Dark mode", "Modo escuro")) +
     "</div></div>";
   document.documentElement.lang = T("en", "pt-BR");
   document.title = "Babel · " + (pages[current] || pages.translations);
@@ -378,7 +379,7 @@ function draw() {
         c === 0
           ? displayTerm(ps[i])
           : (ps[i].terms[ed] || "—").replaceAll("|", " / ");
-      const color = ids.length === 1 ? palette[i] : "#17202e";
+      const color = ids.length === 1 ? palette[i] : "var(--ink)";
       const gloss =
         pt && db.series.en.editions.includes(ed) ? db.glosses[printed] : null;
       const modern = ps[i].prints[ed]?.modern;
@@ -746,10 +747,10 @@ function heatmap() {
               if (d == null) return "<td>—</td>";
               const amount = Math.min(1, d / 0.25);
               return (
-                '<td style="background:color-mix(in srgb,#2045aa ' +
+                '<td style="background:color-mix(in srgb,var(--blue) ' +
                 (5 + 92 * amount) +
-                "%,white);color:" +
-                (amount > 0.6 ? "white" : "#14254b") +
+                "%,var(--paper));color:" +
+                (amount > 0.54 ? "var(--paper)" : "var(--ink)") +
                 '"><button data-act="heat:' +
                 j +
                 ":" +
@@ -1428,6 +1429,7 @@ function refreshPair(scroll = false) {
   if (scroll) el.scrollIntoView({ block: "center" });
 }
 function change(a, value) {
+  if (a === "theme") return Theme.toggle();
   const [key, b, c] = a.split(":");
   if (key === "sortBooks") {
     const query = $("#find-book").value;

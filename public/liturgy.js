@@ -27,7 +27,7 @@ const Liturgy = (() => {
   const sound = () =>
     '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h4l5-4v14l-5-4H3zM16 8q4 4 0 8M19 5q7 7 0 14"/></svg>';
   function words(id, role, text) {
-    return `<button class="rite-line" data-speech="${id}"><span>${speaker(role)}</span><span>${text}</span>${sound()}</button>`;
+    return `<button class="rite-line" data-speech="${id}" data-role="${role}"><span>${speaker(role)}</span><span data-words>${text}</span>${sound()}</button>`;
   }
   const playlabel = () => T("Listen", "Ouvir");
   const box = (r, k) =>
@@ -95,7 +95,7 @@ const Liturgy = (() => {
     if (key === "preaching") body = events(db.homily);
     else if (key === "history") body = status + comparisons(id === "1844");
     else
-      body = `<p class="rite-context">${T("Roman Rite · Selected recurring lines in English. Readings and prayers for the day vary.", "Rito romano · Falas recorrentes em inglês. As leituras e orações do dia variam.")}</p>
+      body = `<p class="rite-context">${T("Roman Rite · Recurring prayers and responses in English. Readings and prayers for the day vary.", "Rito romano · Orações e respostas recorrentes em inglês. As leituras e orações do dia variam.")}</p>
  <div class="part-links">${parts.map((n, i) => `<button data-jump="${i + 1}">${n} ↓</button>`).join("")}</div>${status}
  ${parts
    .map(

@@ -33,9 +33,15 @@ const home =
       await p.goto(home + "?lang=" + lang + "#homily");
       await p.waitForSelector(".ritual");
       await shot("homily");
-      assert.equal(await p.locator(".rite-current [data-speech]").count(), 81);
-      assert.equal(await p.locator(".ritual").count(), 35);
-      assert.equal(await p.locator(".rite-earlier [data-speech]").count(), 43);
+      assert.equal(await p.locator(".rite-current [data-speech]").count(), 88);
+      assert.equal(await p.locator(".ritual").count(), 37);
+      assert.equal(await p.locator(".rite-earlier [data-speech]").count(), 45);
+      const bread = p.locator('[data-speech="rite-32-lines-0"]');
+      const wine = p.locator('[data-speech="rite-32-lines-1"]');
+      assert.match(await bread.textContent(), /given up for you\.$/);
+      assert.match(await wine.textContent(), /eternal covenant.*Do this in memory of me\.$/);
+      await bread.evaluate(e => e.scrollIntoView({block:"center"}));
+      await shot("consecration");
       await p
         .locator(".rite-meta details:not(.citations) summary")
         .nth(1)

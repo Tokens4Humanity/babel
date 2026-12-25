@@ -151,16 +151,86 @@ const Church = (() => {
  ${refs(roles().atl.sources.slice(1, 2))}${attributions()}`;
   }
 
+  function historyView() {
+    const topics = {
+      all: T("All topics", "Todos os temas"),
+      bishops: T("Local bishops", "Bispos locais"),
+      pope: T("Papal authority", "Autoridade papal"),
+      east: T("East & West", "Oriente e Ocidente"),
+      missions: T("Missions & empire", "Missões e império"),
+      participation: T("Participation", "Participação"),
+    };
+    const topic = route()[1];
+    return `<div class="history-tools">
+      <select id="history-topic" aria-label="${T("Topic", "Tema")}">${Object.entries(
+        topics,
+      )
+        .map(
+          ([id, label]) =>
+            `<option value="${id}" ${topic === id ? "selected" : ""}>${label}</option>`,
+        )
+        .join("")}</select>
+      <select id="history-order" aria-label="${T("Sort by later date", "Ordem pela data mais recente de cada par")}"><option value="old">${T("Oldest first", "Mais antigos")}</option><option value="new" ${route()[2] === "new" ? "selected" : ""}>${T("Newest first", "Mais recentes")}</option></select>
+    </div><div id="church-timeline"></div>`;
+  }
+  function comparison(e) {
+    const labels = e.contrast
+      ? [
+          T("Earlier account", "Registro anterior"),
+          T("Later account", "Registro posterior"),
+        ]
+      : [T("Before", "Antes"), T("After", "Depois")];
+    const branch = {
+      curia: T("Roman Curia", "Cúria Romana"),
+      counsel: T("Advisory bodies", "Órgãos consultivos"),
+      cardinals: T("College of Cardinals", "Colégio Cardinalício"),
+      east: T("Eastern Churches", "Igrejas orientais"),
+    }[e.chart];
+    return `<article class="church-change" id="change-${e.id}">
+      <h2>${tr(e.title)}</h2>
+      <div class="then-now">${["before", "after"]
+        .map(
+          (side, i) => `<div class="stage">
+        <div class="moment">${labels[i]} · ${tr(e[side + "Date"])}</div>
+        <h3>${tr(e[side + "Lead"])}</h3>
+        <p>${tr(e[side])}</p>
+      </div>`,
+        )
+        .join("")}</div>
+      <details><summary>${T("Evidence and sources", "Evidências e fontes")}</summary><p>${tr(e.text)}</p>${refs(e.sources)}
+        ${branch ? `<a class="today" href="#church/chart/${e.chart}">${T("In today’s chart", "No organograma atual")} · ${branch} →</a>` : ""}
+      </details>
+    </article>`;
+  }
+  function bindHistory() {
+    const topic = $("#history-topic"),
+      order = $("#history-order");
+    function show() {
+      const pairs = records("history").filter(
+        (e) => topic.value === "all" || e.topic === topic.value,
+      );
+      if (order.value === "new") pairs.reverse();
+      $("#church-timeline").innerHTML = pairs.map(comparison).join("");
+    }
+    topic.onchange = order.onchange = () => {
+      const suffix =
+        order.value === "new"
+          ? "/" + topic.value + "/new"
+          : topic.value === "all"
+            ? ""
+            : "/" + topic.value;
+      history.replaceState(history.state, "", "#church/history" + suffix);
+      show();
+    };
+    show();
+  }
+
   function html() {
     const [view, id] = route(),
       p = parishes().find((x) => x.id === id);
     const tabsList = [
       ["", T("Organization", "Organização")],
       ["changes", T("Personnel changes", "Movimentações")],
-      ["world", T("Directory", "Diretório")],
-      ["curia", T("Curia", "Cúria")],
-      ["counsel", T("Advisory bodies", "Consulta")],
-      ["east", T("Eastern Churches", "Igrejas orientais")],
       ["history", T("History", "História")],
     ];
     const content = new Map([
@@ -185,7 +255,7 @@ const Church = (() => {
           directoryNote() +
           search(T("Office or name", "Órgão ou nome")),
       ],
-      ["history", () => Liturgy.events(records("history"))],
+      ["history", historyView],
       [
         "east",
         () =>
@@ -206,14 +276,14 @@ const Church = (() => {
             : world(),
       ],
     ]);
-    const active =
-      view === "see" ? "world" : tabsList.find(([k]) => k === view)?.[0] || "";
-    return `<section class="block liturgy faith ${["", "chart", "changes", undefined].includes(view) ? "org-page" : ""}"><h1>${T("The Catholic Church", "A Igreja Católica")}</h1>${tabs("church", tabsList, active)}
+    const active = tabsList.find(([k]) => k === view)?.[0] || "";
+    return `<section class="block liturgy faith church-page ${["", "chart", "changes", undefined].includes(view) ? "org-page" : ""}"><h1>${T("The Catholic Church", "A Igreja Católica")}</h1>${tabs("church", tabsList, active)}
  ${view !== "chart" && active === "" && content.has(view) ? `<p><a href="#church">← ${tabsList[0][1]}</a></p>` : ""}
  ${(content.get(view) || overview)()}</section>`;
   }
   function bind() {
     if ($("#organization")) return Organization.bind();
+    if ($("#church-timeline")) return bindHistory();
     const input = $("#directory");
     if (!input) return;
     const [view, id] = route(),
@@ -321,5 +391,5 @@ const Church = (() => {
     },
     true,
   );
-  return { prayers, html, bind, photo, profile, ministryName };
+  return { prayers, html, bind, photo, profile, ministryName, region };
 })();

@@ -8,6 +8,16 @@ The chart groups people by location and ministry to help readers find them. A re
 
 The [Curia selection](../data/curia.json) covers the Secretariat of State, 16 dicasteries, three bodies for justice, four economic bodies and two other offices. The named person holds the role printed beside the name. The [Eastern Churches](../data/east.json) have distinct traditions and arrangements for self-government. The conventional 23 entries include complicated cases, especially the Ruthenian jurisdictions and Croatia and Serbia. Latin rules cannot simply be projected onto them. The [historical timeline](../data/church-history.json) selects examples of institutional change. A later legal text cannot by itself establish practice in an earlier century.
 
+The chart search includes geographic index entries alongside named officeholders. A result in the geographic index links to its own record. Eastern Catholic Churches form a separate branch by liturgical tradition, without assigning people by country. Open the Curia and its offices or the advisory bodies for responsibilities and sources. The previous directory, Curia, advisory and Eastern Church links remain available.
+
+## Comparing institutional changes
+
+[History](https://babel.tokens4humanity.com/#church/history) groups the evidence into dated pairs. Choose a topic and sort by the later record. Each comparison gives a short answer on either side. Expand the evidence for scope, exceptions and direct links. [Papal authority](https://babel.tokens4humanity.com/#church/history/pope) includes the different roles the decrees of 1059 and 1179 assign to the cardinals. [Participation](https://babel.tokens4humanity.com/#church/history/participation) includes the 2017 change to canon 838 on liturgical translations.
+
+An earlier account and a later account may concern different communities or kinds of evidence. A letter addressed to one city and a rule written in another cannot establish a date of universal transition. A council can affirm existing practice. Its date alone does not date the origin or enforcement of the practice. The comparison with a present-day chart branch is for navigation only.
+
+For a new [record](../data/church-history.json), give both dated accounts, short findings, context and section-level citations. Use `contrast` for comparisons where the earlier account cannot establish a prior general rule. Insert the pair in order by the later date. Rebuild the catalog to include the sources.
+
 ## Whom the counts include
 
 The [2024 statistical yearbook summarized by Vatican News](https://www.vaticannews.va/en/vatican-city/news/2026-03/new-data-from-annuario-pontificio-2026-shows-catholics-growing.html) reports **4,464,622 pastoral workers worldwide**, including **465,048 clerics**. The clergy figure comprises 5,525 bishops, 407,421 priests and 52,102 permanent deacons. The broader workforce includes catechists, lay missionaries and members of religious communities. The year refers to the reporting period, although the figures appeared in 2026. Neither number is a count of salaried employees or of all Catholics.

@@ -1,6 +1,10 @@
 import assert from "node:assert/strict";
 import { speech } from "../scripts/speech.mjs";
-let calls = 0;
+let calls = 0,
+  mismatch = "",
+  badTake = "";
+const voices = [],
+  scripts = [];
 const env = {
   OPENROUTER_API_KEY: "fake",
   VOICE_LIMIT: { limit: async () => ({ success: true }) },
@@ -22,6 +26,7 @@ global.fetch = async (url, options) => {
   assert.equal(options.headers.Authorization, "Bearer fake");
   calls++;
   const listeners = {};
+  let voice, words;
   return {
     webSocket: {
       addEventListener(k, f) {
@@ -31,12 +36,26 @@ global.fetch = async (url, options) => {
       close() {},
       send(text) {
         const event = JSON.parse(text);
+        if (event.type === "session.update") {
+          voice = event.session.audio.output.voice;
+          voices.push(voice);
+        }
+        if (event.type === "conversation.item.create") {
+          words = event.item.content[0].text;
+          scripts.push(words);
+        }
         if (event.type === "response.create") {
+          if (badTake === voice) {
+            badTake = "";
+            return listeners.message({
+              data: JSON.stringify({ type: "error" }),
+            });
+          }
           for (const e of [
             { type: "response.output_audio.delta", delta: "AAAA" },
             {
               type: "response.output_audio_transcript.done",
-              transcript: "And with your spirit.",
+              transcript: mismatch || words,
             },
             { type: "response.done", response: { status: "completed" } },
           ])
@@ -80,6 +99,27 @@ const res = await speech(request(line), env);
 assert.equal(res.status, 200);
 assert.equal(res.headers.get("cache-control"), "no-store");
 assert.equal((await res.json()).pcm.length, 2);
-assert.equal((await speech(request("rite-3-lines-0"), env)).status, 502);
-assert.equal(calls, 3);
-console.log("Live voice guard, transcript and group checks passed");
+assert.deepEqual(voices, ["verse", "marin"]);
+badTake = "marin";
+const retried = await speech(request(line), env);
+assert.equal((await retried.json()).pcm.length, 2);
+assert.deepEqual(voices.slice(2), ["verse", "marin", "marin"]);
+assert.equal(calls, 5);
+for (const [id, voice, end] of [
+  ["rite-32-lines-0", "cedar", /given up for you\.$/],
+  ["rite-32-lines-1", "cedar", /Do this in memory of me\.$/],
+  ["rite-40-lines-0", "echo", /peace\.$/],
+  ["rite-19-lines-0-1", "marin", /living and the dead\.$/],
+]) {
+  const res = await speech(request(id), env);
+  assert.equal(res.status, 200);
+  assert.match(res.headers.get("server-timing"), /generation;dur=/);
+  assert.equal(voices.at(-1), voice);
+  assert.match(scripts.at(-1), end);
+}
+mismatch = "Take this, all of you, and eat of it,";
+assert.equal((await speech(request("rite-32-lines-0"), env)).status, 502);
+assert.equal((await speech(request("rite-19-lines-0-2"), env)).status, 404);
+console.log(
+  "Live voice guard, transcript, complete sentences and duet retries passed",
+);

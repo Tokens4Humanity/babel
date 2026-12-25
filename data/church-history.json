@@ -1,16 +1,39 @@
 [
   {
-    "date": {
+    "id": "overseers",
+    "topic": "bishops",
+    "title": {
+      "en": "Who led the local church?",
+      "pt": "Quem liderava a comunidade local?"
+    },
+    "contrast": true,
+    "beforeDate": {
       "en": "1st century",
       "pt": "Século I"
     },
-    "title": {
-      "en": "Several overseers in Philippi",
-      "pt": "Vários responsáveis em Filipos"
+    "beforeLead": {
+      "en": "Several overseers",
+      "pt": "Vários supervisores"
+    },
+    "before": {
+      "en": "Paul greets several overseers in Philippi. He leaves their duties unspecified.",
+      "pt": "Paulo saúda vários supervisores em Filipos, sem detalhar as funções de cada um."
+    },
+    "afterDate": {
+      "en": "Early 2nd century",
+      "pt": "Início do século II"
+    },
+    "afterLead": {
+      "en": "One bishop",
+      "pt": "Um bispo"
+    },
+    "after": {
+      "en": "Writing to Smyrna, Ignatius says the bishop or his delegate must preside at the Eucharist.",
+      "pt": "Ao escrever a Esmirna, Inácio diz que o bispo ou seu delegado deve presidir a Eucaristia."
     },
     "text": {
-      "en": "Paul greets the whole assembly at Philippi, including several overseers and ministers. The Greek word episkopos later came to designate the bishop who headed a local church. The plural here leaves open how these people divided their work.",
-      "pt": "Paulo saúda toda a comunidade de Filipos, inclusive vários supervisores e ministros. A palavra grega epískopos passou a designar o bispo à frente de uma Igreja local. O plural usado na carta deixa em aberto como essas pessoas dividiam o trabalho."
+      "en": "These letters address different cities. They cannot date a single change across all churches. Paul greets the whole assembly at Philippi, including several overseers and ministers. The Greek word episkopos later came to designate the bishop who headed a local church. The plural here leaves open how these people divided their work. The Didache tells communities to choose their own bishops and deacons alongside prophets and teachers. Writing to Smyrna, Ignatius of Antioch insists on one bishop, assisted by presbyters and deacons. He accepts a Eucharist led by that bishop or someone the bishop authorizes.",
+      "pt": "As cartas tratam de cidades diferentes. Elas não permitem datar uma mudança geral em todas as comunidades. Paulo saúda toda a comunidade de Filipos, inclusive vários supervisores e ministros. A palavra grega epískopos passou a designar o bispo à frente de uma Igreja local. O plural usado na carta deixa em aberto como essas pessoas dividiam o trabalho. A Didaqué orienta as comunidades a escolher seus bispos e diáconos, que atuavam ao lado de profetas e mestres. Na carta a Esmirna, Inácio de Antioquia defende um só bispo, com a ajuda de presbíteros e diáconos. Para ele, cabe ao bispo ou a alguém que ele autorize presidir a Eucaristia."
     },
     "sources": [
       {
@@ -20,23 +43,7 @@
       {
         "url": "https://www.earlychristianwritings.com/philippians.html",
         "title": "Early Christian Writings, Philippians, Estimated Range of Dating"
-      }
-    ]
-  },
-  {
-    "date": {
-      "en": "1st–2nd centuries",
-      "pt": "Séculos I–II"
-    },
-    "title": {
-      "en": "Who could lead the Eucharist?",
-      "pt": "Quem podia presidir a Eucaristia?"
-    },
-    "text": {
-      "en": "The Didache tells communities to choose their own bishops and deacons alongside prophets and teachers. Writing to Smyrna, Ignatius of Antioch insists on one bishop, assisted by presbyters and deacons. He accepts a Eucharist led by that bishop or someone the bishop authorizes.",
-      "pt": "A Didaqué orienta as comunidades a escolher seus bispos e diáconos, que atuavam ao lado de profetas e mestres. Na carta a Esmirna, Inácio de Antioquia defende um só bispo, com a ajuda de presbíteros e diáconos. Para ele, cabe ao bispo ou a alguém que ele autorize presidir a Eucaristia."
-    },
-    "sources": [
+      },
       {
         "url": "https://www.newadvent.org/fathers/0714.htm",
         "title": "Didache, ch. 15, appointment of local ministers"
@@ -56,17 +63,40 @@
     ]
   },
   {
-    "date": {
+    "id": "elections",
+    "topic": "bishops",
+    "title": {
+      "en": "Who had a say in choosing a bishop?",
+      "pt": "Quem participava da escolha de um bispo?"
+    },
+    "contrast": true,
+    "beforeDate": {
       "en": "Mid-3rd century",
       "pt": "Meados do século III"
     },
-    "title": {
-      "en": "The local community helps choose a bishop",
-      "pt": "A comunidade participa da escolha do bispo"
+    "beforeLead": {
+      "en": "The local community",
+      "pt": "A comunidade local"
+    },
+    "before": {
+      "en": "Cyprian cites the support of the people and nearby bishops for the choice of Sabinus in Spain.",
+      "pt": "Cipriano menciona o apoio do povo e dos bispos vizinhos à escolha de Sabino na Hispânia."
+    },
+    "afterDate": {
+      "en": "325",
+      "pt": "325"
+    },
+    "afterLead": {
+      "en": "The metropolitan confirms",
+      "pt": "O metropolita confirma"
+    },
+    "after": {
+      "en": "Nicaea requires the province’s bishops to take part and the metropolitan to confirm the choice.",
+      "pt": "Niceia exige a participação dos bispos da província e a confirmação do metropolita."
     },
     "text": {
-      "en": "Cyprian of Carthage and fellow bishops defend the choice of Sabinus. They cite both the community’s support and the judgment of neighbouring bishops. In their account, people who knew a candidate’s conduct had grounds to question his fitness.",
-      "pt": "Cipriano de Cartago e outros bispos defendem a escolha de Sabino. Citam tanto o apoio da comunidade quanto o parecer dos bispos vizinhos. Segundo eles, quem conhecia a conduta do candidato tinha condições de questionar sua aptidão."
+      "en": "The earlier letter defends one appointment. The council sets a rule for bishops and leaves the people’s part open. Cyprian of Carthage and fellow bishops defend the choice of Sabinus. They cite both the community’s support and the judgment of neighbouring bishops. In their account, people who knew a candidate’s conduct had grounds to question his fitness. The Council of Nicaea called for the bishops of a province to take part in appointing a new bishop. If travel proved difficult, at least three could meet with written assent from the others. The metropolitan, bishop of the province’s principal city, confirmed the choice.",
+      "pt": "A carta defende uma nomeação específica. O concílio estabelece uma regra para os bispos e deixa em aberto o papel do povo. Cipriano de Cartago e outros bispos defendem a escolha de Sabino. Citam tanto o apoio da comunidade quanto o parecer dos bispos vizinhos. Segundo eles, quem conhecia a conduta do candidato tinha condições de questionar sua aptidão. O Concílio de Niceia pediu a participação dos bispos da província na escolha de um novo bispo. Se a viagem fosse difícil, pelo menos três podiam se reunir com a anuência escrita dos demais. O metropolita, bispo da principal cidade da província, confirmava a escolha."
     },
     "sources": [
       {
@@ -76,23 +106,7 @@
       {
         "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070606.html",
         "title": "Benedict XVI, General Audience, 6 June 2007, biography of Cyprian"
-      }
-    ]
-  },
-  {
-    "date": {
-      "en": "325",
-      "pt": "325"
-    },
-    "title": {
-      "en": "Nicaea gives the metropolitan a deciding role",
-      "pt": "Niceia atribui ao metropolita a confirmação da escolha"
-    },
-    "text": {
-      "en": "The Council of Nicaea called for the bishops of a province to take part in appointing a new bishop. If travel proved difficult, at least three could meet with written assent from the others. The metropolitan, bishop of the province’s principal city, confirmed the choice.",
-      "pt": "O Concílio de Niceia pediu a participação dos bispos da província na escolha de um novo bispo. Se a viagem fosse difícil, pelo menos três podiam se reunir com a anuência escrita dos demais. O metropolita, bispo da principal cidade da província, confirmava a escolha."
-    },
-    "sources": [
+      },
       {
         "url": "https://www.newadvent.org/fathers/3801.htm",
         "title": "First Council of Nicaea, canons 4 and 6"
@@ -104,13 +118,36 @@
     ]
   },
   {
-    "date": {
-      "en": "4th–7th centuries",
-      "pt": "Séculos IV–VII"
-    },
+    "id": "precedence",
+    "topic": "east",
     "title": {
-      "en": "Five patriarchal sees and the question of primacy",
-      "pt": "Cinco sedes patriarcais e a questão do primado"
+      "en": "Where did Constantinople rank?",
+      "pt": "Qual era a posição de Constantinopla?"
+    },
+    "chart": "east",
+    "beforeDate": {
+      "en": "325",
+      "pt": "325"
+    },
+    "beforeLead": {
+      "en": "Regional customs",
+      "pt": "Costumes regionais"
+    },
+    "before": {
+      "en": "Nicaea upheld the customary privileges of Alexandria, Rome and Antioch in their regions.",
+      "pt": "Niceia preservou as prerrogativas tradicionais de Alexandria, Roma e Antioquia em suas regiões."
+    },
+    "afterDate": {
+      "en": "381",
+      "pt": "381"
+    },
+    "afterLead": {
+      "en": "Constantinople takes second place",
+      "pt": "Constantinopla em segundo lugar"
+    },
+    "after": {
+      "en": "The council in Constantinople ranked its bishop just after Rome’s in honour, calling the city “New Rome”.",
+      "pt": "O concílio de Constantinopla deu ao bispo da cidade a segunda posição em honra, depois de Roma, por ser a “Nova Roma”."
     },
     "text": {
       "en": "Councils gradually recognized an order of precedence among Rome, Constantinople, Alexandria, Antioch and Jerusalem. Rome held first place in honour. Western writers increasingly explained this standing through succession to Peter, an interpretation Eastern churches did not share.",
@@ -118,43 +155,46 @@
     },
     "sources": [
       {
-        "url": "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/testo-in-inglese1.html",
-        "title": "Catholic–Orthodox Joint Commission, Chieti Document (2016), §§14–19"
-      }
-    ]
-  },
-  {
-    "date": {
-      "en": "1054",
-      "pt": "1054"
-    },
-    "title": {
-      "en": "Excommunications widen an existing divide",
-      "pt": "Excomunhões aprofundam uma divisão anterior"
-    },
-    "text": {
-      "en": "Roman envoys excommunicated Patriarch Michael Cerularius and two others. The patriarch and the synod in Constantinople answered by censuring the envoys. The penalties targeted individuals, and efforts to restore communion continued for centuries.",
-      "pt": "Enviados de Roma excomungaram o patriarca Miguel Cerulário e outras duas pessoas. O patriarca e o sínodo de Constantinopla responderam com sanções aos enviados. As penas atingiram indivíduos, e as tentativas de restaurar a comunhão continuaram por séculos."
-    },
-    "sources": [
-      {
-        "url": "https://www.vatican.va/content/paul-vi/en/speeches/1965/documents/hf_p-vi_spe_19651207_common-declaration.html",
-        "title": "Paul VI and Athenagoras I, Joint Declaration (1965), §§2–4"
+        "title": "First Council of Nicaea, canon 6",
+        "url": "https://www.newadvent.org/fathers/3801.htm"
       },
       {
-        "url": "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/document-d-alexandrie---synodalite-et-primaute-au-deuxieme-mille.html",
-        "title": "Catholic–Orthodox Joint Commission, Alexandria Document (2023), §§1.1, 1.12, 1.17–18"
+        "url": "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/testo-in-inglese1.html",
+        "title": "Chieti Document (2016), §§14–19 and note 11 on Nicaea and Constantinople"
       }
     ]
   },
   {
-    "date": {
-      "en": "1059 and 1179",
-      "pt": "1059 e 1179"
-    },
+    "id": "pope-election",
+    "topic": "pope",
     "title": {
-      "en": "Cardinals take charge of papal elections",
-      "pt": "Cardeais assumem a eleição do papa"
+      "en": "Who could elect the pope?",
+      "pt": "Quem podia eleger o papa?"
+    },
+    "chart": "cardinals",
+    "beforeDate": {
+      "en": "1059",
+      "pt": "1059"
+    },
+    "beforeLead": {
+      "en": "Cardinal bishops took the lead",
+      "pt": "Os cardeais bispos iniciavam a escolha"
+    },
+    "before": {
+      "en": "Cardinal bishops deliberated first, then called in the other cardinals. The clergy and people gave their assent.",
+      "pt": "Os cardeais bispos deliberavam primeiro e convocavam os demais cardeais. O clero e o povo davam seu consentimento."
+    },
+    "afterDate": {
+      "en": "1179",
+      "pt": "1179"
+    },
+    "afterLead": {
+      "en": "Two thirds of the cardinals",
+      "pt": "Dois terços dos cardeais"
+    },
+    "after": {
+      "en": "The Third Lateran Council made a two-thirds majority of the cardinals decisive in a disputed election.",
+      "pt": "O III Concílio de Latrão determinou que, em caso de disputa, bastavam os votos de dois terços dos cardeais."
     },
     "text": {
       "en": "Two decrees gradually reserved the election of the bishop of Rome to the cardinals. During the same period, popes increasingly sought advice in the consistory, a gathering of cardinals that took over much of the Roman synod’s work.",
@@ -162,19 +202,49 @@
     },
     "sources": [
       {
+        "title": "Nicholas II, In nomine Domini, papal version, §§1–3 (1059)",
+        "url": "https://sourcebooks.fordham.edu/source/papal-elect1059.asp"
+      },
+      {
+        "title": "Third Lateran Council, canon 1 (1179)",
+        "url": "https://sourcebooks.fordham.edu/source/lat3-elect.asp"
+      },
+      {
         "url": "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/document-d-alexandrie---synodalite-et-primaute-au-deuxieme-mille.html",
         "title": "Catholic–Orthodox Joint Commission, Alexandria Document (2023), §§1.5–1.6"
       }
     ]
   },
   {
-    "date": {
-      "en": "1204",
-      "pt": "1204"
-    },
+    "id": "constantinople",
+    "topic": "east",
     "title": {
-      "en": "Rival hierarchies in the eastern Mediterranean",
-      "pt": "Hierarquias rivais no Mediterrâneo oriental"
+      "en": "Who claimed the see of Constantinople after the sack of 1204?",
+      "pt": "Quem reivindicou a sede de Constantinopla após o saque de 1204?"
+    },
+    "beforeDate": {
+      "en": "Until 1204",
+      "pt": "Até 1204"
+    },
+    "beforeLead": {
+      "en": "A Greek patriarch",
+      "pt": "Um patriarca grego"
+    },
+    "before": {
+      "en": "A Greek patriarch headed the church in Constantinople. Crusaders had already set up Latin hierarchies in Antioch and Jerusalem.",
+      "pt": "Um patriarca grego dirigia a Igreja em Constantinopla. Os cruzados já haviam estabelecido hierarquias latinas em Antioquia e Jerusalém."
+    },
+    "afterDate": {
+      "en": "13th century",
+      "pt": "Século XIII"
+    },
+    "afterLead": {
+      "en": "Rival claims",
+      "pt": "Reivindicações rivais"
+    },
+    "after": {
+      "en": "Pope Innocent III appointed a Latin patriarch. Greek and Latin hierarchies now claimed the same see.",
+      "pt": "O papa Inocêncio III nomeou um patriarca latino. As hierarquias grega e latina passaram a reivindicar a mesma sede."
     },
     "text": {
       "en": "Crusaders sacked Constantinople during the Fourth Crusade. Innocent III subsequently appointed a Latin patriarch there. Latin and Greek bishops could now claim authority over the same places, deepening the rupture between churches.",
@@ -188,13 +258,35 @@
     ]
   },
   {
-    "date": {
-      "en": "1414–1418",
-      "pt": "1414–1418"
-    },
+    "id": "councils",
+    "topic": "pope",
     "title": {
-      "en": "Could a council overrule a pope?",
+      "en": "Could a council overrule the pope?",
       "pt": "Um concílio podia se impor ao papa?"
+    },
+    "beforeDate": {
+      "en": "1415",
+      "pt": "1415"
+    },
+    "beforeLead": {
+      "en": "Constance said yes",
+      "pt": "Constança disse que sim"
+    },
+    "before": {
+      "en": "In a crisis over rival popes, the council claimed that even a pope must obey it on matters such as ending the schism.",
+      "pt": "Na crise dos papas rivais, o concílio declarou que até o papa devia obedecer a ele em questões como o fim do cisma."
+    },
+    "afterDate": {
+      "en": "1512–1517",
+      "pt": "1512–1517"
+    },
+    "afterLead": {
+      "en": "Lateran V rejected the claim",
+      "pt": "Latrão V rejeitou a tese"
+    },
+    "after": {
+      "en": "The Fifth Lateran Council rejected the view that a general council held supreme authority over the pope.",
+      "pt": "O V Concílio de Latrão rejeitou a ideia de que um concílio geral tivesse autoridade suprema sobre o papa."
     },
     "text": {
       "en": "Rival claimants to the papacy brought the Western Church to a crisis. At Constance, bishops, abbots and political representatives met to resolve it. The decree Haec sancta asserted that a general council held supreme authority, a position later rejected by the Fifth Lateran Council.",
@@ -208,37 +300,35 @@
     ]
   },
   {
-    "date": {
-      "en": "1493",
-      "pt": "1493"
-    },
+    "id": "seminaries",
+    "topic": "bishops",
     "title": {
-      "en": "A pope backs Spain’s colonial claims",
-      "pt": "O papa apoia as pretensões coloniais da Espanha"
+      "en": "Who trained future priests?",
+      "pt": "Quem formava os futuros padres?"
     },
-    "text": {
-      "en": "In the bull Inter caetera, Alexander VI claimed authority to grant Spanish rulers rights to lands across the Atlantic. The document tied the spread of Christianity to conquest and disregarded Indigenous sovereignty. Two Vatican departments repudiated the doctrine of discovery in 2023.",
-      "pt": "Na bula Inter caetera, Alexandre VI se atribuiu o poder de conceder aos monarcas espanhóis direitos sobre terras do outro lado do Atlântico. O documento vinculou a expansão cristã à conquista e desconsiderou a soberania indígena. Em 2023, dois dicastérios do Vaticano repudiaram a doutrina da descoberta."
+    "beforeDate": {
+      "en": "1179",
+      "pt": "1179"
     },
-    "sources": [
-      {
-        "url": "https://www.gilderlehrman.org/history-resources/spotlight-primary-source/doctrine-discovery-1493",
-        "title": "Gilder Lehrman Institute, The Doctrine of Discovery, 1493, introduction and bull of 4 May"
-      },
-      {
-        "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2023/03/30/0238/00515.html",
-        "title": "Vatican dicasteries, Joint Statement on the Doctrine of Discovery (2023), §§3–7"
-      }
-    ]
-  },
-  {
-    "date": {
+    "beforeLead": {
+      "en": "A cathedral teacher",
+      "pt": "Um mestre na catedral"
+    },
+    "before": {
+      "en": "Lateran III required cathedrals to support a teacher for their clergy and poor students.",
+      "pt": "Latrão III determinou que as catedrais sustentassem um mestre para ensinar o clero e os estudantes pobres."
+    },
+    "afterDate": {
       "en": "1563",
       "pt": "1563"
     },
-    "title": {
-      "en": "Trent puts bishops in charge of seminaries",
-      "pt": "Trento põe os seminários sob a direção dos bispos"
+    "afterLead": {
+      "en": "A permanent seminary",
+      "pt": "Um seminário permanente"
+    },
+    "after": {
+      "en": "Trent required cathedral churches to provide for a college where the bishop supervised the training of future clergy.",
+      "pt": "Trento exigiu que as catedrais mantivessem um colégio para formar o clero sob a supervisão do bispo."
     },
     "text": {
       "en": "The Council of Trent required cathedral churches to provide for the training of future clergy. Bishops would supervise students and finances. Where resources fell short, a provincial synod or metropolitan could pool funds across dioceses.",
@@ -246,19 +336,45 @@
     },
     "sources": [
       {
+        "title": "Third Lateran Council, canon 18 (1179)",
+        "url": "https://www.papalencyclicals.net/councils/ecum11.htm"
+      },
+      {
         "url": "https://www.papalencyclicals.net/councils/trent/twenty-third-session.htm",
         "title": "Council of Trent, Session XXIII, Decree on Reform, ch. XVIII, pp. 187–192"
       }
     ]
   },
   {
-    "date": {
-      "en": "1622 and 1659",
-      "pt": "1622 e 1659"
-    },
+    "id": "missions",
+    "topic": "missions",
     "title": {
-      "en": "Rome seeks control of overseas missions",
-      "pt": "Roma procura dirigir as missões ultramarinas"
+      "en": "Who directed overseas missions?",
+      "pt": "Quem dirigia as missões ultramarinas?"
+    },
+    "beforeDate": {
+      "en": "16th century",
+      "pt": "Século XVI"
+    },
+    "beforeLead": {
+      "en": "Iberian crowns",
+      "pt": "Coroas ibéricas"
+    },
+    "before": {
+      "en": "The Spanish and Portuguese crowns shaped Catholic missions through royal patronage.",
+      "pt": "As coroas espanhola e portuguesa influenciavam as missões católicas pelo padroado régio."
+    },
+    "afterDate": {
+      "en": "1622",
+      "pt": "1622"
+    },
+    "afterLead": {
+      "en": "A new office in Rome",
+      "pt": "Um novo órgão em Roma"
+    },
+    "after": {
+      "en": "Gregory XV founded Propaganda Fide to coordinate missions. Royal influence continued.",
+      "pt": "Gregório XV criou a Propaganda Fide para coordenar as missões. A influência das coroas continuou."
     },
     "text": {
       "en": "Gregory XV created Propaganda Fide to coordinate missions long shaped by Spanish and Portuguese royal patronage. Rome sought to assign territories and direct missionaries. In 1659 the office urged its representatives in China and Southeast Asia to train local clergy and respect local customs within limits it set.",
@@ -276,17 +392,40 @@
     ]
   },
   {
-    "date": {
+    "id": "infallibility",
+    "topic": "pope",
+    "title": {
+      "en": "When is a papal teaching final?",
+      "pt": "Quando um ensinamento papal é definitivo?"
+    },
+    "contrast": true,
+    "beforeDate": {
+      "en": "1682",
+      "pt": "1682"
+    },
+    "beforeLead": {
+      "en": "Consent of the Church",
+      "pt": "Consentimento da Igreja"
+    },
+    "before": {
+      "en": "The French clergy’s Gallican declaration held that a papal judgment could be revised until the Church consented.",
+      "pt": "Segundo a declaração galicana do clero francês, era possível rever uma decisão papal até a Igreja dar seu consentimento."
+    },
+    "afterDate": {
       "en": "1870",
       "pt": "1870"
     },
-    "title": {
-      "en": "Vatican I defines papal authority",
-      "pt": "O Vaticano I define a autoridade do papa"
+    "afterLead": {
+      "en": "A binding definition",
+      "pt": "Uma definição vinculante"
+    },
+    "after": {
+      "en": "Vatican I said an ex cathedra definition on faith or morals for the whole Church needs no further consent.",
+      "pt": "O Vaticano I declarou que uma definição ex cathedra sobre fé ou moral para toda a Igreja dispensa consentimento posterior."
     },
     "text": {
-      "en": "The First Vatican Council affirmed the pope’s jurisdiction over the whole Church. It defined papal infallibility under specific conditions, when the pope definitively teaches the entire Church on faith or morals. Some opponents formed the Old Catholic Church, and Orthodox churches rejected these definitions.",
-      "pt": "O Concílio Vaticano I afirmou a jurisdição do papa sobre toda a Igreja. Definiu a infalibilidade papal sob condições específicas, quando o papa proclama de forma definitiva para toda a Igreja uma doutrina de fé ou moral. Parte dos opositores formou a Igreja Vétero-Católica, e as Igrejas ortodoxas rejeitaram essas definições."
+      "en": "The first view was a disputed French position. The second applies only to ex cathedra definitions. The First Vatican Council affirmed the pope’s jurisdiction over the whole Church. It defined papal infallibility under specific conditions, when the pope definitively teaches the entire Church on faith or morals. Some opponents formed the Old Catholic Church, and Orthodox churches rejected these definitions.",
+      "pt": "A primeira posição era francesa e contestada. A segunda se aplica apenas às definições ex cathedra. O Concílio Vaticano I afirmou a jurisdição do papa sobre toda a Igreja. Definiu a infalibilidade papal sob condições específicas, quando o papa proclama de forma definitiva para toda a Igreja uma doutrina de fé ou moral. Parte dos opositores formou a Igreja Vétero-Católica, e as Igrejas ortodoxas rejeitaram essas definições."
     },
     "sources": [
       {
@@ -300,37 +439,35 @@
     ]
   },
   {
-    "date": {
-      "en": "1884",
-      "pt": "1884"
-    },
+    "id": "china",
+    "topic": "missions",
     "title": {
-      "en": "Religious orders run a Canadian residential school",
-      "pt": "Ordens religiosas administram um internato no Canadá"
+      "en": "Who could lead missions in China?",
+      "pt": "Quem podia dirigir as missões na China?"
     },
-    "text": {
-      "en": "The Oblates of Mary Immaculate and the Grey Nuns began running the Lebret school with government funding. Canada used residential schools to separate Indigenous children from their families and cultures. Across the system, thousands suffered physical and sexual abuse. The National Centre for Truth and Reconciliation commemorates 56 children at Lebret who never returned home.",
-      "pt": "Os Oblatos de Maria Imaculada e as Irmãs Cinzentas começaram a administrar o internato de Lebret com recursos públicos. O Canadá usou esses internatos para separar crianças indígenas de suas famílias e culturas. Milhares sofreram abusos físicos e sexuais na rede de internatos. O Centro Nacional para a Verdade e a Reconciliação preserva a memória de 56 crianças de Lebret que nunca voltaram para casa."
+    "beforeDate": {
+      "en": "February 1926",
+      "pt": "Fevereiro de 1926"
     },
-    "sources": [
-      {
-        "url": "https://nctr.ca/research/statement-on-the-identification-of-remains-at-lebret-residential-school/",
-        "title": "National Centre for Truth and Reconciliation, Lebret statement, school history and memorial"
-      },
-      {
-        "url": "https://nctr.ca/education/residential-school-history/",
-        "title": "National Centre for Truth and Reconciliation, Residential School History, opening overview and harms"
-      }
-    ]
-  },
-  {
-    "date": {
-      "en": "1926",
-      "pt": "1926"
+    "beforeLead": {
+      "en": "Equal opportunities urged",
+      "pt": "Um apelo por igualdade"
     },
-    "title": {
-      "en": "Six Chinese bishops take on local leadership",
-      "pt": "Seis bispos chineses assumem funções de governo"
+    "before": {
+      "en": "Pius XI called on mission leaders to give local priests the same opportunities as European missionaries.",
+      "pt": "Pio XI pediu que os dirigentes das missões dessem aos padres locais as mesmas oportunidades dos missionários europeus."
+    },
+    "afterDate": {
+      "en": "October 1926",
+      "pt": "Outubro de 1926"
+    },
+    "afterLead": {
+      "en": "Six Chinese bishops",
+      "pt": "Seis bispos chineses"
+    },
+    "after": {
+      "en": "Pius XI consecrated six Chinese priests as bishops to lead apostolic vicariates in China.",
+      "pt": "Pio XI ordenou seis padres chineses como bispos para dirigir vicariatos apostólicos na China."
     },
     "text": {
       "en": "Pius XI urged mission leaders to give local priests the same opportunities as European missionaries. That October he consecrated six Chinese priests as bishops in Rome to head apostolic vicariates in China. The appointments put members of the local clergy in charge of mission territories.",
@@ -348,19 +485,46 @@
     ]
   },
   {
-    "date": {
+    "id": "college",
+    "topic": "bishops",
+    "title": {
+      "en": "How do bishops share authority with the pope?",
+      "pt": "Como os bispos compartilham a autoridade com o papa?"
+    },
+    "chart": "counsel",
+    "beforeDate": {
+      "en": "1870",
+      "pt": "1870"
+    },
+    "beforeLead": {
+      "en": "Authority of the pope",
+      "pt": "Autoridade do papa"
+    },
+    "before": {
+      "en": "Vatican I defined the pope’s jurisdiction over the whole Church.",
+      "pt": "O Vaticano I definiu a jurisdição do papa sobre toda a Igreja."
+    },
+    "afterDate": {
       "en": "1964",
       "pt": "1964"
     },
-    "title": {
-      "en": "Vatican II distinguishes levels of authority",
-      "pt": "O Vaticano II distingue esferas de autoridade"
+    "afterLead": {
+      "en": "Authority of the bishops",
+      "pt": "Autoridade dos bispos"
+    },
+    "after": {
+      "en": "Vatican II also affirmed that bishops govern their own dioceses and share in governing the whole Church together with the pope.",
+      "pt": "O Vaticano II também afirmou que os bispos governam suas dioceses e participam do governo da Igreja inteira em união com o papa."
     },
     "text": {
-      "en": "The council affirmed that bishops govern their own dioceses by virtue of their office. Together with the pope, the bishops also exercise authority over the whole Church. Within Eastern Catholic patriarchates, patriarchs and their synods can establish eparchies and nominate bishops, while the pope retains a right to intervene.",
-      "pt": "O concílio afirmou que os bispos governam suas dioceses por força do próprio cargo. Em conjunto com o papa, também exercem autoridade sobre toda a Igreja. Nos patriarcados católicos orientais, o patriarca e seu sínodo podem criar eparquias e indicar bispos, e o papa conserva o direito de intervir."
+      "en": "Vatican II retained the earlier definition of papal authority. The council affirmed that bishops govern their own dioceses by virtue of their office. Together with the pope, the bishops also exercise authority over the whole Church. Within Eastern Catholic patriarchates, patriarchs and their synods can establish eparchies and nominate bishops, while the pope retains a right to intervene.",
+      "pt": "O Vaticano II manteve a definição anterior da autoridade papal. O concílio afirmou que os bispos governam suas dioceses por força do próprio cargo. Em conjunto com o papa, também exercem autoridade sobre toda a Igreja. Nos patriarcados católicos orientais, o patriarca e seu sínodo podem criar eparquias e indicar bispos, e o papa conserva o direito de intervir."
     },
     "sources": [
+      {
+        "title": "Alexandria Document (2023), §§3.5–3.10, Vatican I",
+        "url": "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/document-d-alexandrie---synodalite-et-primaute-au-deuxieme-mille.html"
+      },
       {
         "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html",
         "title": "Vatican II, Lumen gentium, §§22–23, 27"
@@ -372,19 +536,138 @@
     ]
   },
   {
-    "date": {
+    "id": "censures",
+    "topic": "east",
+    "title": {
+      "en": "What became of the excommunications of 1054?",
+      "pt": "O que aconteceu com as excomunhões de 1054?"
+    },
+    "beforeDate": {
+      "en": "1054",
+      "pt": "1054"
+    },
+    "beforeLead": {
+      "en": "Personal censures",
+      "pt": "Penas individuais"
+    },
+    "before": {
+      "en": "Roman envoys and the patriarch of Constantinople with his synod imposed penalties on each other.",
+      "pt": "Os enviados de Roma e o patriarca de Constantinopla com seu sínodo impuseram penas uns aos outros."
+    },
+    "afterDate": {
+      "en": "1965",
+      "pt": "1965"
+    },
+    "afterLead": {
+      "en": "Censures set aside",
+      "pt": "Penas retiradas"
+    },
+    "after": {
+      "en": "Paul VI and Athenagoras I set the sentences aside together. The churches remained divided.",
+      "pt": "Paulo VI e Atenágoras I retiraram juntos as sentenças. As Igrejas permaneceram separadas."
+    },
+    "text": {
+      "en": "Roman envoys excommunicated Patriarch Michael Cerularius and two others. The patriarch and the synod in Constantinople answered by censuring the envoys. The penalties targeted individuals, and efforts to restore communion continued for centuries.",
+      "pt": "Enviados de Roma excomungaram o patriarca Miguel Cerulário e outras duas pessoas. O patriarca e o sínodo de Constantinopla responderam com sanções aos enviados. As penas atingiram indivíduos, e as tentativas de restaurar a comunhão continuaram por séculos."
+    },
+    "sources": [
+      {
+        "url": "https://www.vatican.va/content/paul-vi/en/speeches/1965/documents/hf_p-vi_spe_19651207_common-declaration.html",
+        "title": "Paul VI and Athenagoras I, Joint Declaration (1965), §§2–4"
+      },
+      {
+        "url": "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/document-d-alexandrie---synodalite-et-primaute-au-deuxieme-mille.html",
+        "title": "Catholic–Orthodox Joint Commission, Alexandria Document (2023), §§1.1, 1.12, 1.17–18"
+      }
+    ]
+  },
+  {
+    "id": "lebret",
+    "topic": "missions",
+    "title": {
+      "en": "Who ran the residential school at Lebret?",
+      "pt": "Quem administrava o internato de Lebret?"
+    },
+    "beforeDate": {
+      "en": "1884",
+      "pt": "1884"
+    },
+    "beforeLead": {
+      "en": "Catholic orders",
+      "pt": "Ordens católicas"
+    },
+    "before": {
+      "en": "The Oblates and Grey Nuns began running the Canadian school that separated Indigenous children from their families.",
+      "pt": "Os Oblatos e as Irmãs da Caridade de Montreal passaram a dirigir a escola canadense que separava crianças indígenas de suas famílias."
+    },
+    "afterDate": {
+      "en": "1973",
+      "pt": "1973"
+    },
+    "afterLead": {
+      "en": "The school council",
+      "pt": "O conselho escolar"
+    },
+    "after": {
+      "en": "Administration passed to the Qu’Appelle Indian Residential School Council. The school stayed open until 1998.",
+      "pt": "O conselho escolar de Qu’Appelle assumiu a administração. A escola continuou em funcionamento até 1998."
+    },
+    "text": {
+      "en": "The Oblates of Mary Immaculate and the Grey Nuns began running the Lebret school with government funding. Canada used residential schools to separate Indigenous children from their families and cultures. Across the system, thousands suffered physical and sexual abuse. The National Centre for Truth and Reconciliation commemorates 56 children at Lebret who never returned home.",
+      "pt": "Os Oblatos de Maria Imaculada e as Irmãs Cinzentas começaram a administrar o internato de Lebret com recursos públicos. O Canadá usou esses internatos para separar crianças indígenas de suas famílias e culturas. Milhares sofreram abusos físicos e sexuais na rede de internatos. O Centro Nacional para a Verdade e a Reconciliação preserva a memória de 56 crianças de Lebret que nunca voltaram para casa."
+    },
+    "sources": [
+      {
+        "url": "https://nctr.ca/research/statement-on-the-identification-of-remains-at-lebret-residential-school/",
+        "title": "National Centre for Truth and Reconciliation, Lebret statement, school history and memorial"
+      },
+      {
+        "url": "https://nctr.ca/education/residential-school-history/",
+        "title": "National Centre for Truth and Reconciliation, Residential School History, opening overview and harms"
+      }
+    ]
+  },
+  {
+    "id": "appointments",
+    "topic": "bishops",
+    "title": {
+      "en": "Who confirms a new bishop?",
+      "pt": "Quem confirma um novo bispo?"
+    },
+    "contrast": true,
+    "beforeDate": {
+      "en": "325",
+      "pt": "325"
+    },
+    "beforeLead": {
+      "en": "The metropolitan",
+      "pt": "O metropolita"
+    },
+    "before": {
+      "en": "Under the rule of Nicaea, bishops of the province took part and the metropolitan ratified the choice.",
+      "pt": "Pela regra de Niceia, os bispos da província participavam e o metropolita ratificava a escolha."
+    },
+    "afterDate": {
       "en": "1983",
       "pt": "1983"
     },
-    "title": {
-      "en": "How the Latin Church selects bishops",
-      "pt": "Como a Igreja latina escolhe bispos"
+    "afterLead": {
+      "en": "The pope in the Latin Church",
+      "pt": "O papa na Igreja Latina"
+    },
+    "after": {
+      "en": "Under the Latin code, the pope appoints bishops or confirms those lawfully elected.",
+      "pt": "Pelo código latino, o papa nomeia os bispos ou confirma os eleitos legitimamente."
     },
     "text": {
-      "en": "The revised Latin code gives the pope the power to appoint bishops or confirm a valid election. In the usual procedure for a diocesan appointment, the papal representative consults regional bishops and the head of the bishops’ conference about a shortlist of three.",
-      "pt": "O código revisto da Igreja latina confere ao papa o poder de nomear bispos ou confirmar uma eleição legítima. No procedimento habitual para escolher um bispo diocesano, o representante do papa consulta os bispos da província e o presidente da conferência episcopal sobre uma lista tríplice."
+      "en": "These are two surviving rules centuries apart. The date of the modern code does not establish when papal appointment began. The revised Latin code gives the pope the power to appoint bishops or confirm a valid election. In the usual procedure for a diocesan appointment, the papal representative consults regional bishops and the head of the bishops’ conference about a shortlist of three.",
+      "pt": "As duas normas estão separadas por séculos. A data do código moderno não indica quando o papa começou a nomear bispos. O código revisto da Igreja latina confere ao papa o poder de nomear bispos ou confirmar uma eleição legítima. No procedimento habitual para escolher um bispo diocesano, o representante do papa consulta os bispos da província e o presidente da conferência episcopal sobre uma lista tríplice."
     },
     "sources": [
+      {
+        "title": "First Council of Nicaea, canons 4 and 6",
+        "url": "https://www.newadvent.org/fathers/3801.htm"
+      },
       {
         "url": "https://www.vatican.va/content/john-paul-ii/en/apost_constitutions/documents/hf_jp-ii_apc_25011983_sacrae-disciplinae-leges.html",
         "title": "John Paul II, Sacrae disciplinae leges, opening promulgation, 25 January 1983"
@@ -400,13 +683,82 @@
     ]
   },
   {
-    "date": {
+    "id": "translations",
+    "topic": "participation",
+    "title": {
+      "en": "Who approves translations for Mass?",
+      "pt": "Quem aprova as traduções da missa?"
+    },
+    "beforeDate": {
+      "en": "1983",
+      "pt": "1983"
+    },
+    "beforeLead": {
+      "en": "Rome reviewed translations",
+      "pt": "Roma revisava as traduções"
+    },
+    "before": {
+      "en": "Bishops’ conferences prepared translations of liturgical books. Rome reviewed them before publication.",
+      "pt": "As conferências episcopais preparavam as traduções dos livros litúrgicos. Roma as revisava antes da publicação."
+    },
+    "afterDate": {
+      "en": "2017",
+      "pt": "2017"
+    },
+    "afterLead": {
+      "en": "Bishops approve, Rome confirms",
+      "pt": "Os bispos aprovam, Roma confirma"
+    },
+    "after": {
+      "en": "The revised canon explicitly gives conferences responsibility for approving translations. Rome still confirms them before publication.",
+      "pt": "O cânon revisto atribui expressamente a aprovação às conferências episcopais. Roma ainda confirma as traduções antes da publicação."
+    },
+    "text": {
+      "en": "Canon 838 distinguishes confirmation of translations from review of adaptations in the Roman Rite. This rule concerns liturgical books. It does not govern every Bible translation.",
+      "pt": "O cânon 838 distingue a confirmação das traduções da revisão das adaptações no rito romano. Essa regra se aplica aos livros litúrgicos e não a toda tradução da Bíblia."
+    },
+    "sources": [
+      {
+        "title": "Francis, Magnum Principium (2017), canon 838 §§2–3 and commentary on the previous text",
+        "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2017/09/09/170909a.html"
+      },
+      {
+        "title": "Congregation for Divine Worship, implementing decree on canon 838 (2021)",
+        "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2021/10/22/211022b.html"
+      }
+    ]
+  },
+  {
+    "id": "curia",
+    "topic": "participation",
+    "title": {
+      "en": "Who can head a Vatican department?",
+      "pt": "Quem pode dirigir um órgão do Vaticano?"
+    },
+    "chart": "curia",
+    "beforeDate": {
+      "en": "1988",
+      "pt": "1988"
+    },
+    "beforeLead": {
+      "en": "Normally a cardinal or archbishop",
+      "pt": "Em geral, um cardeal ou arcebispo"
+    },
+    "before": {
+      "en": "The standard structure put a cardinal prefect or an archbishop in charge, with exceptions for some offices.",
+      "pt": "A estrutura padrão previa um cardeal prefeito ou um arcebispo à frente do órgão, com exceções."
+    },
+    "afterDate": {
       "en": "2022",
       "pt": "2022"
     },
-    "title": {
-      "en": "Who can lead a Vatican department?",
-      "pt": "Quem pode dirigir um dicastério?"
+    "afterLead": {
+      "en": "Lay Catholics also eligible",
+      "pt": "Leigos também podem dirigir"
+    },
+    "after": {
+      "en": "Francis made explicit that a lay Catholic can lead a department when its powers and duties allow.",
+      "pt": "Francisco explicitou que um leigo pode dirigir um órgão quando os poderes e as funções do cargo o permitem."
     },
     "text": {
       "en": "Francis’s reform of the Roman Curia clarified that its offices act with authority received from the pope. It opened leadership to lay Catholics where the duties and governing powers of the particular office allow it.",
@@ -414,19 +766,45 @@
     },
     "sources": [
       {
+        "title": "John Paul II, Pastor Bonus (1988), art. 3 §1",
+        "url": "https://www.vatican.va/content/john-paul-ii/en/apost_constitutions/documents/hf_jp-ii_apc_19880628_pastor-bonus.html"
+      },
+      {
         "url": "https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
         "title": "Francis, Praedicate evangelium, part II, principle 5"
       }
     ]
   },
   {
-    "date": {
+    "id": "reports",
+    "topic": "participation",
+    "title": {
+      "en": "Whom do the rules on abuse reports cover?",
+      "pt": "A quem se aplicam as normas sobre denúncias de abuso?"
+    },
+    "beforeDate": {
+      "en": "2019",
+      "pt": "2019"
+    },
+    "beforeLead": {
+      "en": "Bishops and religious superiors",
+      "pt": "Bispos e superiores religiosos"
+    },
+    "before": {
+      "en": "The special procedure covered bishops and certain other leaders, including heads of religious institutes of pontifical right.",
+      "pt": "O procedimento especial abrangia bispos e outros dirigentes, inclusive responsáveis por institutos religiosos de direito pontifício."
+    },
+    "afterDate": {
       "en": "2023",
       "pt": "2023"
     },
-    "title": {
-      "en": "Who investigates a bishop?",
-      "pt": "Quem investiga um bispo?"
+    "afterLead": {
+      "en": "Some lay leaders too",
+      "pt": "Também alguns dirigentes leigos"
+    },
+    "after": {
+      "en": "The revision also covers lay leaders of international associations recognized or established by the Holy See, for acts in office.",
+      "pt": "A revisão inclui leigos que dirigem associações internacionais reconhecidas ou criadas pela Santa Sé, por atos durante o mandato."
     },
     "text": {
       "en": "Updated rules cover reports of sexual abuse and attempts by church leaders to obstruct investigations. In a typical case involving a Latin diocesan bishop, the report goes to the metropolitan and the relevant Vatican department. The metropolitan requests authorization to investigate, and the department may appoint someone else.",
@@ -434,19 +812,143 @@
     },
     "sources": [
       {
+        "title": "Francis, Vos estis lux mundi (2019), art. 6",
+        "url": "https://www.vatican.va/content/francesco/en/motu_proprio/documents/papa-francesco-motu-proprio-20190507_vos-estis-lux-mundi.html"
+      },
+      {
         "url": "https://www.vatican.va/content/francesco/en/motu_proprio/documents/20230325-motu-proprio-vos-estis-lux-mundi-aggiornato.html",
         "title": "Francis, Vos estis lux mundi, revised 2023, arts. 1, 6, 8–12"
       }
     ]
   },
   {
-    "date": {
+    "id": "synod-vote",
+    "topic": "participation",
+    "title": {
+      "en": "Could women vote at the Synod of Bishops?",
+      "pt": "As mulheres podiam votar no Sínodo dos Bispos?"
+    },
+    "chart": "counsel",
+    "beforeDate": {
+      "en": "Previous synods",
+      "pt": "Sínodos anteriores"
+    },
+    "beforeLead": {
+      "en": "Auditors without a vote",
+      "pt": "Ouvintes sem voto"
+    },
+    "before": {
+      "en": "Women could contribute as auditors or experts. Those roles carried no vote.",
+      "pt": "As mulheres podiam contribuir como ouvintes ou especialistas. Essas funções não davam direito a voto."
+    },
+    "afterDate": {
+      "en": "2023",
+      "pt": "2023"
+    },
+    "afterLead": {
+      "en": "Women voting as members",
+      "pt": "Mulheres com direito a voto"
+    },
+    "after": {
+      "en": "The assembly included women among its voting members. The new rules provided for 70 members who were not bishops.",
+      "pt": "A assembleia incluiu mulheres entre os membros com direito a voto. As novas regras previam 70 membros que não eram bispos."
+    },
+    "text": {
+      "en": "The change concerned membership of this assembly. Voting on a synod document does not give members the pope’s authority to enact a rule.",
+      "pt": "A mudança dizia respeito à composição desta assembleia. O voto sobre um documento sinodal não dá aos membros a autoridade do papa para promulgar uma norma."
+    },
+    "sources": [
+      {
+        "title": "General Secretariat of the Synod, changes to the XVI Ordinary General Assembly, §2",
+        "url": "https://www.synod.va/content/dam/synod/news/2023-04-26_punto_stampa/2024.04.26_EN_FAQ_Partecipanti_Assemblea.pdf"
+      },
+      {
+        "title": "Vatican News, participation and votes in the General Assembly (26 April 2023)",
+        "url": "https://www.vaticannews.va/en/vatican-city/news/2023-04/synod-synodality-general-assemblies-laypeople-eligible-vote.html"
+      },
+      {
+        "title": "Synod of Bishops, final report of group 5 on women’s participation, p. 72, note 164",
+        "url": "https://www.synod.va/content/dam/synod/process/implementation/10workinggroups/final-reports/sg5/SG-5_ENG_Final-Report.pdf#page=72"
+      }
+    ]
+  },
+  {
+    "id": "discovery",
+    "topic": "missions",
+    "title": {
+      "en": "Could a pope grant rights over Indigenous lands?",
+      "pt": "Um papa podia conceder direitos sobre terras indígenas?"
+    },
+    "beforeDate": {
+      "en": "1493",
+      "pt": "1493"
+    },
+    "beforeLead": {
+      "en": "A papal claim to grant lands",
+      "pt": "Uma concessão papal"
+    },
+    "before": {
+      "en": "Alexander VI claimed to grant Spanish rulers rights to lands across the Atlantic, disregarding Indigenous sovereignty.",
+      "pt": "Alexandre VI alegou conceder aos reis da Espanha direitos sobre terras além do Atlântico, ignorando a soberania indígena."
+    },
+    "afterDate": {
+      "en": "2023",
+      "pt": "2023"
+    },
+    "afterLead": {
+      "en": "The doctrine repudiated",
+      "pt": "A doutrina repudiada"
+    },
+    "after": {
+      "en": "Two Vatican departments repudiated the “doctrine of discovery” used to justify dispossession.",
+      "pt": "Dois órgãos do Vaticano repudiaram a “doutrina da descoberta” usada para justificar a expropriação dessas terras."
+    },
+    "text": {
+      "en": "In the bull Inter caetera, Alexander VI claimed authority to grant Spanish rulers rights to lands across the Atlantic. The document tied the spread of Christianity to conquest and disregarded Indigenous sovereignty. Two Vatican departments repudiated the doctrine of discovery in 2023.",
+      "pt": "Na bula Inter caetera, Alexandre VI se atribuiu o poder de conceder aos monarcas espanhóis direitos sobre terras do outro lado do Atlântico. O documento vinculou a expansão cristã à conquista e desconsiderou a soberania indígena. Em 2023, dois dicastérios do Vaticano repudiaram a doutrina da descoberta."
+    },
+    "sources": [
+      {
+        "url": "https://www.gilderlehrman.org/history-resources/spotlight-primary-source/doctrine-discovery-1493",
+        "title": "Gilder Lehrman Institute, The Doctrine of Discovery, 1493, introduction and bull of 4 May"
+      },
+      {
+        "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2023/03/30/0238/00515.html",
+        "title": "Vatican dicasteries, Joint Statement on the Doctrine of Discovery (2023), §§3–7"
+      }
+    ]
+  },
+  {
+    "id": "consultation",
+    "topic": "participation",
+    "title": {
+      "en": "How much say do local communities have?",
+      "pt": "Até onde vai a participação das comunidades locais?"
+    },
+    "chart": "counsel",
+    "beforeDate": {
+      "en": "2021",
+      "pt": "2021"
+    },
+    "beforeLead": {
+      "en": "Local consultations",
+      "pt": "Consultas locais"
+    },
+    "before": {
+      "en": "The synod began by asking local churches to gather people’s experiences.",
+      "pt": "O sínodo começou pedindo às Igrejas locais que ouvissem as experiências dos fiéis."
+    },
+    "afterDate": {
       "en": "2024",
       "pt": "2024"
     },
-    "title": {
-      "en": "The synod asks who shapes a decision",
-      "pt": "O sínodo discute quem participa das decisões"
+    "afterLead": {
+      "en": "A proposal for ongoing participation",
+      "pt": "Uma proposta de participação contínua"
+    },
+    "after": {
+      "en": "The synod called for communities to help shape and evaluate decisions. Final authority stays with the officeholder.",
+      "pt": "O sínodo propôs que as comunidades ajudem a formular e avaliar decisões. A decisão final cabe à autoridade responsável."
     },
     "text": {
       "en": "Local consultations and national and continental meetings informed two sessions of the Synod of Bishops. Its final document asks communities to help shape proposals and evaluate results, while the responsible authority makes the decision. Francis said local implementation would require further work.",
@@ -455,7 +957,7 @@
     "sources": [
       {
         "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2024/10/26/0832/01659.html",
-        "title": "Synod of Bishops, Final Document, 26 October 2024, §§89–95"
+        "title": "Synod of Bishops, Final Document, 26 October 2024, §§3, 89–95"
       },
       {
         "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2024/11/25/241125k.html",
