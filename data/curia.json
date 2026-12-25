@@ -1,0 +1,798 @@
+[
+  {
+    "id": "office0",
+    "name": {
+      "en": "Secretariat of State",
+      "pt": "Secretaria de Estado"
+    },
+    "role": {
+      "en": "Secretary of State",
+      "pt": "Secretário de Estado"
+    },
+    "leader": "Pietro Parolin",
+    "text": {
+      "en": "Three sections assist the pope with daily business, diplomacy and diplomatic personnel. The Secretariat coordinates work across the Curia while respecting each office’s autonomy.",
+      "pt": "Três seções auxiliam o papa nos assuntos cotidianos, nas relações internacionais e na gestão do corpo diplomático. A Secretaria coordena o trabalho da Cúria e respeita a autonomia de cada órgão."
+    },
+    "sources": [
+      {
+        "url": "https://www.vatican.va/content/romancuria/en/segreteria-di-stato/segreteria-di-stato/struttura.html",
+        "title": "Holy See · Secretariat of State · Structure"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 44–52 (EN)"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 44–52 (PT)"
+      }
+    ]
+  },
+  {
+    "id": "office1",
+    "name": {
+      "en": "Dicastery for Evangelization",
+      "pt": "Dicastério para a Evangelização"
+    },
+    "role": {
+      "en": "Roman Pontiff and Prefect",
+      "pt": "Romano pontífice e prefeito"
+    },
+    "leader": "Robert Francis Prevost",
+    "text": {
+      "en": "Leo XIV presides directly. One pro-prefect oversees evangelization and catechesis worldwide. The other supports new local Churches and handles diocesan boundaries and appointments in mission territories.",
+      "pt": "Leão XIV preside diretamente ao dicastério. Um pró-prefeito acompanha a evangelização e a catequese no mundo. O outro apoia novas Igrejas locais e cuida dos limites das dioceses e das nomeações em territórios de missão."
+    },
+    "sources": [
+      {
+        "url": "https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-evangelizzazione/struttura.html",
+        "title": "Holy See · Dicastery for Evangelization · Structure"
+      },
+      {
+        "title": "Holy See · Leo XIV",
+        "url": "https://www.vatican.va/content/leo-xiv/en.html"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 53–68 (EN)"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 53–68 (PT)"
+      }
+    ]
+  },
+  {
+    "id": "office2",
+    "name": {
+      "en": "Dicastery for the Doctrine of the Faith",
+      "pt": "Dicastério para a Doutrina da Fé"
+    },
+    "role": {
+      "en": "Prefect",
+      "pt": "Prefeito"
+    },
+    "leader": "Víctor Manuel Fernández",
+    "text": {
+      "en": "The doctrinal section examines writings on faith and morals. The disciplinary section handles only those canonical offenses that Church law reserves to this dicastery.",
+      "pt": "A seção doutrinal examina escritos sobre fé e moral. A seção disciplinar trata apenas dos delitos que a legislação da Igreja reserva a este dicastério."
+    },
+    "sources": [
+      {
+        "url": "https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-dottrina-fede/struttura.html",
+        "title": "Holy See · Dicastery for the Doctrine of the Faith · Structure"
+      },
+      {
+        "title": "Holy See Press Office · 13 May 2026",
+        "url": "https://press.vatican.va/content/salastampa/es/bollettino/pubblico/2026/05/13/130526e.html"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 69–78 (EN)"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 69–78 (PT)"
+      }
+    ]
+  },
+  {
+    "id": "office3",
+    "name": {
+      "en": "Dicastery for the Service of Charity",
+      "pt": "Dicastério para o Serviço da Caridade"
+    },
+    "role": {
+      "en": "Papal Almoner and Prefect",
+      "pt": "Esmoleiro pontifício e prefeito"
+    },
+    "leader": "Luis Marín de San Martín",
+    "text": {
+      "en": "The papal almoner gathers voluntary donations and provides direct aid in the pope’s name. In emergencies the pope personally decides what help to offer.",
+      "pt": "O esmoleiro pontifício reúne doações voluntárias e presta auxílio direto em nome do papa. Em emergências, o próprio papa decide que ajuda oferecer."
+    },
+    "sources": [
+      {
+        "url": "https://www.vatican.va/content/romancuria/en/dicasteri/elemosineria-apostolica/struttura.html",
+        "title": "Holy See · Dicastery for the Service of Charity · Structure"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 79–81 (EN)"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 79–81 (PT)"
+      }
+    ]
+  },
+  {
+    "id": "office4",
+    "name": {
+      "en": "Dicastery for the Eastern Churches",
+      "pt": "Dicastério para as Igrejas Orientais"
+    },
+    "role": {
+      "en": "Prefect",
+      "pt": "Prefeito"
+    },
+    "leader": "Claudio Gugerotti",
+    "text": {
+      "en": "It handles matters that the Eastern Catholic Churches must refer to Rome, including questions of governance. Specialized bodies retain authority over doctrine, causes of saints and judicial cases.",
+      "pt": "Cuida das questões que as Igrejas católicas orientais devem encaminhar a Roma, inclusive as de governo. Os órgãos especializados mantêm suas atribuições sobre doutrina, causas dos santos e processos judiciais."
+    },
+    "sources": [
+      {
+        "url": "https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-chiese-orientali/struttura.html",
+        "title": "Holy See · Dicastery for the Eastern Churches · Structure"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 82–87 (EN)"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 82–87 (PT)"
+      }
+    ]
+  },
+  {
+    "id": "office5",
+    "name": {
+      "en": "Dicastery for Divine Worship and the Discipline of the Sacraments",
+      "pt": "Dicastério para o Culto Divino e a Disciplina dos Sacramentos"
+    },
+    "role": {
+      "en": "Prefect",
+      "pt": "Prefeito"
+    },
+    "leader": "Arthur Roche",
+    "text": {
+      "en": "It revises official liturgical books and oversees sacramental practice. Bishops’ conferences approve translations for their territories, then the dicastery confirms them.",
+      "pt": "Revê os livros litúrgicos oficiais e acompanha a celebração dos sacramentos. As conferências episcopais aprovam as traduções para seus territórios e o dicastério as confirma."
+    },
+    "sources": [
+      {
+        "url": "https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-culto-divino-e-disciplina-sacramenti/struttura.html",
+        "title": "Holy See · Dicastery for Divine Worship and the Discipline of the Sacraments · Structure"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 88–97 (EN)"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 88–97 (PT)"
+      }
+    ]
+  },
+  {
+    "id": "office6",
+    "name": {
+      "en": "Dicastery for the Causes of Saints",
+      "pt": "Dicastério das Causas dos Santos"
+    },
+    "role": {
+      "en": "Prefect",
+      "pt": "Prefeito"
+    },
+    "leader": "Marcello Semeraro",
+    "text": {
+      "en": "Local bishops gather evidence for beatification and canonization. The dicastery checks the procedure, weighs the evidence and submits its judgment to the pope.",
+      "pt": "Os bispos locais reúnem provas nos processos de beatificação e canonização. O dicastério verifica o procedimento, avalia as provas e submete seu parecer ao papa."
+    },
+    "sources": [
+      {
+        "url": "https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-cause-santi/struttura.html",
+        "title": "Holy See · Dicastery for the Causes of Saints · Structure"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 98–102 (EN)"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 98–102 (PT)"
+      }
+    ]
+  },
+  {
+    "id": "office7",
+    "name": {
+      "en": "Dicastery for Bishops",
+      "pt": "Dicastério para os Bispos"
+    },
+    "role": {
+      "en": "Prefect",
+      "pt": "Prefeito"
+    },
+    "leader": "Filippo Iannone",
+    "text": {
+      "en": "It prepares episcopal appointments and changes to dioceses in the Latin Church. The Dicastery for Evangelization handles these questions in territories under its care.",
+      "pt": "Prepara nomeações de bispos e mudanças na organização das dioceses da Igreja latina. O Dicastério para a Evangelização assume essas tarefas nos territórios sob sua responsabilidade."
+    },
+    "sources": [
+      {
+        "url": "https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-vescovi/struttura.html",
+        "title": "Holy See · Dicastery for Bishops · Structure"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 61, 103–112 (EN)"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 61, 103–112 (PT)"
+      }
+    ]
+  },
+  {
+    "id": "office8",
+    "name": {
+      "en": "Dicastery for the Clergy",
+      "pt": "Dicastério para o Clero"
+    },
+    "role": {
+      "en": "Prefect",
+      "pt": "Prefeito"
+    },
+    "leader": "Lazzaro You Heung-sik",
+    "text": {
+      "en": "It supports diocesan bishops in training priests and deacons. Bishops’ conferences draw up national plans for priestly formation and the dicastery confirms them.",
+      "pt": "Auxilia os bispos diocesanos na formação de padres e diáconos. As conferências episcopais elaboram as normas nacionais de formação sacerdotal e o dicastério as confirma."
+    },
+    "sources": [
+      {
+        "url": "https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-clero/struttura.html",
+        "title": "Holy See · Dicastery for the Clergy · Structure"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 113–120 (EN)"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 113–120 (PT)"
+      }
+    ]
+  },
+  {
+    "id": "office9",
+    "name": {
+      "en": "Dicastery for Institutes of Consecrated Life and Societies of Apostolic Life",
+      "pt": "Dicastério para os Institutos de Vida Consagrada e as Sociedades de Vida Apostólica"
+    },
+    "role": {
+      "en": "Prefect",
+      "pt": "Prefeita"
+    },
+    "leader": "Simona Brambilla",
+    "text": {
+      "en": "It oversees religious institutes and societies of apostolic life. A bishop needs its permission to establish an institute of diocesan right. Mergers and closures also fall to the dicastery.",
+      "pt": "Acompanha os institutos religiosos e as sociedades de vida apostólica. O bispo precisa de sua autorização para criar um instituto de direito diocesano. Fusões e extinções também cabem ao dicastério."
+    },
+    "sources": [
+      {
+        "url": "https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-vita-consacrata/struttura.html",
+        "title": "Holy See · Dicastery for Institutes of Consecrated Life and Societies of Apostolic Life · Structure"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 121–127 (EN)"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 121–127 (PT)"
+      }
+    ]
+  },
+  {
+    "id": "office10",
+    "name": {
+      "en": "Dicastery for the Laity, the Family and Life",
+      "pt": "Dicastério para os Leigos, a Família e a Vida"
+    },
+    "role": {
+      "en": "Prefect",
+      "pt": "Prefeito"
+    },
+    "leader": "Kevin Joseph Farrell",
+    "text": {
+      "en": "It supports lay participation, pastoral care for families and initiatives to protect human life. It can formally recognize international lay movements and approve their statutes.",
+      "pt": "Promove a participação dos leigos, a pastoral familiar e iniciativas de proteção à vida humana. Pode reconhecer formalmente movimentos leigos internacionais e aprovar seus estatutos."
+    },
+    "sources": [
+      {
+        "url": "https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-per-i-laici--la-famiglia-e-la-vita/struttura.html",
+        "title": "Holy See · Dicastery for the Laity, the Family and Life · Structure"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 128–141 (EN)"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 128–141 (PT)"
+      }
+    ]
+  },
+  {
+    "id": "office11",
+    "name": {
+      "en": "Dicastery for Promoting Christian Unity",
+      "pt": "Dicastério para a Promoção da Unidade dos Cristãos"
+    },
+    "role": {
+      "en": "Prefect",
+      "pt": "Prefeito"
+    },
+    "leader": "Kurt Koch",
+    "text": {
+      "en": "It leads Catholic dialogue with other Christian Churches and communities, consulting the doctrinal dicastery on questions of faith. A separate commission within it handles religious relations with Jews.",
+      "pt": "Conduz o diálogo católico com outras Igrejas e comunidades cristãs e consulta o dicastério da Doutrina da Fé sobre questões de fé. Uma comissão própria cuida das relações religiosas com os judeus."
+    },
+    "sources": [
+      {
+        "url": "https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-promozione-unita-cristiani/struttura.html",
+        "title": "Holy See · Dicastery for Promoting Christian Unity · Structure"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 142–146 (EN)"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 142–146 (PT)"
+      }
+    ]
+  },
+  {
+    "id": "office12",
+    "name": {
+      "en": "Dicastery for Interreligious Dialogue",
+      "pt": "Dicastério para o Diálogo Inter-religioso"
+    },
+    "role": {
+      "en": "Prefect",
+      "pt": "Prefeito"
+    },
+    "leader": "George Jacob Koovakad",
+    "text": {
+      "en": "It helps local Churches work with followers of other religions. Dialogue with Christians and religious relations with Jews fall to the Dicastery for Promoting Christian Unity.",
+      "pt": "Ajuda as Igrejas locais a cooperar com seguidores de outras religiões. O diálogo com cristãos e as relações religiosas com os judeus cabem ao Dicastério para a Promoção da Unidade dos Cristãos."
+    },
+    "sources": [
+      {
+        "url": "https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-dialogo-interreligioso/struttura.html",
+        "title": "Holy See · Dicastery for Interreligious Dialogue · Structure"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 147–152 (EN)"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 147–152 (PT)"
+      }
+    ]
+  },
+  {
+    "id": "office13",
+    "name": {
+      "en": "Dicastery for Culture and Education",
+      "pt": "Dicastério para a Cultura e a Educação"
+    },
+    "role": {
+      "en": "Prefect",
+      "pt": "Prefeito"
+    },
+    "leader": "José Tolentino de Mendonça",
+    "text": {
+      "en": "One section fosters dialogue with artists and scientists. The other approves ecclesiastical academic institutions and handles questions that Church law reserves to the Holy See in Catholic higher education.",
+      "pt": "Uma seção promove o diálogo com artistas e cientistas. A outra aprova instituições acadêmicas eclesiásticas e trata das questões que o direito da Igreja reserva à Santa Sé no ensino superior católico."
+    },
+    "sources": [
+      {
+        "url": "https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-cultura-educazione/struttura.html",
+        "title": "Holy See · Dicastery for Culture and Education · Structure"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 153–162 (EN)"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 153–162 (PT)"
+      }
+    ]
+  },
+  {
+    "id": "office14",
+    "name": {
+      "en": "Dicastery for Promoting Integral Human Development",
+      "pt": "Dicastério para o Serviço do Desenvolvimento Humano Integral"
+    },
+    "role": {
+      "en": "Prefect",
+      "pt": "Prefeita"
+    },
+    "leader": "Alessandra Smerilli",
+    "text": {
+      "en": "It works with local Churches on migration, health, peace and the environment. It coordinates with the Secretariat of State when dealing with governments.",
+      "pt": "Trabalha com as Igrejas locais em temas como migração, saúde, paz e meio ambiente. Nas relações com governos, atua em conjunto com a Secretaria de Estado."
+    },
+    "sources": [
+      {
+        "url": "https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-per-il-servizio-dello-sviluppo-umano-integrale/struttura.html",
+        "title": "Holy See · Dicastery for Promoting Integral Human Development · Structure"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 163–174 (EN)"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 163–174 (PT)"
+      }
+    ]
+  },
+  {
+    "id": "office15",
+    "name": {
+      "en": "Dicastery for Legislative Texts",
+      "pt": "Dicastério para os Textos Legislativos"
+    },
+    "role": {
+      "en": "Prefect",
+      "pt": "Prefeito"
+    },
+    "leader": "Anthony Randazzo",
+    "text": {
+      "en": "It helps Church institutions draft rules and clarify points of canon law. A formal, binding interpretation of a law requires the pope’s specific approval.",
+      "pt": "Auxilia os órgãos da Igreja na redação de normas e esclarece dúvidas de direito canônico. A interpretação autêntica de uma lei, com força obrigatória, exige aprovação específica do papa."
+    },
+    "sources": [
+      {
+        "url": "https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-testi-legislativi/struttura.html",
+        "title": "Holy See · Dicastery for Legislative Texts · Structure"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 175–182 (EN)"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 175–182 (PT)"
+      }
+    ]
+  },
+  {
+    "id": "office16",
+    "name": {
+      "en": "Dicastery for Communication",
+      "pt": "Dicastério para a Comunicação"
+    },
+    "role": {
+      "en": "Prefect",
+      "pt": "Prefeita"
+    },
+    "leader": "Maria Montserrat Alvarado",
+    "text": {
+      "en": "It manages the Holy See’s media network. It works with the Secretariat of State and helps other Vatican offices explain their work to the public.",
+      "pt": "Administra a rede de comunicação da Santa Sé. Trabalha com a Secretaria de Estado e ajuda os demais órgãos do Vaticano a explicar suas atividades ao público."
+    },
+    "sources": [
+      {
+        "url": "https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-per-la-comunicazione/struttura.html",
+        "title": "Holy See · Dicastery for Communication · Structure"
+      },
+      {
+        "title": "Holy See Press Office · Appointment, 2 June 2026",
+        "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/06/02/260602a.html"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 183–188 (EN)"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 183–188 (PT)"
+      }
+    ]
+  },
+  {
+    "id": "office17",
+    "name": {
+      "en": "Apostolic Penitentiary",
+      "pt": "Penitenciaria Apostólica"
+    },
+    "role": {
+      "en": "Major Penitentiary",
+      "pt": "Penitenciário-mor"
+    },
+    "leader": "Angelo De Donatis",
+    "text": {
+      "en": "It handles confidential matters of conscience, including some requests from confessors. It grants indulgences, while other dicasteries oversee their doctrine and rituals.",
+      "pt": "Cuida de questões sigilosas de consciência, inclusive de pedidos encaminhados por confessores. Concede indulgências, enquanto outros dicastérios cuidam da doutrina e dos ritos a elas ligados."
+    },
+    "sources": [
+      {
+        "url": "https://www.vatican.va/content/romancuria/en/organismi-di-giustizia/penitenzieria-apostolica/struttura.html",
+        "title": "Holy See · Apostolic Penitentiary · Structure"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 190–193 (EN)"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 190–193 (PT)"
+      }
+    ]
+  },
+  {
+    "id": "office18",
+    "name": {
+      "en": "Supreme Tribunal of the Apostolic Signatura",
+      "pt": "Supremo Tribunal da Assinatura Apostólica"
+    },
+    "role": {
+      "en": "Prefect",
+      "pt": "Prefeito"
+    },
+    "leader": "Dominique Mamberti",
+    "text": {
+      "en": "The Church’s supreme tribunal oversees ecclesiastical courts. It hears challenges alleging that a dicastery or the Secretariat of State broke the law in an administrative decision or its procedure.",
+      "pt": "O tribunal supremo da Igreja supervisiona os tribunais eclesiásticos. Julga recursos que alegam violação da lei na decisão administrativa de um dicastério ou da Secretaria de Estado, ou no procedimento adotado."
+    },
+    "sources": [
+      {
+        "url": "https://www.vatican.va/content/romancuria/en/organismi-di-giustizia/supremo-tribunale-della-segnatura-apostolica/struttura.html",
+        "title": "Holy See · Supreme Tribunal of the Apostolic Signatura · Structure"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 194–199 (EN)"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 194–199 (PT)"
+      }
+    ]
+  },
+  {
+    "id": "office19",
+    "name": {
+      "en": "Tribunal of the Roman Rota",
+      "pt": "Tribunal da Rota Romana"
+    },
+    "role": {
+      "en": "Dean",
+      "pt": "Decano"
+    },
+    "leader": "Alejandro Arellano Cedillo",
+    "text": {
+      "en": "The Rota usually hears appeals from other Church tribunals and helps keep their rulings consistent. It also hears certain cases directly, including specified disputes involving bishops.",
+      "pt": "A Rota costuma julgar recursos de outros tribunais da Igreja e ajuda a uniformizar a jurisprudência. Também julga em primeira instância certos processos, inclusive os que envolvem bispos em determinadas disputas."
+    },
+    "sources": [
+      {
+        "url": "https://www.vatican.va/content/romancuria/en/organismi-di-giustizia/tribunale-della-rota-romana/struttura.html",
+        "title": "Holy See · Tribunal of the Roman Rota · Structure"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 200–204 (EN)"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 200–204 (PT)"
+      }
+    ]
+  },
+  {
+    "id": "office20",
+    "name": {
+      "en": "Council for the Economy",
+      "pt": "Conselho para a Economia"
+    },
+    "role": {
+      "en": "Coordinator",
+      "pt": "Coordenador"
+    },
+    "leader": "Reinhard Marx",
+    "text": {
+      "en": "The Council oversees the finances of institutions under its authority. It approves the Holy See’s annual budget and consolidated accounts and submits them to the pope.",
+      "pt": "O Conselho supervisiona as finanças das instituições sob sua responsabilidade. Aprova o orçamento anual e as contas consolidadas da Santa Sé e os apresenta ao papa."
+    },
+    "sources": [
+      {
+        "url": "https://www.vatican.va/content/romancuria/en/organismi-economici/consiglio-per-l_economia/struttura.html",
+        "title": "Holy See · Council for the Economy · Structure"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 205–211 (EN)"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 205–211 (PT)"
+      }
+    ]
+  },
+  {
+    "id": "office21",
+    "name": {
+      "en": "Secretariat for the Economy",
+      "pt": "Secretaria para a Economia"
+    },
+    "role": {
+      "en": "Prefect",
+      "pt": "Prefeito"
+    },
+    "leader": "Maximino Caballero Ledo",
+    "text": {
+      "en": "It prepares the Holy See’s budget and consolidated accounts for Council approval. It monitors spending and reports financial risks to the Council for the Economy.",
+      "pt": "Prepara o orçamento e as contas consolidadas da Santa Sé para aprovação do Conselho para a Economia. Acompanha os gastos e informa o Conselho sobre riscos financeiros."
+    },
+    "sources": [
+      {
+        "url": "https://www.vatican.va/content/romancuria/en/organismi-economici/segreteria-per-leconomia/struttura.html",
+        "title": "Holy See · Secretariat for the Economy · Structure"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 212–218 (EN)"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 212–218 (PT)"
+      }
+    ]
+  },
+  {
+    "id": "office22",
+    "name": {
+      "en": "Administration of the Patrimony of the Apostolic See",
+      "pt": "Administração do Patrimônio da Sé Apostólica"
+    },
+    "role": {
+      "en": "President",
+      "pt": "Presidente"
+    },
+    "leader": "Giordano Piccinotti",
+    "text": {
+      "en": "APSA manages property and other assets that support the Curia. When institutions entrust assets to the Holy See, APSA must respect the purpose set for them.",
+      "pt": "A APSA administra imóveis e outros bens que sustentam a Cúria. Quando instituições confiam bens à Santa Sé, a APSA deve respeitar a finalidade estipulada para eles."
+    },
+    "sources": [
+      {
+        "url": "https://www.vatican.va/content/romancuria/en/organismi-economici/amministrazione-del-patrimonio-della-sede-apostolica/struttura.html",
+        "title": "Holy See · Administration of the Patrimony of the Apostolic See · Structure"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 219–221 (EN)"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 219–221 (PT)"
+      }
+    ]
+  },
+  {
+    "id": "office23",
+    "name": {
+      "en": "Office of the Auditor General",
+      "pt": "Departamento do Auditor-Geral"
+    },
+    "role": {
+      "en": "Auditor General",
+      "pt": "Auditor-geral"
+    },
+    "leader": "Alessandro Cassinis Righini",
+    "text": {
+      "en": "The office audits the Holy See’s consolidated accounts. The auditor can also open a special audit into suspected fraud after notifying the Council’s coordinator and giving reasons.",
+      "pt": "O órgão audita as contas consolidadas da Santa Sé. O auditor também pode iniciar uma auditoria especial por suspeita de fraude após comunicar os motivos ao coordenador do Conselho para a Economia."
+    },
+    "sources": [
+      {
+        "url": "https://www.vatican.va/content/romancuria/en/organismi-economici/ufficio-del-revisore-generale/struttura.html",
+        "title": "Holy See · Office of the Auditor General · Structure"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 222–224 (EN)"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 222–224 (PT)"
+      }
+    ]
+  },
+  {
+    "id": "office24",
+    "name": {
+      "en": "Prefecture of the Papal Household",
+      "pt": "Prefeitura da Casa Pontifícia"
+    },
+    "role": {
+      "en": "Prefect",
+      "pt": "Prefeito"
+    },
+    "leader": "Petar Rajič",
+    "text": {
+      "en": "It arranges papal audiences, official visits and ceremonial protocol. A separate office prepares the liturgy when the pope presides at worship.",
+      "pt": "Organiza as audiências do papa, as visitas oficiais e o protocolo das cerimônias. Outro órgão prepara a liturgia das celebrações presididas pelo papa."
+    },
+    "sources": [
+      {
+        "url": "https://www.vatican.va/content/romancuria/en/uffici/prefettura-della-casa-pontificia/struttura.html",
+        "title": "Holy See · Prefecture of the Papal Household · Tickets"
+      },
+      {
+        "title": "Holy See Press Office · Appointment, 30 March 2026",
+        "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/03/30/260330c.html"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 228–231 (EN)"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 228–231 (PT)"
+      }
+    ]
+  },
+  {
+    "id": "office25",
+    "name": {
+      "en": "Camerlengo of the Holy Roman Church",
+      "pt": "Camerlengo da Santa Igreja Romana"
+    },
+    "role": {
+      "en": "Camerlengo",
+      "pt": "Camerlengo"
+    },
+    "leader": "Kevin Joseph Farrell",
+    "text": {
+      "en": "While the papal office is vacant, the camerlengo oversees the Holy See’s property and temporal rights. Three cardinals assist him, and the vice-camerlengo acts if he is unable to serve.",
+      "pt": "Durante a vacância da Sé Apostólica, o camerlengo administra os bens e direitos temporais da Santa Sé. Três cardeais o auxiliam, e o vice-camerlengo o substitui em caso de impedimento."
+    },
+    "sources": [
+      {
+        "url": "https://www.vatican.va/content/romancuria/en/uffici/camera-apostolica/struttura.html",
+        "title": "Holy See · Camerlengo of the Holy Roman Church · Structure"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 235–237 (EN)"
+      },
+      {
+        "url": "https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html",
+        "title": "Praedicate Evangelium · arts. 235–237 (PT)"
+      }
+    ]
+  }
+]

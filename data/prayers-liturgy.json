@@ -1,0 +1,741 @@
+[
+  {
+    "id": "pater",
+    "name": {
+      "en": "The Lord’s Prayer",
+      "pt": "Pai-nosso"
+    },
+    "origin": {
+      "en": "Matthew and Luke give two early Greek forms of a prayer Jesus teaches his disciples. Matthew’s longer version became the main model for common worship.",
+      "pt": "Mateus e Lucas registram em grego duas formas antigas da oração que Jesus ensina aos discípulos. A versão mais longa, de Mateus, tornou-se a principal referência na liturgia."
+    },
+    "author": {
+      "en": "Both Gospels credit Jesus. We cannot recover his exact spoken words or even establish the language of this prayer with certainty.",
+      "pt": "Os dois Evangelhos atribuem a oração a Jesus. Não é possível recuperar as palavras exatas que ele pronunciou nem saber com certeza em que língua rezou nessa ocasião."
+    },
+    "purpose": {
+      "en": "The petitions join daily needs to forgiveness and reconciliation. These themes helped make the prayer a preparation for Communion.",
+      "pt": "Os pedidos unem as necessidades diárias ao perdão e à reconciliação. Esses temas ajudaram a dar à oração um lugar na preparação para a Comunhão."
+    },
+    "sources": [
+      {
+        "url": "https://www.saet.ac.uk/Christianity/TheLordsPrayer",
+        "title": "St Andrews Encyclopaedia of Theology · The Lord’s Prayer, §§2.3–2.4 and Eucharistic use"
+      },
+      {
+        "url": "https://www.vatican.va/content/catechism/en/part_four/section_two.index.html",
+        "title": "Catechism of the Catholic Church · §§2759–2760"
+      }
+    ],
+    "events": [
+      {
+        "date": {
+          "en": "1st century",
+          "pt": "Século I"
+        },
+        "title": {
+          "en": "Debts and sins",
+          "pt": "Dívidas e pecados"
+        },
+        "text": {
+          "en": "Matthew 6:12 asks forgiveness for “debts.” Luke 11:4 says “sins” but still describes people who owe us something. The two images already overlap in Greek.",
+          "pt": "Mateus 6,12 pede perdão pelas “dívidas”. Lucas 11,4 fala em “pecados”, mas ainda menciona quem nos deve algo. As duas imagens já se cruzam em grego."
+        },
+        "sources": [
+          {
+            "url": "https://bible.usccb.org/bible/matthew/6",
+            "title": "NABRE · Matthew 6:9–13, especially 6:12 and note"
+          },
+          {
+            "url": "https://bible.usccb.org/bible/luke/11",
+            "title": "NABRE · Luke 11:1–4"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "Around 100, disputed",
+          "pt": "Por volta de 100, data incerta"
+        },
+        "title": {
+          "en": "Three times a day",
+          "pt": "Três vezes ao dia"
+        },
+        "text": {
+          "en": "The Didache directs readers to pray three times daily and ends with praise for God’s power and glory. Some manuscripts of Matthew also have a closing acclamation.",
+          "pt": "A Didaquê orienta os leitores a rezar três vezes ao dia e encerra a oração louvando o poder e a glória de Deus. Alguns manuscritos de Mateus também trazem uma aclamação final."
+        },
+        "sources": [
+          {
+            "url": "https://www.newadvent.org/fathers/0714.htm",
+            "title": "Didache · 8.2–3, New Advent"
+          },
+          {
+            "url": "https://www.saet.ac.uk/Christianity/TheLordsPrayer",
+            "title": "St Andrews Encyclopaedia of Theology · The Lord’s Prayer, §§2.3–2.4 and Eucharistic use"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "4th century",
+          "pt": "Século IV"
+        },
+        "title": {
+          "en": "Before Communion",
+          "pt": "Antes da Comunhão"
+        },
+        "text": {
+          "en": "Cyril of Jerusalem and Optatus of Milevis provide early evidence for its use in the Eucharist. The Apostolic Constitutions include “kingdom” alongside power and glory in the ending.",
+          "pt": "Cirilo de Jerusalém e Optato de Milevo estão entre os primeiros a registrar seu uso na Eucaristia. As Constituições Apostólicas incluem “reino” ao lado de poder e glória no final da oração."
+        },
+        "sources": [
+          {
+            "url": "https://www.saet.ac.uk/Christianity/TheLordsPrayer",
+            "title": "St Andrews Encyclopaedia of Theology · The Lord’s Prayer, §§2.3–2.4 and Eucharistic use"
+          },
+          {
+            "url": "https://www.vatican.va/content/catechism/en/part_four/section_two.index.html",
+            "title": "Catechism of the Catholic Church · §§2759–2760"
+          },
+          {
+            "url": "https://ccdl.claremont.edu/digital/api/collection/cce/id/176/download#page=1",
+            "title": "The Coptic Encyclopedia · Apostolic Constitutions, pp. 179b–180a"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "Around 600",
+          "pt": "Por volta de 600"
+        },
+        "title": {
+          "en": "Who speaks in Rome?",
+          "pt": "Quem reza em Roma?"
+        },
+        "text": {
+          "en": "Gregory I defended placing Jesus’ prayer immediately after the Eucharistic Prayer so it would be said over the gifts. He reports that the priest alone recited it in Rome while Greek congregations joined in.",
+          "pt": "Gregório I defendeu que o Pai-nosso viesse logo após a Oração Eucarística para que fosse rezado sobre as oferendas. Segundo ele, em Roma só o sacerdote o recitava, enquanto nas comunidades gregas o povo participava."
+        },
+        "sources": [
+          {
+            "url": "https://www.newadvent.org/fathers/360209012.htm",
+            "title": "Gregory I · Letter to John of Syracuse, Register IX.12"
+          },
+          {
+            "url": "https://www.saet.ac.uk/Christianity/TheLordsPrayer",
+            "title": "St Andrews Encyclopaedia of Theology · The Lord’s Prayer, §§2.3–2.4 and Eucharistic use"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "3 December 2017",
+          "pt": "3 de dezembro de 2017"
+        },
+        "title": {
+          "en": "A new French petition",
+          "pt": "Uma nova fórmula em francês"
+        },
+        "text": {
+          "en": "France’s Catholic bishops adopted “ne nous laisse pas entrer” in place of “ne nous soumets pas.” They wanted to avoid suggesting that God deliberately subjects people to temptation.",
+          "pt": "Os bispos católicos da França adotaram “ne nous laisse pas entrer” no lugar de “ne nous soumets pas”. Queriam evitar a impressão de que Deus submete as pessoas à tentação de propósito."
+        },
+        "sources": [
+          {
+            "url": "https://eglise.catholique.fr/wp-content/uploads/sites/2/2017/11/2017-11-30-CP_Nouvelle-traduction-du-Notre-Pere.pdf#page=1",
+            "title": "Conférence des évêques de France · Notre Père, communiqué du 30 novembre 2017"
+          },
+          {
+            "url": "https://www.vaticannews.va/pt/igreja/news/2017-11/bispos-franceses-propoem-nova-versao-do--pai-nosso-.html",
+            "title": "Vatican News · Bispos franceses propõem nova versão do Pai-Nosso"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "apostles",
+    "name": {
+      "en": "Apostles’ Creed",
+      "pt": "Símbolo dos Apóstolos"
+    },
+    "origin": {
+      "en": "The creed grew from Western baptismal professions, especially the one used in Rome. Its three parts correspond to the Father, Son and Holy Spirit.",
+      "pt": "O credo se desenvolveu a partir das profissões de fé usadas no Batismo no Ocidente, sobretudo em Roma. Suas três partes correspondem ao Pai, ao Filho e ao Espírito Santo."
+    },
+    "author": {
+      "en": "An old story assigns one clause to each apostle. The surviving versions show gradual development, and no document substantiates that division of labor.",
+      "pt": "Uma tradição atribui uma frase a cada apóstolo. As versões preservadas mostram um desenvolvimento gradual, e nenhum documento comprova essa divisão de tarefas."
+    },
+    "purpose": {
+      "en": "The creed gave baptismal candidates a way to profess the faith they had learned. The Roman Missal also allows it at Mass, especially in Lent and Easter Time.",
+      "pt": "O credo permitia a quem se preparava para o Batismo professar a fé que havia aprendido. O Missal Romano também permite seu uso na Missa, especialmente na Quaresma e no Tempo Pascal."
+    },
+    "sources": [
+      {
+        "url": "https://www.vatican.va/content/catechism/en/part_one/section_two/the-creeds.html",
+        "title": "Catechism of the Catholic Church · §§185–197, The Creeds"
+      },
+      {
+        "url": "https://www.fourthcentury.com/the-apostles-creed/",
+        "title": "Fourth Century Christianity · The Apostles’ Creed, Greek and Latin witnesses"
+      },
+      {
+        "url": "https://ccdl.claremont.edu/digital/api/collection/cce/id/175/download#page=1",
+        "title": "The Coptic Encyclopedia · Apostles’ Creed, pp. 178b–179a"
+      },
+      {
+        "url": "https://www.usccb.org/committees/divine-worship/policies/guidelines-for-the-publication-of-liturgical-books/appendix-ii",
+        "title": "USCCB · Guidelines for the Publication of Liturgical Books, Appendix II, Creed"
+      }
+    ],
+    "events": [
+      {
+        "date": {
+          "en": "Around 340",
+          "pt": "Por volta de 340"
+        },
+        "title": {
+          "en": "A Greek witness in a letter",
+          "pt": "Um registro grego em uma carta"
+        },
+        "text": {
+          "en": "Marcellus of Ancyra sent a Greek profession to Pope Julius I to defend his teaching. Its opening lacks the later phrase about making heaven and earth.",
+          "pt": "Marcelo de Ancira enviou ao papa Júlio I uma profissão de fé em grego para defender seu ensinamento. A abertura ainda não traz a expressão sobre a criação do céu e da terra."
+        },
+        "sources": [
+          {
+            "url": "https://www.fourthcentury.com/the-apostles-creed/",
+            "title": "Fourth Century Christianity · The Apostles’ Creed, Greek and Latin witnesses"
+          },
+          {
+            "url": "https://ccdl.claremont.edu/digital/api/collection/cce/id/175/download#page=1",
+            "title": "The Coptic Encyclopedia · Apostles’ Creed, pp. 178b–179a"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "Around 404",
+          "pt": "Por volta de 404"
+        },
+        "title": {
+          "en": "A local difference",
+          "pt": "Uma diferença local"
+        },
+        "text": {
+          "en": "Rufinus explains the descent to the realm of the dead in his commentary on the creed of Aquileia. He explicitly says the Roman wording lacked that clause.",
+          "pt": "Ao comentar o credo de Aquileia, Rufino explica a descida à morada dos mortos. Ele registra que a fórmula romana não continha esse trecho."
+        },
+        "sources": [
+          {
+            "url": "https://www.newadvent.org/fathers/2711.htm",
+            "title": "Rufinus · Commentary on the Apostles’ Creed, §18"
+          },
+          {
+            "url": "https://www.fourthcentury.com/the-apostles-creed/",
+            "title": "Fourth Century Christianity · The Apostles’ Creed, Greek and Latin witnesses"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "8th century",
+          "pt": "Século VIII"
+        },
+        "title": {
+          "en": "The longer Western form",
+          "pt": "A versão ocidental mais longa"
+        },
+        "text": {
+          "en": "A text associated with Pirminius gives an early witness to the familiar expanded creed. Its survival tells us little about exactly when each clause entered worship.",
+          "pt": "Um texto ligado a São Pirmino registra uma das primeiras versões completas do credo hoje conhecido. O documento não permite datar a entrada de cada trecho na liturgia."
+        },
+        "sources": [
+          {
+            "url": "https://ccdl.claremont.edu/digital/api/collection/cce/id/175/download#page=1",
+            "title": "The Coptic Encyclopedia · Apostles’ Creed, pp. 178b–179a"
+          },
+          {
+            "url": "https://www.fourthcentury.com/the-apostles-creed/",
+            "title": "Fourth Century Christianity · The Apostles’ Creed, Greek and Latin witnesses"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "1662",
+          "pt": "1662"
+        },
+        "title": {
+          "en": "Shared morning prayer",
+          "pt": "Oração da manhã em comum"
+        },
+        "text": {
+          "en": "The Church of England’s prayer book directs minister and people to stand and profess the creed together at Morning Prayer, except on days assigned to the Athanasian Creed.",
+          "pt": "O livro de oração da Igreja da Inglaterra orienta o ministro e o povo a recitar ou cantar o credo juntos, de pé, na oração da manhã, salvo nos dias reservados ao Símbolo de Atanásio."
+        },
+        "sources": [
+          {
+            "url": "https://www.churchofengland.org/liturgy/book-of-common-prayer/order-morning-prayer",
+            "title": "Church of England · Book of Common Prayer 1662, Morning Prayer, after the canticles"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nicene",
+    "name": {
+      "en": "Nicene–Constantinopolitan Creed",
+      "pt": "Símbolo Niceno-Constantinopolitano"
+    },
+    "origin": {
+      "en": "The familiar creed brings together the faith proclaimed at Nicaea and a longer formulation associated with Constantinople. The two texts differ, especially on the Holy Spirit.",
+      "pt": "O credo atual reúne a fé proclamada em Niceia e uma formulação mais longa ligada a Constantinopla. Os textos diferem sobretudo no que dizem sobre o Espírito Santo."
+    },
+    "author": {
+      "en": "Councils of bishops authorized these statements. The records of the council of 381 are lost, so the precise drafting process remains uncertain.",
+      "pt": "Concílios de bispos deram autoridade a essas declarações. As atas do concílio de 381 se perderam, por isso não conhecemos em detalhe o processo de redação."
+    },
+    "purpose": {
+      "en": "Bishops sought common language for contested claims about Christ and the Spirit. The creed then entered Eucharistic worship, with important regional differences.",
+      "pt": "Os bispos buscaram uma linguagem comum para questões em debate sobre Cristo e o Espírito. O credo passou a fazer parte da celebração eucarística, com diferenças regionais importantes."
+    },
+    "sources": [
+      {
+        "url": "https://www.vatican.va/content/catechism/en/part_one/section_two/the-creeds.html",
+        "title": "Catechism of the Catholic Church · §§185–197, The Creeds"
+      },
+      {
+        "url": "https://www.usccb.org/resources/filioque-a-church-dividing-issue.pdf",
+        "title": "North American Orthodox–Catholic Theological Consultation · The Filioque, §II, 2003"
+      }
+    ],
+    "events": [
+      {
+        "date": {
+          "en": "325",
+          "pt": "325"
+        },
+        "title": {
+          "en": "A term for equality",
+          "pt": "Uma palavra para a igualdade"
+        },
+        "text": {
+          "en": "Against claims that the Son was a creature, the bishops at Nicaea used the Greek term homoousios to affirm that the Son shares the Father’s divine substance.",
+          "pt": "Diante da ideia de que o Filho seria uma criatura, os bispos em Niceia usaram o termo grego homoousios para afirmar que o Filho tem a mesma substância divina do Pai."
+        },
+        "sources": [
+          {
+            "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass/liturgy-of-the-word/consubstantial-with-the-father",
+            "title": "USCCB · Consubstantial with the Father"
+          },
+          {
+            "url": "https://www.usccb.org/resources/filioque-a-church-dividing-issue.pdf",
+            "title": "North American Orthodox–Catholic Theological Consultation · The Filioque, §II, 2003"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "381–451",
+          "pt": "381–451"
+        },
+        "title": {
+          "en": "A fuller account of the Spirit",
+          "pt": "Uma formulação mais ampla sobre o Espírito"
+        },
+        "text": {
+          "en": "The creed associated with Constantinople calls the Spirit the giver of life who proceeds from the Father. In 451 the Council of Chalcedon quoted and formally recognized this text alongside the one from Nicaea.",
+          "pt": "O credo ligado a Constantinopla apresenta o Espírito como aquele que dá a vida e procede do Pai. Em 451, o Concílio de Calcedônia citou e reconheceu formalmente esse texto junto com o de Niceia."
+        },
+        "sources": [
+          {
+            "url": "https://www.usccb.org/resources/filioque-a-church-dividing-issue.pdf",
+            "title": "North American Orthodox–Catholic Theological Consultation · The Filioque, §II, 2003"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "Early 6th century",
+          "pt": "Início do século VI"
+        },
+        "title": {
+          "en": "A place in the Eucharist",
+          "pt": "Um lugar na Eucaristia"
+        },
+        "text": {
+          "en": "By this time communities in Antioch and Constantinople proclaimed the creed in the Eucharist. Its use there predates the Roman practice by centuries.",
+          "pt": "Nessa época, comunidades de Antioquia e Constantinopla já proclamavam o credo na Eucaristia. Esse uso antecede em séculos a prática de Roma."
+        },
+        "sources": [
+          {
+            "url": "https://www.usccb.org/resources/filioque-a-church-dividing-issue.pdf",
+            "title": "North American Orthodox–Catholic Theological Consultation · The Filioque, §II, 2003"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "810–1014",
+          "pt": "810–1014"
+        },
+        "title": {
+          "en": "A disputed Latin addition",
+          "pt": "Um acréscimo latino em debate"
+        },
+        "text": {
+          "en": "In 810 Leo III accepted the teaching behind Filioque, “and the Son,” but resisted changing the creed. In 1014 a papal Mass in Rome used the expanded Latin form already current elsewhere in the West.",
+          "pt": "Em 810, Leão III aceitou o ensinamento expresso por Filioque, “e do Filho”, mas resistiu à alteração do credo. Em 1014, uma Missa papal em Roma usou a versão latina ampliada que já circulava em outras regiões do Ocidente."
+        },
+        "sources": [
+          {
+            "url": "https://www.usccb.org/resources/filioque-a-church-dividing-issue.pdf",
+            "title": "North American Orthodox–Catholic Theological Consultation · The Filioque, §II, 2003"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "2011 · United States",
+          "pt": "2011 · Estados Unidos"
+        },
+        "title": {
+          "en": "From Greek through Latin to English",
+          "pt": "Do grego ao inglês pelo latim"
+        },
+        "text": {
+          "en": "The new English Missal replaced “one in being” with “consubstantial.” The U.S. bishops explain that this follows the Latin rendering of homoousios more closely.",
+          "pt": "O novo Missal em inglês trocou “one in being” por “consubstantial”. Os bispos dos Estados Unidos explicam que a escolha se aproxima da tradução latina de homoousios."
+        },
+        "sources": [
+          {
+            "url": "https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass/liturgy-of-the-word/consubstantial-with-the-father",
+            "title": "USCCB · Consubstantial with the Father"
+          },
+          {
+            "url": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-foreword",
+            "title": "USCCB · Foreword to the U.S. edition, 27 November 2011"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gloria",
+    "name": {
+      "en": "Gloria in excelsis",
+      "pt": "Glória a Deus nas alturas"
+    },
+    "origin": {
+      "en": "The angels’ words in Luke 2:14 became the opening of a longer Greek prayer of praise. The Byzantine morning hymn and the Latin Gloria have different endings.",
+      "pt": "As palavras dos anjos em Lucas 2,14 deram início a uma oração grega de louvor mais longa. O hino matinal bizantino e o Glória latino têm finais diferentes."
+    },
+    "author": {
+      "en": "The authors of the expanded hymn are unknown. Tradition credits Hilary of Poitiers with a Latin translation, but the evidence does not establish who translated it.",
+      "pt": "Não sabemos quem ampliou o hino. A tradição atribui uma tradução latina a Hilário de Poitiers, mas as fontes não permitem confirmar a autoria."
+    },
+    "purpose": {
+      "en": "In the Roman Mass the community praises the Father and the Lamb and asks for mercy. The calendar generally reserves the hymn for Sundays outside Advent and Lent, feasts, solemnities and other special celebrations.",
+      "pt": "Na Missa romana, a comunidade louva o Pai e o Cordeiro e pede misericórdia. Em geral, o hino é reservado aos domingos fora do Advento e da Quaresma, às festas, às solenidades e a outras celebrações especiais."
+    },
+    "sources": [
+      {
+        "url": "https://www.newadvent.org/cathen/06583a.htm",
+        "title": "Catholic Encyclopedia · Gloria in Excelsis Deo, early witnesses and Roman use"
+      },
+      {
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html",
+        "title": "General Instruction of the Roman Missal · §53, Gloria"
+      }
+    ],
+    "events": [
+      {
+        "date": {
+          "en": "Late 4th–5th centuries",
+          "pt": "Fim do século IV e século V"
+        },
+        "title": {
+          "en": "Morning prayer in Greek",
+          "pt": "Oração da manhã em grego"
+        },
+        "text": {
+          "en": "The Apostolic Constitutions place a form of the hymn among morning prayers. A related text survives in the fifth-century Codex Alexandrinus.",
+          "pt": "As Constituições Apostólicas incluem uma versão do hino entre as orações da manhã. O Códice Alexandrino, do século V, preserva um texto semelhante."
+        },
+        "sources": [
+          {
+            "url": "https://www.newadvent.org/fathers/07157.htm",
+            "title": "Apostolic Constitutions · VII.47, A Morning Prayer"
+          },
+          {
+            "url": "https://ccdl.claremont.edu/digital/api/collection/cce/id/176/download#page=1",
+            "title": "The Coptic Encyclopedia · Apostolic Constitutions, pp. 179b–180a"
+          },
+          {
+            "url": "https://www.newadvent.org/cathen/06583a.htm",
+            "title": "Catholic Encyclopedia · Gloria in Excelsis Deo, early witnesses and Roman use"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "498–514",
+          "pt": "498–514"
+        },
+        "title": {
+          "en": "An early Roman permission",
+          "pt": "Uma autorização antiga em Roma"
+        },
+        "text": {
+          "en": "The Liber Pontificalis credits Pope Symmachus with allowing the hymn at bishops’ Masses on Sundays and martyrs’ feasts. Its claim of a much earlier Christmas decree by Telesphorus is doubtful.",
+          "pt": "O Liber Pontificalis atribui ao papa Símaco a autorização do hino nas Missas dos bispos aos domingos e nas festas dos mártires. É duvidoso o relato de que Telésforo já o teria prescrito para o Natal séculos antes."
+        },
+        "sources": [
+          {
+            "url": "https://theo-logos.pl/server/api/core/bitstreams/d237d626-1511-40d6-8600-35085f085487/content#page=5",
+            "title": "Jacek Nowak · Liturgia w Liber Pontificalis, §1.3, Liturgia Sacra 28 (2021)"
+          },
+          {
+            "url": "https://www.newadvent.org/cathen/06583a.htm",
+            "title": "Catholic Encyclopedia · Gloria in Excelsis Deo, early witnesses and Roman use"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "11th century",
+          "pt": "Século XI"
+        },
+        "title": {
+          "en": "Priests also lead the hymn",
+          "pt": "Os padres também entoam o hino"
+        },
+        "text": {
+          "en": "Earlier Roman instructions restricted priests to rare occasions such as Easter. By the late eleventh century the Micrologus describes priests as well as bishops saying the Gloria on feast days.",
+          "pt": "Instruções romanas anteriores reservavam aos padres poucas ocasiões, como a Páscoa. No fim do século XI, o Micrologus já registra que tanto padres como bispos recitavam o Glória em dias de festa."
+        },
+        "sources": [
+          {
+            "url": "https://www.newadvent.org/cathen/06583a.htm",
+            "title": "Catholic Encyclopedia · Gloria in Excelsis Deo, early witnesses and Roman use"
+          },
+          {
+            "url": "https://theo-logos.pl/server/api/core/bitstreams/d237d626-1511-40d6-8600-35085f085487/content#page=5",
+            "title": "Jacek Nowak · Liturgia w Liber Pontificalis, §1.3, Liturgia Sacra 28 (2021)"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "1549–1662",
+          "pt": "1549–1662"
+        },
+        "title": {
+          "en": "Two positions in English worship",
+          "pt": "Dois lugares na liturgia inglesa"
+        },
+        "text": {
+          "en": "The 1549 English prayer book puts the Gloria near the beginning of Communion. The 1662 edition places it after reception, just before the blessing. These editions document the contrast without dating the first move.",
+          "pt": "O livro de oração inglês de 1549 traz o Glória no início da celebração da Comunhão. Na edição de 1662, ele vem depois da Comunhão, antes da bênção. A comparação por si só não data a primeira mudança."
+        },
+        "sources": [
+          {
+            "url": "https://justus.anglican.org/resources/bcp/1549/Communion_1549.htm",
+            "title": "Book of Common Prayer 1549 · Holy Communion, opening rites"
+          },
+          {
+            "url": "https://www.churchofengland.org/liturgy/book-of-common-prayer/lords-supper-or-holy-communion",
+            "title": "Church of England · Book of Common Prayer 1662, Holy Communion, after reception"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "2011 · United States",
+          "pt": "2011 · Estados Unidos"
+        },
+        "title": {
+          "en": "A longer succession of verbs",
+          "pt": "Uma sequência maior de verbos"
+        },
+        "text": {
+          "en": "The revised English Roman Missal restored a series of separate acts of praise, blessing, adoration and glorification to follow the Latin more closely.",
+          "pt": "Para acompanhar mais de perto o latim, a revisão em inglês do Missal Romano recuperou uma sequência de verbos distintos que expressam louvor, bênção, adoração e glorificação."
+        },
+        "sources": [
+          {
+            "url": "https://www.usccb.org/resources/catechetical-sunday-2011-background-and-changes-new-translation-roman-missal",
+            "title": "USCCB · Catechetical Sunday 2011, Changes in the New Translation, §2"
+          },
+          {
+            "url": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-foreword",
+            "title": "USCCB · Foreword to the U.S. edition, 27 November 2011"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "confiteor",
+    "name": {
+      "en": "Confiteor",
+      "pt": "Confesso a Deus"
+    },
+    "origin": {
+      "en": "The Latin opening means “I confess.” Medieval prayers of preparation for Mass developed alongside formulas for confessing sins outside Mass.",
+      "pt": "A palavra latina de abertura significa “confesso”. Na Idade Média, as orações de preparação para a Missa se desenvolveram ao lado de fórmulas de confissão usadas fora dela."
+    },
+    "author": {
+      "en": "No single composer is known. Medieval orders of worship differ in the faults mentioned and the saints asked to intercede.",
+      "pt": "Não conhecemos um autor único. Os livros litúrgicos medievais variam nas faltas mencionadas e nos santos a quem se pede intercessão."
+    },
+    "purpose": {
+      "en": "Today this is one option for the Penitential Act at Roman Mass. People acknowledge responsibility for actions and omissions and ask for prayer. The rite does not replace sacramental confession.",
+      "pt": "Hoje é uma das fórmulas do ato penitencial da Missa romana. Os fiéis assumem a responsabilidade por atos e omissões e pedem orações. O rito não substitui a confissão sacramental."
+    },
+    "sources": [
+      {
+        "url": "https://www.newadvent.org/cathen/04222a.htm",
+        "title": "Catholic Encyclopedia · Confiteor, medieval forms and Roman Missal"
+      },
+      {
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html",
+        "title": "General Instruction of the Roman Missal · §51, Act of Penitence"
+      },
+      {
+        "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf#page=1",
+        "title": "Liturgy Office, England and Wales · The Order of Mass, Penitential Act"
+      }
+    ],
+    "events": [
+      {
+        "date": {
+          "en": "11th century",
+          "pt": "Século XI"
+        },
+        "title": {
+          "en": "A confession at the altar",
+          "pt": "Uma confissão junto ao altar"
+        },
+        "text": {
+          "en": "Bernold of Constance’s Micrologus preserves an early text for the beginning of Mass. The speaker names faults in thought, speech and action and asks a fellow worshipper to pray.",
+          "pt": "O Micrologus de Bernoldo de Constança preserva uma fórmula antiga para o início da Missa. Quem reza reconhece faltas em pensamentos, palavras e ações e pede a oração de um irmão."
+        },
+        "sources": [
+          {
+            "url": "https://www.newadvent.org/cathen/04222a.htm",
+            "title": "Catholic Encyclopedia · Confiteor, medieval forms and Roman Missal"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "1570",
+          "pt": "1570"
+        },
+        "title": {
+          "en": "A standard Roman form",
+          "pt": "Uma fórmula comum em Roma"
+        },
+        "text": {
+          "en": "Pius V issued a Roman Missal under the mandate of Trent. It narrowed the range of local formulas, though some religious orders retained older versions with distinct lists of saints.",
+          "pt": "Por determinação do Concílio de Trento, Pio V publicou um Missal Romano que reduziu a variedade de fórmulas locais. Algumas ordens religiosas conservaram versões antigas com listas próprias de santos."
+        },
+        "sources": [
+          {
+            "url": "https://www.vatican.va/content/paul-vi/en/apost_constitutions/documents/hf_p-vi_apc_19690403_missale-romanum.html",
+            "title": "Paul VI · Missale Romanum, 3 April 1969, opening and Order of Mass"
+          },
+          {
+            "url": "https://www.newadvent.org/cathen/04222a.htm",
+            "title": "Catholic Encyclopedia · Confiteor, medieval forms and Roman Missal"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "1969 reform",
+          "pt": "Reforma de 1969"
+        },
+        "title": {
+          "en": "One communal act",
+          "pt": "Um ato em comum"
+        },
+        "text": {
+          "en": "Paul VI emphasized reconciliation with God and one another at the start of Mass. In the revised rite the priest and assembly can confess together in place of the earlier alternating confessions.",
+          "pt": "Paulo VI deu destaque à reconciliação com Deus e com o próximo no início da Missa. No rito reformado, padre e assembleia podem confessar juntos as faltas, em lugar das duas confissões alternadas de antes."
+        },
+        "sources": [
+          {
+            "url": "https://www.vatican.va/content/paul-vi/en/apost_constitutions/documents/hf_p-vi_apc_19690403_missale-romanum.html",
+            "title": "Paul VI · Missale Romanum, 3 April 1969, opening and Order of Mass"
+          },
+          {
+            "url": "https://www.newadvent.org/cathen/04222a.htm",
+            "title": "Catholic Encyclopedia · Confiteor, medieval forms and Roman Missal"
+          },
+          {
+            "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html",
+            "title": "General Instruction of the Roman Missal · §51, Act of Penitence"
+          },
+          {
+            "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf#page=1",
+            "title": "Liturgy Office, England and Wales · The Order of Mass, Penitential Act"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "2011 · United States",
+          "pt": "2011 · Estados Unidos"
+        },
+        "title": {
+          "en": "The triple acknowledgment in English",
+          "pt": "A repetição em inglês"
+        },
+        "text": {
+          "en": "The revised English translation repeats the acknowledgment of fault three times to reflect the Latin. The final phrase intensifies it with “most grievous.”",
+          "pt": "A nova tradução inglesa repete três vezes o reconhecimento da culpa para acompanhar o latim. A última expressão, “most grievous”, acentua a gravidade da falta."
+        },
+        "sources": [
+          {
+            "url": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-foreword",
+            "title": "USCCB · Foreword to the U.S. edition, 27 November 2011"
+          },
+          {
+            "url": "https://www.stjames-cathedral.org/liturgy/romanmissal/Roman%20Missal%20Inserts%203.pdf#page=1",
+            "title": "St James Cathedral, Seattle · Roman Missal Inserts, The Penitential Act"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "2023 · Brazil",
+          "pt": "2023 · Brasil"
+        },
+        "title": {
+          "en": "A change in Brazilian Portuguese",
+          "pt": "Uma mudança no português do Brasil"
+        },
+        "text": {
+          "en": "Brazil’s bishops set the first Sunday of Advent as the deadline for the new translation. The revised wording repeats culpa three times and closes the sequence with “minha tão grande culpa.”",
+          "pt": "A CNBB fixou o primeiro domingo do Advento como prazo para a adoção da nova tradução. A fórmula repete a palavra “culpa” três vezes e encerra a sequência com “minha tão grande culpa”."
+        },
+        "sources": [
+          {
+            "url": "https://www.cnbb.org.br/missal-ate-primeiro-domingo-do-advento-para-comecar-a-usar-nova-traducao/",
+            "title": "CNBB · Prazo para uso da nova tradução do Missal Romano"
+          },
+          {
+            "url": "https://diocesefranca.org.br/app/?id=3588&menu=noticia_detalhe",
+            "title": "Diocese de Franca · Terceira Edição do Missal Romano, 20 de novembro de 2023"
+          }
+        ]
+      }
+    ]
+  }
+]

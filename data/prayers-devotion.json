@@ -1,0 +1,761 @@
+[
+  {
+    "id": "ave",
+    "name": {
+      "en": "Hail Mary",
+      "pt": "Ave-Maria"
+    },
+    "origin": {
+      "en": "The prayer joins Gabriel’s greeting in Luke 1:28 to Elizabeth’s blessing in Luke 1:42. The request beginning “Holy Mary” came later.",
+      "pt": "A oração reúne a saudação de Gabriel em Lucas 1,28 e a bênção de Isabel em Lucas 1,42. O pedido que começa com “Santa Maria” veio depois."
+    },
+    "author": {
+      "en": "Generations of worshippers shaped the prayer. The tradition crediting Urban IV with adding the name Jesus lacks firm evidence.",
+      "pt": "A oração tomou forma ao longo de gerações. Faltam provas sólidas de que Urbano IV tenha acrescentado o nome de Jesus, como diz a tradição."
+    },
+    "purpose": {
+      "en": "The speaker first greets Mary, then asks her to pray for sinners now and at death. The Rosary repeats this appeal in groups of ten.",
+      "pt": "Quem reza primeiro saúda Maria e depois pede que ela interceda pelos pecadores agora e na hora da morte. No Rosário, o pedido se repete em dezenas."
+    },
+    "sources": [
+      {
+        "title": "H. Thurston · Hail Mary, origin and development",
+        "url": "https://www.newadvent.org/cathen/07110b.htm"
+      },
+      {
+        "title": "Catechism of the Catholic Church §§2676–2677",
+        "url": "https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_two/article_2.html"
+      },
+      {
+        "title": "Catecismo da Igreja Católica §§2676–2677",
+        "url": "https://www.vatican.va/archive/cathechism_po/index_new/p4s1cap2_2650-2696_po.html"
+      },
+      {
+        "title": "Paul VI · Marialis cultus §§41–42, 48–49",
+        "url": "https://www.vatican.va/content/paul-vi/en/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html"
+      }
+    ],
+    "events": [
+      {
+        "date": {
+          "en": "11th century",
+          "pt": "Século XI"
+        },
+        "title": {
+          "en": "Two greetings in the Office",
+          "pt": "Duas saudações no Ofício"
+        },
+        "text": {
+          "en": "Anglo-Saxon manuscripts of the Little Office of Mary contain both passages from Luke. Their presence alone leaves open how people recited them in private.",
+          "pt": "Manuscritos anglo-saxões do Ofício de Nossa Senhora trazem as duas passagens de Lucas. Só pelos manuscritos não se sabe como os fiéis as rezavam em particular."
+        },
+        "sources": [
+          {
+            "title": "H. Thurston · Hail Mary, origin and development",
+            "url": "https://www.newadvent.org/cathen/07110b.htm"
+          },
+          {
+            "title": "S. L. M. Gale · The Ave Maria, University of Bristol, PDF p. 59",
+            "url": "https://research-information.bris.ac.uk/ws/portalfiles/portal/437585693/Final_Copy_2024_December_10_Gale_SLM_PhD.pdf#page=59"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "c. 1196",
+          "pt": "c. 1196"
+        },
+        "title": {
+          "en": "A lesson for parishioners",
+          "pt": "Uma oração ensinada nas paróquias"
+        },
+        "text": {
+          "en": "Eudes de Sully, bishop of Paris, asked clergy to make sure people knew the Marian greeting alongside the Creed and the Lord’s Prayer.",
+          "pt": "Eudes de Sully, bispo de Paris, pediu ao clero que ensinasse aos fiéis a saudação a Maria junto com o Credo e o Pai-Nosso."
+        },
+        "sources": [
+          {
+            "title": "H. Thurston · Hail Mary, origin and development",
+            "url": "https://www.newadvent.org/cathen/07110b.htm"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "15th century",
+          "pt": "Século XV"
+        },
+        "title": {
+          "en": "Naming the child",
+          "pt": "O nome da criança"
+        },
+        "text": {
+          "en": "After “the fruit of your womb,” some versions added “Jesus Christus, Amen.” Different requests for Mary’s help circulated alongside this ending.",
+          "pt": "Depois de “o fruto do vosso ventre”, algumas versões acrescentavam “Jesus Christus, Amen”. Circulavam também diferentes pedidos de ajuda a Maria."
+        },
+        "sources": [
+          {
+            "title": "H. Thurston · Hail Mary, origin and development",
+            "url": "https://www.newadvent.org/cathen/07110b.htm"
+          },
+          {
+            "title": "Enhancing the Ave Maria in the Ars Antiqua · PDF p. 2",
+            "url": "https://www.esm.rochester.edu/uploads/Ave-JPMM-final-published-Mar-2010.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "1495",
+          "pt": "1495"
+        },
+        "title": {
+          "en": "A nearly familiar ending",
+          "pt": "Um final quase igual ao atual"
+        },
+        "text": {
+          "en": "A printed work by Savonarola includes the plea at the hour of death. It lacks the Latin nostrae, the word for “our” in “our death.”",
+          "pt": "Uma obra impressa de Savonarola traz a súplica para a hora da morte. Falta a palavra latina nostrae, que corresponde a “nossa” em “nossa morte”."
+        },
+        "sources": [
+          {
+            "title": "H. Thurston · Hail Mary, origin and development",
+            "url": "https://www.newadvent.org/cathen/07110b.htm"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "1568",
+          "pt": "1568"
+        },
+        "title": {
+          "en": "The Roman Breviary",
+          "pt": "O Breviário Romano"
+        },
+        "text": {
+          "en": "The Roman Breviary adopted the full form, giving liturgical recognition to wording already circulating in devotional books.",
+          "pt": "O Breviário Romano adotou a forma completa e deu reconhecimento litúrgico a uma fórmula que já circulava em livros de devoção."
+        },
+        "sources": [
+          {
+            "title": "H. Thurston · Hail Mary, origin and development",
+            "url": "https://www.newadvent.org/cathen/07110b.htm"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rosary",
+    "name": {
+      "en": "Rosary",
+      "pt": "Rosário"
+    },
+    "origin": {
+      "en": "Medieval Christians counted repeated prayers, sometimes matching the 150 psalms. Meditation on episodes in the life of Jesus gradually became part of the practice.",
+      "pt": "Cristãos medievais contavam orações repetidas, às vezes seguindo o número dos 150 salmos. Aos poucos, passaram a meditar também sobre episódios da vida de Jesus."
+    },
+    "author": {
+      "en": "Dominican tradition associates the Rosary with Saint Dominic of Guzmán. The surviving evidence points to several stages, and the Dominican Alan de la Roche helped spread the devotion in the 1400s.",
+      "pt": "A tradição dominicana associa o Rosário a São Domingos de Gusmão. Os documentos indicam várias etapas, e o dominicano Alano de la Roche ajudou a difundir a devoção no século XV."
+    },
+    "purpose": {
+      "en": "Each decade gives the person praying time to contemplate one mystery with Mary. Paul VI distinguished this devotion from the celebration of Mass.",
+      "pt": "A cada dezena, quem reza contempla com Maria um mistério. Paulo VI distinguiu essa devoção da celebração da missa."
+    },
+    "sources": [
+      {
+        "title": "H. Thurston and A. Shipman · The Rosary, historical evidence",
+        "url": "https://www.newadvent.org/cathen/13184b.htm"
+      },
+      {
+        "title": "Paul VI · Marialis cultus §§41–42, 48–49",
+        "url": "https://www.vatican.va/content/paul-vi/en/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html"
+      },
+      {
+        "title": "John Paul II · Rosarium Virginis Mariae §§19, 21, 33",
+        "url": "https://www.vatican.va/content/john-paul-ii/en/apost_letters/2002/documents/hf_jp-ii_apl_20021016_rosarium-virginis-mariae.html"
+      }
+    ],
+    "events": [
+      {
+        "date": {
+          "en": "12th century",
+          "pt": "Século XII"
+        },
+        "title": {
+          "en": "Counting greetings",
+          "pt": "A contagem das saudações"
+        },
+        "text": {
+          "en": "Medieval stories describe sets of 50 or 150 Marian greetings. The Hail Mary itself was still shorter than today’s prayer.",
+          "pt": "Narrativas medievais descrevem séries de 50 ou 150 saudações a Maria. A própria Ave-Maria ainda era mais curta que a atual."
+        },
+        "sources": [
+          {
+            "title": "H. Thurston and A. Shipman · The Rosary, historical evidence",
+            "url": "https://www.newadvent.org/cathen/13184b.htm"
+          },
+          {
+            "title": "H. Thurston · Hail Mary, origin and development",
+            "url": "https://www.newadvent.org/cathen/07110b.htm"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "1409–1415",
+          "pt": "1409–1415"
+        },
+        "title": {
+          "en": "Fifty scenes",
+          "pt": "Cinquenta cenas"
+        },
+        "text": {
+          "en": "The Carthusian Dominic of Prussia composed fifty short clauses to follow the name Jesus. Each directed attention to a different moment in his life.",
+          "pt": "O cartuxo Domingos da Prússia compôs cinquenta frases curtas para recitar após o nome de Jesus. Cada uma lembrava um momento da vida de Cristo."
+        },
+        "sources": [
+          {
+            "title": "En Route to the Ave · Temple University, PDF p. 45",
+            "url": "https://scholarshare.temple.edu/server/api/core/bitstreams/01abacb7-4dbd-4999-8a33-3641cf0951b0/content#page=45"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "1569",
+          "pt": "1569"
+        },
+        "title": {
+          "en": "An established practice wins papal support",
+          "pt": "Apoio papal a uma prática já difundida"
+        },
+        "text": {
+          "en": "Pius V endorsed the Rosary in Consueverunt Romani Pontifices to strengthen Catholic faith. The pattern linked 150 Hail Marys in decades with Our Fathers and meditation.",
+          "pt": "Pio V recomendou o Rosário em Consueverunt Romani Pontifices para fortalecer a fé católica. A prática reunia 150 Ave-Marias em dezenas, com Pai-Nossos e meditação."
+        },
+        "sources": [
+          {
+            "title": "Leo XIII · Augustissimae Virginis Mariae, citing Pius V",
+            "url": "https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_12091897_augustissimae-virginis-mariae.html"
+          },
+          {
+            "title": "Paul VI · Marialis cultus §§41–42, 48–49",
+            "url": "https://www.vatican.va/content/paul-vi/en/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "1883",
+          "pt": "1883"
+        },
+        "title": {
+          "en": "An appeal for the Church",
+          "pt": "Um pedido pela Igreja"
+        },
+        "text": {
+          "en": "Seeking protection for the Church, Leo XIII directed parishes to pray five decades and the Litany of Loreto daily from October 1 to November 2 that year.",
+          "pt": "Ao pedir proteção para a Igreja, Leão XIII determinou que as paróquias rezassem diariamente um terço e a Ladainha de Nossa Senhora de 1º de outubro a 2 de novembro daquele ano."
+        },
+        "sources": [
+          {
+            "title": "Leo XIII · Supremi apostolatus officio §8",
+            "url": "https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_01091883_supremi-apostolatus-officio.html"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "2002",
+          "pt": "2002"
+        },
+        "title": {
+          "en": "The mysteries of light",
+          "pt": "Os mistérios luminosos"
+        },
+        "text": {
+          "en": "John Paul II proposed an optional fourth set of five mysteries covering Jesus’ public ministry, from his baptism to the institution of the Eucharist.",
+          "pt": "João Paulo II propôs um quarto conjunto, facultativo, de cinco mistérios sobre a vida pública de Jesus, do batismo à instituição da Eucaristia."
+        },
+        "sources": [
+          {
+            "title": "John Paul II · Rosarium Virginis Mariae §§19, 21, 33",
+            "url": "https://www.vatican.va/content/john-paul-ii/en/apost_letters/2002/documents/hf_jp-ii_apl_20021016_rosarium-virginis-mariae.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "angelus",
+    "name": {
+      "en": "Angelus",
+      "pt": "Ângelus"
+    },
+    "origin": {
+      "en": "A medieval evening bell called people to pray three Hail Marys. The name comes from the later opening words Angelus Domini, “the angel of the Lord.”",
+      "pt": "Na Idade Média, o sino da tarde chamava os fiéis para rezar três Ave-Marias. O nome vem das palavras iniciais da fórmula posterior, Angelus Domini, “o anjo do Senhor”."
+    },
+    "author": {
+      "en": "No single author is known. Local customs of ringing bells at different hours converged, and printed prayer books helped stabilize the words.",
+      "pt": "A autoria é desconhecida. Costumes locais de tocar os sinos em horários diferentes se combinaram, e os livros de oração impressos ajudaram a fixar o texto."
+    },
+    "purpose": {
+      "en": "Morning, noon and evening, three exchanges recall the Annunciation, Mary’s reply and the Word becoming flesh. A Hail Mary follows each exchange.",
+      "pt": "De manhã, ao meio-dia e à tarde, três diálogos recordam a Anunciação, a resposta de Maria e a encarnação do Verbo. Depois de cada diálogo, reza-se uma Ave-Maria."
+    },
+    "sources": [
+      {
+        "title": "H. Thurston · Angelus, evening, morning and midday bells",
+        "url": "https://www.newadvent.org/cathen/01486b.htm"
+      },
+      {
+        "title": "Compendium of the Catechism · Appendix A, Common Prayers",
+        "url": "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html"
+      },
+      {
+        "title": "Rio de Janeiro 2013 · Bênçãos e orações, p. 191",
+        "url": "https://www.vatican.va/news_services/liturgy/libretti/2013/messale-rio-de-janeiro2013.pdf#page=191"
+      },
+      {
+        "title": "Directory on Popular Piety and the Liturgy §§195–196",
+        "url": "https://press.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20020513_vers-direttorio_en.html"
+      }
+    ],
+    "events": [
+      {
+        "date": {
+          "en": "1318–1327",
+          "pt": "1318–1327"
+        },
+        "title": {
+          "en": "A bell at dusk",
+          "pt": "O sino ao entardecer"
+        },
+        "text": {
+          "en": "John XXII encouraged the three evening Hail Marys with indulgences. A chronicle from Parma also records a morning signal from the town bell in 1318.",
+          "pt": "João XXII concedeu indulgências para incentivar as três Ave-Marias da tarde. Em Parma, uma crônica de 1318 registra também um toque matinal do sino da cidade."
+        },
+        "sources": [
+          {
+            "title": "H. Thurston · Angelus, evening, morning and midday bells",
+            "url": "https://www.newadvent.org/cathen/01486b.htm"
+          },
+          {
+            "title": "Enhancing the Ave Maria in the Ars Antiqua · PDF p. 2",
+            "url": "https://www.esm.rochester.edu/uploads/Ave-JPMM-final-published-Mar-2010.pdf#page=2"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "1386 and 1423",
+          "pt": "1386 e 1423"
+        },
+        "title": {
+          "en": "Noon on Fridays",
+          "pt": "Ao meio-dia das sextas-feiras"
+        },
+        "text": {
+          "en": "In Prague and later in Mainz the midday bell initially rang on Fridays, a time associated with Christ’s Passion. Daily ringing spread gradually.",
+          "pt": "Em Praga e depois em Mainz, o sino do meio-dia tocava a princípio às sextas-feiras, em memória da Paixão de Cristo. Aos poucos, o toque passou a ser diário."
+        },
+        "sources": [
+          {
+            "title": "H. Thurston · Angelus, evening, morning and midday bells",
+            "url": "https://www.newadvent.org/cathen/01486b.htm"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "1560–1612",
+          "pt": "1560–1612"
+        },
+        "title": {
+          "en": "A dialogue takes shape",
+          "pt": "O diálogo ganha forma"
+        },
+        "text": {
+          "en": "A Venetian catechism of 1560 gives the three familiar verses. Historian Herbert Thurston traced the fuller version with its closing prayer to 1612.",
+          "pt": "Um catecismo de Veneza de 1560 traz os três versículos conhecidos hoje. O historiador Herbert Thurston identificou em 1612 a versão mais completa, com a oração final."
+        },
+        "sources": [
+          {
+            "title": "H. Thurston · Angelus, evening, morning and midday bells",
+            "url": "https://www.newadvent.org/cathen/01486b.htm"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "1742",
+          "pt": "1742"
+        },
+        "title": {
+          "en": "A different Easter greeting",
+          "pt": "Outra saudação para a Páscoa"
+        },
+        "text": {
+          "en": "Benedict XIV directed that the Regina caeli take the place of the Angelus during Eastertide. Its greeting invites Mary to rejoice in the Resurrection.",
+          "pt": "Bento XIV determinou que se rezasse o Regina caeli no lugar do Ângelus durante o tempo pascal. A saudação convida Maria a se alegrar com a Ressurreição."
+        },
+        "sources": [
+          {
+            "title": "Directory on Popular Piety and the Liturgy §§195–196",
+            "url": "https://press.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20020513_vers-direttorio_en.html"
+          },
+          {
+            "title": "Compendium of the Catechism · Appendix A, Common Prayers",
+            "url": "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "1974",
+          "pt": "1974"
+        },
+        "title": {
+          "en": "Prayer in a changing day",
+          "pt": "A oração na rotina diária"
+        },
+        "text": {
+          "en": "Paul VI encouraged people to keep the practice wherever possible. He valued its biblical language and the pauses it offered for prayer amid work.",
+          "pt": "Paulo VI incentivou os fiéis a manter o costume sempre que possível. Destacou a linguagem bíblica e as pausas para a oração em meio ao trabalho."
+        },
+        "sources": [
+          {
+            "title": "Paul VI · Marialis cultus §§41–42, 48–49",
+            "url": "https://www.vatican.va/content/paul-vi/en/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "memorare",
+    "name": {
+      "en": "Memorare",
+      "pt": "Lembrai-vos"
+    },
+    "origin": {
+      "en": "Today’s short appeal to Mary appears inside a longer Latin prayer, Ad sanctitatis tuae pedes. Its first word, Memorare, means “remember.”",
+      "pt": "A breve súplica a Maria aparece dentro de uma oração latina mais longa, Ad sanctitatis tuae pedes. A primeira palavra, Memorare, significa “lembrai-vos”."
+    },
+    "author": {
+      "en": "The author is unknown. The familiar attribution to the medieval Bernard of Clairvaux lacks support. A later French priest, Claude Bernard, helped popularize the prayer.",
+      "pt": "A autoria é desconhecida. Faltam provas para atribuir o texto a São Bernardo de Claraval, que viveu na Idade Média. Séculos depois, o padre francês Claude Bernard ajudou a divulgá-lo."
+    },
+    "purpose": {
+      "en": "The person praying recalls Mary’s help to others and asks her to listen with the same mercy. The Compendium includes it among common prayers.",
+      "pt": "Quem reza recorda a ajuda de Maria a outras pessoas e pede que ela o escute com a mesma misericórdia. O Compêndio inclui a súplica entre as orações comuns."
+    },
+    "sources": [
+      {
+        "title": "J. Ziolkowski · The Juggler of Notre Dame, PDF p. 141",
+        "url": "https://dash.harvard.edu/server/api/core/bitstreams/ff56ed4e-e9d3-4a6f-8c1f-9cb4b86c4667/content#page=141"
+      },
+      {
+        "title": "Preces Latinae · Ad sanctitatis tuae pedes, 1572 text",
+        "url": "https://www.preces-latinae.org/thesaurus/BVM/AdSancPedes.html"
+      },
+      {
+        "title": "Franciscan Media · Who Wrote the Memorare?",
+        "url": "https://www.franciscanmedia.org/st-anthony-messenger/who-wrote-the-memorare/"
+      },
+      {
+        "title": "Compendium of the Catechism · Appendix A, Common Prayers",
+        "url": "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html"
+      },
+      {
+        "title": "Compêndio do Catecismo · Apêndice A",
+        "url": "https://www.vatican.va/content/dam/wss/archive/compendium_ccc/documents/archive_2005_compendium-ccc_po.html"
+      }
+    ],
+    "events": [
+      {
+        "date": {
+          "en": "Late 15th century",
+          "pt": "Fim do século XV"
+        },
+        "title": {
+          "en": "A passage within a prayer",
+          "pt": "Um trecho de outra oração"
+        },
+        "text": {
+          "en": "Late medieval copies preserve the longer prayer containing the core of the Memorare. The date when people began to recite this passage separately remains uncertain.",
+          "pt": "Cópias do fim da Idade Média preservam a oração mais longa que contém o núcleo do Lembrai-vos. Não se sabe quando o trecho passou a ser rezado separadamente."
+        },
+        "sources": [
+          {
+            "title": "J. Ziolkowski · The Juggler of Notre Dame, PDF p. 141",
+            "url": "https://dash.harvard.edu/server/api/core/bitstreams/ff56ed4e-e9d3-4a6f-8c1f-9cb4b86c4667/content#page=141"
+          },
+          {
+            "title": "Preces Latinae · Ad sanctitatis tuae pedes, 1572 text",
+            "url": "https://www.preces-latinae.org/thesaurus/BVM/AdSancPedes.html"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "1572",
+          "pt": "1572"
+        },
+        "title": {
+          "en": "The words in print",
+          "pt": "O texto impresso"
+        },
+        "text": {
+          "en": "In Simon Verepaeus’s prayer collection, the appeal beginning Memorare still comes partway through Ad sanctitatis tuae pedes. Readers can compare the surrounding lines with the shorter prayer.",
+          "pt": "Na coletânea de Simon Verepaeus, a súplica iniciada por Memorare ainda aparece no meio de Ad sanctitatis tuae pedes. É possível comparar o trecho completo com a oração curta."
+        },
+        "sources": [
+          {
+            "title": "Preces Latinae · Ad sanctitatis tuae pedes, 1572 text",
+            "url": "https://www.preces-latinae.org/thesaurus/BVM/AdSancPedes.html"
+          },
+          {
+            "title": "Preces Latinae · Memorare, O piissima Virgo Maria",
+            "url": "https://www.preces-latinae.org/thesaurus/BVM/Memorare.html"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "Early 17th century",
+          "pt": "Início do século XVII"
+        },
+        "title": {
+          "en": "Prayer leaflets in prisons",
+          "pt": "Folhetos de oração nas prisões"
+        },
+        "text": {
+          "en": "Claude Bernard used the prayer in his ministry to prisoners and distributed copies in several languages. This helped carry the Latin petition into everyday speech.",
+          "pt": "Claude Bernard rezava com os presos e distribuía cópias da oração em várias línguas. Assim, a súplica em latim chegou a leitores em seus próprios idiomas."
+        },
+        "sources": [
+          {
+            "title": "Franciscan Media · Who Wrote the Memorare?",
+            "url": "https://www.franciscanmedia.org/st-anthony-messenger/who-wrote-the-memorare/"
+          },
+          {
+            "title": "Preces Latinae · Memorare, O piissima Virgo Maria",
+            "url": "https://www.preces-latinae.org/thesaurus/BVM/Memorare.html"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "11 December 1846",
+          "pt": "11 de dezembro de 1846"
+        },
+        "title": {
+          "en": "An indulgence for recitation",
+          "pt": "Indulgência para quem rezasse"
+        },
+        "text": {
+          "en": "A rescript of Pius IX granted indulgences to people who recited the Memorare with a contrite heart. This records the terms in force at the time.",
+          "pt": "Um rescrito de Pio IX concedeu indulgências a quem rezasse o Lembrai-vos de coração contrito. O documento registra as condições da época."
+        },
+        "sources": [
+          {
+            "title": "Library of Congress · Memorare, rescript of 1846, PDF p. 176",
+            "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/shorttreatiseonr00hean/shorttreatiseonr00hean.pdf#page=176"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "2005",
+          "pt": "2005"
+        },
+        "title": {
+          "en": "A prayer in translation",
+          "pt": "A oração em tradução"
+        },
+        "text": {
+          "en": "The English Compendium prints the Latin and English together. The opening imperative Memorare becomes “Remember” in English and “Lembrai-vos” in Portuguese.",
+          "pt": "O Compêndio em inglês apresenta lado a lado o texto latino e sua tradução. O imperativo inicial Memorare passa a “Remember” em inglês e “Lembrai-vos” em português."
+        },
+        "sources": [
+          {
+            "title": "Compendium of the Catechism · Appendix A, Common Prayers",
+            "url": "https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html"
+          },
+          {
+            "title": "Compêndio do Catecismo · Apêndice A",
+            "url": "https://www.vatican.va/content/dam/wss/archive/compendium_ccc/documents/archive_2005_compendium-ccc_po.html"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "michael",
+    "name": {
+      "en": "Prayer to Saint Michael the Archangel",
+      "pt": "Oração a São Miguel Arcanjo"
+    },
+    "origin": {
+      "en": "This short appeal entered the prayers said after Low Mass in the late nineteenth century. Its battle imagery recalls Michael fighting the dragon in Revelation 12:7–9.",
+      "pt": "A breve súplica passou a integrar as preces rezadas depois da missa baixa no fim do século XIX. A imagem do combate lembra a luta de Miguel contra o dragão em Apocalipse 12,7–9."
+    },
+    "author": {
+      "en": "The Holy See credits Leo XIII with the prayer. Stories about a vision that prompted him to write it surfaced decades later, leaving the circumstances uncertain.",
+      "pt": "A Santa Sé atribui a oração a Leão XIII. Relatos de uma visão que teria inspirado o papa surgiram décadas mais tarde, e as circunstâncias da composição permanecem incertas."
+    },
+    "purpose": {
+      "en": "Those praying ask Michael to protect them from evil by God’s power. A longer exorcism published in 1890 is a separate text.",
+      "pt": "Os fiéis pedem que Miguel os proteja do mal pelo poder de Deus. O exorcismo mais longo publicado em 1890 é outro texto."
+    },
+    "sources": [
+      {
+        "title": "Holy See Press Office · Communiqué of 29 September 2018",
+        "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2018/09/29/180929d.html"
+      },
+      {
+        "title": "USCCB · Revelation 12:7–9",
+        "url": "https://bible.usccb.org/bible/revelation/12"
+      },
+      {
+        "title": "John Paul II · Regina Coeli, 24 April 1994",
+        "url": "https://www.vatican.va/content/john-paul-ii/it/angelus/1994/documents/hf_jp-ii_reg_19940424.html"
+      },
+      {
+        "title": "Locus Mariologicus · São Miguel, oração de Leão XIII e Exorcismus",
+        "url": "https://locusmariologicus.org/leao-xiii-oracao-sao-miguel-1886-exorcismo-satanam-1890/"
+      },
+      {
+        "title": "Locus Mariologicus · Leonine Prayers, 1884–1964",
+        "url": "https://locusmariologicus.org/en/sao-miguel-preces-leoninas-1884-1964-en/"
+      }
+    ],
+    "events": [
+      {
+        "date": {
+          "en": "6 January 1884",
+          "pt": "6 de janeiro de 1884"
+        },
+        "title": {
+          "en": "The first list of prayers",
+          "pt": "A primeira lista de preces"
+        },
+        "text": {
+          "en": "Leo XIII extended the prayers after Low Mass throughout the Latin Church. The decree lists three Hail Marys, the Salve Regina and a closing prayer. Michael’s name is absent.",
+          "pt": "Leão XIII estendeu a toda a Igreja latina as preces depois da missa baixa. O decreto enumera três Ave-Marias, a Salve-Rainha e uma oração final. O nome de Miguel ainda não aparece."
+        },
+        "sources": [
+          {
+            "title": "Locus Mariologicus · Leonine Prayers, 1884–1964",
+            "url": "https://locusmariologicus.org/en/sao-miguel-preces-leoninas-1884-1964-en/"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "c. 1886",
+          "pt": "c. 1886"
+        },
+        "title": {
+          "en": "A new appeal for protection",
+          "pt": "Um novo pedido de proteção"
+        },
+        "text": {
+          "en": "The addition is usually dated to 1886, though the exact order remains uncertain. A text approved for printing in 1918 includes defende nos in proelio, “defend us in battle.”",
+          "pt": "A inclusão costuma ser datada de 1886, embora ainda haja dúvidas sobre o ato que a determinou. Um texto com aprovação de impressão de 1918 traz defende nos in proelio, “defendei-nos no combate”."
+        },
+        "sources": [
+          {
+            "title": "Locus Mariologicus · Leonine Prayers, 1884–1964",
+            "url": "https://locusmariologicus.org/en/sao-miguel-preces-leoninas-1884-1964-en/"
+          },
+          {
+            "title": "Locus Mariologicus · São Miguel, oração de Leão XIII e Exorcismus",
+            "url": "https://locusmariologicus.org/leao-xiii-oracao-sao-miguel-1886-exorcismo-satanam-1890/"
+          },
+          {
+            "title": "Manualist Press · Leonine Prayers, 1918 imprimatur",
+            "url": "https://manualistpress.com/prayers/leonine-prayers/"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "1964–1965",
+          "pt": "1964–1965"
+        },
+        "title": {
+          "en": "The obligation ends",
+          "pt": "Fim da obrigatoriedade"
+        },
+        "text": {
+          "en": "The 1964 instruction Inter Oecumenici suppressed the Leonine prayers after Mass, effective March 7, 1965. People could still say the prayer privately.",
+          "pt": "A instrução Inter Oecumenici, de 1964, suprimiu as preces leoninas após a missa a partir de 7 de março de 1965. Os fiéis podiam continuar a rezar em particular."
+        },
+        "sources": [
+          {
+            "title": "Inter Oecumenici §48j · AAS 56 (1964), p. 888",
+            "url": "https://www.vatican.va/archive/aas/documents/AAS-56-1964-ocr.pdf#page=888"
+          },
+          {
+            "title": "Locus Mariologicus · Leonine Prayers, 1884–1964",
+            "url": "https://locusmariologicus.org/en/sao-miguel-preces-leoninas-1884-1964-en/"
+          },
+          {
+            "title": "John Paul II · Regina Coeli, 24 April 1994",
+            "url": "https://www.vatican.va/content/john-paul-ii/it/angelus/1994/documents/hf_jp-ii_reg_19940424.html"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "24 April 1994",
+          "pt": "24 de abril de 1994"
+        },
+        "title": {
+          "en": "An invitation to keep praying",
+          "pt": "Um convite a continuar rezando"
+        },
+        "text": {
+          "en": "John Paul II recalled the battle in Revelation and asked Catholics to keep using the prayer even though it had left the customary sequence after Mass.",
+          "pt": "João Paulo II recordou a batalha do Apocalipse e pediu aos católicos que continuassem a rezar a oração, que já não fazia parte das preces habituais após a missa."
+        },
+        "sources": [
+          {
+            "title": "John Paul II · Regina Coeli, 24 April 1994",
+            "url": "https://www.vatican.va/content/john-paul-ii/it/angelus/1994/documents/hf_jp-ii_reg_19940424.html"
+          },
+          {
+            "title": "USCCB · Revelation 12:7–9",
+            "url": "https://bible.usccb.org/bible/revelation/12"
+          }
+        ]
+      },
+      {
+        "date": {
+          "en": "October 2018",
+          "pt": "Outubro de 2018"
+        },
+        "title": {
+          "en": "A month of prayer for the Church",
+          "pt": "Um mês de oração pela Igreja"
+        },
+        "text": {
+          "en": "Francis invited Catholics to end the daily Rosary that October with Sub tuum praesidium and the prayer to Michael, asking for protection against division.",
+          "pt": "Francisco convidou os católicos a encerrar o Rosário diário daquele mês com a oração À vossa proteção e a súplica a Miguel, pedindo proteção contra as divisões."
+        },
+        "sources": [
+          {
+            "title": "Holy See Press Office · Communiqué of 29 September 2018",
+            "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2018/09/29/180929d.html"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -150,5 +150,5 @@ const Liturgy = (() => {
           (b.onclick = () => $("#part-" + b.dataset.jump).scrollIntoView()),
       );
   }
-  return { html, bind };
+  return { html, bind, events };
 })();

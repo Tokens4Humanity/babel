@@ -1,0 +1,178 @@
+{
+  "leo": {
+    "leader": "Robert Francis Prevost",
+    "role": {
+      "en": "Pope Leo XIV",
+      "pt": "Papa Leão XIV"
+    },
+    "text": {
+      "en": "Elected on 8 May 2025, the bishop of Rome has supreme authority throughout the Catholic Church. The college of bishops exercises supreme authority together with its head, the pope.",
+      "pt": "Eleito em 8 de maio de 2025, o bispo de Roma tem autoridade suprema em toda a Igreja Católica. O colégio dos bispos exerce autoridade suprema em união com o papa, que o preside."
+    },
+    "sources": [
+      {
+        "title": "CIC · 330-367",
+        "url": "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann330-367_en.html"
+      },
+      {
+        "title": "Holy See · Leo XIV",
+        "url": "https://www.vatican.va/content/leo-xiv/en/biography/documents/biografia_leone-xiv.html"
+      }
+    ]
+  },
+  "curia": {
+    "leader": "Pietro Parolin",
+    "role": {
+      "en": "Secretary of State",
+      "pt": "Secretário de Estado"
+    },
+    "text": {
+      "en": "The Curia assists the pope. The Secretariat of State is one of its offices. Its secretary does not govern the dioceses.",
+      "pt": "A Cúria auxilia o papa. A Secretaria de Estado é um de seus órgãos. Seu secretário não governa as dioceses."
+    },
+    "sources": [
+      {
+        "title": "CIC · 330-367",
+        "url": "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann330-367_en.html"
+      },
+      {
+        "title": "Praedicate Evangelium",
+        "url": "https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html"
+      },
+      {
+        "title": "Roman Curia",
+        "url": "https://www.vatican.va/content/romancuria/en.index.html"
+      }
+    ]
+  },
+  "cardinals": {
+    "leader": "Luis Antonio G. Tagle",
+    "role": {
+      "en": "Dean of the College of Cardinals",
+      "pt": "Decano do Colégio Cardinalício"
+    },
+    "text": {
+      "en": "Cardinals advise the pope. Eligible members elect his successor. The dean presides among equals. The pope approved Tagle’s election on 8 October 2026.",
+      "pt": "Os cardeais aconselham o papa. Os eleitores escolhem seu sucessor. O decano preside entre iguais. O papa aprovou a eleição de Tagle em 8 de outubro de 2026."
+    },
+    "sources": [
+      {
+        "title": "CIC · 330-367",
+        "url": "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann330-367_en.html"
+      },
+      {
+        "title": "Holy See · 9 October 2026",
+        "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/10/09/291009b.html"
+      }
+    ]
+  },
+  "synod": {
+    "leader": "Mario Grech",
+    "role": {
+      "en": "General Secretary of the Synod",
+      "pt": "Secretário-geral do Sínodo"
+    },
+    "text": {
+      "en": "The Synod of Bishops advises the pope. It can take decisions if he grants that power and ratifies them.",
+      "pt": "O Sínodo dos Bispos aconselha o papa. Pode tomar decisões se ele conferir esse poder e as ratificar."
+    },
+    "sources": [
+      {
+        "title": "CIC · 330-367",
+        "url": "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann330-367_en.html"
+      },
+      {
+        "title": "Holy See · Grech",
+        "url": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_grech_m.html"
+      }
+    ]
+  },
+  "atl": {
+    "leader": "Gregory J. Hartmayer",
+    "role": {
+      "en": "Archbishop of Atlanta",
+      "pt": "Arcebispo de Atlanta"
+    },
+    "text": {
+      "en": "The archbishop governs his archdiocese with the help of auxiliary bishops. His metropolitan role gives him only limited duties in the other dioceses of his province.",
+      "pt": "O arcebispo governa a arquidiocese com a ajuda dos bispos auxiliares. Como metropolita, tem funções limitadas nas outras dioceses da província."
+    },
+    "sources": [
+      {
+        "title": "CIC · 368-430",
+        "url": "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann368-430_en.html"
+      },
+      {
+        "title": "CIC · 431-459",
+        "url": "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann431-459_en.html"
+      },
+      {
+        "title": "Archdiocese of Atlanta",
+        "url": "https://archatl.com/about/archbishop-and-bishops/"
+      }
+    ]
+  },
+  "sj": {
+    "leader": "Eugênio Barbosa Martins",
+    "role": {
+      "en": "Bishop of São João da Boa Vista",
+      "pt": "Bispo de São João da Boa Vista"
+    },
+    "text": {
+      "en": "The bishop governs this diocese in São Paulo state. His vicars assist him at diocesan level. One of them also serves a parish in Mogi Guaçu.",
+      "pt": "O bispo governa esta diocese no estado de São Paulo. Seus vigários o auxiliam na diocese. Um deles também é pároco em Mogi Guaçu."
+    },
+    "sources": [
+      {
+        "title": "CIC · 368-430",
+        "url": "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann368-430_en.html"
+      },
+      {
+        "title": "Diocese de São João da Boa Vista",
+        "url": "https://diocesesaojoao.org.br/bispo-diocesano/"
+      },
+      {
+        "title": "Cúria diocesana",
+        "url": "https://diocesesaojoao.org.br/curia-diocesana/"
+      }
+    ]
+  },
+  "local": {
+    "leader": "",
+    "role": {
+      "en": "Parish ministry",
+      "pt": "Serviço paroquial"
+    },
+    "text": {
+      "en": "A diocesan bishop entrusts a parish to a pastor. Parochial vicars assist him. A deacon has a distinct ministry. Missions and shrines can have different arrangements.",
+      "pt": "O bispo diocesano confia a paróquia ao pároco. Os vigários paroquiais o auxiliam. O diácono tem um ministério próprio. Missões e santuários podem ter outras formas de organização."
+    },
+    "sources": [
+      {
+        "title": "CIC · 460-572",
+        "url": "https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann460-572_en.html"
+      },
+      {
+        "title": "Catechism · 1569–1571",
+        "url": "https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_three/article_6/iii_the_three_degrees_of_the_sacrament_of_holy_orders.html"
+      }
+    ]
+  },
+  "language": {
+    "leader": "",
+    "role": {
+      "en": "Who can change the wording?",
+      "pt": "Quem pode mudar o texto?"
+    },
+    "text": {
+      "en": "For Roman Rite liturgical books, bishops’ conferences prepare and approve translations. Publication requires confirmation by the Apostolic See. Devotions can follow other paths.",
+      "pt": "Para os livros litúrgicos do rito romano, as conferências episcopais preparam e aprovam traduções. A publicação requer confirmação da Sé Apostólica. Devoções podem seguir outros caminhos."
+    },
+    "sources": [
+      {
+        "title": "Magnum principium · canon 838",
+        "url": "https://www.vatican.va/content/francesco/en/motu_proprio/documents/papa-francesco-motu-proprio_20170903_magnum-principium.html"
+      }
+    ]
+  }
+}

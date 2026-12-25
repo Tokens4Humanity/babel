@@ -1,0 +1,3764 @@
+[
+  {
+    "id": "ihm",
+    "name": "Immaculate Heart of Mary",
+    "city": "Atlanta",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Carlos Gustavo Ortega Valera",
+        "ortega"
+      ],
+      [
+        "Parochial Vicar",
+        "David Joseph DesPres",
+        "despres"
+      ],
+      [
+        "Deacon",
+        "Bernardo Buzeta",
+        "buzeta"
+      ],
+      [
+        "Deacon",
+        "Bob Hauert",
+        "hauert"
+      ],
+      [
+        "Deacon",
+        "Erik Wilkinson",
+        "wilkinson"
+      ],
+      [
+        "Deacon",
+        "James Martin",
+        "martin"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Immaculate Heart of Mary · Parish Clergy",
+        "url": "https://ihmatlanta.org/parish-clergy"
+      },
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      },
+      {
+        "title": "Georgia Bulletin · 4 Dec 2026",
+        "url": "https://georgiabulletin.org/news/2026/12/archbishop-hartmayer-makes-appointment-announcements/"
+      },
+      {
+        "title": "Archdiocese · Parish listing",
+        "url": "https://archatl.com/find-a-parish/entry/26-immaculate-heart-of-the-blessed-virgin-mary-atlanta/"
+      }
+    ]
+  },
+  {
+    "id": "atl1",
+    "name": "All Saints Catholic Church",
+    "city": "Dunwoody",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Michael Radlin Silloway V.F."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl2",
+    "name": "Basilica of the Sacred Heart of Jesus",
+    "city": "Atlanta",
+    "see": "atl",
+    "staff": [
+      [
+        "Parochial Vicar",
+        "Jose Enrique Quintero Mora"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl3",
+    "name": "Cathedral of Christ the King",
+    "city": "Atlanta",
+    "see": "atl",
+    "staff": [
+      [
+        "Parochial Vicar",
+        "Jacob Christopher Butz"
+      ],
+      [
+        "Parochial Vicar",
+        "Jared James Kleinwaechter"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl4",
+    "name": "Christ Our Hope Catholic Church",
+    "city": "Lithonia",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Junot Nelvy"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl5",
+    "name": "Christ Our King and Savior Catholic Church",
+    "city": "Greensboro",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Adam Martin Blatt"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl6",
+    "name": "Christ the Redeemer Catholic Church",
+    "city": "Dawsonville",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Brian Joseph Higgins"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl7",
+    "name": "Corpus Christi Catholic Church",
+    "city": "Stone Mountain",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Jose Luis Hernandez Ayala"
+      ],
+      [
+        "Parochial Vicar",
+        "Guyma Noel"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl8",
+    "name": "Divine Mercy Catholic Mission",
+    "city": "Brookhaven",
+    "see": "atl",
+    "staff": [
+      [
+        "Administrator",
+        "Peeter Pedroza"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl9",
+    "name": "Divino Niño Jesus Catholic Mission",
+    "city": "Duluth",
+    "see": "atl",
+    "staff": [
+      [
+        "Administrator",
+        "Carlos Arturo Quintero Galvis"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl10",
+    "name": "Epiphany of Our Lord Byzantine Catholic Church",
+    "city": "Roswell",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Lewis M. Rabayda"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl11",
+    "name": "Good Samaritan Catholic Church",
+    "city": "Ellijay",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Luis Efrain Alvarez Velazquez"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl12",
+    "name": "Good Shepherd Catholic Church",
+    "city": "Cumming",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Diosmar Amalay Natad"
+      ],
+      [
+        "Parochial Vicar",
+        "Jaime David Rivera Cortijo"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl13",
+    "name": "Holy Cross Catholic Church",
+    "city": "Atlanta",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Jude Michael Krill OFM Conv."
+      ],
+      [
+        "Parochial Vicar",
+        "Benedict Chukwudi Abugu OFM Conv."
+      ],
+      [
+        "Parochial Vicar",
+        "Andrzej Brzezinski OFM Conv."
+      ],
+      [
+        "Parochial Vicar",
+        "Franck Lino Nathaniel Sokpolie OFM Conv."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl14",
+    "name": "Holy Family Catholic Church",
+    "city": "Marietta",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Miguel Grave de Peralta"
+      ],
+      [
+        "Parochial Vicar",
+        "Joseph Mullakkara MSFS"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl15",
+    "name": "Holy Spirit Catholic Church",
+    "city": "Atlanta",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Luke Richard Ballman"
+      ],
+      [
+        "Parochial Vicar",
+        "Cristian Miguel Cossio Sepulveda"
+      ],
+      [
+        "Parochial Vicar",
+        "Sean Michael Lee"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl16",
+    "name": "Holy Trinity Catholic Church",
+    "city": "Peachtree City",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "John Marian Murphy V.F."
+      ],
+      [
+        "Parochial Vicar",
+        "Pavol Brenkus"
+      ],
+      [
+        "Parochial Vicar",
+        "Francisco Javier Munoz Garcia"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl17",
+    "name": "Holy Vietnamese Martyrs Catholic Church",
+    "city": "Norcross",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Tuan Quac Francis Tran"
+      ],
+      [
+        "Parochial Vicar",
+        "Cong Son Do"
+      ],
+      [
+        "Parochial Vicar",
+        "Anh Tuan Nguyen"
+      ],
+      [
+        "Parochial Vicar",
+        "Robert (Tan) Pham"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl18",
+    "name": "Korean Martyrs Catholic Church",
+    "city": "Doraville",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Yong Chol Pak S.J."
+      ],
+      [
+        "Parochial Vicar",
+        "Sungjae Cho S.J."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl19",
+    "name": "Mary Our Queen Catholic Church",
+    "city": "Peachtree Corners",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Charles Arthur Byrd Jr."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl20",
+    "name": "Our Lady of La Salette Catholic Church",
+    "city": "Canton",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Mark Richard Starr"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl21",
+    "name": "Our Lady of La Vang Mission",
+    "city": "Marietta",
+    "see": "atl",
+    "staff": [
+      [
+        "Administrator",
+        "Dominic Tran"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl22",
+    "name": "Our Lady of Lourdes Catholic Church",
+    "city": "Atlanta",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Jeffery Ott O.P."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl23",
+    "name": "Our Lady of Perpetual Help Catholic Church",
+    "city": "Carrollton",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Joseph Edward Wagner"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl24",
+    "name": "Our Lady of Perpetual Help Catholic Church",
+    "city": "Carrolton",
+    "see": "atl",
+    "staff": [
+      [
+        "Parochial Vicar",
+        "Matthew Ryan Howard"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl25",
+    "name": "Our Lady of Vietnam Catholic Church",
+    "city": "Riverdale",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Peter Duc Vu"
+      ],
+      [
+        "Parochial Vicar",
+        "Tai Long Nguyen"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl26",
+    "name": "Our Lady of the Americas",
+    "city": "Lilburn",
+    "see": "atl",
+    "staff": [
+      [
+        "Parochial Vicar",
+        "Jorge H. Moya"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl27",
+    "name": "Our Lady of the Americas Catholic Mission",
+    "city": "Lilburn",
+    "see": "atl",
+    "staff": [
+      [
+        "Administrator",
+        "Fabio Alvarez Posada"
+      ],
+      [
+        "Parochial Vicar",
+        "Jorge Isaac Camas Molina CJM"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl28",
+    "name": "Our Lady of the Assumption Catholic Church",
+    "city": "Atlanta",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Daniel Ketter"
+      ],
+      [
+        "Parochial Vicar",
+        "Nicholas Minh Le"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl29",
+    "name": "Our Lady of the Mount Catholic Church",
+    "city": "Lookout Mountain",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Mark Edward Thomas"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl30",
+    "name": "Our Lady of the Mountains Catholic Church",
+    "city": "Jasper",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Bryan Joseph Kuhr"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl31",
+    "name": "Prince of Peace Catholic Church",
+    "city": "Flowery Branch",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Ignacio Morales Solis"
+      ],
+      [
+        "Parochial Vicar",
+        "Eric Nathanial Baylot"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl32",
+    "name": "Sacred Heart Catholic Church",
+    "city": "Griffin",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Dennis Ramesh Juan"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl33",
+    "name": "Sacred Heart Catholic Church",
+    "city": "Milledgeville",
+    "see": "atl",
+    "staff": [
+      [
+        "Administrator",
+        "Paul Matthew Nacey"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl34",
+    "name": "Sacred Heart of Jesus Catholic Church",
+    "city": "Hartwell",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Tuan (John) Anh Pham Nguyen"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl35",
+    "name": "Saint Andrew Kim Korean Church",
+    "city": "Duluth",
+    "see": "atl",
+    "staff": [
+      [
+        "Parochial Vicar",
+        "Hyuncheol Oh S.J."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl36",
+    "name": "Saint Brendan the Navigator Catholic Church",
+    "city": "Cumming",
+    "see": "atl",
+    "staff": [
+      [
+        "Parochial Vicar",
+        "Jeremy D. Lambert L.C."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl37",
+    "name": "Saint John Vianney Catholic Church",
+    "city": "Lithia Springs",
+    "see": "atl",
+    "staff": [
+      [
+        "Parochial Vicar",
+        "Peter-Elvis Moleke Akanang"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl38",
+    "name": "Saint Joseph Catholic Church, Dalton",
+    "city": "Saint Toribio Romo Mission, Chatsworth",
+    "see": "atl",
+    "staff": [
+      [
+        "Parochial Vicar",
+        "Michael K. Bremer STL"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl39",
+    "name": "Saint Joseph Maronite Catholic Church",
+    "city": "Sandy Springs",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Tony K. Akoury"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl40",
+    "name": "Saint Michael Catholic Church",
+    "city": "Gainesville",
+    "see": "atl",
+    "staff": [
+      [
+        "Administrator",
+        "Nestor Yulfo-Hoffman"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl41",
+    "name": "Saint Paul the Apostle Catholic Church",
+    "city": "Cleveland",
+    "see": "atl",
+    "staff": [
+      [
+        "Administrator",
+        "Juan Carlos Villota Viteri"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl42",
+    "name": "Saint Philip Benizi",
+    "city": "Jonesboro",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Robert G. Benko OFM Conv."
+      ],
+      [
+        "Parochial Vicar",
+        "Daniel Pal OFM Conv."
+      ],
+      [
+        "Parochial Vicar",
+        "Michael E. Sajda OFM Conv."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl43",
+    "name": "Saint Thomas Aquinas Catholic Church",
+    "city": "Alpharetta",
+    "see": "atl",
+    "staff": [
+      [
+        "Parochial Vicar",
+        "Ignacio Peres Elizarraraz JCL"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl44",
+    "name": "San Felipe Catholic Mission",
+    "city": "Forest Park",
+    "see": "atl",
+    "staff": [
+      [
+        "Parochial Vicar",
+        "Jovani Tonda c.s."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl45",
+    "name": "Shrine of the Immaculate Conception",
+    "city": "Atlanta",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Joseph Edward Morris"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl46",
+    "name": "St. Alphonsa Catholic Church",
+    "city": "Loganville",
+    "see": "atl",
+    "staff": [
+      [
+        "Parochial Vicar",
+        "Renerese Koyickalotu Joseph"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl47",
+    "name": "St. Alphonsa Syro-Malabar Catholic Church",
+    "city": "Loganville",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Ruban Joseph Thannickal"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl48",
+    "name": "St. Andrew Catholic Church",
+    "city": "Roswell",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Juan Francisco Anzora"
+      ],
+      [
+        "Parochial Vicar",
+        "Abel Guerrero Orta"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl49",
+    "name": "St. Andrew Kim Korean Catholic Church",
+    "city": "Duluth",
+    "see": "atl",
+    "staff": [
+      [
+        "Administrator",
+        "Yong Sop (Lorenzo) Yom S.J."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl50",
+    "name": "St. Ann Catholic Church",
+    "city": "Marietta",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "James A. Henault MS"
+      ],
+      [
+        "Parochial Vicar",
+        "Jince Francis MS"
+      ],
+      [
+        "Parochial Vicar",
+        "Lewis M. Rabayda"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl51",
+    "name": "St. Anna Catholic Church",
+    "city": "Monroe",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Brian James Bufford"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl52",
+    "name": "St. Anthony Catholic Church",
+    "city": "Blue Ridge",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "John Thomas Conway"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl53",
+    "name": "St. Augustine of Hippo Catholic Church",
+    "city": "Covington",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Mario Anibal Lopez Castro"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl54",
+    "name": "St. Benedict Catholic Church",
+    "city": "Johns Creek",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Paul Anthony Flood"
+      ],
+      [
+        "Parochial Vicar",
+        "Avery Edward Daniel STL"
+      ],
+      [
+        "Parochial Vicar",
+        "Dairo Antonio Rico Cardona"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl55",
+    "name": "St. Bernadette Catholic Church",
+    "city": "Cedartown",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Miller Gomez Ruiz"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl56",
+    "name": "St. Brendan the Navigator Catholic Church",
+    "city": "Cumming",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Scott Michael Reilly L.C."
+      ],
+      [
+        "Parochial Vicar",
+        "Eric Nielsen L.C."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl57",
+    "name": "St. Brigid Catholic Church",
+    "city": "Johns Creek",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Neil Joseph Herlihy"
+      ],
+      [
+        "Parochial Vicar",
+        "Colin Flynn Patrick"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl58",
+    "name": "St. Catherine Laboure' Catholic Church",
+    "city": "Jefferson",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Timothy Joseph Gallagher"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl59",
+    "name": "St. Catherine of Siena Catholic Church",
+    "city": "Kennesaw",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Neil Michael Dhabliwala"
+      ],
+      [
+        "Parochial Vicar",
+        "Juan Guerrero OSA"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl60",
+    "name": "St. Clare of Assisi Catholic Church",
+    "city": "Acworth",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Timothy Edward Nadolski"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl61",
+    "name": "St. Clement Catholic Church",
+    "city": "Calhoun",
+    "see": "atl",
+    "staff": [
+      [
+        "Administrator",
+        "Arturo Emilio Merriman"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl62",
+    "name": "St. Frances de Sales Catholic Church",
+    "city": "Mableton",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Christopher John Hathaway F.S.S.P."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl63",
+    "name": "St. Francis de Sales Catholic Church",
+    "city": "Mableton",
+    "see": "atl",
+    "staff": [
+      [
+        "Parochial Vicar",
+        "Joseph Walter Favole F.S.S.P."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl64",
+    "name": "St. Francis of Assisi Catholic Church",
+    "city": "Blairsville",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Cong Tan Nguyen"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl65",
+    "name": "St. Francis of Assisi Catholic Church",
+    "city": "Cartersville",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Kevin Joseph Hargaden"
+      ],
+      [
+        "Parochial Vicar",
+        "Calixto Salvatierra Moreno OFM Conv."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl66",
+    "name": "St. Gabriel Catholic Church",
+    "city": "Fayetteville",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Richard Anh Vu"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl67",
+    "name": "St. George Catholic Church",
+    "city": "Newnan",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Stephen Joseph Patrick Lyness"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl68",
+    "name": "St. Gerard Majella Catholic Church",
+    "city": "Fort Oglethorpe",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Dung Van Nguyen JCL"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl69",
+    "name": "St. Helena Catholic Church",
+    "city": "Clayton",
+    "see": "atl",
+    "staff": [
+      [
+        "Administrator",
+        "Roberto Suarez Barbosa"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl70",
+    "name": "St. James Catholic Church",
+    "city": "Madison",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Thanh Liem Nguyen"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl71",
+    "name": "St. James the Apostle Catholic Church",
+    "city": "McDonough",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Liam Coyne"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl72",
+    "name": "St. John Chrysostom Melkite Catholic Church",
+    "city": "Atlanta",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Elliot Todd Dorham"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl73",
+    "name": "St. John Neumann Catholic Church",
+    "city": "Lilburn",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Sunny Joseph Punnakuziyil MSFS"
+      ],
+      [
+        "Parochial Vicar",
+        "Santo Vasant Salve MSFS"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl74",
+    "name": "St. John Paul II Catholic Mission",
+    "city": "Gainesville",
+    "see": "atl",
+    "staff": [
+      [
+        "Administrator",
+        "Roberto Herrera Castaneda"
+      ],
+      [
+        "Parochial Vicar",
+        "Juan Jose Teran Sanchez"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl75",
+    "name": "St. John Vianney Catholic Church",
+    "city": "Lithia Springs",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "John \"Jack\" Phillip Knight V.F."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl76",
+    "name": "St. John the Evangelist Catholic Church",
+    "city": "Hapeville",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Terence Anthony Crone"
+      ],
+      [
+        "Parochial Vicar",
+        "Jose Duvan Gonzalez"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl77",
+    "name": "St. Joseph Catholic Church",
+    "city": "Athens",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Paul Christopher Moreau V.F."
+      ],
+      [
+        "Parochial Vicar",
+        "Galo Fabricio Robalino Eguez"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl78",
+    "name": "St. Joseph Catholic Church",
+    "city": "Dalton",
+    "see": "atl",
+    "staff": [
+      [
+        "Parochial Vicar",
+        "Luis Simon Gallardo"
+      ],
+      [
+        "Parochial Vicar",
+        "Luis Simon Gallardo"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl79",
+    "name": "St. Joseph Catholic Church",
+    "city": "Marietta",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Michael A. Garcia"
+      ],
+      [
+        "Parochial Vicar",
+        "Carlos Mario Bustamante Agudelo"
+      ],
+      [
+        "Parochial Vicar",
+        "Darragh William Griffith"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl80",
+    "name": "St. Jude the Apostle Catholic Church",
+    "city": "Sandy Springs",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "William Joseph Corbett"
+      ],
+      [
+        "Parochial Vicar",
+        "Pete A. Coppola"
+      ],
+      [
+        "Parochial Vicar",
+        "Thiago Jose Gomes"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl81",
+    "name": "St. Lawrence Catholic Church",
+    "city": "Lawrenceville",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Henry Amingwa Atem V.F."
+      ],
+      [
+        "Parochial Vicar",
+        "Carlos Vargas Silva"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl82",
+    "name": "St. Luke the Evangelist Catholic Church",
+    "city": "Dahlonega",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Matthew Clarke Dalrymple"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl83",
+    "name": "St. Marguerite d'Youville Catholic Church",
+    "city": "Lawrenceville",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Noble Dominic Ambalathuruthel MSFS"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl84",
+    "name": "St. Mark Catholic Church",
+    "city": "Clarkesville",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Jose Raul DeLeon"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl85",
+    "name": "St. Mary Catholic Church",
+    "city": "Rome",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "William Paul Porter"
+      ],
+      [
+        "Parochial Vicar",
+        "Salomon Garcia Cortes"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl86",
+    "name": "St. Mary Catholic Church",
+    "city": "Toccoa",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Thang (Henry) Minh Pham"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl87",
+    "name": "St. Mary Magdalene Catholic Church",
+    "city": "Newnan",
+    "see": "atl",
+    "staff": [
+      [
+        "Administrator",
+        "Michael Christopher Revak"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl88",
+    "name": "St. Mary Mother of God Catholic Church",
+    "city": "Jackson",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Jose Mathew Kochuparampil"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl89",
+    "name": "St. Matthew Catholic Church",
+    "city": "Tyrone",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Valery Injuoh Akoh"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl90",
+    "name": "St. Matthew Catholic Church",
+    "city": "Winder",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Gilbert Exume"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl91",
+    "name": "St. Michael Catholic Church",
+    "city": "Gainesville",
+    "see": "atl",
+    "staff": [
+      [
+        "Parochial Vicar",
+        "Jorge Carranza"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl92",
+    "name": "St. Michael the Archangel Catholic Church",
+    "city": "Woodstock",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Larry Patrick Niese"
+      ],
+      [
+        "Parochial Vicar",
+        "Fausto Marquez"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl93",
+    "name": "St. Monica Catholic Church",
+    "city": "Duluth",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "John Francis Durkin Jr."
+      ],
+      [
+        "Parochial Vicar",
+        "Brian Holbrook Baker"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl94",
+    "name": "St. Oliver Plunkett Catholic Church",
+    "city": "Snellville",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Cyriac C. Mattathilanickal MS"
+      ],
+      [
+        "Parochial Vicar",
+        "Pedro Poloche JCL"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl95",
+    "name": "St. Patrick Catholic Church",
+    "city": "Norcross",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Vanderley Alves de Oliveira JCD"
+      ],
+      [
+        "Parochial Vicar",
+        "Cyril Soo-Gil Chae"
+      ],
+      [
+        "Parochial Vicar",
+        "Hernan Quevedo Rodriguez"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl96",
+    "name": "St. Paul of the Cross Catholic Church",
+    "city": "Atlanta",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Israel J. Rodriguez"
+      ],
+      [
+        "Parochial Vicar",
+        "Patrick R. Daugherty C.P."
+      ],
+      [
+        "Parochial Vicar",
+        "Luis A. Lopez Galarza C.P."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl97",
+    "name": "St. Peter Catholic Church",
+    "city": "LaGrange",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Timothy Allen Gadziala JCL, V.F."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl98",
+    "name": "St. Peter Chanel Catholic Church",
+    "city": "Roswell",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Peter Julian Rau"
+      ],
+      [
+        "Parochial Vicar",
+        "Tamiru F. Atraga"
+      ],
+      [
+        "Parochial Vicar",
+        "Juno Jasper Lee"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl99",
+    "name": "St. Peter the Rock Catholic Church",
+    "city": "The Rock",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Thomas A. Zahuta"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl100",
+    "name": "St. Philip Benizi Catholic Church",
+    "city": "Jonesboro",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Russell S. Governale OFM Conv."
+      ],
+      [
+        "Parochial Vicar",
+        "Paul Pantiru OFM Conv."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl101",
+    "name": "St. Pius X Catholic Church",
+    "city": "Conyers",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Rafael Antonio Castano Fernandez"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl102",
+    "name": "St. Stephen the Martyr Catholic Church",
+    "city": "Lilburn",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Brian Thomas Lorei"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl103",
+    "name": "St. Theresa of the Child Jesus Catholic Church",
+    "city": "Douglasville",
+    "see": "atl",
+    "staff": [
+      [
+        "Administrator",
+        "Leandro Nunes Teixeira"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl104",
+    "name": "St. Thomas Aquinas Catholic Church",
+    "city": "Alpharetta",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Juan Fernando Areiza Rios"
+      ],
+      [
+        "Parochial Vicar",
+        "Daniel J. Fleming"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl105",
+    "name": "St. Thomas More Catholic Church",
+    "city": "Decatur",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Robert M. Hussey S.J."
+      ],
+      [
+        "Parochial Vicar",
+        "Bruce Alan Steggert S.J."
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl106",
+    "name": "St. Thomas the Apostle Catholic Church",
+    "city": "Smyrna",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Pedro Poloche JCL"
+      ],
+      [
+        "Administrator",
+        "Lamartine Joseph Eliscar MS"
+      ],
+      [
+        "Parochial Vicar",
+        "J. Guadalupe Vazquez Gonzalez"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl107",
+    "name": "St. Vincent de Paul Catholic Church",
+    "city": "Dallas",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Adrian Christopher Hamilton Pleus"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl108",
+    "name": "Sts. Peter and Paul Catholic Church",
+    "city": "Decatur",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Kevin Thomas Peek"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "atl109",
+    "name": "Transfiguration Catholic Church",
+    "city": "Marietta",
+    "see": "atl",
+    "staff": [
+      [
+        "Pastor",
+        "Eric James Hill"
+      ],
+      [
+        "Parochial Vicar",
+        "Rafael Angel Carballo-Arroyo"
+      ]
+    ],
+    "sources": [
+      {
+        "title": "Archdiocese of Atlanta · Priests",
+        "url": "https://archatl.com/about/our-priests/"
+      }
+    ]
+  },
+  {
+    "id": "sj1",
+    "name": "Paróquia Nossa Senhora de Lourdes",
+    "city": "Águas da Prata",
+    "staff": [
+      [
+        "Pastor",
+        "Alex Fernando Carossi"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Águas da Prata",
+        "url": "https://diocesesaojoao.org.br/aguas-da-prata-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj2",
+    "name": "Paróquia Nossa Senhora Aparecida e São Roque",
+    "city": "Águas da Prata",
+    "staff": [
+      [
+        "Pastor",
+        "Lucas Rodrigo Rici"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Águas da Prata",
+        "url": "https://diocesesaojoao.org.br/aguas-da-prata-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj3",
+    "name": "Paróquia Divino Espírito Santo e Nossa Senhora das Dores",
+    "city": "Espírito Santo do Pinhal",
+    "staff": [
+      [
+        "Pastor",
+        "João Paulo Arpaia Chiarato"
+      ],
+      [
+        "Parochial Vicar",
+        "Cleuber Trindade Rodrigues"
+      ],
+      [
+        "Parochial Vicar",
+        "Maurício Pereira Arantes"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Espírito Santo do Pinhal",
+        "url": "https://diocesesaojoao.org.br/espirito-santo-do-pinhal-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj4",
+    "name": "Paróquia São Francisco de Assis",
+    "city": "Espírito Santo do Pinhal",
+    "staff": [
+      [
+        "Pastor",
+        "Fernando Garzo Rodrigues"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Espírito Santo do Pinhal",
+        "url": "https://diocesesaojoao.org.br/espirito-santo-do-pinhal-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj5",
+    "name": "Paróquia São João Batista",
+    "city": "Espírito Santo do Pinhal",
+    "staff": [
+      [
+        "Pastor",
+        "Yan Pires, A.A."
+      ],
+      [
+        "Parochial Vicar",
+        "Justin Munga, A.A."
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Espírito Santo do Pinhal",
+        "url": "https://diocesesaojoao.org.br/espirito-santo-do-pinhal-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj6",
+    "name": "Paróquia dos Santos Mártires, São Pantaleão, Santa Luzia e São Sebastião",
+    "city": "Espírito Santo do Pinhal",
+    "staff": [
+      [
+        "Pastor",
+        "Adilson Aparecido da Silva"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Espírito Santo do Pinhal",
+        "url": "https://diocesesaojoao.org.br/espirito-santo-do-pinhal-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj7",
+    "name": "Paróquia Santa Cruz e Nossa Senhora Aparecida",
+    "city": "Espírito Santo do Pinhal",
+    "staff": [
+      [
+        "Pastor",
+        "Paulo Besse"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Espírito Santo do Pinhal",
+        "url": "https://diocesesaojoao.org.br/espirito-santo-do-pinhal-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj8",
+    "name": "Paróquia Santo Antônio",
+    "city": "Santo Antônio do Jardim",
+    "staff": [
+      [
+        "Pastor",
+        "Adriano Roberto da Silva"
+      ],
+      [
+        "Parochial Vicar",
+        "Jorge Meloni"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Santo Antônio do Jardim",
+        "url": "https://diocesesaojoao.org.br/santo-antonio-do-jardim-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj9",
+    "name": "Paróquia São João Batista (Catedral)",
+    "city": "São João da Boa Vista",
+    "staff": [
+      [
+        "Pastor",
+        "Claudemir Aparecido Canela"
+      ],
+      [
+        "Parochial Vicar",
+        "Denizar Coelho"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · São João da Boa Vista",
+        "url": "https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj10",
+    "name": "Paróquia Nossa Senhora do Rosário",
+    "city": "São João da Boa Vista",
+    "staff": [
+      [
+        "Pastor",
+        "Marcelo Max Grespan"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · São João da Boa Vista",
+        "url": "https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj11",
+    "name": "Paróquia Sagrado Coração de Jesus",
+    "city": "São João da Boa Vista",
+    "staff": [
+      [
+        "Pastor",
+        "Pedro Henrique Lúcio Primo"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · São João da Boa Vista",
+        "url": "https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj12",
+    "name": "Paróquia Coração de Maria",
+    "city": "São João da Boa Vista",
+    "staff": [
+      [
+        "Pastor",
+        "Denilso Seco"
+      ],
+      [
+        "Parochial Vicar",
+        "Edward Gregório Júnior"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · São João da Boa Vista",
+        "url": "https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj13",
+    "name": "Paróquia Senhor Bom Jesus",
+    "city": "São João da Boa Vista",
+    "staff": [
+      [
+        "Pastor",
+        "João Betella Filho"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · São João da Boa Vista",
+        "url": "https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj14",
+    "name": "Paróquia Nossa Senhora de Fátima",
+    "city": "São João da Boa Vista",
+    "staff": [
+      [
+        "Pastor",
+        "Edson Vallim Dainezi"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · São João da Boa Vista",
+        "url": "https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj15",
+    "name": "Paróquia São Sebastião",
+    "city": "São João da Boa Vista",
+    "staff": [
+      [
+        "Pastor",
+        "Gerson Borges da Fonseca"
+      ],
+      [
+        "Parochial Vicar",
+        "Durval Cola"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · São João da Boa Vista",
+        "url": "https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj16",
+    "name": "Paróquia Santuário Nossa Senhora do Perpétuo Socorro",
+    "city": "São João da Boa Vista",
+    "staff": [
+      [
+        "Rector",
+        "José de Vilas Boas, C.SS.R"
+      ],
+      [
+        "Parochial Vicar",
+        "Henrique César Correia Maciel, C.SS.R"
+      ],
+      [
+        "Parochial Vicar",
+        "Werner Antônio Anderer, C.SS.R"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · São João da Boa Vista",
+        "url": "https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj17",
+    "name": "Paróquia Santo Antônio",
+    "city": "São João da Boa Vista",
+    "staff": [
+      [
+        "Pastor",
+        "Anderson Godoi de Oliveira, mps"
+      ],
+      [
+        "Parochial Vicar",
+        "Emerson Rossine de Lima, mps"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · São João da Boa Vista",
+        "url": "https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj18",
+    "name": "Paróquia Santo Expedito e Nossa Senhora da Consolação",
+    "city": "São João da Boa Vista",
+    "staff": [
+      [
+        "Pastor",
+        "Roberto Donizetti Vicente"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · São João da Boa Vista",
+        "url": "https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj19",
+    "name": "Paróquia Imaculada Conceição",
+    "city": "São João da Boa Vista",
+    "staff": [
+      [
+        "Pastor",
+        "André Luiz Fernandes Nunes"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · São João da Boa Vista",
+        "url": "https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj20",
+    "name": "Paróquia Santuário Nossa Senhora da Conceição",
+    "city": "Caconde",
+    "staff": [
+      [
+        "Rector",
+        "José Donizetti de Carvalho"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Caconde",
+        "url": "https://diocesesaojoao.org.br/caconde-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj21",
+    "name": "Paróquia Divino Espírito Santo",
+    "city": "Divinolândia",
+    "staff": [
+      [
+        "Pastor",
+        "Flávio Antônio Destro"
+      ],
+      [
+        "Parochial Vicar",
+        "William de Moura"
+      ],
+      [
+        "Parochial Vicar",
+        "José João Minussi"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Divinolândia",
+        "url": "https://diocesesaojoao.org.br/divinolandia-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj22",
+    "name": "Paróquia Nossa Senhora Aparecida",
+    "city": "Divinolândia",
+    "staff": [
+      [
+        "Pastor",
+        "Iran Rodrigues das Graças"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Divinolândia",
+        "url": "https://diocesesaojoao.org.br/divinolandia-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj23",
+    "name": "Paróquia São José",
+    "city": "São José do Rio Pardo",
+    "staff": [
+      [
+        "Pastor",
+        "Carlos Eduardo Alves"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · São José do Rio Pardo",
+        "url": "https://diocesesaojoao.org.br/sao-jose-do-rio-pardo-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj24",
+    "name": "Paróquia Santuário São Roque",
+    "city": "São José do Rio Pardo",
+    "staff": [
+      [
+        "Rector",
+        "Dom Paulo Celso Demartini, O. Cist."
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · São José do Rio Pardo",
+        "url": "https://diocesesaojoao.org.br/sao-jose-do-rio-pardo-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj25",
+    "name": "Paróquia Cristo Redentor",
+    "city": "São José do Rio Pardo",
+    "staff": [
+      [
+        "Pastor",
+        "Edmar José Maniassi Filho"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · São José do Rio Pardo",
+        "url": "https://diocesesaojoao.org.br/sao-jose-do-rio-pardo-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj26",
+    "name": "Paróquia Santa Edwiges",
+    "city": "São José do Rio Pardo",
+    "staff": [
+      [
+        "Pastor",
+        "Hélio Ricardo Martinatti"
+      ],
+      [
+        "Parochial Vicar",
+        "Paulo de Tarso Noronha Cominato"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · São José do Rio Pardo",
+        "url": "https://diocesesaojoao.org.br/sao-jose-do-rio-pardo-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj27",
+    "name": "Paróquia São Cristóvão",
+    "city": "São José do Rio Pardo",
+    "staff": [
+      [
+        "Pastor",
+        "José Carlos Melchiori"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · São José do Rio Pardo",
+        "url": "https://diocesesaojoao.org.br/sao-jose-do-rio-pardo-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj28",
+    "name": "Paróquia Nossa Senhora do Rosário de Pompéia",
+    "city": "São José do Rio Pardo",
+    "staff": [
+      [
+        "Pastor",
+        "Mário Sérgio Marcili"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · São José do Rio Pardo",
+        "url": "https://diocesesaojoao.org.br/sao-jose-do-rio-pardo-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj29",
+    "name": "Paróquia Santuário Santo Antônio",
+    "city": "São José do Rio Pardo",
+    "staff": [
+      [
+        "Rector",
+        "Carlos Henrique do Prado"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · São José do Rio Pardo",
+        "url": "https://diocesesaojoao.org.br/sao-jose-do-rio-pardo-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj30",
+    "name": "Paróquia São Sebastião",
+    "city": "São Sebastião da Grama",
+    "staff": [
+      [
+        "Pastor",
+        "Carlos Aloísio Marques da Silva"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · São Sebastião da Grama",
+        "url": "https://diocesesaojoao.org.br/sao-sebastiao-da-grama-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj31",
+    "name": "Paróquia Nossa Senhora Aparecida",
+    "city": "Tapiratiba",
+    "staff": [
+      [
+        "Pastor",
+        "Luiz Carlos Gonçalves"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Tapiratiba",
+        "url": "https://diocesesaojoao.org.br/tapiratiba-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj32",
+    "name": "Paróquia Sant'ana",
+    "city": "Vargem Grande do Sul",
+    "staff": [
+      [
+        "Pastor",
+        "Thiago Caldeira de Oliveira"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Vargem Grande do Sul",
+        "url": "https://diocesesaojoao.org.br/vargem-grande-do-sul-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj33",
+    "name": "Paróquia São Joaquim",
+    "city": "Vargem Grande do Sul",
+    "staff": [
+      [
+        "Pastor",
+        "Paulo Sérgio Fuliaro"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Vargem Grande do Sul",
+        "url": "https://diocesesaojoao.org.br/vargem-grande-do-sul-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj34",
+    "name": "Paróquia Santo Antônio",
+    "city": "Vargem Grande do Sul",
+    "staff": [
+      [
+        "Administrator",
+        "Carlos Eduardo Dóbies"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Vargem Grande do Sul",
+        "url": "https://diocesesaojoao.org.br/vargem-grande-do-sul-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj35",
+    "name": "Paróquia Nossa Senhora Aparecida",
+    "city": "Vargem Grande do Sul",
+    "staff": [
+      [
+        "Pastor",
+        "Paulo Sérgio de Souza"
+      ],
+      [
+        "Parochial Vicar",
+        "Agnaldo José dos Santos"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Vargem Grande do Sul",
+        "url": "https://diocesesaojoao.org.br/vargem-grande-do-sul-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj36",
+    "name": "Paróquia Santa Luzia e São João Paulo II",
+    "city": "Vargem Grande do Sul",
+    "staff": [
+      [
+        "Pastor",
+        "Agnaldo José dos Santos"
+      ],
+      [
+        "Parochial Vicar",
+        "Paulo Sérgio de Souza"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Vargem Grande do Sul",
+        "url": "https://diocesesaojoao.org.br/vargem-grande-do-sul-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj37",
+    "name": "Paróquia Senhor Bom Jesus",
+    "city": "Aguaí",
+    "staff": [
+      [
+        "Pastor",
+        "Everaldo Donizete Ribeiro"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Aguaí",
+        "url": "https://diocesesaojoao.org.br/aguai-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj38",
+    "name": "PARÓQUIA SÃO BENEDITO",
+    "city": "Aguaí",
+    "staff": [
+      [
+        "Pastor",
+        "Mauro Celso Rodrigues"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Aguaí",
+        "url": "https://diocesesaojoao.org.br/aguai-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj39",
+    "name": "PARÓQUIA SANTA CRUZ",
+    "city": "Aguaí",
+    "staff": [
+      [
+        "Pastor",
+        "Benedito Maurício Mendonça"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Aguaí",
+        "url": "https://diocesesaojoao.org.br/aguai-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj40",
+    "name": "Paróquia São José",
+    "city": "Estiva Gerbi",
+    "staff": [
+      [
+        "Pastor",
+        "Anderson Ricardo Pereira"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Estiva Gerbi",
+        "url": "https://diocesesaojoao.org.br/estiva-gerbi-sp/"
+      }
+    ]
+  },
+  {
+    "id": "mogi",
+    "name": "Paróquia Imaculada Conceição",
+    "city": "Mogi Guaçu",
+    "staff": [
+      [
+        "Pastor",
+        "João Paulo Ferreira Ielo",
+        "ielo"
+      ],
+      [
+        "Parochial Vicar",
+        "Sebastião Mendes da Cruz"
+      ],
+      [
+        "Deacon",
+        "Dirceu de Cassio Frizo"
+      ],
+      [
+        "Deacon",
+        "José Cláudio Contessoto"
+      ],
+      [
+        "Deacon",
+        "Marcos Roberto de Oliveira"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Mogi Guaçu",
+        "url": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+      },
+      {
+        "title": "Cúria diocesana",
+        "url": "https://diocesesaojoao.org.br/curia-diocesana/"
+      }
+    ]
+  },
+  {
+    "id": "sj42",
+    "name": "Paróquia Nossa Senhora do Rosário",
+    "city": "Mogi Guaçu",
+    "staff": [
+      [
+        "Pastor",
+        "Paulo Roberto Valim Santos"
+      ],
+      [
+        "Parochial Vicar",
+        "José Alberto Toni"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Mogi Guaçu",
+        "url": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj43",
+    "name": "Paróquia Santo Antônio",
+    "city": "Mogi Guaçu",
+    "staff": [
+      [
+        "Pastor",
+        "Rafael Fabiano"
+      ],
+      [
+        "Parochial Vicar",
+        "Robson Mauro Lourenço"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Mogi Guaçu",
+        "url": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj44",
+    "name": "Paróquia Nossa Senhora da Conceição Aparecida",
+    "city": "Mogi Guaçu",
+    "staff": [
+      [
+        "Pastor",
+        "José Ricardo Costa"
+      ],
+      [
+        "Parochial Vicar",
+        "Marcus Vinicius da Silva"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Mogi Guaçu",
+        "url": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj45",
+    "name": "Paróquia Santo André",
+    "city": "Mogi Guaçu",
+    "staff": [
+      [
+        "Pastor",
+        "Moisés Martinho Barbosa"
+      ],
+      [
+        "Parochial Vicar",
+        "Michel Ângelo da Silva Guimarães"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Mogi Guaçu",
+        "url": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj46",
+    "name": "Paróquia São Judas Tadeu",
+    "city": "Mogi Guaçu",
+    "staff": [
+      [
+        "Pastor",
+        "Antônio Celso de Morais"
+      ],
+      [
+        "Parochial Vicar",
+        "Elton Martins Ribeiro"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Mogi Guaçu",
+        "url": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj47",
+    "name": "Paróquia Nossa Senhora da Luz",
+    "city": "Mogi Guaçu",
+    "staff": [
+      [
+        "Pastor",
+        "Luís Antônio Penna"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Mogi Guaçu",
+        "url": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj48",
+    "name": "Paróquia São Pedro Pescador",
+    "city": "Mogi Guaçu",
+    "staff": [
+      [
+        "Pastor",
+        "Celio Pivatti"
+      ],
+      [
+        "Parochial Vicar",
+        "Paulo Henrique dos Santos"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Mogi Guaçu",
+        "url": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj49",
+    "name": "Paróquia Santa Terezinha do Menino Jesus",
+    "city": "Mogi Guaçu",
+    "staff": [
+      [
+        "Pastor",
+        "Marcos Antônio Campanhari"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Mogi Guaçu",
+        "url": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj50",
+    "name": "Paróquia São José Operário",
+    "city": "Mogi Guaçu",
+    "staff": [
+      [
+        "Pastor",
+        "Ramiro Marinelli Duarte"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Mogi Guaçu",
+        "url": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj51",
+    "name": "Paróquia Santo Expedito",
+    "city": "Mogi Guaçu",
+    "staff": [
+      [
+        "Pastor",
+        "Dênis Eduardo Moscardi"
+      ],
+      [
+        "Parochial Vicar",
+        "Marcelo Visconde Lemes"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Mogi Guaçu",
+        "url": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj52",
+    "name": "Paróquia Nossa Senhora de Fátima",
+    "city": "Mogi Guaçu",
+    "staff": [
+      [
+        "Pastor",
+        "Roberto Carlos Scaler"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Mogi Guaçu",
+        "url": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj53",
+    "name": "Paróquia Santa Teresa D'Ávila",
+    "city": "Mogi Guaçu",
+    "staff": [
+      [
+        "Pastor",
+        "José Ricardo Douglas Sandoval"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Mogi Guaçu",
+        "url": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj54",
+    "name": "Paróquia Nossa Senhora das Graças",
+    "city": "Mogi Guaçu",
+    "staff": [
+      [
+        "Pastor",
+        "Carlos Roberto Canato"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Mogi Guaçu",
+        "url": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj55",
+    "name": "Paróquia Santa Edwiges",
+    "city": "Mogi Guaçu",
+    "staff": [
+      [
+        "Pastor",
+        "Anderson Daniel Lopes"
+      ],
+      [
+        "Parochial Vicar",
+        "Donato Fidanza Filho"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Mogi Guaçu",
+        "url": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj56",
+    "name": "Paróquia São Benedito",
+    "city": "Mogi Guaçu",
+    "staff": [
+      [
+        "Pastor",
+        "Donizeti Matheus Moraes"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Mogi Guaçu",
+        "url": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj57",
+    "name": "Paróquia São João Batista",
+    "city": "Mogi Guaçu",
+    "staff": [
+      [
+        "Pastor",
+        "William Aparecido Leal"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Mogi Guaçu",
+        "url": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj58",
+    "name": "Paróquia Nossa Senhora do Perpétuo Socorro",
+    "city": "Mogi Guaçu",
+    "staff": [
+      [
+        "Administrator",
+        "Donisete Aparecido Vitório"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Mogi Guaçu",
+        "url": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj59",
+    "name": "Paróquia Nossa Senhora das Dores",
+    "city": "Casa Branca",
+    "staff": [
+      [
+        "Pastor",
+        "Antônio José Carossi"
+      ],
+      [
+        "Parochial Vicar",
+        "Gilberto do Prado"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Casa Branca",
+        "url": "https://diocesesaojoao.org.br/casa-branca-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj60",
+    "name": "Paróquia São Pedro Apóstolo",
+    "city": "Casa Branca",
+    "staff": [
+      [
+        "Pastor",
+        "Altair José Guerino Lara"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Casa Branca",
+        "url": "https://diocesesaojoao.org.br/casa-branca-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj61",
+    "name": "Paróquia Santuário Nossa Senhora do Desterro",
+    "city": "Casa Branca",
+    "staff": [
+      [
+        "Pastor",
+        "Mário Donizete Adorno"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Casa Branca",
+        "url": "https://diocesesaojoao.org.br/casa-branca-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj62",
+    "name": "Paróquia São João Batista",
+    "city": "Casa Branca",
+    "staff": [
+      [
+        "Pastor",
+        "Hélio Marcos Riciate"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Casa Branca",
+        "url": "https://diocesesaojoao.org.br/casa-branca-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj63",
+    "name": "Paróquia Nossa Senhora das Dores",
+    "city": "Itobi",
+    "staff": [
+      [
+        "Pastor",
+        "Mansueto Rodrigues de Almeida"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Itobi",
+        "url": "https://diocesesaojoao.org.br/itobi-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj64",
+    "name": "Paróquia São Sebastião",
+    "city": "Mococa",
+    "staff": [
+      [
+        "Pastor",
+        "Wladimir Porreca"
+      ],
+      [
+        "Parochial Vicar",
+        "Amadeu Liberato Somera"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Mococa",
+        "url": "https://diocesesaojoao.org.br/mococa-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj65",
+    "name": "Paróquia Sagrada Família",
+    "city": "Mococa",
+    "staff": [
+      [
+        "Pastor",
+        "Rodrigo Bernardes Simões"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Mococa",
+        "url": "https://diocesesaojoao.org.br/mococa-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj66",
+    "name": "Paróquia Santa Luzia",
+    "city": "Mococa",
+    "staff": [
+      [
+        "Pastor",
+        "Denis Aparecido Crivelari"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Mococa",
+        "url": "https://diocesesaojoao.org.br/mococa-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj67",
+    "name": "Paróquia Santo Antônio",
+    "city": "Mococa",
+    "staff": [
+      [
+        "Pastor",
+        "João Marcos Moreira"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Mococa",
+        "url": "https://diocesesaojoao.org.br/mococa-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj68",
+    "name": "Paróquia São Domingos",
+    "city": "Mococa",
+    "staff": [
+      [
+        "Pastor",
+        "José Roberto Miguel Ferreira"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Mococa",
+        "url": "https://diocesesaojoao.org.br/mococa-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj69",
+    "name": "Paróquia Santa Cruz",
+    "city": "Mococa",
+    "staff": [
+      [
+        "Pastor",
+        "Antônio Carlos Ferreira de Souza"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Mococa",
+        "url": "https://diocesesaojoao.org.br/mococa-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj70",
+    "name": "Paróquia São Cristóvão",
+    "city": "Mococa",
+    "staff": [
+      [
+        "Pastor",
+        "Daniel Henrique Rodrigues"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Mococa",
+        "url": "https://diocesesaojoao.org.br/mococa-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj71",
+    "name": "Paróquia Nossa Senhora da Luz",
+    "city": "Mococa",
+    "staff": [
+      [
+        "Pastor",
+        "Adilson Donizeti Pimenta"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Mococa",
+        "url": "https://diocesesaojoao.org.br/mococa-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj72",
+    "name": "Paróquia Santa Teresinha do Menino Jesus",
+    "city": "Mococa",
+    "staff": [
+      [
+        "Pastor",
+        "Waldemar Cândido de Souza Júnior"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Mococa",
+        "url": "https://diocesesaojoao.org.br/mococa-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj73",
+    "name": "PARÓQUIA SÃO BENEDITO",
+    "city": "Mococa",
+    "staff": [
+      [
+        "Pastor",
+        "Cássio de Almeida Clementino, mps"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Mococa",
+        "url": "https://diocesesaojoao.org.br/mococa-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj74",
+    "name": "Paróquia Santa Cruz",
+    "city": "Santa Cruz das Palmeiras",
+    "staff": [
+      [
+        "Pastor",
+        "André Luiz Passos"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Santa Cruz das Palmeiras",
+        "url": "https://diocesesaojoao.org.br/santa-cruz-das-palmeiras-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj75",
+    "name": "Paróquia Santa Rita de Cássia",
+    "city": "Santa Cruz das Palmeiras",
+    "staff": [
+      [
+        "Pastor",
+        "Ricardo Antônio Ramos"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Santa Cruz das Palmeiras",
+        "url": "https://diocesesaojoao.org.br/santa-cruz-das-palmeiras-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj76",
+    "name": "Paróquia Nossa Senhora do Rosário",
+    "city": "Santa Cruz das Palmeiras",
+    "staff": [
+      [
+        "Pastor",
+        "João Paulo Spanholo"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Santa Cruz das Palmeiras",
+        "url": "https://diocesesaojoao.org.br/santa-cruz-das-palmeiras-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj77",
+    "name": "Paróquia Santo Antônio e Beato Donizetti",
+    "city": "Tambaú",
+    "staff": [
+      [
+        "Rector",
+        "Reginaldo de Oliveira Carreira"
+      ]
+    ],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Tambaú",
+        "url": "https://diocesesaojoao.org.br/tambau-sp/"
+      }
+    ]
+  },
+  {
+    "id": "sj78",
+    "name": "Santuário Nossa Senhora Aparecida e Beato Donizetti",
+    "city": "Tambaú",
+    "staff": [],
+    "see": "sj",
+    "sources": [
+      {
+        "title": "Diocese de São João da Boa Vista · Tambaú",
+        "url": "https://diocesesaojoao.org.br/tambau-sp/"
+      }
+    ]
+  }
+]

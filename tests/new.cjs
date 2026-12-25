@@ -85,7 +85,7 @@ const home =
       assert.equal(await p.locator(".entry").count(), 10);
       await p.locator('nav [href="#connections"]').click();
       await p.locator('.section-switch [href="#interpret"]').click();
-      assert.equal(await p.locator("nav a").count(), 8);
+      assert.equal(await p.locator("nav a").count(), 10);
       await p.waitForSelector("#answers");
       await shot("readings");
       await p.selectOption("#minimum", "10");

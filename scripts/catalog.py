@@ -208,6 +208,19 @@ def catalog():
     add("[Search, selection, votes and licenses](docs/RECEPTION.md#interpretation) · [Snapshot and adaptations](data/interpretations.json)")
     for case in read("data/interpretations.json")["cases"]:
         add(link(" · ".join(case["refs"]),case["thread"])+" · "+" · ".join(link(a["name"],a["url"])+" ("+a["license"]+")" for a in case["answers"]))
+    add("## Church and prayers")
+    add("[Coverage, dated appointments and rights](docs/CHURCH.md) · [Worldwide index](data/church-atlas.json) · [Extraction](scripts/atlas.py) · [Wikipedia contributors, adapted under CC BY-SA 4.0]("+read("data/church-atlas.json")["source"]+")")
+    for key,label in (("prayers-liturgy","Liturgical texts"),("prayers-devotion","Devotions"),("church-history","Institutional history"),("church-roles","Roles"),("curia","Roman Curia"),("east","Eastern Catholic Churches"),("church-parishes","Local ministries")):
+        add("### "+link(label,"data/"+key+".json"))
+        rows=read("data/"+key+".json")
+        for r in (rows.values() if isinstance(rows,dict) else rows):
+            title=r["name"]+" · "+r["city"] if "city" in r else (r.get("name") or r.get("title") or r["role"])["en"]
+            add("**"+title+"** · "+book_citations(r))
+            for e in r.get("events",[]):
+                add(e["date"]["en"]+" · "+e["title"]["en"]+" · "+book_citations(e))
+    add("### "+link("Photographs","data/church-photos.json"))
+    for name,pic in read("data/church-photos.json").items():
+        add(link(name,pic["source"])+" · "+link("Image",pic["image"]))
     add("## Homily and Mass")
     add("[Method and scope](docs/RECEPTION.md#homily-and-mass) · [1844 server dialogue](public/gahan.txt) · [1844 Ordinary](public/gahan-ordinary.txt) · [Electronic source](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_330)")
     for key,label in (("homily","Homily"),("mass-history","History of responses"),("mass-order","The Roman Mass"),("mass-texts","Orders and papal Mass"),("services-modern","Dated services"),("services-historical","Historical orders")):

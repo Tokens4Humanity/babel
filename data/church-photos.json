@@ -1,0 +1,430 @@
+{
+  "leo": {
+    "image": "https://archatl.com/wp-content/uploads/2026/02/pope-leo-white.webp",
+    "source": "https://archatl.com/about/our-pope/"
+  },
+  "atl": {
+    "image": "https://archatl.com/wp-content/uploads/2025/10/ABH_Headshot_WebSquare_2025.png",
+    "source": "https://archatl.com/about/archbishop-and-bishops/"
+  },
+  "sj": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/bispo_diocesano_4401.webp",
+    "source": "https://diocesesaojoao.org.br/bispo-diocesano/"
+  },
+  "BJK": {
+    "image": "https://archatl.com/wp-content/uploads/2025/10/BJK_Headshot_WebSquare_2025-e1761251444627.png",
+    "source": "https://archatl.com/about/archbishop-and-bishops/"
+  },
+  "BNS": {
+    "image": "https://archatl.com/wp-content/uploads/2025/10/BNS_Headshot_WebSquare_2025-e1761251004459.png",
+    "source": "https://archatl.com/about/archbishop-and-bishops/"
+  },
+  "BJT": {
+    "image": "https://archatl.com/wp-content/uploads/2025/10/BJT_Headshot_WebSquare_2025.png",
+    "source": "https://archatl.com/about/archbishop-and-bishops/"
+  },
+  "office0": {
+    "image": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_parolin_p/_jcr_content/parsys/textimage/image.img.jpg/1783583859544.jpg",
+    "source": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_parolin_p.html"
+  },
+  "office2": {
+    "image": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_fernandez_vm/_jcr_content/parsys/textimage/image.img.jpg/1783409641493.jpg",
+    "source": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_fernandez_vm.html"
+  },
+  "office4": {
+    "image": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_gugerotti_c/_jcr_content/parsys/textimage/image.img.jpg/1783410883101.jpg",
+    "source": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_gugerotti_c.html"
+  },
+  "office5": {
+    "image": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_roche_a/_jcr_content/parsys/textimage/image.img.jpg/1783585511823.jpg",
+    "source": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_roche_a.html"
+  },
+  "office6": {
+    "image": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_semeraro_m/_jcr_content/parsys/textimage/image.img.jpg/1783925655577.jpg",
+    "source": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_semeraro_m.html"
+  },
+  "office8": {
+    "image": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_youheung-sik_l/_jcr_content/parsys/textimage/image.img.jpg/1784102506689.jpg",
+    "source": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_youheung-sik_l.html"
+  },
+  "office10": {
+    "image": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_farrell_k/_jcr_content/parsys/textimage/image.img.jpg/1783409342372.jpg",
+    "source": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_farrell_k.html"
+  },
+  "office11": {
+    "image": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_koch_k/_jcr_content/parsys/textimage/image.img.jpg/1783414923617.jpg",
+    "source": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_koch_k.html"
+  },
+  "office12": {
+    "image": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_koovakad_g/_jcr_content/parsys/textimage/image.img.jpg/1783415026335.jpg",
+    "source": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_koovakad_g.html"
+  },
+  "office13": {
+    "image": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_mendoncacalacade_jt/_jcr_content/parsys/textimage/image.img.jpg/1784103487273.jpg",
+    "source": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_mendoncacalacade_jt.html"
+  },
+  "office17": {
+    "image": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_de-donatis_a/_jcr_content/parsys/textimage/image.img.jpg/1783407206289.jpg",
+    "source": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_de-donatis_a.html"
+  },
+  "office18": {
+    "image": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_mamberti_d/_jcr_content/parsys/textimage/image.img.jpg/1783581055408.jpg",
+    "source": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_mamberti_d.html"
+  },
+  "office20": {
+    "image": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_marx_r/_jcr_content/parsys/textimage/image.img.jpg/1748348267175.jpg",
+    "source": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_marx_r.html"
+  },
+  "synod": {
+    "image": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_grech_m/_jcr_content/parsys/textimage/image.img.jpg/1783410612203.jpg",
+    "source": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_grech_m.html"
+  },
+  "cardinals": {
+    "image": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_tagle_la/_jcr_content/parsys/textimage/image.img.jpg/1797233394520.jpg",
+    "source": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_tagle_la.html"
+  },
+  "office1": {
+    "image": "https://archatl.com/wp-content/uploads/2026/02/pope-leo-white.webp",
+    "source": "https://archatl.com/about/our-pope/"
+  },
+  "office25": {
+    "image": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_farrell_k/_jcr_content/parsys/textimage/image.img.jpg/1783409342372.jpg",
+    "source": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_farrell_k.html"
+  },
+  "ortega": {
+    "image": "https://files.ecatholic.com/5644/pictures/2024/7/fr%20carlos-2.jpeg?t=1719948868000",
+    "source": "https://ihmatlanta.org/people/fr-carlos-ortega"
+  },
+  "sj1": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/N-S-de-Lourdes-1.jpg",
+    "source": "https://diocesesaojoao.org.br/aguas-da-prata-sp/"
+  },
+  "sj2": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/N-S-Aparecida-e-Sao-Roque-1024x597.jpg",
+    "source": "https://diocesesaojoao.org.br/aguas-da-prata-sp/"
+  },
+  "sj3": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Divino-Espirito-Santo-e-N-S-das-Dores.jpg",
+    "source": "https://diocesesaojoao.org.br/espirito-santo-do-pinhal-sp/"
+  },
+  "sj4": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/sao-francisco-1024x558.jpg",
+    "source": "https://diocesesaojoao.org.br/espirito-santo-do-pinhal-sp/"
+  },
+  "sj5": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/comunidade.jpg",
+    "source": "https://diocesesaojoao.org.br/espirito-santo-do-pinhal-sp/"
+  },
+  "sj6": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Paroquia-dos-Santos-Martires-Sao-Sebastiao-Sao-Pantaleao-e-Santa-Luzia.jpg",
+    "source": "https://diocesesaojoao.org.br/espirito-santo-do-pinhal-sp/"
+  },
+  "sj7": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Paroquia-Santa-Cruz-e-Nossa-Senhora-Aparecida.jpg",
+    "source": "https://diocesesaojoao.org.br/espirito-santo-do-pinhal-sp/"
+  },
+  "sj8": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/st-ant.jpg",
+    "source": "https://diocesesaojoao.org.br/santo-antonio-do-jardim-sp/"
+  },
+  "sj9": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Paroquia-Sao-Joao-Batista-Catedral.jpg",
+    "source": "https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/"
+  },
+  "sj10": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/rosario-sao-joao-707x1024.jpeg",
+    "source": "https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/"
+  },
+  "sj11": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Paroquia-Sagrado-Coracao-de-Jesus-.jpg",
+    "source": "https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/"
+  },
+  "sj12": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/09/5a53c76e-8813-4a99-9029-87cb0de3a4fd-683x1024.jpg",
+    "source": "https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/"
+  },
+  "sj13": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/senhor-bom-jesus.jpg",
+    "source": "https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/"
+  },
+  "sj14": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Paroquia-Nossa-Senhora-de-Fatima-.jpg",
+    "source": "https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/"
+  },
+  "sj15": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Paroquia-Sao-Sebastiao.jpg",
+    "source": "https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/"
+  },
+  "sj16": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Paroquia-Santuario-Nossa-Senhora-do-Perpetuo-Socorro-.jpg",
+    "source": "https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/"
+  },
+  "sj17": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Paroquia-Santo-Antonio.jpg",
+    "source": "https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/"
+  },
+  "sj18": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/st-expedito-sao-sao-joao-1024x453.jpg",
+    "source": "https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/"
+  },
+  "sj19": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/imaculada-conceicao-sao-joao-da-boa-vista-1024x538.jpg",
+    "source": "https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/"
+  },
+  "sj20": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/caconde.jpg",
+    "source": "https://diocesesaojoao.org.br/caconde-sp/"
+  },
+  "sj21": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/divino-esp.jpg",
+    "source": "https://diocesesaojoao.org.br/divinolandia-sp/"
+  },
+  "sj22": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/campestrinho.jpg",
+    "source": "https://diocesesaojoao.org.br/divinolandia-sp/"
+  },
+  "sj23": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Paroquia-Sao-Jose.jpg",
+    "source": "https://diocesesaojoao.org.br/sao-jose-do-rio-pardo-sp/"
+  },
+  "sj24": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Paroquia-Santuario-Sao-Roque.jpg",
+    "source": "https://diocesesaojoao.org.br/sao-jose-do-rio-pardo-sp/"
+  },
+  "sj25": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/cristo-redentor.jpg",
+    "source": "https://diocesesaojoao.org.br/sao-jose-do-rio-pardo-sp/"
+  },
+  "sj26": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/09/2fe2bebe-1ae6-45c3-8e1b-6109c7c4d147-820x1024.jpg",
+    "source": "https://diocesesaojoao.org.br/sao-jose-do-rio-pardo-sp/"
+  },
+  "sj27": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/sao-cristovao-1024x621.jpg",
+    "source": "https://diocesesaojoao.org.br/sao-jose-do-rio-pardo-sp/"
+  },
+  "sj28": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/rosario-pompeia.jpg",
+    "source": "https://diocesesaojoao.org.br/sao-jose-do-rio-pardo-sp/"
+  },
+  "sj29": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/santo-antonio-1.jpg",
+    "source": "https://diocesesaojoao.org.br/sao-jose-do-rio-pardo-sp/"
+  },
+  "sj30": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/sao-sebastiao.jpg",
+    "source": "https://diocesesaojoao.org.br/sao-sebastiao-da-grama-sp/"
+  },
+  "sj31": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/tapiratiba.jpg",
+    "source": "https://diocesesaojoao.org.br/tapiratiba-sp/"
+  },
+  "sj32": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/paroquiasantaana.jpg",
+    "source": "https://diocesesaojoao.org.br/vargem-grande-do-sul-sp/"
+  },
+  "sj33": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/sao-joaquim.jpg",
+    "source": "https://diocesesaojoao.org.br/vargem-grande-do-sul-sp/"
+  },
+  "sj34": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/paroquia-santo-antonio-1.jpg",
+    "source": "https://diocesesaojoao.org.br/vargem-grande-do-sul-sp/"
+  },
+  "sj35": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/nossa-senhora-aparecida.jpg",
+    "source": "https://diocesesaojoao.org.br/vargem-grande-do-sul-sp/"
+  },
+  "sj36": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/santa-luzia.jpg",
+    "source": "https://diocesesaojoao.org.br/vargem-grande-do-sul-sp/"
+  },
+  "sj37": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/10/senhor-bom-jesus-aguai-768x1024.webp",
+    "source": "https://diocesesaojoao.org.br/aguai-sp/"
+  },
+  "sj38": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/11/sao-benedito-aguai.png",
+    "source": "https://diocesesaojoao.org.br/aguai-sp/"
+  },
+  "sj39": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/11/st-cruz-aguai.png",
+    "source": "https://diocesesaojoao.org.br/aguai-sp/"
+  },
+  "sj40": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/sao-jose.jpg",
+    "source": "https://diocesesaojoao.org.br/estiva-gerbi-sp/"
+  },
+  "mogi": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/imaculada-conceicao.jpeg",
+    "source": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+  },
+  "sj42": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/nossa-senhora-do-rosario.jpg",
+    "source": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+  },
+  "sj43": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/santo-antonio.jpg",
+    "source": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+  },
+  "sj44": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/conceicao-aparecida.jpg",
+    "source": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+  },
+  "sj45": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/santo-andre.jpg",
+    "source": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+  },
+  "sj46": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/sao-judas-tadeu-1024x551.jpg",
+    "source": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+  },
+  "sj47": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/nossa-senhora-da-luz-1024x808.jpg",
+    "source": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+  },
+  "sj48": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/S-P-pescador.jpg",
+    "source": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+  },
+  "sj49": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/santa-terezinha.jpg",
+    "source": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+  },
+  "sj50": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/09/sao-jose-1024x576.jpg",
+    "source": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+  },
+  "sj51": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/santo-expedito-1024x629.jpg",
+    "source": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+  },
+  "sj52": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/nossa-senhora-de-fatima.jpg",
+    "source": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+  },
+  "sj53": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/santa-teresa-davila.jpg",
+    "source": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+  },
+  "sj54": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/nossa-senhora-das-gracas.jpg",
+    "source": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+  },
+  "sj55": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/st-edwiges-mogi-gaucu-1024x576.jpeg",
+    "source": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+  },
+  "sj56": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/paroquia-sao-benedito.jpg",
+    "source": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+  },
+  "sj57": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Imagem-23-08-2026-as-14.17-1024x576.jpeg",
+    "source": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+  },
+  "sj58": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Imagem-21-08-2026-as-23.37-1024x576.jpeg",
+    "source": "https://diocesesaojoao.org.br/mogi-guacu-sp/"
+  },
+  "sj59": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/n-s-dores-casa-branca.jpg",
+    "source": "https://diocesesaojoao.org.br/casa-branca-sp/"
+  },
+  "sj60": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/sao-pedro-apostolo-casa-branca.jpg",
+    "source": "https://diocesesaojoao.org.br/casa-branca-sp/"
+  },
+  "sj61": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/desterro-casa-branca.jpg",
+    "source": "https://diocesesaojoao.org.br/casa-branca-sp/"
+  },
+  "sj62": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/sao-joao-batista-casa-branca.jpg",
+    "source": "https://diocesesaojoao.org.br/casa-branca-sp/"
+  },
+  "sj63": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Imagem-23-08-2026-as-14.31-1024x576.jpeg",
+    "source": "https://diocesesaojoao.org.br/itobi-sp/"
+  },
+  "sj64": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Igreja_da_Matriz_em_Mococa-1024x766.jpg",
+    "source": "https://diocesesaojoao.org.br/mococa-sp/"
+  },
+  "sj65": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/sagrada-familia-mococa.jpeg",
+    "source": "https://diocesesaojoao.org.br/mococa-sp/"
+  },
+  "sj66": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Imagem-21-08-2026-as-23.58-1024x576.jpeg",
+    "source": "https://diocesesaojoao.org.br/mococa-sp/"
+  },
+  "sj67": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Imagem-22-08-2026-as-00.01-1024x576.jpeg",
+    "source": "https://diocesesaojoao.org.br/mococa-sp/"
+  },
+  "sj68": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Imagem-22-08-2026-as-00.03-1024x576.jpeg",
+    "source": "https://diocesesaojoao.org.br/mococa-sp/"
+  },
+  "sj69": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Imagem-22-08-2026-as-00.06-1024x576.jpeg",
+    "source": "https://diocesesaojoao.org.br/mococa-sp/"
+  },
+  "sj70": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Imagem-23-08-2026-as-14.37-1024x576.jpeg",
+    "source": "https://diocesesaojoao.org.br/mococa-sp/"
+  },
+  "sj71": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Imagem-23-08-2026-as-14.42-1024x576.jpeg",
+    "source": "https://diocesesaojoao.org.br/mococa-sp/"
+  },
+  "sj72": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Imagem-23-08-2026-as-14.46-1024x576.jpeg",
+    "source": "https://diocesesaojoao.org.br/mococa-sp/"
+  },
+  "sj73": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/s-benedito-1024x576.jpg",
+    "source": "https://diocesesaojoao.org.br/mococa-sp/"
+  },
+  "sj74": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/st-cruz-st-cruz-das-palmeiras-1024x546.jpg",
+    "source": "https://diocesesaojoao.org.br/santa-cruz-das-palmeiras-sp/"
+  },
+  "sj75": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/St-Rita-de-Cassia-St-Cruz-das-Palmeiras-1-1024x694.jpg",
+    "source": "https://diocesesaojoao.org.br/santa-cruz-das-palmeiras-sp/"
+  },
+  "sj76": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Capturar-1-1024x576.jpg",
+    "source": "https://diocesesaojoao.org.br/santa-cruz-das-palmeiras-sp/"
+  },
+  "sj77": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/731068118_18366649393237778_1940941716200837472_n-819x1024.jpg",
+    "source": "https://diocesesaojoao.org.br/tambau-sp/"
+  },
+  "sj78": {
+    "image": "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Capturar-1024x576.jpg",
+    "source": "https://diocesesaojoao.org.br/tambau-sp/"
+  },
+  "despres": {
+    "image": "https://files.ecatholic.com/5644/pictures/2024/7/fr%20david-3.jpeg?t=1719949972000",
+    "source": "https://ihmatlanta.org/parish-clergy"
+  },
+  "buzeta": {
+    "image": "https://files.ecatholic.com/5644/pictures-people-thumb/2026/10/Dignified%20Clergy%20Portrait%20in%20Grayscale%201.png?t=1792523344000",
+    "source": "https://ihmatlanta.org/parish-clergy"
+  },
+  "hauert": {
+    "image": "https://files.ecatholic.com/5644/pictures/2026/10/Dcn.%20Bob%20Hauert%201.png?t=1792523410000",
+    "source": "https://ihmatlanta.org/parish-clergy"
+  },
+  "wilkinson": {
+    "image": "https://files.ecatholic.com/5644/pictures/2026/10/E.%20Wilkinson%201.png?t=1792523374000",
+    "source": "https://ihmatlanta.org/parish-clergy"
+  },
+  "martin": {
+    "image": "https://files.ecatholic.com/5644/pictures-people-thumb/2026/10/Martin%201.png?t=1792523388000",
+    "source": "https://ihmatlanta.org/parish-clergy"
+  }
+}

@@ -1,0 +1,749 @@
+[
+  {
+    "id": "armenian",
+    "name": {
+      "en": "Armenian Catholic Church",
+      "pt": "Igreja Católica Armênia"
+    },
+    "family": {
+      "en": "Armenian",
+      "pt": "Armênia"
+    },
+    "kind": {
+      "en": "Patriarchal",
+      "pt": "Patriarcal"
+    },
+    "text": {
+      "en": "The Patriarchate of Cilicia has ties to Lebanon through the patriarchal clergy institute in Bzommar and the Armenian Catholic cathedral in Beirut.",
+      "pt": "No Líbano, o Patriarcado da Cilícia mantém vínculos com o Instituto do Clero Patriarcal de Bzommar e a catedral católica armênia de Beirute."
+    },
+    "sources": [
+      {
+        "title": "Holy See · Patriarchate of Cilicia of the Armenians, 23 September 2021",
+        "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2021/09/23/210923d.html"
+      },
+      {
+        "title": "CNEWA · The Catholic Eastern Churches, four canonical categories",
+        "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/"
+      },
+      {
+        "title": "Vatican News · Igrejas Orientais Católicas, cinco grandes tradições",
+        "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/igrejas-orientais-catolicas-cinco-grandes-tradicoes.html"
+      }
+    ]
+  },
+  {
+    "id": "chaldean",
+    "name": {
+      "en": "Chaldean Catholic Church",
+      "pt": "Igreja Católica Caldeia"
+    },
+    "family": {
+      "en": "East Syriac",
+      "pt": "Siríaca oriental"
+    },
+    "kind": {
+      "en": "Patriarchal",
+      "pt": "Patriarcal"
+    },
+    "text": {
+      "en": "In 2022 the Holy See approved the Chaldean synod’s request to replace Babylon with Baghdad in the patriarchate’s title.",
+      "pt": "Em 2022, a Santa Sé aprovou o pedido do sínodo caldeu de substituir Babilônia por Bagdá no título do patriarcado."
+    },
+    "sources": [
+      {
+        "title": "Holy See · Change of Chaldean patriarchal title, 19 February 2022",
+        "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2022/02/19/220219b.html"
+      },
+      {
+        "title": "CNEWA · The Catholic Eastern Churches, four canonical categories",
+        "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/"
+      },
+      {
+        "title": "Vatican News · Igrejas Orientais Católicas, cinco grandes tradições",
+        "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/igrejas-orientais-catolicas-cinco-grandes-tradicoes.html"
+      }
+    ]
+  },
+  {
+    "id": "coptic",
+    "name": {
+      "en": "Coptic Catholic Church",
+      "pt": "Igreja Católica Copta"
+    },
+    "family": {
+      "en": "Alexandrian",
+      "pt": "Alexandrina"
+    },
+    "kind": {
+      "en": "Patriarchal",
+      "pt": "Patriarcal"
+    },
+    "text": {
+      "en": "In Egypt the new Eparchy of Al Qusia took shape in 2022 from part of the Eparchy of Assiut.",
+      "pt": "No Egito, parte do território da Eparquia de Assiut passou a formar a Eparquia de Al Qusia em 2022."
+    },
+    "sources": [
+      {
+        "title": "Holy See · Eparchy of Al Qusia, 23 September 2022",
+        "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2022/09/23/0707.pdf#page=3"
+      },
+      {
+        "title": "CNEWA · The Catholic Eastern Churches, four canonical categories",
+        "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/"
+      },
+      {
+        "title": "Vatican News · Igrejas Orientais Católicas, cinco grandes tradições",
+        "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/igrejas-orientais-catolicas-cinco-grandes-tradicoes.html"
+      }
+    ]
+  },
+  {
+    "id": "maronite",
+    "name": {
+      "en": "Maronite Catholic Church",
+      "pt": "Igreja Católica Maronita"
+    },
+    "family": {
+      "en": "West Syriac",
+      "pt": "Siríaca ocidental"
+    },
+    "kind": {
+      "en": "Patriarchal",
+      "pt": "Patriarcal"
+    },
+    "text": {
+      "en": "The Eparchy of Our Lady of Lebanon in São Paulo serves Maronites throughout Brazil.",
+      "pt": "A Eparquia de Nossa Senhora do Líbano, com sede em São Paulo, atende os maronitas de todo o Brasil."
+    },
+    "sources": [
+      {
+        "title": "Vatican News · Eparquias e ordinariato no Brasil",
+        "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/catequese.html"
+      },
+      {
+        "title": "CNEWA · The Catholic Eastern Churches, four canonical categories",
+        "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/"
+      },
+      {
+        "title": "Vatican News · Igrejas Orientais Católicas, cinco grandes tradições",
+        "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/igrejas-orientais-catolicas-cinco-grandes-tradicoes.html"
+      }
+    ]
+  },
+  {
+    "id": "melkite",
+    "name": {
+      "en": "Melkite Greek Catholic Church",
+      "pt": "Igreja Greco-Católica Melquita"
+    },
+    "family": {
+      "en": "Byzantine",
+      "pt": "Bizantina"
+    },
+    "kind": {
+      "en": "Patriarchal",
+      "pt": "Patriarcal"
+    },
+    "text": {
+      "en": "Melkite Catholics in Brazil have their own Eparchy of Our Lady of Paradise in São Paulo.",
+      "pt": "Os melquitas do Brasil têm sua própria Eparquia de Nossa Senhora do Paraíso, em São Paulo."
+    },
+    "sources": [
+      {
+        "title": "Vatican News · Eparquias e ordinariato no Brasil",
+        "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/catequese.html"
+      },
+      {
+        "title": "CNEWA · The Catholic Eastern Churches, four canonical categories",
+        "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/"
+      },
+      {
+        "title": "Vatican News · Igrejas Orientais Católicas, cinco grandes tradições",
+        "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/igrejas-orientais-catolicas-cinco-grandes-tradicoes.html"
+      }
+    ]
+  },
+  {
+    "id": "syriac",
+    "name": {
+      "en": "Syriac Catholic Church",
+      "pt": "Igreja Católica Siríaca"
+    },
+    "family": {
+      "en": "West Syriac",
+      "pt": "Siríaca ocidental"
+    },
+    "kind": {
+      "en": "Patriarchal",
+      "pt": "Patriarcal"
+    },
+    "text": {
+      "en": "The Syriac Catholic parish in Belo Horizonte belongs to Brazil’s ordinariate for Eastern Catholics without a local hierarchy of their own.",
+      "pt": "A paróquia católica siríaca de Belo Horizonte faz parte do ordinariato brasileiro que atende católicos orientais sem hierarquia própria no país."
+    },
+    "sources": [
+      {
+        "title": "Vatican News · Eparquias e ordinariato no Brasil",
+        "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/catequese.html"
+      },
+      {
+        "title": "CNEWA · The Catholic Eastern Churches, four canonical categories",
+        "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/"
+      },
+      {
+        "title": "Vatican News · Igrejas Orientais Católicas, cinco grandes tradições",
+        "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/igrejas-orientais-catolicas-cinco-grandes-tradicoes.html"
+      }
+    ]
+  },
+  {
+    "id": "romanian",
+    "name": {
+      "en": "Romanian Greek Catholic Church",
+      "pt": "Igreja Greco-Católica Romena"
+    },
+    "family": {
+      "en": "Byzantine",
+      "pt": "Bizantina"
+    },
+    "kind": {
+      "en": "Major archiepiscopal",
+      "pt": "Arquiepiscopal maior"
+    },
+    "text": {
+      "en": "The major archbishop of Făgăraș and Alba Iulia has his seat in Blaj, Romania.",
+      "pt": "A sede do arcebispo maior de Făgăraș e Alba Iulia fica em Blaj, na Romênia."
+    },
+    "sources": [
+      {
+        "title": "Holy See · Făgăraș and Alba Iulia, 6 November 2025",
+        "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2025/11/06/251106e.html"
+      },
+      {
+        "title": "Holy See · Scheda informativa sulle Chiese cattoliche orientali, 2010",
+        "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2010/10/07/0602/01352.html"
+      },
+      {
+        "title": "CNEWA · The Catholic Eastern Churches, four canonical categories",
+        "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/"
+      }
+    ]
+  },
+  {
+    "id": "syro-malabar",
+    "name": {
+      "en": "Syro-Malabar Catholic Church",
+      "pt": "Igreja Católica Siro-Malabar"
+    },
+    "family": {
+      "en": "East Syriac",
+      "pt": "Siríaca oriental"
+    },
+    "kind": {
+      "en": "Major archiepiscopal",
+      "pt": "Arquiepiscopal maior"
+    },
+    "text": {
+      "en": "In 2024 the synod met in Kerala, India, to elect the major archbishop of Ernakulam-Angamaly.",
+      "pt": "Em 2024, o sínodo se reuniu em Kerala, na Índia, para eleger o arcebispo maior de Ernakulam-Angamaly."
+    },
+    "sources": [
+      {
+        "title": "Holy See · Ernakulam-Angamaly, 10 January 2024",
+        "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2024/01/10/240110e.html"
+      },
+      {
+        "title": "CNEWA · The Catholic Eastern Churches, four canonical categories",
+        "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/"
+      },
+      {
+        "title": "Vatican News · Igrejas Orientais Católicas, cinco grandes tradições",
+        "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/igrejas-orientais-catolicas-cinco-grandes-tradicoes.html"
+      }
+    ]
+  },
+  {
+    "id": "syro-malankara",
+    "name": {
+      "en": "Syro-Malankara Catholic Church",
+      "pt": "Igreja Católica Siro-Malancar"
+    },
+    "family": {
+      "en": "West Syriac",
+      "pt": "Siríaca ocidental"
+    },
+    "kind": {
+      "en": "Major archiepiscopal",
+      "pt": "Arquiepiscopal maior"
+    },
+    "text": {
+      "en": "Trivandrum, in the Indian state of Kerala, is the major archiepiscopal see.",
+      "pt": "Trivandrum, no estado indiano de Kerala, é a sede do arcebispado maior."
+    },
+    "sources": [
+      {
+        "title": "Holy See · Major Archbishop of Trivandrum, biographical notice",
+        "url": "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_baselios_c.html"
+      },
+      {
+        "title": "CNEWA · The Catholic Eastern Churches, four canonical categories",
+        "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/"
+      },
+      {
+        "title": "Vatican News · Igrejas Orientais Católicas, cinco grandes tradições",
+        "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/igrejas-orientais-catolicas-cinco-grandes-tradicoes.html"
+      }
+    ]
+  },
+  {
+    "id": "ukrainian",
+    "name": {
+      "en": "Ukrainian Greek Catholic Church",
+      "pt": "Igreja Greco-Católica Ucraniana"
+    },
+    "family": {
+      "en": "Byzantine",
+      "pt": "Bizantina"
+    },
+    "kind": {
+      "en": "Major archiepiscopal",
+      "pt": "Arquiepiscopal maior"
+    },
+    "text": {
+      "en": "In Brazil the Archeparchy of Saint John the Baptist in Curitiba and the Eparchy of the Immaculate Conception in Prudentópolis form a metropolitan province.",
+      "pt": "No Brasil, a Arquieparquia de São João Batista, em Curitiba, e a Eparquia da Imaculada Conceição, em Prudentópolis, formam uma metropolia."
+    },
+    "sources": [
+      {
+        "title": "Vatican News · Eparquias e ordinariato no Brasil",
+        "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/catequese.html"
+      },
+      {
+        "title": "CNEWA · The Catholic Eastern Churches, four canonical categories",
+        "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/"
+      },
+      {
+        "title": "Vatican News · Igrejas Orientais Católicas, cinco grandes tradições",
+        "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/igrejas-orientais-catolicas-cinco-grandes-tradicoes.html"
+      }
+    ]
+  },
+  {
+    "id": "eritrean",
+    "name": {
+      "en": "Eritrean Catholic Church",
+      "pt": "Igreja Católica Eritreia"
+    },
+    "family": {
+      "en": "Alexandrian",
+      "pt": "Alexandrina"
+    },
+    "kind": {
+      "en": "Metropolitan sui iuris",
+      "pt": "Metropolitana sui iuris"
+    },
+    "text": {
+      "en": "In 2015 Eritrea gained its own metropolitan Church with its seat in Asmara.",
+      "pt": "Em 2015, a Eritreia ganhou uma Igreja metropolitana própria, com sede em Asmara."
+    },
+    "sources": [
+      {
+        "title": "Holy See · Eritrea and Addis Ababa, 19 January 2015",
+        "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2015/01/19/0048/00098.pdf#page=2"
+      },
+      {
+        "title": "CNEWA · The Catholic Eastern Churches, four canonical categories",
+        "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/"
+      },
+      {
+        "title": "Vatican News · Igrejas Orientais Católicas, cinco grandes tradições",
+        "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/igrejas-orientais-catolicas-cinco-grandes-tradicoes.html"
+      }
+    ]
+  },
+  {
+    "id": "ethiopian",
+    "name": {
+      "en": "Ethiopian Catholic Church",
+      "pt": "Igreja Católica Etíope"
+    },
+    "family": {
+      "en": "Alexandrian",
+      "pt": "Alexandrina"
+    },
+    "kind": {
+      "en": "Metropolitan sui iuris",
+      "pt": "Metropolitana sui iuris"
+    },
+    "text": {
+      "en": "The metropolitan see in Addis Ababa also served Eritrea until the creation of a separate Eritrean Church in 2015.",
+      "pt": "A sede metropolitana de Adis Abeba atendia também a Eritreia até a criação da Igreja Eritreia em 2015."
+    },
+    "sources": [
+      {
+        "title": "Holy See · Eritrea and Addis Ababa, 19 January 2015",
+        "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2015/01/19/0048/00098.pdf#page=2"
+      },
+      {
+        "title": "CNEWA · The Catholic Eastern Churches, four canonical categories",
+        "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/"
+      },
+      {
+        "title": "Vatican News · Igrejas Orientais Católicas, cinco grandes tradições",
+        "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/igrejas-orientais-catolicas-cinco-grandes-tradicoes.html"
+      }
+    ]
+  },
+  {
+    "id": "hungarian",
+    "name": {
+      "en": "Hungarian Greek Catholic Church",
+      "pt": "Igreja Greco-Católica Húngara"
+    },
+    "family": {
+      "en": "Byzantine",
+      "pt": "Bizantina"
+    },
+    "kind": {
+      "en": "Metropolitan sui iuris",
+      "pt": "Metropolitana sui iuris"
+    },
+    "text": {
+      "en": "The Eparchy of Nyíregyháza joined the metropolitan province of Hajdúdorog at its creation in 2015.",
+      "pt": "A Eparquia de Nyíregyháza faz parte da província metropolitana de Hajdúdorog desde a sua criação em 2015."
+    },
+    "sources": [
+      {
+        "title": "Holy See · Hajdúdorog and Nyíregyháza, 20 March 2015",
+        "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2015/03/20/0201.pdf#page=3"
+      },
+      {
+        "title": "CNEWA · The Catholic Eastern Churches, four canonical categories",
+        "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/"
+      },
+      {
+        "title": "Vatican News · Igrejas Orientais Católicas, cinco grandes tradições",
+        "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/igrejas-orientais-catolicas-cinco-grandes-tradicoes.html"
+      }
+    ]
+  },
+  {
+    "id": "ruthenian",
+    "name": {
+      "en": "Ruthenian Greek Catholic Church",
+      "pt": "Igreja Greco-Católica Rutena"
+    },
+    "family": {
+      "en": "Byzantine",
+      "pt": "Bizantina"
+    },
+    "kind": {
+      "en": "Metropolitan sui iuris",
+      "pt": "Metropolitana sui iuris"
+    },
+    "text": {
+      "en": "Metropolitan status applies to Pittsburgh in the United States, while the Eparchy of Mukachevo in Ukraine and the exarchate in Prague have separate jurisdictions.",
+      "pt": "A categoria metropolitana se aplica a Pittsburgh, nos Estados Unidos, enquanto a Eparquia de Mukachevo, na Ucrânia, e o exarcado de Praga têm jurisdições próprias."
+    },
+    "sources": [
+      {
+        "title": "Catholic-Hierarchy · Ruthenian jurisdictions",
+        "url": "https://www.catholic-hierarchy.org/rite/drt2.html"
+      },
+      {
+        "title": "Holy See · Scheda informativa sulle Chiese cattoliche orientali, 2010",
+        "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2010/10/07/0602/01352.html"
+      },
+      {
+        "title": "CNEWA · The Catholic Eastern Churches, four canonical categories",
+        "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/"
+      }
+    ]
+  },
+  {
+    "id": "slovak",
+    "name": {
+      "en": "Slovak Greek Catholic Church",
+      "pt": "Igreja Greco-Católica Eslovaca"
+    },
+    "family": {
+      "en": "Byzantine",
+      "pt": "Bizantina"
+    },
+    "kind": {
+      "en": "Metropolitan sui iuris",
+      "pt": "Metropolitana sui iuris"
+    },
+    "text": {
+      "en": "Prešov is the metropolitan see for Byzantine Catholics in Slovakia.",
+      "pt": "Prešov é a sede metropolitana dos católicos de rito bizantino na Eslováquia."
+    },
+    "sources": [
+      {
+        "title": "Holy See · Metropolitan see of Prešov, 26 October 2023",
+        "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2023/10/26/231026a.html"
+      },
+      {
+        "title": "CNEWA · The Catholic Eastern Churches, four canonical categories",
+        "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/"
+      },
+      {
+        "title": "Vatican News · Igrejas Orientais Católicas, cinco grandes tradições",
+        "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/igrejas-orientais-catolicas-cinco-grandes-tradicoes.html"
+      }
+    ]
+  },
+  {
+    "id": "albanian",
+    "name": {
+      "en": "Albanian Greek Catholic Church",
+      "pt": "Igreja Greco-Católica Albanesa"
+    },
+    "family": {
+      "en": "Byzantine",
+      "pt": "Bizantina"
+    },
+    "kind": {
+      "en": "Other sui iuris",
+      "pt": "Outra Igreja sui iuris"
+    },
+    "text": {
+      "en": "The Apostolic Administration of Southern Albania serves the small Byzantine community in Elbasan alongside a predominantly Latin Catholic population.",
+      "pt": "A Administração Apostólica do Sul da Albânia atende a pequena comunidade bizantina de Elbasan e uma maioria de católicos de rito latino."
+    },
+    "sources": [
+      {
+        "title": "CNEWA · Other Eastern Catholic Communities, Albanians",
+        "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/from-the-orthodox-church/other-eastern-catholic-communities/"
+      },
+      {
+        "title": "Holy See · Scheda informativa sulle Chiese cattoliche orientali, 2010",
+        "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2010/10/07/0602/01352.html"
+      },
+      {
+        "title": "CNEWA · The Catholic Eastern Churches, four canonical categories",
+        "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/"
+      }
+    ]
+  },
+  {
+    "id": "belarusian",
+    "name": {
+      "en": "Belarusian Greek Catholic Church",
+      "pt": "Igreja Greco-Católica Bielorrussa"
+    },
+    "family": {
+      "en": "Byzantine",
+      "pt": "Bizantina"
+    },
+    "kind": {
+      "en": "Other sui iuris",
+      "pt": "Outra Igreja sui iuris"
+    },
+    "text": {
+      "en": "In 2023 the Holy See created an apostolic administration for Byzantine Catholics in Belarus.",
+      "pt": "Em 2023, a Santa Sé criou uma administração apostólica para os católicos de rito bizantino em Belarus."
+    },
+    "sources": [
+      {
+        "title": "Holy See · Apostolic administration in Belarus, 30 March 2023",
+        "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2023/03/30/230330a.html"
+      },
+      {
+        "title": "Holy See · Scheda informativa sulle Chiese cattoliche orientali, 2010",
+        "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2010/10/07/0602/01352.html"
+      },
+      {
+        "title": "CNEWA · The Catholic Eastern Churches, four canonical categories",
+        "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/"
+      }
+    ]
+  },
+  {
+    "id": "bulgarian",
+    "name": {
+      "en": "Bulgarian Greek Catholic Church",
+      "pt": "Igreja Greco-Católica Búlgara"
+    },
+    "family": {
+      "en": "Byzantine",
+      "pt": "Bizantina"
+    },
+    "kind": {
+      "en": "Other sui iuris",
+      "pt": "Outra Igreja sui iuris"
+    },
+    "text": {
+      "en": "In 2019 the apostolic exarchate in Sofia became an eparchy for Catholics of the Byzantine Slavonic rite in Bulgaria.",
+      "pt": "Em 2019, o exarcado apostólico de Sófia passou a ser uma eparquia para os católicos de rito bizantino eslavo na Bulgária."
+    },
+    "sources": [
+      {
+        "title": "Holy See · Elevation of the exarchate of Sofia, 11 October 2019",
+        "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2019/10/11/191011a.html"
+      },
+      {
+        "title": "CNEWA · The Catholic Eastern Churches, four canonical categories",
+        "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/"
+      },
+      {
+        "title": "Vatican News · Igrejas Orientais Católicas, cinco grandes tradições",
+        "url": "https://www.vaticannews.va/pt/igreja/news/2026-12/igrejas-orientais-catolicas-cinco-grandes-tradicoes.html"
+      }
+    ]
+  },
+  {
+    "id": "croatia-serbia",
+    "name": {
+      "en": "Byzantine Catholic Church of Croatia and Serbia",
+      "pt": "Igreja Católica Bizantina da Croácia e da Sérvia"
+    },
+    "family": {
+      "en": "Byzantine",
+      "pt": "Bizantina"
+    },
+    "kind": {
+      "en": "Other sui iuris",
+      "pt": "Outra Igreja sui iuris"
+    },
+    "text": {
+      "en": "This grouping covers two distinct eparchies, Križevci in Croatia and Saint Nicholas of Ruski Krstur in Serbia.",
+      "pt": "Este grupo reúne duas eparquias distintas, a de Križevci, na Croácia, e a de São Nicolau de Ruski Krstur, na Sérvia."
+    },
+    "sources": [
+      {
+        "title": "Holy See · Saint Nicholas of Ruski Krstur, 6 December 2018",
+        "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2018/12/06/181206c.html"
+      },
+      {
+        "title": "Holy See · Scheda informativa sulle Chiese cattoliche orientali, 2010",
+        "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2010/10/07/0602/01352.html"
+      },
+      {
+        "title": "CNEWA · The Catholic Eastern Churches, four canonical categories",
+        "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/"
+      }
+    ]
+  },
+  {
+    "id": "greek",
+    "name": {
+      "en": "Greek Byzantine Catholic Church",
+      "pt": "Igreja Católica Bizantina Grega"
+    },
+    "family": {
+      "en": "Byzantine",
+      "pt": "Bizantina"
+    },
+    "kind": {
+      "en": "Other sui iuris",
+      "pt": "Outra Igreja sui iuris"
+    },
+    "text": {
+      "en": "The apostolic exarchate for Byzantine Catholics in Greece dates to 1932.",
+      "pt": "O exarcado apostólico para os católicos de rito bizantino na Grécia foi criado em 1932."
+    },
+    "sources": [
+      {
+        "title": "Holy See · Scheda informativa sulle Chiese cattoliche orientali, 2010",
+        "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2010/10/07/0602/01352.html"
+      },
+      {
+        "title": "CNEWA · The Catholic Eastern Churches, four canonical categories",
+        "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/"
+      }
+    ]
+  },
+  {
+    "id": "italo-albanian",
+    "name": {
+      "en": "Italo-Albanian Catholic Church",
+      "pt": "Igreja Católica Ítalo-Albanesa"
+    },
+    "family": {
+      "en": "Byzantine",
+      "pt": "Bizantina"
+    },
+    "kind": {
+      "en": "Other sui iuris",
+      "pt": "Outra Igreja sui iuris"
+    },
+    "text": {
+      "en": "This Church includes two eparchies and the territorial abbey of Grottaferrata in Italy.",
+      "pt": "Esta Igreja reúne duas eparquias e a abadia territorial de Grottaferrata, na Itália."
+    },
+    "sources": [
+      {
+        "title": "Holy See · Scheda informativa sulle Chiese cattoliche orientali, 2010",
+        "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2010/10/07/0602/01352.html"
+      },
+      {
+        "title": "CNEWA · The Catholic Eastern Churches, four canonical categories",
+        "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/"
+      }
+    ]
+  },
+  {
+    "id": "macedonian",
+    "name": {
+      "en": "Macedonian Greek Catholic Church",
+      "pt": "Igreja Greco-Católica Macedônia"
+    },
+    "family": {
+      "en": "Byzantine",
+      "pt": "Bizantina"
+    },
+    "kind": {
+      "en": "Other sui iuris",
+      "pt": "Outra Igreja sui iuris"
+    },
+    "text": {
+      "en": "The Eparchy of Strumica-Skopje serves Byzantine Catholics in North Macedonia.",
+      "pt": "A Eparquia de Strumica-Skopje atende os católicos de rito bizantino na Macedônia do Norte."
+    },
+    "sources": [
+      {
+        "title": "Holy See · Strumnizza-Skopje, 31 October 2018",
+        "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2018/10/31/181031d.html"
+      },
+      {
+        "title": "Holy See · Scheda informativa sulle Chiese cattoliche orientali, 2010",
+        "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2010/10/07/0602/01352.html"
+      },
+      {
+        "title": "CNEWA · The Catholic Eastern Churches, four canonical categories",
+        "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/"
+      }
+    ]
+  },
+  {
+    "id": "russian",
+    "name": {
+      "en": "Russian Greek Catholic Church",
+      "pt": "Igreja Greco-Católica Russa"
+    },
+    "family": {
+      "en": "Byzantine",
+      "pt": "Bizantina"
+    },
+    "kind": {
+      "en": "Other sui iuris",
+      "pt": "Outra Igreja sui iuris"
+    },
+    "text": {
+      "en": "Russian Catholics received their first apostolic exarchate in 1917 and a second in 1928 for the community in Harbin, China.",
+      "pt": "Os católicos russos de rito bizantino ganharam o primeiro exarcado apostólico em 1917 e um segundo em 1928 para a comunidade de Harbin, na China."
+    },
+    "sources": [
+      {
+        "title": "Holy See · Scheda informativa sulle Chiese cattoliche orientali, 2010",
+        "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2010/10/07/0602/01352.html"
+      },
+      {
+        "title": "CNEWA · The Catholic Eastern Churches, four canonical categories",
+        "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/"
+      }
+    ]
+  }
+]

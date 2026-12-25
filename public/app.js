@@ -243,6 +243,8 @@ function nav() {
     evidence: T("Evidence", "Evidências"),
     origins: T("Origins", "Origens"),
     connections: T("Cross-references", "Referências cruzadas"),
+    church: T("Church", "Igreja"),
+    prayers: T("Prayers", "Orações"),
     homily: T("Homily", "Homilia"),
     sources: T("Sources", "Fontes"),
   };
@@ -1392,6 +1394,8 @@ function render() {
       connections: ConnectionMap.pageHTML,
       authors: Authorship.html,
       interpret: Interpret.html,
+      prayers: Church.prayers,
+      church: Church.html,
       homily: Liturgy.html,
       evidence,
       origins,
@@ -1402,6 +1406,7 @@ function render() {
   bindViewer();
   ConnectionMap.init();
   if (page() === "interpret") Interpret.bind();
+  if (page() === "church") Church.bind();
   if (page() === "homily") Liturgy.bind();
   if (page() === "authors") Authorship.bind(authorState);
   if (page() === "books") {

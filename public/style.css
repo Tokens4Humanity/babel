@@ -2674,3 +2674,102 @@ nav a {
  .utterance span:first-child{font-size:12px;overflow-wrap:anywhere}
  .utterance span[lang]{font-size:19px}
 }
+
+/* Church and prayer records */
+nav{gap:15px}
+nav a{font-size:13px}
+@media(max-width:1180px){
+.bar{height:auto;flex-wrap:wrap;gap:4px;padding-top:10px}
+nav{order:3;gap:0;justify-content:space-between;width:100%;height:42px}
+}
+@media(max-width:800px){
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:0 16px;height:auto;padding:6px 0}
+nav a{height:33px;font-size:12px}
+}
+@media(max-width:490px){.scope-filter label:first-child{flex-basis:100%}}
+.faith{max-width:1060px;margin:36px auto 0;overflow-wrap:anywhere}
+.faith p{line-height:1.6;max-width:80ch;margin:12px 0}
+.faith .reading-tabs{margin:18px 0 24px}
+.faith h2{margin:36px 0 15px}
+.faith h3{margin:15px 0 5px}
+.faith b{font-weight:550}
+.faith a:not(.reading-tabs a),#church-results button{color:var(--blue)}
+.prayer-origin{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.church-tree{text-align:center;--line:1px solid #97add3;--height:20px;margin-top:30px}
+.church-tree a{display:flex;flex-direction:column;align-items:center;text-decoration:none;padding:0 10px;gap:2px;line-height:1.35}
+.church-tree strong{font:500 22px/1.16 var(--serif);margin:7px 0 2px}
+.church-tree a:hover strong,a.clergy-line:hover b,.office summary:hover b{text-decoration:underline;text-underline-offset:4px}
+.church-tree a>span:last-child,.clergy-line span,.office summary span,.world-record span,.directory-note{font-size:14px;color:var(--muted);display:block}
+.likeness{position:relative;display:grid!important;place-items:center;overflow:hidden;width:62px;aspect-ratio:1;border-radius:50%;background:#edf1f8;flex:none;color:var(--blue);font:20px var(--serif)}
+.likeness img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 25%}
+.likeness.facade{width:min(230px,48%);aspect-ratio:1.45;border-radius:3px}
+.church-tree .likeness,.church-profile .likeness{width:80px}
+.pontiff .likeness{width:100px}
+.pontiff{width:fit-content;margin:auto}
+.pontiff strong{font-size:28px}
+.church-lines{display:grid;grid-template-columns:repeat(4,1fr)}
+.church-lines>div{position:relative}
+.pontiff:after,.church-lines a:before{content:'';display:block;width:0;margin:6px auto;height:var(--height);border-left:var(--line)}
+.pontiff:after{margin-bottom:0}
+.church-lines a:before{margin-top:0}
+.local-see a+a:before{margin-top:6px;height:30px}
+.church-lines>div:before{content:'';position:absolute;top:0;width:100%;left:0;border-top:var(--line)}
+.church-lines .ministry:before{width:50%;border-top-style:dashed}
+.ministry:first-child:before{left:50%}
+.ministry a:before{border-left-style:dashed}
+.faith p.directory-note{max-width:none}
+.church-tree+.directory-note{margin-top:32px;text-align:center}
+.church-profile,.clergy-line,.parish-place,.office summary{display:flex;align-items:center;gap:18px}
+.church-profile{padding:24px 0;margin-top:24px;border-top:1px solid var(--hair);align-items:flex-start}
+.church-profile h3{margin-top:0}
+.parish-place{margin:24px 0}
+.parish-place h2{margin:0 0 4px}
+.staff-grid,.see-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(290px,100%),1fr));gap:16px;margin:18px 0}
+.clergy-line,.office summary,.world-record{padding:14px 0;text-decoration:none}
+.office,.world-record,#church-results .clergy-line{border-bottom:1px solid var(--hair)}
+.office summary:after{content:'+';font-size:22px;color:var(--blue);margin-left:auto}
+.office[open] summary:after{content:'−'}
+.office[open]{padding-bottom:18px}
+.directory-filters{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 8px}
+.directory-filters :is(input,select){flex:1 1 200px;min-width:0;border:1px solid #b7c1d0;border-radius:5px;font:inherit;color:var(--ink);padding:10px 12px;background:white}
+#church-results button{padding:20px 0}
+@media(max-width:760px){
+.prayer-origin{display:block}
+.church-lines{grid-template-columns:repeat(2,1fr);row-gap:0}
+.church-lines .ministry{order:2}
+.church-lines .local-see:before{width:50%}
+.church-lines .local-see:nth-child(2):before{left:50%}
+.church-lines .ministry:before{width:100%;left:0}
+.church-tree a{padding:0 4px}
+.church-tree strong{font-size:19px}
+.church-tree a>span:last-child{font-size:13px}
+.church-tree .likeness{width:65px}
+.pontiff .likeness{width:80px}
+.church-tree{--height:15px}
+.church-profile .likeness{width:54px}
+.faith{margin-top:22px}
+.faith .reading-tabs{gap:7px 15px}
+.parish-place{align-items:flex-start;flex-direction:column}
+.likeness.facade{width:100%}
+}
+
+.likeness img[src*="pope-leo-white"] {
+  object-position: center top;
+}
+.church-lines .local-see{
+  display:grid;
+  grid-template-rows:subgrid;
+  grid-row:span 2;
+}
+.church-lines .local-see a:first-child:after{
+  content:"";
+  border-left:var(--line);
+  flex:1;
+  margin-top:5px;
+}
+.church-lines .local-see a+a:before{
+  margin-top:0;
+}
+.church-lines{row-gap:0}
+.church-lines .ministry{grid-row:span 2}
+@media(max-width:760px){.church-lines .ministry{margin-top:24px}}

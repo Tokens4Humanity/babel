@@ -5,6 +5,24 @@ def read(name):return json.loads(Path(name+'.json').read_text())
 def build():
     db={k:read(k) for k in ('history','lexicon','witnesses')}
     for k in ('passages','analysis','editions','audit','folios','glosses','usage','series','evidence','books-ot','books-nt','collections','openings','psalm','book-dates','book-evidence','authors','interpretations','mass-voices','dialogue-times'):db[k]=read('data/'+k)
+    for key in ('church-history','church-atlas','church-photos','church-parishes','curia','east','prayers-devotion','prayers-liturgy','church-roles'):
+        db[key]=read('data/'+key)
+    for key in ('church-history','church-parishes','curia','east','prayers-devotion','prayers-liturgy','church-roles'):
+        rows=db[key]
+        if isinstance(rows,dict):
+            rows=list(rows.values())
+        for row in rows:
+            for item in [row]+row.get('events',[]):
+                assert item['sources'] and all(s['url'].startswith('https://') and s['title'] for s in item['sources']),key
+                for field in item.values():
+                    if isinstance(field,dict):
+                        assert all(field[lang].strip() for lang in ('en','pt')),key
+    for i,(group,title,slug,parent) in enumerate(db['church-atlas']['rows']):
+        assert 0<=group<len(db['church-atlas']['groups']) and title and slug
+        assert parent is None or 0<=parent<i
+    for record in db['church-parishes']:
+        assert record['see'] in db['church-roles']
+        assert all(person[0] and person[1] for person in record['staff'])
     for key in ('homily','mass-order','mass-history','mass-texts','services-modern','services-historical'):
         db[key]=read('data/'+key)
         fields=('title','role','text','reply') if key=='mass-order' else ('date','title','text')

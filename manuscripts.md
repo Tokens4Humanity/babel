@@ -893,6 +893,888 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
 [gen.1.1](https://hermeneutics.stackexchange.com/questions/8331) · [user2910](https://hermeneutics.stackexchange.com/a/8336) (CC BY-SA 3.0) · [user862](https://hermeneutics.stackexchange.com/a/8337) (CC BY-SA 3.0)
 
+## Church and prayers
+
+[Coverage, dated appointments and rights](docs/CHURCH.md) · [Worldwide index](data/church-atlas.json) · [Extraction](scripts/atlas.py) · [Wikipedia contributors, adapted under CC BY-SA 4.0](https://en.wikipedia.org/w/index.php?title=List_of_Catholic_dioceses&oldid=1390504464)
+
+### [Liturgical texts](data/prayers-liturgy.json)
+
+**The Lord’s Prayer** · [St Andrews Encyclopaedia of Theology · The Lord’s Prayer, §§2.3–2.4 and Eucharistic use](https://www.saet.ac.uk/Christianity/TheLordsPrayer) · [Catechism of the Catholic Church · §§2759–2760](https://www.vatican.va/content/catechism/en/part_four/section_two.index.html)
+
+1st century · Debts and sins · [NABRE · Matthew 6:9–13, especially 6:12 and note](https://bible.usccb.org/bible/matthew/6) · [NABRE · Luke 11:1–4](https://bible.usccb.org/bible/luke/11)
+
+Around 100, disputed · Three times a day · [Didache · 8.2–3, New Advent](https://www.newadvent.org/fathers/0714.htm) · [St Andrews Encyclopaedia of Theology · The Lord’s Prayer, §§2.3–2.4 and Eucharistic use](https://www.saet.ac.uk/Christianity/TheLordsPrayer)
+
+4th century · Before Communion · [St Andrews Encyclopaedia of Theology · The Lord’s Prayer, §§2.3–2.4 and Eucharistic use](https://www.saet.ac.uk/Christianity/TheLordsPrayer) · [Catechism of the Catholic Church · §§2759–2760](https://www.vatican.va/content/catechism/en/part_four/section_two.index.html) · [The Coptic Encyclopedia · Apostolic Constitutions, pp. 179b–180a](https://ccdl.claremont.edu/digital/api/collection/cce/id/176/download#page=1)
+
+Around 600 · Who speaks in Rome? · [Gregory I · Letter to John of Syracuse, Register IX.12](https://www.newadvent.org/fathers/360209012.htm) · [St Andrews Encyclopaedia of Theology · The Lord’s Prayer, §§2.3–2.4 and Eucharistic use](https://www.saet.ac.uk/Christianity/TheLordsPrayer)
+
+3 December 2017 · A new French petition · [Conférence des évêques de France · Notre Père, communiqué du 30 novembre 2017](https://eglise.catholique.fr/wp-content/uploads/sites/2/2017/11/2017-11-30-CP_Nouvelle-traduction-du-Notre-Pere.pdf#page=1) · [Vatican News · Bispos franceses propõem nova versão do Pai-Nosso](https://www.vaticannews.va/pt/igreja/news/2017-11/bispos-franceses-propoem-nova-versao-do--pai-nosso-.html)
+
+**Apostles’ Creed** · [Catechism of the Catholic Church · §§185–197, The Creeds](https://www.vatican.va/content/catechism/en/part_one/section_two/the-creeds.html) · [Fourth Century Christianity · The Apostles’ Creed, Greek and Latin witnesses](https://www.fourthcentury.com/the-apostles-creed/) · [The Coptic Encyclopedia · Apostles’ Creed, pp. 178b–179a](https://ccdl.claremont.edu/digital/api/collection/cce/id/175/download#page=1) · [USCCB · Guidelines for the Publication of Liturgical Books, Appendix II, Creed](https://www.usccb.org/committees/divine-worship/policies/guidelines-for-the-publication-of-liturgical-books/appendix-ii)
+
+Around 340 · A Greek witness in a letter · [Fourth Century Christianity · The Apostles’ Creed, Greek and Latin witnesses](https://www.fourthcentury.com/the-apostles-creed/) · [The Coptic Encyclopedia · Apostles’ Creed, pp. 178b–179a](https://ccdl.claremont.edu/digital/api/collection/cce/id/175/download#page=1)
+
+Around 404 · A local difference · [Rufinus · Commentary on the Apostles’ Creed, §18](https://www.newadvent.org/fathers/2711.htm) · [Fourth Century Christianity · The Apostles’ Creed, Greek and Latin witnesses](https://www.fourthcentury.com/the-apostles-creed/)
+
+8th century · The longer Western form · [The Coptic Encyclopedia · Apostles’ Creed, pp. 178b–179a](https://ccdl.claremont.edu/digital/api/collection/cce/id/175/download#page=1) · [Fourth Century Christianity · The Apostles’ Creed, Greek and Latin witnesses](https://www.fourthcentury.com/the-apostles-creed/)
+
+1662 · Shared morning prayer · [Church of England · Book of Common Prayer 1662, Morning Prayer, after the canticles](https://www.churchofengland.org/liturgy/book-of-common-prayer/order-morning-prayer)
+
+**Nicene–Constantinopolitan Creed** · [Catechism of the Catholic Church · §§185–197, The Creeds](https://www.vatican.va/content/catechism/en/part_one/section_two/the-creeds.html) · [North American Orthodox–Catholic Theological Consultation · The Filioque, §II, 2003](https://www.usccb.org/resources/filioque-a-church-dividing-issue.pdf)
+
+325 · A term for equality · [USCCB · Consubstantial with the Father](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass/liturgy-of-the-word/consubstantial-with-the-father) · [North American Orthodox–Catholic Theological Consultation · The Filioque, §II, 2003](https://www.usccb.org/resources/filioque-a-church-dividing-issue.pdf)
+
+381–451 · A fuller account of the Spirit · [North American Orthodox–Catholic Theological Consultation · The Filioque, §II, 2003](https://www.usccb.org/resources/filioque-a-church-dividing-issue.pdf)
+
+Early 6th century · A place in the Eucharist · [North American Orthodox–Catholic Theological Consultation · The Filioque, §II, 2003](https://www.usccb.org/resources/filioque-a-church-dividing-issue.pdf)
+
+810–1014 · A disputed Latin addition · [North American Orthodox–Catholic Theological Consultation · The Filioque, §II, 2003](https://www.usccb.org/resources/filioque-a-church-dividing-issue.pdf)
+
+2011 · United States · From Greek through Latin to English · [USCCB · Consubstantial with the Father](https://www.usccb.org/prayer-and-worship/the-mass/order-of-mass/liturgy-of-the-word/consubstantial-with-the-father) · [USCCB · Foreword to the U.S. edition, 27 November 2011](https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-foreword)
+
+**Gloria in excelsis** · [Catholic Encyclopedia · Gloria in Excelsis Deo, early witnesses and Roman use](https://www.newadvent.org/cathen/06583a.htm) · [General Instruction of the Roman Missal · §53, Gloria](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html)
+
+Late 4th–5th centuries · Morning prayer in Greek · [Apostolic Constitutions · VII.47, A Morning Prayer](https://www.newadvent.org/fathers/07157.htm) · [The Coptic Encyclopedia · Apostolic Constitutions, pp. 179b–180a](https://ccdl.claremont.edu/digital/api/collection/cce/id/176/download#page=1) · [Catholic Encyclopedia · Gloria in Excelsis Deo, early witnesses and Roman use](https://www.newadvent.org/cathen/06583a.htm)
+
+498–514 · An early Roman permission · [Jacek Nowak · Liturgia w Liber Pontificalis, §1.3, Liturgia Sacra 28 (2021)](https://theo-logos.pl/server/api/core/bitstreams/d237d626-1511-40d6-8600-35085f085487/content#page=5) · [Catholic Encyclopedia · Gloria in Excelsis Deo, early witnesses and Roman use](https://www.newadvent.org/cathen/06583a.htm)
+
+11th century · Priests also lead the hymn · [Catholic Encyclopedia · Gloria in Excelsis Deo, early witnesses and Roman use](https://www.newadvent.org/cathen/06583a.htm) · [Jacek Nowak · Liturgia w Liber Pontificalis, §1.3, Liturgia Sacra 28 (2021)](https://theo-logos.pl/server/api/core/bitstreams/d237d626-1511-40d6-8600-35085f085487/content#page=5)
+
+1549–1662 · Two positions in English worship · [Book of Common Prayer 1549 · Holy Communion, opening rites](https://justus.anglican.org/resources/bcp/1549/Communion_1549.htm) · [Church of England · Book of Common Prayer 1662, Holy Communion, after reception](https://www.churchofengland.org/liturgy/book-of-common-prayer/lords-supper-or-holy-communion)
+
+2011 · United States · A longer succession of verbs · [USCCB · Catechetical Sunday 2011, Changes in the New Translation, §2](https://www.usccb.org/resources/catechetical-sunday-2011-background-and-changes-new-translation-roman-missal) · [USCCB · Foreword to the U.S. edition, 27 November 2011](https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-foreword)
+
+**Confiteor** · [Catholic Encyclopedia · Confiteor, medieval forms and Roman Missal](https://www.newadvent.org/cathen/04222a.htm) · [General Instruction of the Roman Missal · §51, Act of Penitence](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Liturgy Office, England and Wales · The Order of Mass, Penitential Act](https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf#page=1)
+
+11th century · A confession at the altar · [Catholic Encyclopedia · Confiteor, medieval forms and Roman Missal](https://www.newadvent.org/cathen/04222a.htm)
+
+1570 · A standard Roman form · [Paul VI · Missale Romanum, 3 April 1969, opening and Order of Mass](https://www.vatican.va/content/paul-vi/en/apost_constitutions/documents/hf_p-vi_apc_19690403_missale-romanum.html) · [Catholic Encyclopedia · Confiteor, medieval forms and Roman Missal](https://www.newadvent.org/cathen/04222a.htm)
+
+1969 reform · One communal act · [Paul VI · Missale Romanum, 3 April 1969, opening and Order of Mass](https://www.vatican.va/content/paul-vi/en/apost_constitutions/documents/hf_p-vi_apc_19690403_missale-romanum.html) · [Catholic Encyclopedia · Confiteor, medieval forms and Roman Missal](https://www.newadvent.org/cathen/04222a.htm) · [General Instruction of the Roman Missal · §51, Act of Penitence](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20030317_ordinamento-messale_en.html) · [Liturgy Office, England and Wales · The Order of Mass, Penitential Act](https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf#page=1)
+
+2011 · United States · The triple acknowledgment in English · [USCCB · Foreword to the U.S. edition, 27 November 2011](https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-foreword) · [St James Cathedral, Seattle · Roman Missal Inserts, The Penitential Act](https://www.stjames-cathedral.org/liturgy/romanmissal/Roman%20Missal%20Inserts%203.pdf#page=1)
+
+2023 · Brazil · A change in Brazilian Portuguese · [CNBB · Prazo para uso da nova tradução do Missal Romano](https://www.cnbb.org.br/missal-ate-primeiro-domingo-do-advento-para-comecar-a-usar-nova-traducao/) · [Diocese de Franca · Terceira Edição do Missal Romano, 20 de novembro de 2023](https://diocesefranca.org.br/app/?id=3588&menu=noticia_detalhe)
+
+### [Devotions](data/prayers-devotion.json)
+
+**Hail Mary** · [H. Thurston · Hail Mary, origin and development](https://www.newadvent.org/cathen/07110b.htm) · [Catechism of the Catholic Church §§2676–2677](https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_two/article_2.html) · [Catecismo da Igreja Católica §§2676–2677](https://www.vatican.va/archive/cathechism_po/index_new/p4s1cap2_2650-2696_po.html) · [Paul VI · Marialis cultus §§41–42, 48–49](https://www.vatican.va/content/paul-vi/en/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html)
+
+11th century · Two greetings in the Office · [H. Thurston · Hail Mary, origin and development](https://www.newadvent.org/cathen/07110b.htm) · [S. L. M. Gale · The Ave Maria, University of Bristol, PDF p. 59](https://research-information.bris.ac.uk/ws/portalfiles/portal/437585693/Final_Copy_2024_December_10_Gale_SLM_PhD.pdf#page=59)
+
+c. 1196 · A lesson for parishioners · [H. Thurston · Hail Mary, origin and development](https://www.newadvent.org/cathen/07110b.htm)
+
+15th century · Naming the child · [H. Thurston · Hail Mary, origin and development](https://www.newadvent.org/cathen/07110b.htm) · [Enhancing the Ave Maria in the Ars Antiqua · PDF p. 2](https://www.esm.rochester.edu/uploads/Ave-JPMM-final-published-Mar-2010.pdf#page=2)
+
+1495 · A nearly familiar ending · [H. Thurston · Hail Mary, origin and development](https://www.newadvent.org/cathen/07110b.htm)
+
+1568 · The Roman Breviary · [H. Thurston · Hail Mary, origin and development](https://www.newadvent.org/cathen/07110b.htm)
+
+**Rosary** · [H. Thurston and A. Shipman · The Rosary, historical evidence](https://www.newadvent.org/cathen/13184b.htm) · [Paul VI · Marialis cultus §§41–42, 48–49](https://www.vatican.va/content/paul-vi/en/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html) · [John Paul II · Rosarium Virginis Mariae §§19, 21, 33](https://www.vatican.va/content/john-paul-ii/en/apost_letters/2002/documents/hf_jp-ii_apl_20021016_rosarium-virginis-mariae.html)
+
+12th century · Counting greetings · [H. Thurston and A. Shipman · The Rosary, historical evidence](https://www.newadvent.org/cathen/13184b.htm) · [H. Thurston · Hail Mary, origin and development](https://www.newadvent.org/cathen/07110b.htm)
+
+1409–1415 · Fifty scenes · [En Route to the Ave · Temple University, PDF p. 45](https://scholarshare.temple.edu/server/api/core/bitstreams/01abacb7-4dbd-4999-8a33-3641cf0951b0/content#page=45)
+
+1569 · An established practice wins papal support · [Leo XIII · Augustissimae Virginis Mariae, citing Pius V](https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_12091897_augustissimae-virginis-mariae.html) · [Paul VI · Marialis cultus §§41–42, 48–49](https://www.vatican.va/content/paul-vi/en/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html)
+
+1883 · An appeal for the Church · [Leo XIII · Supremi apostolatus officio §8](https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_01091883_supremi-apostolatus-officio.html)
+
+2002 · The mysteries of light · [John Paul II · Rosarium Virginis Mariae §§19, 21, 33](https://www.vatican.va/content/john-paul-ii/en/apost_letters/2002/documents/hf_jp-ii_apl_20021016_rosarium-virginis-mariae.html)
+
+**Angelus** · [H. Thurston · Angelus, evening, morning and midday bells](https://www.newadvent.org/cathen/01486b.htm) · [Compendium of the Catechism · Appendix A, Common Prayers](https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html) · [Rio de Janeiro 2013 · Bênçãos e orações, p. 191](https://www.vatican.va/news_services/liturgy/libretti/2013/messale-rio-de-janeiro2013.pdf#page=191) · [Directory on Popular Piety and the Liturgy §§195–196](https://press.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20020513_vers-direttorio_en.html)
+
+1318–1327 · A bell at dusk · [H. Thurston · Angelus, evening, morning and midday bells](https://www.newadvent.org/cathen/01486b.htm) · [Enhancing the Ave Maria in the Ars Antiqua · PDF p. 2](https://www.esm.rochester.edu/uploads/Ave-JPMM-final-published-Mar-2010.pdf#page=2)
+
+1386 and 1423 · Noon on Fridays · [H. Thurston · Angelus, evening, morning and midday bells](https://www.newadvent.org/cathen/01486b.htm)
+
+1560–1612 · A dialogue takes shape · [H. Thurston · Angelus, evening, morning and midday bells](https://www.newadvent.org/cathen/01486b.htm)
+
+1742 · A different Easter greeting · [Directory on Popular Piety and the Liturgy §§195–196](https://press.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20020513_vers-direttorio_en.html) · [Compendium of the Catechism · Appendix A, Common Prayers](https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html)
+
+1974 · Prayer in a changing day · [Paul VI · Marialis cultus §§41–42, 48–49](https://www.vatican.va/content/paul-vi/en/apost_exhortations/documents/hf_p-vi_exh_19740202_marialis-cultus.html)
+
+**Memorare** · [J. Ziolkowski · The Juggler of Notre Dame, PDF p. 141](https://dash.harvard.edu/server/api/core/bitstreams/ff56ed4e-e9d3-4a6f-8c1f-9cb4b86c4667/content#page=141) · [Preces Latinae · Ad sanctitatis tuae pedes, 1572 text](https://www.preces-latinae.org/thesaurus/BVM/AdSancPedes.html) · [Franciscan Media · Who Wrote the Memorare?](https://www.franciscanmedia.org/st-anthony-messenger/who-wrote-the-memorare/) · [Compendium of the Catechism · Appendix A, Common Prayers](https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html) · [Compêndio do Catecismo · Apêndice A](https://www.vatican.va/content/dam/wss/archive/compendium_ccc/documents/archive_2005_compendium-ccc_po.html)
+
+Late 15th century · A passage within a prayer · [J. Ziolkowski · The Juggler of Notre Dame, PDF p. 141](https://dash.harvard.edu/server/api/core/bitstreams/ff56ed4e-e9d3-4a6f-8c1f-9cb4b86c4667/content#page=141) · [Preces Latinae · Ad sanctitatis tuae pedes, 1572 text](https://www.preces-latinae.org/thesaurus/BVM/AdSancPedes.html)
+
+1572 · The words in print · [Preces Latinae · Ad sanctitatis tuae pedes, 1572 text](https://www.preces-latinae.org/thesaurus/BVM/AdSancPedes.html) · [Preces Latinae · Memorare, O piissima Virgo Maria](https://www.preces-latinae.org/thesaurus/BVM/Memorare.html)
+
+Early 17th century · Prayer leaflets in prisons · [Franciscan Media · Who Wrote the Memorare?](https://www.franciscanmedia.org/st-anthony-messenger/who-wrote-the-memorare/) · [Preces Latinae · Memorare, O piissima Virgo Maria](https://www.preces-latinae.org/thesaurus/BVM/Memorare.html)
+
+11 December 1846 · An indulgence for recitation · [Library of Congress · Memorare, rescript of 1846, PDF p. 176](https://tile.loc.gov/storage-services/public/gdcmassbookdig/shorttreatiseonr00hean/shorttreatiseonr00hean.pdf#page=176)
+
+2005 · A prayer in translation · [Compendium of the Catechism · Appendix A, Common Prayers](https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html) · [Compêndio do Catecismo · Apêndice A](https://www.vatican.va/content/dam/wss/archive/compendium_ccc/documents/archive_2005_compendium-ccc_po.html)
+
+**Prayer to Saint Michael the Archangel** · [Holy See Press Office · Communiqué of 29 September 2018](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2018/09/29/180929d.html) · [USCCB · Revelation 12:7–9](https://bible.usccb.org/bible/revelation/12) · [John Paul II · Regina Coeli, 24 April 1994](https://www.vatican.va/content/john-paul-ii/it/angelus/1994/documents/hf_jp-ii_reg_19940424.html) · [Locus Mariologicus · São Miguel, oração de Leão XIII e Exorcismus](https://locusmariologicus.org/leao-xiii-oracao-sao-miguel-1886-exorcismo-satanam-1890/) · [Locus Mariologicus · Leonine Prayers, 1884–1964](https://locusmariologicus.org/en/sao-miguel-preces-leoninas-1884-1964-en/)
+
+6 January 1884 · The first list of prayers · [Locus Mariologicus · Leonine Prayers, 1884–1964](https://locusmariologicus.org/en/sao-miguel-preces-leoninas-1884-1964-en/)
+
+c. 1886 · A new appeal for protection · [Locus Mariologicus · Leonine Prayers, 1884–1964](https://locusmariologicus.org/en/sao-miguel-preces-leoninas-1884-1964-en/) · [Locus Mariologicus · São Miguel, oração de Leão XIII e Exorcismus](https://locusmariologicus.org/leao-xiii-oracao-sao-miguel-1886-exorcismo-satanam-1890/) · [Manualist Press · Leonine Prayers, 1918 imprimatur](https://manualistpress.com/prayers/leonine-prayers/)
+
+1964–1965 · The obligation ends · [Inter Oecumenici §48j · AAS 56 (1964), p. 888](https://www.vatican.va/archive/aas/documents/AAS-56-1964-ocr.pdf#page=888) · [Locus Mariologicus · Leonine Prayers, 1884–1964](https://locusmariologicus.org/en/sao-miguel-preces-leoninas-1884-1964-en/) · [John Paul II · Regina Coeli, 24 April 1994](https://www.vatican.va/content/john-paul-ii/it/angelus/1994/documents/hf_jp-ii_reg_19940424.html)
+
+24 April 1994 · An invitation to keep praying · [John Paul II · Regina Coeli, 24 April 1994](https://www.vatican.va/content/john-paul-ii/it/angelus/1994/documents/hf_jp-ii_reg_19940424.html) · [USCCB · Revelation 12:7–9](https://bible.usccb.org/bible/revelation/12)
+
+October 2018 · A month of prayer for the Church · [Holy See Press Office · Communiqué of 29 September 2018](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2018/09/29/180929d.html)
+
+### [Institutional history](data/church-history.json)
+
+**Several overseers in Philippi** · [USCCB, Philippians 1:1 and notes on overseers and ministers](https://bible.usccb.org/bible/philippians/1) · [Early Christian Writings, Philippians, Estimated Range of Dating](https://www.earlychristianwritings.com/philippians.html)
+
+**Who could lead the Eucharist?** · [Didache, ch. 15, appointment of local ministers](https://www.newadvent.org/fathers/0714.htm) · [Ignatius of Antioch, Letter to the Smyrnaeans, ch. 8](https://www.newadvent.org/fathers/0109.htm) · [Benedict XVI, General Audience, 14 March 2007, opening biography and letters](https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070314.html) · [Early Christian Writings, Didache, dating discussion citing Patterson p. 173 and Schnelle p. 355](https://www.earlychristianwritings.com/didache.html)
+
+**The local community helps choose a bishop** · [Cyprian and fellow bishops, Letter 67, §§3–5](https://www.newadvent.org/fathers/050667.htm) · [Benedict XVI, General Audience, 6 June 2007, biography of Cyprian](https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070606.html)
+
+**Nicaea gives the metropolitan a deciding role** · [First Council of Nicaea, canons 4 and 6](https://www.newadvent.org/fathers/3801.htm) · [Catholic–Orthodox Joint Commission, Chieti Document (2016), §§11–12](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/testo-in-inglese1.html)
+
+**Five patriarchal sees and the question of primacy** · [Catholic–Orthodox Joint Commission, Chieti Document (2016), §§14–19](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/testo-in-inglese1.html)
+
+**Excommunications widen an existing divide** · [Paul VI and Athenagoras I, Joint Declaration (1965), §§2–4](https://www.vatican.va/content/paul-vi/en/speeches/1965/documents/hf_p-vi_spe_19651207_common-declaration.html) · [Catholic–Orthodox Joint Commission, Alexandria Document (2023), §§1.1, 1.12, 1.17–18](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/document-d-alexandrie---synodalite-et-primaute-au-deuxieme-mille.html)
+
+**Cardinals take charge of papal elections** · [Catholic–Orthodox Joint Commission, Alexandria Document (2023), §§1.5–1.6](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/document-d-alexandrie---synodalite-et-primaute-au-deuxieme-mille.html)
+
+**Rival hierarchies in the eastern Mediterranean** · [Catholic–Orthodox Joint Commission, Alexandria Document (2023), §§1.1, 1.8–1.9](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/document-d-alexandrie---synodalite-et-primaute-au-deuxieme-mille.html)
+
+**Could a council overrule a pope?** · [Catholic–Orthodox Joint Commission, Alexandria Document (2023), §§1.14–1.16](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/document-d-alexandrie---synodalite-et-primaute-au-deuxieme-mille.html)
+
+**A pope backs Spain’s colonial claims** · [Gilder Lehrman Institute, The Doctrine of Discovery, 1493, introduction and bull of 4 May](https://www.gilderlehrman.org/history-resources/spotlight-primary-source/doctrine-discovery-1493) · [Vatican dicasteries, Joint Statement on the Doctrine of Discovery (2023), §§3–7](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2023/03/30/0238/00515.html)
+
+**Trent puts bishops in charge of seminaries** · [Council of Trent, Session XXIII, Decree on Reform, ch. XVIII, pp. 187–192](https://www.papalencyclicals.net/councils/trent/twenty-third-session.htm)
+
+**Rome seeks control of overseas missions** · [Camillus Johnpillai, Euntes in mundum universum (2022), The founding of Propaganda Fide in 1622](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2022/11/15/221115c.html) · [Congregation for the Evangelization of Peoples, Profile, Instruction of 1659](https://www.vatican.va/roman_curia/congregations/cevang/documents/rc_con_cevang_20100524_profile_en.html)
+
+**Vatican I defines papal authority** · [Catholic–Orthodox Joint Commission, Alexandria Document (2023), §§3.5–3.10](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/document-d-alexandrie---synodalite-et-primaute-au-deuxieme-mille.html) · [Vatican II, Lumen gentium, §25, scope of papal definitions](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html)
+
+**Religious orders run a Canadian residential school** · [National Centre for Truth and Reconciliation, Lebret statement, school history and memorial](https://nctr.ca/research/statement-on-the-identification-of-remains-at-lebret-residential-school/) · [National Centre for Truth and Reconciliation, Residential School History, opening overview and harms](https://nctr.ca/education/residential-school-history/)
+
+**Six Chinese bishops take on local leadership** · [Pius XI, Rerum Ecclesiae (1926), §§25–27](https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_28021926_rerum-ecclesiae.html) · [Pius XI, Iam finis, 28 October 1926, homily on the six bishops and their vicariates](https://www.vatican.va/content/pius-xi/it/homilies/documents/hf_p-xi_hom_19261028_iam-finis.html)
+
+**Vatican II distinguishes levels of authority** · [Vatican II, Lumen gentium, §§22–23, 27](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html) · [Vatican II, Orientalium ecclesiarum, §§7–10](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html)
+
+**How the Latin Church selects bishops** · [John Paul II, Sacrae disciplinae leges, opening promulgation, 25 January 1983](https://www.vatican.va/content/john-paul-ii/en/apost_constitutions/documents/hf_jp-ii_apc_25011983_sacrae-disciplinae-leges.html) · [Code of Canon Law, can. 1](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann1-6_en.html) · [Code of Canon Law, can. 377 §§1–5](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann368-430_en.html)
+
+**Who can lead a Vatican department?** · [Francis, Praedicate evangelium, part II, principle 5](https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html)
+
+**Who investigates a bishop?** · [Francis, Vos estis lux mundi, revised 2023, arts. 1, 6, 8–12](https://www.vatican.va/content/francesco/en/motu_proprio/documents/20230325-motu-proprio-vos-estis-lux-mundi-aggiornato.html)
+
+**The synod asks who shapes a decision** · [Synod of Bishops, Final Document, 26 October 2024, §§89–95](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2024/10/26/0832/01659.html) · [Francis, Note accompanying the Final Document, 25 November 2024, opening paragraphs](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2024/11/25/241125k.html)
+
+### [Roles](data/church-roles.json)
+
+**Pope Leo XIV** · [CIC · 330-367](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann330-367_en.html) · [Holy See · Leo XIV](https://www.vatican.va/content/leo-xiv/en/biography/documents/biografia_leone-xiv.html)
+
+**Secretary of State** · [CIC · 330-367](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann330-367_en.html) · [Praedicate Evangelium](https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html) · [Roman Curia](https://www.vatican.va/content/romancuria/en.index.html)
+
+**Dean of the College of Cardinals** · [CIC · 330-367](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann330-367_en.html) · [Holy See · 9 October 2026](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/10/09/291009b.html)
+
+**General Secretary of the Synod** · [CIC · 330-367](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann330-367_en.html) · [Holy See · Grech](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_grech_m.html)
+
+**Archbishop of Atlanta** · [CIC · 368-430](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann368-430_en.html) · [CIC · 431-459](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann431-459_en.html) · [Archdiocese of Atlanta](https://archatl.com/about/archbishop-and-bishops/)
+
+**Bishop of São João da Boa Vista** · [CIC · 368-430](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann368-430_en.html) · [Diocese de São João da Boa Vista](https://diocesesaojoao.org.br/bispo-diocesano/) · [Cúria diocesana](https://diocesesaojoao.org.br/curia-diocesana/)
+
+**Parish ministry** · [CIC · 460-572](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann460-572_en.html) · [Catechism · 1569–1571](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_three/article_6/iii_the_three_degrees_of_the_sacrament_of_holy_orders.html)
+
+**Who can change the wording?** · [Magnum principium · canon 838](https://www.vatican.va/content/francesco/en/motu_proprio/documents/papa-francesco-motu-proprio_20170903_magnum-principium.html)
+
+### [Roman Curia](data/curia.json)
+
+**Secretariat of State** · [Holy See · Secretariat of State · Structure](https://www.vatican.va/content/romancuria/en/segreteria-di-stato/segreteria-di-stato/struttura.html) · [Praedicate Evangelium · arts. 44–52 (EN)](https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html) · [Praedicate Evangelium · arts. 44–52 (PT)](https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html)
+
+**Dicastery for Evangelization** · [Holy See · Dicastery for Evangelization · Structure](https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-evangelizzazione/struttura.html) · [Holy See · Leo XIV](https://www.vatican.va/content/leo-xiv/en.html) · [Praedicate Evangelium · arts. 53–68 (EN)](https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html) · [Praedicate Evangelium · arts. 53–68 (PT)](https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html)
+
+**Dicastery for the Doctrine of the Faith** · [Holy See · Dicastery for the Doctrine of the Faith · Structure](https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-dottrina-fede/struttura.html) · [Holy See Press Office · 13 May 2026](https://press.vatican.va/content/salastampa/es/bollettino/pubblico/2026/05/13/130526e.html) · [Praedicate Evangelium · arts. 69–78 (EN)](https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html) · [Praedicate Evangelium · arts. 69–78 (PT)](https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html)
+
+**Dicastery for the Service of Charity** · [Holy See · Dicastery for the Service of Charity · Structure](https://www.vatican.va/content/romancuria/en/dicasteri/elemosineria-apostolica/struttura.html) · [Praedicate Evangelium · arts. 79–81 (EN)](https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html) · [Praedicate Evangelium · arts. 79–81 (PT)](https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html)
+
+**Dicastery for the Eastern Churches** · [Holy See · Dicastery for the Eastern Churches · Structure](https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-chiese-orientali/struttura.html) · [Praedicate Evangelium · arts. 82–87 (EN)](https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html) · [Praedicate Evangelium · arts. 82–87 (PT)](https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html)
+
+**Dicastery for Divine Worship and the Discipline of the Sacraments** · [Holy See · Dicastery for Divine Worship and the Discipline of the Sacraments · Structure](https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-culto-divino-e-disciplina-sacramenti/struttura.html) · [Praedicate Evangelium · arts. 88–97 (EN)](https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html) · [Praedicate Evangelium · arts. 88–97 (PT)](https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html)
+
+**Dicastery for the Causes of Saints** · [Holy See · Dicastery for the Causes of Saints · Structure](https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-cause-santi/struttura.html) · [Praedicate Evangelium · arts. 98–102 (EN)](https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html) · [Praedicate Evangelium · arts. 98–102 (PT)](https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html)
+
+**Dicastery for Bishops** · [Holy See · Dicastery for Bishops · Structure](https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-vescovi/struttura.html) · [Praedicate Evangelium · arts. 61, 103–112 (EN)](https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html) · [Praedicate Evangelium · arts. 61, 103–112 (PT)](https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html)
+
+**Dicastery for the Clergy** · [Holy See · Dicastery for the Clergy · Structure](https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-clero/struttura.html) · [Praedicate Evangelium · arts. 113–120 (EN)](https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html) · [Praedicate Evangelium · arts. 113–120 (PT)](https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html)
+
+**Dicastery for Institutes of Consecrated Life and Societies of Apostolic Life** · [Holy See · Dicastery for Institutes of Consecrated Life and Societies of Apostolic Life · Structure](https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-vita-consacrata/struttura.html) · [Praedicate Evangelium · arts. 121–127 (EN)](https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html) · [Praedicate Evangelium · arts. 121–127 (PT)](https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html)
+
+**Dicastery for the Laity, the Family and Life** · [Holy See · Dicastery for the Laity, the Family and Life · Structure](https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-per-i-laici--la-famiglia-e-la-vita/struttura.html) · [Praedicate Evangelium · arts. 128–141 (EN)](https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html) · [Praedicate Evangelium · arts. 128–141 (PT)](https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html)
+
+**Dicastery for Promoting Christian Unity** · [Holy See · Dicastery for Promoting Christian Unity · Structure](https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-promozione-unita-cristiani/struttura.html) · [Praedicate Evangelium · arts. 142–146 (EN)](https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html) · [Praedicate Evangelium · arts. 142–146 (PT)](https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html)
+
+**Dicastery for Interreligious Dialogue** · [Holy See · Dicastery for Interreligious Dialogue · Structure](https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-dialogo-interreligioso/struttura.html) · [Praedicate Evangelium · arts. 147–152 (EN)](https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html) · [Praedicate Evangelium · arts. 147–152 (PT)](https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html)
+
+**Dicastery for Culture and Education** · [Holy See · Dicastery for Culture and Education · Structure](https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-cultura-educazione/struttura.html) · [Praedicate Evangelium · arts. 153–162 (EN)](https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html) · [Praedicate Evangelium · arts. 153–162 (PT)](https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html)
+
+**Dicastery for Promoting Integral Human Development** · [Holy See · Dicastery for Promoting Integral Human Development · Structure](https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-per-il-servizio-dello-sviluppo-umano-integrale/struttura.html) · [Praedicate Evangelium · arts. 163–174 (EN)](https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html) · [Praedicate Evangelium · arts. 163–174 (PT)](https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html)
+
+**Dicastery for Legislative Texts** · [Holy See · Dicastery for Legislative Texts · Structure](https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-testi-legislativi/struttura.html) · [Praedicate Evangelium · arts. 175–182 (EN)](https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html) · [Praedicate Evangelium · arts. 175–182 (PT)](https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html)
+
+**Dicastery for Communication** · [Holy See · Dicastery for Communication · Structure](https://www.vatican.va/content/romancuria/en/dicasteri/dicastero-per-la-comunicazione/struttura.html) · [Holy See Press Office · Appointment, 2 June 2026](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/06/02/260602a.html) · [Praedicate Evangelium · arts. 183–188 (EN)](https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html) · [Praedicate Evangelium · arts. 183–188 (PT)](https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html)
+
+**Apostolic Penitentiary** · [Holy See · Apostolic Penitentiary · Structure](https://www.vatican.va/content/romancuria/en/organismi-di-giustizia/penitenzieria-apostolica/struttura.html) · [Praedicate Evangelium · arts. 190–193 (EN)](https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html) · [Praedicate Evangelium · arts. 190–193 (PT)](https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html)
+
+**Supreme Tribunal of the Apostolic Signatura** · [Holy See · Supreme Tribunal of the Apostolic Signatura · Structure](https://www.vatican.va/content/romancuria/en/organismi-di-giustizia/supremo-tribunale-della-segnatura-apostolica/struttura.html) · [Praedicate Evangelium · arts. 194–199 (EN)](https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html) · [Praedicate Evangelium · arts. 194–199 (PT)](https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html)
+
+**Tribunal of the Roman Rota** · [Holy See · Tribunal of the Roman Rota · Structure](https://www.vatican.va/content/romancuria/en/organismi-di-giustizia/tribunale-della-rota-romana/struttura.html) · [Praedicate Evangelium · arts. 200–204 (EN)](https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html) · [Praedicate Evangelium · arts. 200–204 (PT)](https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html)
+
+**Council for the Economy** · [Holy See · Council for the Economy · Structure](https://www.vatican.va/content/romancuria/en/organismi-economici/consiglio-per-l_economia/struttura.html) · [Praedicate Evangelium · arts. 205–211 (EN)](https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html) · [Praedicate Evangelium · arts. 205–211 (PT)](https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html)
+
+**Secretariat for the Economy** · [Holy See · Secretariat for the Economy · Structure](https://www.vatican.va/content/romancuria/en/organismi-economici/segreteria-per-leconomia/struttura.html) · [Praedicate Evangelium · arts. 212–218 (EN)](https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html) · [Praedicate Evangelium · arts. 212–218 (PT)](https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html)
+
+**Administration of the Patrimony of the Apostolic See** · [Holy See · Administration of the Patrimony of the Apostolic See · Structure](https://www.vatican.va/content/romancuria/en/organismi-economici/amministrazione-del-patrimonio-della-sede-apostolica/struttura.html) · [Praedicate Evangelium · arts. 219–221 (EN)](https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html) · [Praedicate Evangelium · arts. 219–221 (PT)](https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html)
+
+**Office of the Auditor General** · [Holy See · Office of the Auditor General · Structure](https://www.vatican.va/content/romancuria/en/organismi-economici/ufficio-del-revisore-generale/struttura.html) · [Praedicate Evangelium · arts. 222–224 (EN)](https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html) · [Praedicate Evangelium · arts. 222–224 (PT)](https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html)
+
+**Prefecture of the Papal Household** · [Holy See · Prefecture of the Papal Household · Tickets](https://www.vatican.va/content/romancuria/en/uffici/prefettura-della-casa-pontificia/struttura.html) · [Holy See Press Office · Appointment, 30 March 2026](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/03/30/260330c.html) · [Praedicate Evangelium · arts. 228–231 (EN)](https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html) · [Praedicate Evangelium · arts. 228–231 (PT)](https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html)
+
+**Camerlengo of the Holy Roman Church** · [Holy See · Camerlengo of the Holy Roman Church · Structure](https://www.vatican.va/content/romancuria/en/uffici/camera-apostolica/struttura.html) · [Praedicate Evangelium · arts. 235–237 (EN)](https://www.vatican.va/content/francesco/en/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html) · [Praedicate Evangelium · arts. 235–237 (PT)](https://www.vatican.va/content/francesco/pt/apost_constitutions/documents/20220319-costituzione-ap-praedicate-evangelium.html)
+
+### [Eastern Catholic Churches](data/east.json)
+
+**Armenian Catholic Church** · [Holy See · Patriarchate of Cilicia of the Armenians, 23 September 2021](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2021/09/23/210923d.html) · [CNEWA · The Catholic Eastern Churches, four canonical categories](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/) · [Vatican News · Igrejas Orientais Católicas, cinco grandes tradições](https://www.vaticannews.va/pt/igreja/news/2026-12/igrejas-orientais-catolicas-cinco-grandes-tradicoes.html)
+
+**Chaldean Catholic Church** · [Holy See · Change of Chaldean patriarchal title, 19 February 2022](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2022/02/19/220219b.html) · [CNEWA · The Catholic Eastern Churches, four canonical categories](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/) · [Vatican News · Igrejas Orientais Católicas, cinco grandes tradições](https://www.vaticannews.va/pt/igreja/news/2026-12/igrejas-orientais-catolicas-cinco-grandes-tradicoes.html)
+
+**Coptic Catholic Church** · [Holy See · Eparchy of Al Qusia, 23 September 2022](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2022/09/23/0707.pdf#page=3) · [CNEWA · The Catholic Eastern Churches, four canonical categories](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/) · [Vatican News · Igrejas Orientais Católicas, cinco grandes tradições](https://www.vaticannews.va/pt/igreja/news/2026-12/igrejas-orientais-catolicas-cinco-grandes-tradicoes.html)
+
+**Maronite Catholic Church** · [Vatican News · Eparquias e ordinariato no Brasil](https://www.vaticannews.va/pt/igreja/news/2026-12/catequese.html) · [CNEWA · The Catholic Eastern Churches, four canonical categories](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/) · [Vatican News · Igrejas Orientais Católicas, cinco grandes tradições](https://www.vaticannews.va/pt/igreja/news/2026-12/igrejas-orientais-catolicas-cinco-grandes-tradicoes.html)
+
+**Melkite Greek Catholic Church** · [Vatican News · Eparquias e ordinariato no Brasil](https://www.vaticannews.va/pt/igreja/news/2026-12/catequese.html) · [CNEWA · The Catholic Eastern Churches, four canonical categories](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/) · [Vatican News · Igrejas Orientais Católicas, cinco grandes tradições](https://www.vaticannews.va/pt/igreja/news/2026-12/igrejas-orientais-catolicas-cinco-grandes-tradicoes.html)
+
+**Syriac Catholic Church** · [Vatican News · Eparquias e ordinariato no Brasil](https://www.vaticannews.va/pt/igreja/news/2026-12/catequese.html) · [CNEWA · The Catholic Eastern Churches, four canonical categories](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/) · [Vatican News · Igrejas Orientais Católicas, cinco grandes tradições](https://www.vaticannews.va/pt/igreja/news/2026-12/igrejas-orientais-catolicas-cinco-grandes-tradicoes.html)
+
+**Romanian Greek Catholic Church** · [Holy See · Făgăraș and Alba Iulia, 6 November 2025](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2025/11/06/251106e.html) · [Holy See · Scheda informativa sulle Chiese cattoliche orientali, 2010](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2010/10/07/0602/01352.html) · [CNEWA · The Catholic Eastern Churches, four canonical categories](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/)
+
+**Syro-Malabar Catholic Church** · [Holy See · Ernakulam-Angamaly, 10 January 2024](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2024/01/10/240110e.html) · [CNEWA · The Catholic Eastern Churches, four canonical categories](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/) · [Vatican News · Igrejas Orientais Católicas, cinco grandes tradições](https://www.vaticannews.va/pt/igreja/news/2026-12/igrejas-orientais-catolicas-cinco-grandes-tradicoes.html)
+
+**Syro-Malankara Catholic Church** · [Holy See · Major Archbishop of Trivandrum, biographical notice](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_baselios_c.html) · [CNEWA · The Catholic Eastern Churches, four canonical categories](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/) · [Vatican News · Igrejas Orientais Católicas, cinco grandes tradições](https://www.vaticannews.va/pt/igreja/news/2026-12/igrejas-orientais-catolicas-cinco-grandes-tradicoes.html)
+
+**Ukrainian Greek Catholic Church** · [Vatican News · Eparquias e ordinariato no Brasil](https://www.vaticannews.va/pt/igreja/news/2026-12/catequese.html) · [CNEWA · The Catholic Eastern Churches, four canonical categories](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/) · [Vatican News · Igrejas Orientais Católicas, cinco grandes tradições](https://www.vaticannews.va/pt/igreja/news/2026-12/igrejas-orientais-catolicas-cinco-grandes-tradicoes.html)
+
+**Eritrean Catholic Church** · [Holy See · Eritrea and Addis Ababa, 19 January 2015](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2015/01/19/0048/00098.pdf#page=2) · [CNEWA · The Catholic Eastern Churches, four canonical categories](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/) · [Vatican News · Igrejas Orientais Católicas, cinco grandes tradições](https://www.vaticannews.va/pt/igreja/news/2026-12/igrejas-orientais-catolicas-cinco-grandes-tradicoes.html)
+
+**Ethiopian Catholic Church** · [Holy See · Eritrea and Addis Ababa, 19 January 2015](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2015/01/19/0048/00098.pdf#page=2) · [CNEWA · The Catholic Eastern Churches, four canonical categories](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/) · [Vatican News · Igrejas Orientais Católicas, cinco grandes tradições](https://www.vaticannews.va/pt/igreja/news/2026-12/igrejas-orientais-catolicas-cinco-grandes-tradicoes.html)
+
+**Hungarian Greek Catholic Church** · [Holy See · Hajdúdorog and Nyíregyháza, 20 March 2015](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2015/03/20/0201.pdf#page=3) · [CNEWA · The Catholic Eastern Churches, four canonical categories](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/) · [Vatican News · Igrejas Orientais Católicas, cinco grandes tradições](https://www.vaticannews.va/pt/igreja/news/2026-12/igrejas-orientais-catolicas-cinco-grandes-tradicoes.html)
+
+**Ruthenian Greek Catholic Church** · [Catholic-Hierarchy · Ruthenian jurisdictions](https://www.catholic-hierarchy.org/rite/drt2.html) · [Holy See · Scheda informativa sulle Chiese cattoliche orientali, 2010](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2010/10/07/0602/01352.html) · [CNEWA · The Catholic Eastern Churches, four canonical categories](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/)
+
+**Slovak Greek Catholic Church** · [Holy See · Metropolitan see of Prešov, 26 October 2023](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2023/10/26/231026a.html) · [CNEWA · The Catholic Eastern Churches, four canonical categories](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/) · [Vatican News · Igrejas Orientais Católicas, cinco grandes tradições](https://www.vaticannews.va/pt/igreja/news/2026-12/igrejas-orientais-catolicas-cinco-grandes-tradicoes.html)
+
+**Albanian Greek Catholic Church** · [CNEWA · Other Eastern Catholic Communities, Albanians](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/from-the-orthodox-church/other-eastern-catholic-communities/) · [Holy See · Scheda informativa sulle Chiese cattoliche orientali, 2010](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2010/10/07/0602/01352.html) · [CNEWA · The Catholic Eastern Churches, four canonical categories](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/)
+
+**Belarusian Greek Catholic Church** · [Holy See · Apostolic administration in Belarus, 30 March 2023](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2023/03/30/230330a.html) · [Holy See · Scheda informativa sulle Chiese cattoliche orientali, 2010](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2010/10/07/0602/01352.html) · [CNEWA · The Catholic Eastern Churches, four canonical categories](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/)
+
+**Bulgarian Greek Catholic Church** · [Holy See · Elevation of the exarchate of Sofia, 11 October 2019](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2019/10/11/191011a.html) · [CNEWA · The Catholic Eastern Churches, four canonical categories](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/) · [Vatican News · Igrejas Orientais Católicas, cinco grandes tradições](https://www.vaticannews.va/pt/igreja/news/2026-12/igrejas-orientais-catolicas-cinco-grandes-tradicoes.html)
+
+**Byzantine Catholic Church of Croatia and Serbia** · [Holy See · Saint Nicholas of Ruski Krstur, 6 December 2018](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2018/12/06/181206c.html) · [Holy See · Scheda informativa sulle Chiese cattoliche orientali, 2010](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2010/10/07/0602/01352.html) · [CNEWA · The Catholic Eastern Churches, four canonical categories](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/)
+
+**Greek Byzantine Catholic Church** · [Holy See · Scheda informativa sulle Chiese cattoliche orientali, 2010](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2010/10/07/0602/01352.html) · [CNEWA · The Catholic Eastern Churches, four canonical categories](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/)
+
+**Italo-Albanian Catholic Church** · [Holy See · Scheda informativa sulle Chiese cattoliche orientali, 2010](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2010/10/07/0602/01352.html) · [CNEWA · The Catholic Eastern Churches, four canonical categories](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/)
+
+**Macedonian Greek Catholic Church** · [Holy See · Strumnizza-Skopje, 31 October 2018](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2018/10/31/181031d.html) · [Holy See · Scheda informativa sulle Chiese cattoliche orientali, 2010](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2010/10/07/0602/01352.html) · [CNEWA · The Catholic Eastern Churches, four canonical categories](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/)
+
+**Russian Greek Catholic Church** · [Holy See · Scheda informativa sulle Chiese cattoliche orientali, 2010](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2010/10/07/0602/01352.html) · [CNEWA · The Catholic Eastern Churches, four canonical categories](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/)
+
+### [Local ministries](data/church-parishes.json)
+
+**Immaculate Heart of Mary · Atlanta** · [Immaculate Heart of Mary · Parish Clergy](https://ihmatlanta.org/parish-clergy) · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/) · [Georgia Bulletin · 4 Dec 2026](https://georgiabulletin.org/news/2026/12/archbishop-hartmayer-makes-appointment-announcements/) · [Archdiocese · Parish listing](https://archatl.com/find-a-parish/entry/26-immaculate-heart-of-the-blessed-virgin-mary-atlanta/)
+
+**All Saints Catholic Church · Dunwoody** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Basilica of the Sacred Heart of Jesus · Atlanta** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Cathedral of Christ the King · Atlanta** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Christ Our Hope Catholic Church · Lithonia** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Christ Our King and Savior Catholic Church · Greensboro** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Christ the Redeemer Catholic Church · Dawsonville** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Corpus Christi Catholic Church · Stone Mountain** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Divine Mercy Catholic Mission · Brookhaven** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Divino Niño Jesus Catholic Mission · Duluth** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Epiphany of Our Lord Byzantine Catholic Church · Roswell** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Good Samaritan Catholic Church · Ellijay** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Good Shepherd Catholic Church · Cumming** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Holy Cross Catholic Church · Atlanta** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Holy Family Catholic Church · Marietta** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Holy Spirit Catholic Church · Atlanta** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Holy Trinity Catholic Church · Peachtree City** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Holy Vietnamese Martyrs Catholic Church · Norcross** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Korean Martyrs Catholic Church · Doraville** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Mary Our Queen Catholic Church · Peachtree Corners** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Our Lady of La Salette Catholic Church · Canton** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Our Lady of La Vang Mission · Marietta** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Our Lady of Lourdes Catholic Church · Atlanta** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Our Lady of Perpetual Help Catholic Church · Carrollton** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Our Lady of Perpetual Help Catholic Church · Carrolton** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Our Lady of Vietnam Catholic Church · Riverdale** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Our Lady of the Americas · Lilburn** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Our Lady of the Americas Catholic Mission · Lilburn** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Our Lady of the Assumption Catholic Church · Atlanta** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Our Lady of the Mount Catholic Church · Lookout Mountain** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Our Lady of the Mountains Catholic Church · Jasper** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Prince of Peace Catholic Church · Flowery Branch** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Sacred Heart Catholic Church · Griffin** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Sacred Heart Catholic Church · Milledgeville** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Sacred Heart of Jesus Catholic Church · Hartwell** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Saint Andrew Kim Korean Church · Duluth** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Saint Brendan the Navigator Catholic Church · Cumming** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Saint John Vianney Catholic Church · Lithia Springs** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Saint Joseph Catholic Church, Dalton · Saint Toribio Romo Mission, Chatsworth** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Saint Joseph Maronite Catholic Church · Sandy Springs** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Saint Michael Catholic Church · Gainesville** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Saint Paul the Apostle Catholic Church · Cleveland** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Saint Philip Benizi · Jonesboro** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Saint Thomas Aquinas Catholic Church · Alpharetta** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**San Felipe Catholic Mission · Forest Park** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Shrine of the Immaculate Conception · Atlanta** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Alphonsa Catholic Church · Loganville** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Alphonsa Syro-Malabar Catholic Church · Loganville** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Andrew Catholic Church · Roswell** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Andrew Kim Korean Catholic Church · Duluth** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Ann Catholic Church · Marietta** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Anna Catholic Church · Monroe** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Anthony Catholic Church · Blue Ridge** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Augustine of Hippo Catholic Church · Covington** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Benedict Catholic Church · Johns Creek** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Bernadette Catholic Church · Cedartown** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Brendan the Navigator Catholic Church · Cumming** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Brigid Catholic Church · Johns Creek** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Catherine Laboure' Catholic Church · Jefferson** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Catherine of Siena Catholic Church · Kennesaw** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Clare of Assisi Catholic Church · Acworth** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Clement Catholic Church · Calhoun** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Frances de Sales Catholic Church · Mableton** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Francis de Sales Catholic Church · Mableton** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Francis of Assisi Catholic Church · Blairsville** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Francis of Assisi Catholic Church · Cartersville** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Gabriel Catholic Church · Fayetteville** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. George Catholic Church · Newnan** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Gerard Majella Catholic Church · Fort Oglethorpe** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Helena Catholic Church · Clayton** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. James Catholic Church · Madison** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. James the Apostle Catholic Church · McDonough** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. John Chrysostom Melkite Catholic Church · Atlanta** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. John Neumann Catholic Church · Lilburn** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. John Paul II Catholic Mission · Gainesville** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. John Vianney Catholic Church · Lithia Springs** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. John the Evangelist Catholic Church · Hapeville** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Joseph Catholic Church · Athens** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Joseph Catholic Church · Dalton** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Joseph Catholic Church · Marietta** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Jude the Apostle Catholic Church · Sandy Springs** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Lawrence Catholic Church · Lawrenceville** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Luke the Evangelist Catholic Church · Dahlonega** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Marguerite d'Youville Catholic Church · Lawrenceville** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Mark Catholic Church · Clarkesville** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Mary Catholic Church · Rome** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Mary Catholic Church · Toccoa** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Mary Magdalene Catholic Church · Newnan** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Mary Mother of God Catholic Church · Jackson** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Matthew Catholic Church · Tyrone** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Matthew Catholic Church · Winder** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Michael Catholic Church · Gainesville** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Michael the Archangel Catholic Church · Woodstock** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Monica Catholic Church · Duluth** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Oliver Plunkett Catholic Church · Snellville** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Patrick Catholic Church · Norcross** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Paul of the Cross Catholic Church · Atlanta** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Peter Catholic Church · LaGrange** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Peter Chanel Catholic Church · Roswell** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Peter the Rock Catholic Church · The Rock** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Philip Benizi Catholic Church · Jonesboro** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Pius X Catholic Church · Conyers** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Stephen the Martyr Catholic Church · Lilburn** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Theresa of the Child Jesus Catholic Church · Douglasville** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Thomas Aquinas Catholic Church · Alpharetta** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Thomas More Catholic Church · Decatur** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Thomas the Apostle Catholic Church · Smyrna** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**St. Vincent de Paul Catholic Church · Dallas** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Sts. Peter and Paul Catholic Church · Decatur** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Transfiguration Catholic Church · Marietta** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+
+**Paróquia Nossa Senhora de Lourdes · Águas da Prata** · [Diocese de São João da Boa Vista · Águas da Prata](https://diocesesaojoao.org.br/aguas-da-prata-sp/)
+
+**Paróquia Nossa Senhora Aparecida e São Roque · Águas da Prata** · [Diocese de São João da Boa Vista · Águas da Prata](https://diocesesaojoao.org.br/aguas-da-prata-sp/)
+
+**Paróquia Divino Espírito Santo e Nossa Senhora das Dores · Espírito Santo do Pinhal** · [Diocese de São João da Boa Vista · Espírito Santo do Pinhal](https://diocesesaojoao.org.br/espirito-santo-do-pinhal-sp/)
+
+**Paróquia São Francisco de Assis · Espírito Santo do Pinhal** · [Diocese de São João da Boa Vista · Espírito Santo do Pinhal](https://diocesesaojoao.org.br/espirito-santo-do-pinhal-sp/)
+
+**Paróquia São João Batista · Espírito Santo do Pinhal** · [Diocese de São João da Boa Vista · Espírito Santo do Pinhal](https://diocesesaojoao.org.br/espirito-santo-do-pinhal-sp/)
+
+**Paróquia dos Santos Mártires, São Pantaleão, Santa Luzia e São Sebastião · Espírito Santo do Pinhal** · [Diocese de São João da Boa Vista · Espírito Santo do Pinhal](https://diocesesaojoao.org.br/espirito-santo-do-pinhal-sp/)
+
+**Paróquia Santa Cruz e Nossa Senhora Aparecida · Espírito Santo do Pinhal** · [Diocese de São João da Boa Vista · Espírito Santo do Pinhal](https://diocesesaojoao.org.br/espirito-santo-do-pinhal-sp/)
+
+**Paróquia Santo Antônio · Santo Antônio do Jardim** · [Diocese de São João da Boa Vista · Santo Antônio do Jardim](https://diocesesaojoao.org.br/santo-antonio-do-jardim-sp/)
+
+**Paróquia São João Batista (Catedral) · São João da Boa Vista** · [Diocese de São João da Boa Vista · São João da Boa Vista](https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/)
+
+**Paróquia Nossa Senhora do Rosário · São João da Boa Vista** · [Diocese de São João da Boa Vista · São João da Boa Vista](https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/)
+
+**Paróquia Sagrado Coração de Jesus · São João da Boa Vista** · [Diocese de São João da Boa Vista · São João da Boa Vista](https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/)
+
+**Paróquia Coração de Maria · São João da Boa Vista** · [Diocese de São João da Boa Vista · São João da Boa Vista](https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/)
+
+**Paróquia Senhor Bom Jesus · São João da Boa Vista** · [Diocese de São João da Boa Vista · São João da Boa Vista](https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/)
+
+**Paróquia Nossa Senhora de Fátima · São João da Boa Vista** · [Diocese de São João da Boa Vista · São João da Boa Vista](https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/)
+
+**Paróquia São Sebastião · São João da Boa Vista** · [Diocese de São João da Boa Vista · São João da Boa Vista](https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/)
+
+**Paróquia Santuário Nossa Senhora do Perpétuo Socorro · São João da Boa Vista** · [Diocese de São João da Boa Vista · São João da Boa Vista](https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/)
+
+**Paróquia Santo Antônio · São João da Boa Vista** · [Diocese de São João da Boa Vista · São João da Boa Vista](https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/)
+
+**Paróquia Santo Expedito e Nossa Senhora da Consolação · São João da Boa Vista** · [Diocese de São João da Boa Vista · São João da Boa Vista](https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/)
+
+**Paróquia Imaculada Conceição · São João da Boa Vista** · [Diocese de São João da Boa Vista · São João da Boa Vista](https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/)
+
+**Paróquia Santuário Nossa Senhora da Conceição · Caconde** · [Diocese de São João da Boa Vista · Caconde](https://diocesesaojoao.org.br/caconde-sp/)
+
+**Paróquia Divino Espírito Santo · Divinolândia** · [Diocese de São João da Boa Vista · Divinolândia](https://diocesesaojoao.org.br/divinolandia-sp/)
+
+**Paróquia Nossa Senhora Aparecida · Divinolândia** · [Diocese de São João da Boa Vista · Divinolândia](https://diocesesaojoao.org.br/divinolandia-sp/)
+
+**Paróquia São José · São José do Rio Pardo** · [Diocese de São João da Boa Vista · São José do Rio Pardo](https://diocesesaojoao.org.br/sao-jose-do-rio-pardo-sp/)
+
+**Paróquia Santuário São Roque · São José do Rio Pardo** · [Diocese de São João da Boa Vista · São José do Rio Pardo](https://diocesesaojoao.org.br/sao-jose-do-rio-pardo-sp/)
+
+**Paróquia Cristo Redentor · São José do Rio Pardo** · [Diocese de São João da Boa Vista · São José do Rio Pardo](https://diocesesaojoao.org.br/sao-jose-do-rio-pardo-sp/)
+
+**Paróquia Santa Edwiges · São José do Rio Pardo** · [Diocese de São João da Boa Vista · São José do Rio Pardo](https://diocesesaojoao.org.br/sao-jose-do-rio-pardo-sp/)
+
+**Paróquia São Cristóvão · São José do Rio Pardo** · [Diocese de São João da Boa Vista · São José do Rio Pardo](https://diocesesaojoao.org.br/sao-jose-do-rio-pardo-sp/)
+
+**Paróquia Nossa Senhora do Rosário de Pompéia · São José do Rio Pardo** · [Diocese de São João da Boa Vista · São José do Rio Pardo](https://diocesesaojoao.org.br/sao-jose-do-rio-pardo-sp/)
+
+**Paróquia Santuário Santo Antônio · São José do Rio Pardo** · [Diocese de São João da Boa Vista · São José do Rio Pardo](https://diocesesaojoao.org.br/sao-jose-do-rio-pardo-sp/)
+
+**Paróquia São Sebastião · São Sebastião da Grama** · [Diocese de São João da Boa Vista · São Sebastião da Grama](https://diocesesaojoao.org.br/sao-sebastiao-da-grama-sp/)
+
+**Paróquia Nossa Senhora Aparecida · Tapiratiba** · [Diocese de São João da Boa Vista · Tapiratiba](https://diocesesaojoao.org.br/tapiratiba-sp/)
+
+**Paróquia Sant'ana · Vargem Grande do Sul** · [Diocese de São João da Boa Vista · Vargem Grande do Sul](https://diocesesaojoao.org.br/vargem-grande-do-sul-sp/)
+
+**Paróquia São Joaquim · Vargem Grande do Sul** · [Diocese de São João da Boa Vista · Vargem Grande do Sul](https://diocesesaojoao.org.br/vargem-grande-do-sul-sp/)
+
+**Paróquia Santo Antônio · Vargem Grande do Sul** · [Diocese de São João da Boa Vista · Vargem Grande do Sul](https://diocesesaojoao.org.br/vargem-grande-do-sul-sp/)
+
+**Paróquia Nossa Senhora Aparecida · Vargem Grande do Sul** · [Diocese de São João da Boa Vista · Vargem Grande do Sul](https://diocesesaojoao.org.br/vargem-grande-do-sul-sp/)
+
+**Paróquia Santa Luzia e São João Paulo II · Vargem Grande do Sul** · [Diocese de São João da Boa Vista · Vargem Grande do Sul](https://diocesesaojoao.org.br/vargem-grande-do-sul-sp/)
+
+**Paróquia Senhor Bom Jesus · Aguaí** · [Diocese de São João da Boa Vista · Aguaí](https://diocesesaojoao.org.br/aguai-sp/)
+
+**PARÓQUIA SÃO BENEDITO · Aguaí** · [Diocese de São João da Boa Vista · Aguaí](https://diocesesaojoao.org.br/aguai-sp/)
+
+**PARÓQUIA SANTA CRUZ · Aguaí** · [Diocese de São João da Boa Vista · Aguaí](https://diocesesaojoao.org.br/aguai-sp/)
+
+**Paróquia São José · Estiva Gerbi** · [Diocese de São João da Boa Vista · Estiva Gerbi](https://diocesesaojoao.org.br/estiva-gerbi-sp/)
+
+**Paróquia Imaculada Conceição · Mogi Guaçu** · [Diocese de São João da Boa Vista · Mogi Guaçu](https://diocesesaojoao.org.br/mogi-guacu-sp/) · [Cúria diocesana](https://diocesesaojoao.org.br/curia-diocesana/)
+
+**Paróquia Nossa Senhora do Rosário · Mogi Guaçu** · [Diocese de São João da Boa Vista · Mogi Guaçu](https://diocesesaojoao.org.br/mogi-guacu-sp/)
+
+**Paróquia Santo Antônio · Mogi Guaçu** · [Diocese de São João da Boa Vista · Mogi Guaçu](https://diocesesaojoao.org.br/mogi-guacu-sp/)
+
+**Paróquia Nossa Senhora da Conceição Aparecida · Mogi Guaçu** · [Diocese de São João da Boa Vista · Mogi Guaçu](https://diocesesaojoao.org.br/mogi-guacu-sp/)
+
+**Paróquia Santo André · Mogi Guaçu** · [Diocese de São João da Boa Vista · Mogi Guaçu](https://diocesesaojoao.org.br/mogi-guacu-sp/)
+
+**Paróquia São Judas Tadeu · Mogi Guaçu** · [Diocese de São João da Boa Vista · Mogi Guaçu](https://diocesesaojoao.org.br/mogi-guacu-sp/)
+
+**Paróquia Nossa Senhora da Luz · Mogi Guaçu** · [Diocese de São João da Boa Vista · Mogi Guaçu](https://diocesesaojoao.org.br/mogi-guacu-sp/)
+
+**Paróquia São Pedro Pescador · Mogi Guaçu** · [Diocese de São João da Boa Vista · Mogi Guaçu](https://diocesesaojoao.org.br/mogi-guacu-sp/)
+
+**Paróquia Santa Terezinha do Menino Jesus · Mogi Guaçu** · [Diocese de São João da Boa Vista · Mogi Guaçu](https://diocesesaojoao.org.br/mogi-guacu-sp/)
+
+**Paróquia São José Operário · Mogi Guaçu** · [Diocese de São João da Boa Vista · Mogi Guaçu](https://diocesesaojoao.org.br/mogi-guacu-sp/)
+
+**Paróquia Santo Expedito · Mogi Guaçu** · [Diocese de São João da Boa Vista · Mogi Guaçu](https://diocesesaojoao.org.br/mogi-guacu-sp/)
+
+**Paróquia Nossa Senhora de Fátima · Mogi Guaçu** · [Diocese de São João da Boa Vista · Mogi Guaçu](https://diocesesaojoao.org.br/mogi-guacu-sp/)
+
+**Paróquia Santa Teresa D'Ávila · Mogi Guaçu** · [Diocese de São João da Boa Vista · Mogi Guaçu](https://diocesesaojoao.org.br/mogi-guacu-sp/)
+
+**Paróquia Nossa Senhora das Graças · Mogi Guaçu** · [Diocese de São João da Boa Vista · Mogi Guaçu](https://diocesesaojoao.org.br/mogi-guacu-sp/)
+
+**Paróquia Santa Edwiges · Mogi Guaçu** · [Diocese de São João da Boa Vista · Mogi Guaçu](https://diocesesaojoao.org.br/mogi-guacu-sp/)
+
+**Paróquia São Benedito · Mogi Guaçu** · [Diocese de São João da Boa Vista · Mogi Guaçu](https://diocesesaojoao.org.br/mogi-guacu-sp/)
+
+**Paróquia São João Batista · Mogi Guaçu** · [Diocese de São João da Boa Vista · Mogi Guaçu](https://diocesesaojoao.org.br/mogi-guacu-sp/)
+
+**Paróquia Nossa Senhora do Perpétuo Socorro · Mogi Guaçu** · [Diocese de São João da Boa Vista · Mogi Guaçu](https://diocesesaojoao.org.br/mogi-guacu-sp/)
+
+**Paróquia Nossa Senhora das Dores · Casa Branca** · [Diocese de São João da Boa Vista · Casa Branca](https://diocesesaojoao.org.br/casa-branca-sp/)
+
+**Paróquia São Pedro Apóstolo · Casa Branca** · [Diocese de São João da Boa Vista · Casa Branca](https://diocesesaojoao.org.br/casa-branca-sp/)
+
+**Paróquia Santuário Nossa Senhora do Desterro · Casa Branca** · [Diocese de São João da Boa Vista · Casa Branca](https://diocesesaojoao.org.br/casa-branca-sp/)
+
+**Paróquia São João Batista · Casa Branca** · [Diocese de São João da Boa Vista · Casa Branca](https://diocesesaojoao.org.br/casa-branca-sp/)
+
+**Paróquia Nossa Senhora das Dores · Itobi** · [Diocese de São João da Boa Vista · Itobi](https://diocesesaojoao.org.br/itobi-sp/)
+
+**Paróquia São Sebastião · Mococa** · [Diocese de São João da Boa Vista · Mococa](https://diocesesaojoao.org.br/mococa-sp/)
+
+**Paróquia Sagrada Família · Mococa** · [Diocese de São João da Boa Vista · Mococa](https://diocesesaojoao.org.br/mococa-sp/)
+
+**Paróquia Santa Luzia · Mococa** · [Diocese de São João da Boa Vista · Mococa](https://diocesesaojoao.org.br/mococa-sp/)
+
+**Paróquia Santo Antônio · Mococa** · [Diocese de São João da Boa Vista · Mococa](https://diocesesaojoao.org.br/mococa-sp/)
+
+**Paróquia São Domingos · Mococa** · [Diocese de São João da Boa Vista · Mococa](https://diocesesaojoao.org.br/mococa-sp/)
+
+**Paróquia Santa Cruz · Mococa** · [Diocese de São João da Boa Vista · Mococa](https://diocesesaojoao.org.br/mococa-sp/)
+
+**Paróquia São Cristóvão · Mococa** · [Diocese de São João da Boa Vista · Mococa](https://diocesesaojoao.org.br/mococa-sp/)
+
+**Paróquia Nossa Senhora da Luz · Mococa** · [Diocese de São João da Boa Vista · Mococa](https://diocesesaojoao.org.br/mococa-sp/)
+
+**Paróquia Santa Teresinha do Menino Jesus · Mococa** · [Diocese de São João da Boa Vista · Mococa](https://diocesesaojoao.org.br/mococa-sp/)
+
+**PARÓQUIA SÃO BENEDITO · Mococa** · [Diocese de São João da Boa Vista · Mococa](https://diocesesaojoao.org.br/mococa-sp/)
+
+**Paróquia Santa Cruz · Santa Cruz das Palmeiras** · [Diocese de São João da Boa Vista · Santa Cruz das Palmeiras](https://diocesesaojoao.org.br/santa-cruz-das-palmeiras-sp/)
+
+**Paróquia Santa Rita de Cássia · Santa Cruz das Palmeiras** · [Diocese de São João da Boa Vista · Santa Cruz das Palmeiras](https://diocesesaojoao.org.br/santa-cruz-das-palmeiras-sp/)
+
+**Paróquia Nossa Senhora do Rosário · Santa Cruz das Palmeiras** · [Diocese de São João da Boa Vista · Santa Cruz das Palmeiras](https://diocesesaojoao.org.br/santa-cruz-das-palmeiras-sp/)
+
+**Paróquia Santo Antônio e Beato Donizetti · Tambaú** · [Diocese de São João da Boa Vista · Tambaú](https://diocesesaojoao.org.br/tambau-sp/)
+
+**Santuário Nossa Senhora Aparecida e Beato Donizetti · Tambaú** · [Diocese de São João da Boa Vista · Tambaú](https://diocesesaojoao.org.br/tambau-sp/)
+
+### [Photographs](data/church-photos.json)
+
+[leo](https://archatl.com/about/our-pope/) · [Image](https://archatl.com/wp-content/uploads/2026/02/pope-leo-white.webp)
+
+[atl](https://archatl.com/about/archbishop-and-bishops/) · [Image](https://archatl.com/wp-content/uploads/2025/10/ABH_Headshot_WebSquare_2025.png)
+
+[sj](https://diocesesaojoao.org.br/bispo-diocesano/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/bispo_diocesano_4401.webp)
+
+[BJK](https://archatl.com/about/archbishop-and-bishops/) · [Image](https://archatl.com/wp-content/uploads/2025/10/BJK_Headshot_WebSquare_2025-e1761251444627.png)
+
+[BNS](https://archatl.com/about/archbishop-and-bishops/) · [Image](https://archatl.com/wp-content/uploads/2025/10/BNS_Headshot_WebSquare_2025-e1761251004459.png)
+
+[BJT](https://archatl.com/about/archbishop-and-bishops/) · [Image](https://archatl.com/wp-content/uploads/2025/10/BJT_Headshot_WebSquare_2025.png)
+
+[office0](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_parolin_p.html) · [Image](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_parolin_p/_jcr_content/parsys/textimage/image.img.jpg/1783583859544.jpg)
+
+[office2](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_fernandez_vm.html) · [Image](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_fernandez_vm/_jcr_content/parsys/textimage/image.img.jpg/1783409641493.jpg)
+
+[office4](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_gugerotti_c.html) · [Image](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_gugerotti_c/_jcr_content/parsys/textimage/image.img.jpg/1783410883101.jpg)
+
+[office5](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_roche_a.html) · [Image](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_roche_a/_jcr_content/parsys/textimage/image.img.jpg/1783585511823.jpg)
+
+[office6](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_semeraro_m.html) · [Image](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_semeraro_m/_jcr_content/parsys/textimage/image.img.jpg/1783925655577.jpg)
+
+[office8](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_youheung-sik_l.html) · [Image](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_youheung-sik_l/_jcr_content/parsys/textimage/image.img.jpg/1784102506689.jpg)
+
+[office10](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_farrell_k.html) · [Image](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_farrell_k/_jcr_content/parsys/textimage/image.img.jpg/1783409342372.jpg)
+
+[office11](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_koch_k.html) · [Image](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_koch_k/_jcr_content/parsys/textimage/image.img.jpg/1783414923617.jpg)
+
+[office12](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_koovakad_g.html) · [Image](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_koovakad_g/_jcr_content/parsys/textimage/image.img.jpg/1783415026335.jpg)
+
+[office13](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_mendoncacalacade_jt.html) · [Image](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_mendoncacalacade_jt/_jcr_content/parsys/textimage/image.img.jpg/1784103487273.jpg)
+
+[office17](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_de-donatis_a.html) · [Image](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_de-donatis_a/_jcr_content/parsys/textimage/image.img.jpg/1783407206289.jpg)
+
+[office18](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_mamberti_d.html) · [Image](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_mamberti_d/_jcr_content/parsys/textimage/image.img.jpg/1783581055408.jpg)
+
+[office20](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_marx_r.html) · [Image](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_marx_r/_jcr_content/parsys/textimage/image.img.jpg/1748348267175.jpg)
+
+[synod](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_grech_m.html) · [Image](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_grech_m/_jcr_content/parsys/textimage/image.img.jpg/1783410612203.jpg)
+
+[cardinals](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_tagle_la.html) · [Image](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_tagle_la/_jcr_content/parsys/textimage/image.img.jpg/1797233394520.jpg)
+
+[office1](https://archatl.com/about/our-pope/) · [Image](https://archatl.com/wp-content/uploads/2026/02/pope-leo-white.webp)
+
+[office25](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_farrell_k.html) · [Image](https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_farrell_k/_jcr_content/parsys/textimage/image.img.jpg/1783409342372.jpg)
+
+[ortega](https://ihmatlanta.org/people/fr-carlos-ortega) · [Image](https://files.ecatholic.com/5644/pictures/2024/7/fr%20carlos-2.jpeg?t=1719948868000)
+
+[sj1](https://diocesesaojoao.org.br/aguas-da-prata-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/N-S-de-Lourdes-1.jpg)
+
+[sj2](https://diocesesaojoao.org.br/aguas-da-prata-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/N-S-Aparecida-e-Sao-Roque-1024x597.jpg)
+
+[sj3](https://diocesesaojoao.org.br/espirito-santo-do-pinhal-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Divino-Espirito-Santo-e-N-S-das-Dores.jpg)
+
+[sj4](https://diocesesaojoao.org.br/espirito-santo-do-pinhal-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/sao-francisco-1024x558.jpg)
+
+[sj5](https://diocesesaojoao.org.br/espirito-santo-do-pinhal-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/comunidade.jpg)
+
+[sj6](https://diocesesaojoao.org.br/espirito-santo-do-pinhal-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Paroquia-dos-Santos-Martires-Sao-Sebastiao-Sao-Pantaleao-e-Santa-Luzia.jpg)
+
+[sj7](https://diocesesaojoao.org.br/espirito-santo-do-pinhal-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Paroquia-Santa-Cruz-e-Nossa-Senhora-Aparecida.jpg)
+
+[sj8](https://diocesesaojoao.org.br/santo-antonio-do-jardim-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/st-ant.jpg)
+
+[sj9](https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Paroquia-Sao-Joao-Batista-Catedral.jpg)
+
+[sj10](https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/08/rosario-sao-joao-707x1024.jpeg)
+
+[sj11](https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Paroquia-Sagrado-Coracao-de-Jesus-.jpg)
+
+[sj12](https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/09/5a53c76e-8813-4a99-9029-87cb0de3a4fd-683x1024.jpg)
+
+[sj13](https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/08/senhor-bom-jesus.jpg)
+
+[sj14](https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Paroquia-Nossa-Senhora-de-Fatima-.jpg)
+
+[sj15](https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Paroquia-Sao-Sebastiao.jpg)
+
+[sj16](https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Paroquia-Santuario-Nossa-Senhora-do-Perpetuo-Socorro-.jpg)
+
+[sj17](https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Paroquia-Santo-Antonio.jpg)
+
+[sj18](https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/st-expedito-sao-sao-joao-1024x453.jpg)
+
+[sj19](https://diocesesaojoao.org.br/sao-joao-da-boa-vista-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/imaculada-conceicao-sao-joao-da-boa-vista-1024x538.jpg)
+
+[sj20](https://diocesesaojoao.org.br/caconde-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/caconde.jpg)
+
+[sj21](https://diocesesaojoao.org.br/divinolandia-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/divino-esp.jpg)
+
+[sj22](https://diocesesaojoao.org.br/divinolandia-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/campestrinho.jpg)
+
+[sj23](https://diocesesaojoao.org.br/sao-jose-do-rio-pardo-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Paroquia-Sao-Jose.jpg)
+
+[sj24](https://diocesesaojoao.org.br/sao-jose-do-rio-pardo-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Paroquia-Santuario-Sao-Roque.jpg)
+
+[sj25](https://diocesesaojoao.org.br/sao-jose-do-rio-pardo-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/cristo-redentor.jpg)
+
+[sj26](https://diocesesaojoao.org.br/sao-jose-do-rio-pardo-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/09/2fe2bebe-1ae6-45c3-8e1b-6109c7c4d147-820x1024.jpg)
+
+[sj27](https://diocesesaojoao.org.br/sao-jose-do-rio-pardo-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/sao-cristovao-1024x621.jpg)
+
+[sj28](https://diocesesaojoao.org.br/sao-jose-do-rio-pardo-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/rosario-pompeia.jpg)
+
+[sj29](https://diocesesaojoao.org.br/sao-jose-do-rio-pardo-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/santo-antonio-1.jpg)
+
+[sj30](https://diocesesaojoao.org.br/sao-sebastiao-da-grama-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/sao-sebastiao.jpg)
+
+[sj31](https://diocesesaojoao.org.br/tapiratiba-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/tapiratiba.jpg)
+
+[sj32](https://diocesesaojoao.org.br/vargem-grande-do-sul-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/paroquiasantaana.jpg)
+
+[sj33](https://diocesesaojoao.org.br/vargem-grande-do-sul-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/sao-joaquim.jpg)
+
+[sj34](https://diocesesaojoao.org.br/vargem-grande-do-sul-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/paroquia-santo-antonio-1.jpg)
+
+[sj35](https://diocesesaojoao.org.br/vargem-grande-do-sul-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/nossa-senhora-aparecida.jpg)
+
+[sj36](https://diocesesaojoao.org.br/vargem-grande-do-sul-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/santa-luzia.jpg)
+
+[sj37](https://diocesesaojoao.org.br/aguai-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/10/senhor-bom-jesus-aguai-768x1024.webp)
+
+[sj38](https://diocesesaojoao.org.br/aguai-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/11/sao-benedito-aguai.png)
+
+[sj39](https://diocesesaojoao.org.br/aguai-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/11/st-cruz-aguai.png)
+
+[sj40](https://diocesesaojoao.org.br/estiva-gerbi-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/sao-jose.jpg)
+
+[mogi](https://diocesesaojoao.org.br/mogi-guacu-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/imaculada-conceicao.jpeg)
+
+[sj42](https://diocesesaojoao.org.br/mogi-guacu-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/nossa-senhora-do-rosario.jpg)
+
+[sj43](https://diocesesaojoao.org.br/mogi-guacu-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/santo-antonio.jpg)
+
+[sj44](https://diocesesaojoao.org.br/mogi-guacu-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/conceicao-aparecida.jpg)
+
+[sj45](https://diocesesaojoao.org.br/mogi-guacu-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/santo-andre.jpg)
+
+[sj46](https://diocesesaojoao.org.br/mogi-guacu-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/sao-judas-tadeu-1024x551.jpg)
+
+[sj47](https://diocesesaojoao.org.br/mogi-guacu-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/nossa-senhora-da-luz-1024x808.jpg)
+
+[sj48](https://diocesesaojoao.org.br/mogi-guacu-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/S-P-pescador.jpg)
+
+[sj49](https://diocesesaojoao.org.br/mogi-guacu-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/08/santa-terezinha.jpg)
+
+[sj50](https://diocesesaojoao.org.br/mogi-guacu-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/09/sao-jose-1024x576.jpg)
+
+[sj51](https://diocesesaojoao.org.br/mogi-guacu-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/santo-expedito-1024x629.jpg)
+
+[sj52](https://diocesesaojoao.org.br/mogi-guacu-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/nossa-senhora-de-fatima.jpg)
+
+[sj53](https://diocesesaojoao.org.br/mogi-guacu-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/santa-teresa-davila.jpg)
+
+[sj54](https://diocesesaojoao.org.br/mogi-guacu-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/08/nossa-senhora-das-gracas.jpg)
+
+[sj55](https://diocesesaojoao.org.br/mogi-guacu-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/08/st-edwiges-mogi-gaucu-1024x576.jpeg)
+
+[sj56](https://diocesesaojoao.org.br/mogi-guacu-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/08/paroquia-sao-benedito.jpg)
+
+[sj57](https://diocesesaojoao.org.br/mogi-guacu-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Imagem-23-08-2026-as-14.17-1024x576.jpeg)
+
+[sj58](https://diocesesaojoao.org.br/mogi-guacu-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Imagem-21-08-2026-as-23.37-1024x576.jpeg)
+
+[sj59](https://diocesesaojoao.org.br/casa-branca-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/n-s-dores-casa-branca.jpg)
+
+[sj60](https://diocesesaojoao.org.br/casa-branca-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/sao-pedro-apostolo-casa-branca.jpg)
+
+[sj61](https://diocesesaojoao.org.br/casa-branca-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/desterro-casa-branca.jpg)
+
+[sj62](https://diocesesaojoao.org.br/casa-branca-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/sao-joao-batista-casa-branca.jpg)
+
+[sj63](https://diocesesaojoao.org.br/itobi-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Imagem-23-08-2026-as-14.31-1024x576.jpeg)
+
+[sj64](https://diocesesaojoao.org.br/mococa-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Igreja_da_Matriz_em_Mococa-1024x766.jpg)
+
+[sj65](https://diocesesaojoao.org.br/mococa-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/sagrada-familia-mococa.jpeg)
+
+[sj66](https://diocesesaojoao.org.br/mococa-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Imagem-21-08-2026-as-23.58-1024x576.jpeg)
+
+[sj67](https://diocesesaojoao.org.br/mococa-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Imagem-22-08-2026-as-00.01-1024x576.jpeg)
+
+[sj68](https://diocesesaojoao.org.br/mococa-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Imagem-22-08-2026-as-00.03-1024x576.jpeg)
+
+[sj69](https://diocesesaojoao.org.br/mococa-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Imagem-22-08-2026-as-00.06-1024x576.jpeg)
+
+[sj70](https://diocesesaojoao.org.br/mococa-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Imagem-23-08-2026-as-14.37-1024x576.jpeg)
+
+[sj71](https://diocesesaojoao.org.br/mococa-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Imagem-23-08-2026-as-14.42-1024x576.jpeg)
+
+[sj72](https://diocesesaojoao.org.br/mococa-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Imagem-23-08-2026-as-14.46-1024x576.jpeg)
+
+[sj73](https://diocesesaojoao.org.br/mococa-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/08/s-benedito-1024x576.jpg)
+
+[sj74](https://diocesesaojoao.org.br/santa-cruz-das-palmeiras-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/st-cruz-st-cruz-das-palmeiras-1024x546.jpg)
+
+[sj75](https://diocesesaojoao.org.br/santa-cruz-das-palmeiras-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/07/St-Rita-de-Cassia-St-Cruz-das-Palmeiras-1-1024x694.jpg)
+
+[sj76](https://diocesesaojoao.org.br/santa-cruz-das-palmeiras-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Capturar-1-1024x576.jpg)
+
+[sj77](https://diocesesaojoao.org.br/tambau-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/08/731068118_18366649393237778_1940941716200837472_n-819x1024.jpg)
+
+[sj78](https://diocesesaojoao.org.br/tambau-sp/) · [Image](https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Capturar-1024x576.jpg)
+
+[despres](https://ihmatlanta.org/parish-clergy) · [Image](https://files.ecatholic.com/5644/pictures/2024/7/fr%20david-3.jpeg?t=1719949972000)
+
+[buzeta](https://ihmatlanta.org/parish-clergy) · [Image](https://files.ecatholic.com/5644/pictures-people-thumb/2026/10/Dignified%20Clergy%20Portrait%20in%20Grayscale%201.png?t=1792523344000)
+
+[hauert](https://ihmatlanta.org/parish-clergy) · [Image](https://files.ecatholic.com/5644/pictures/2026/10/Dcn.%20Bob%20Hauert%201.png?t=1792523410000)
+
+[wilkinson](https://ihmatlanta.org/parish-clergy) · [Image](https://files.ecatholic.com/5644/pictures/2026/10/E.%20Wilkinson%201.png?t=1792523374000)
+
+[martin](https://ihmatlanta.org/parish-clergy) · [Image](https://files.ecatholic.com/5644/pictures-people-thumb/2026/10/Martin%201.png?t=1792523388000)
+
 ## Homily and Mass
 
 [Method and scope](docs/RECEPTION.md#homily-and-mass) · [1844 server dialogue](public/gahan.txt) · [1844 Ordinary](public/gahan-ordinary.txt) · [Electronic source](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_330)
@@ -1325,9 +2207,16 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [data/book-keys.json](data/book-keys.json)
 - [data/books-nt.json](data/books-nt.json)
 - [data/books-ot.json](data/books-ot.json)
+- [data/church-atlas.json](data/church-atlas.json)
+- [data/church-history.json](data/church-history.json)
+- [data/church-parishes.json](data/church-parishes.json)
+- [data/church-photos.json](data/church-photos.json)
+- [data/church-roles.json](data/church-roles.json)
 - [data/citations.json](data/citations.json)
 - [data/collections.json](data/collections.json)
+- [data/curia.json](data/curia.json)
 - [data/dialogue-times.json](data/dialogue-times.json)
+- [data/east.json](data/east.json)
 - [data/editions.json](data/editions.json)
 - [data/evidence.json](data/evidence.json)
 - [data/folios.json](data/folios.json)
@@ -1341,6 +2230,8 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [data/mass-voices.json](data/mass-voices.json)
 - [data/openings.json](data/openings.json)
 - [data/passages.json](data/passages.json)
+- [data/prayers-devotion.json](data/prayers-devotion.json)
+- [data/prayers-liturgy.json](data/prayers-liturgy.json)
 - [data/psalm.json](data/psalm.json)
 - [data/relations.json](data/relations.json)
 - [data/series.json](data/series.json)
@@ -1358,6 +2249,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [research/review/packets.jsonl](research/review/packets.jsonl)
 
 - [scripts/almeida.py](scripts/almeida.py)
+- [scripts/atlas.py](scripts/atlas.py)
 - [scripts/audit.py](scripts/audit.py)
 - [scripts/bundle.py](scripts/bundle.py)
 - [scripts/catalog.py](scripts/catalog.py)
@@ -1373,6 +2265,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 
 - [tests/browser.cjs](tests/browser.cjs)
 - [tests/check.py](tests/check.py)
+- [tests/church.cjs](tests/church.cjs)
 - [tests/connections.cjs](tests/connections.cjs)
 - [tests/explore.cjs](tests/explore.cjs)
 - [tests/live.py](tests/live.py)
