@@ -27,3 +27,11 @@ BABEL_URL=https://babel.tokens4humanity.com/ node tests/browser.cjs
 The live check compares the served assets with the local release and checks that research paths return 404. Save the Cloudflare version ID for rollback. To restore a previous version, use the deployment history for the babel Worker, then rerun the live checks against the corresponding checkout.
 
 See the Cloudflare documentation for [static assets](https://developers.cloudflare.com/workers/static-assets/get-started/), [custom domains](https://developers.cloudflare.com/workers/configuration/routing/custom-domains/) and [response headers](https://developers.cloudflare.com/workers/static-assets/headers/).
+
+## Film playback
+
+The browser loads [the film](https://babel.tokens4humanity.com/Babel.mp4) only when someone opens its URL. The [Worker](../scripts/video.mjs) handles that path first. It streams single byte ranges so that playback can start at any point in browsers that rely on HTTP 206. The only asset directory remains public/. See [selective routing](https://developers.cloudflare.com/workers/static-assets/routing/worker-script/) and [FixedLengthStream](https://developers.cloudflare.com/workers/runtime-apis/streams/transformstream/#fixedlengthstream).
+
+Run `node tests/video.mjs` before deployment. After deployment, check the video response with `curl --range 10-19 -D - -o /dev/null https://babel.tokens4humanity.com/Babel.mp4` and confirm HTTP 206. Seek to 0:19, 0:36 and 2:07 in a browser to check the correction, the swipe and the closing invitation.
+
+When replacing public/Babel.mp4, update FILM_BYTES in wrangler.jsonc to match its length in bytes. The asset binding may omit Content-Length. The video test checks this fallback against the local file.

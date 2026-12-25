@@ -5,12 +5,20 @@
   "preview_urls": false,
   "assets": {
     "directory": "./public",
-    "not_found_handling": "none"
+    "not_found_handling": "none",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/Babel.mp4"
+    ]
   },
   "routes": [
     {
       "pattern": "babel.tokens4humanity.com",
       "custom_domain": true
     }
-  ]
+  ],
+  "main": "scripts/video.mjs",
+  "vars": {
+    "FILM_BYTES": "22854219"
+  }
 }

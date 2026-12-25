@@ -2,6 +2,8 @@
 
 Babel is a [Tokens4Humanity](https://github.com/Tokens4Humanity) project dedicated to research on the world’s most important manuscripts and how their texts have mutated over the centuries.
 
+[Watch the introduction](https://babel.tokens4humanity.com/Babel.mp4) · [Film sources and production notes](film/)
+
 ## Current research
 
 We’re tracing how the Bible has changed over the centuries and what its earliest readers might have understood. By comparing surviving manuscripts, historical translations and the ways people used words at the time, we can ask which original meanings the evidence supports and where more than one reading remains possible.
