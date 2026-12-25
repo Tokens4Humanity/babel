@@ -17,6 +17,12 @@ For example, compare two translations of 仁 in the *Analects*. Which words do t
 
 We welcome disagreement. Be specific about the evidence and respectful of the people and communities who read these texts. An AI suggestion can be a question worth investigating. Please identify the tool and check the wording against a cited source.
 
+## Compare historical records
+
+Lead each history view with a question and two concise, dated readings. Use **Before** and **After** for a documented change. Use **Earlier account** and **Later account** for independent witnesses. Show parallel traditions by name, without a directional arrow. Keep uncertain dates visible and distinguish an estimated composition from a surviving copy.
+
+Use the [shared timeline](public/history.js) and put the full passage, source links and alternative readings under **Evidence and sources**. The [comparisons](data/history-pairs.json) point to the source records by ID. Keep the pairs in order of the later record and check both sort directions, both themes and narrow screens with [the history tests](tests/timelines.cjs).
+
 ## Change the project
 
 Fork the repository, create a branch, and open a pull request describing what you changed and how you checked it. Small corrections are welcome.

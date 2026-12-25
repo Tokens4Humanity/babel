@@ -39,8 +39,11 @@ const home =
       const bread = p.locator('[data-speech="rite-32-lines-0"]');
       const wine = p.locator('[data-speech="rite-32-lines-1"]');
       assert.match(await bread.textContent(), /given up for you\.$/);
-      assert.match(await wine.textContent(), /eternal covenant.*Do this in memory of me\.$/);
-      await bread.evaluate(e => e.scrollIntoView({block:"center"}));
+      assert.match(
+        await wine.textContent(),
+        /eternal covenant.*Do this in memory of me\.$/,
+      );
+      await bread.evaluate((e) => e.scrollIntoView({ block: "center" }));
       await shot("consecration");
       await p
         .locator(".rite-meta details:not(.citations) summary")
@@ -77,8 +80,11 @@ const home =
       assert.equal(await p.locator(".rite-change").count(), 18);
       await shot("history");
       await tab("preaching");
-      await p.waitForSelector(".entry");
-      assert.equal(await p.locator(".entry").count(), 12);
+      await p.waitForSelector(".history-pair .history-record", {
+        state: "attached",
+      });
+      assert.equal(await p.locator(".history-pair").count(), 8);
+      assert.equal(await p.locator(".history-record").count(), 16);
       await shot("preaching");
       await p.locator('nav [href="#connections"]').click();
       await p.locator('.section-switch [href="#interpret"]').click();

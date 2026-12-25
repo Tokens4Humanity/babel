@@ -1,0 +1,1264 @@
+{
+  "pater": [
+    {
+      "title": {
+        "en": "What do we ask God to forgive?",
+        "pt": "O que pedimos que Deus perdoe?"
+      },
+      "references": [
+        "debts-and-sins"
+      ],
+      "kind": "parallel",
+      "beforeLead": {
+        "en": "Matthew uses “debts”.",
+        "pt": "Mateus fala em “dívidas”."
+      },
+      "afterLead": {
+        "en": "Luke uses “sins” and still mentions people who owe us something.",
+        "pt": "Lucas fala em “pecados” e também em quem nos deve algo."
+      },
+      "beforeDate": {
+        "en": "Matthew 6:12",
+        "pt": "Mateus 6,12"
+      },
+      "afterDate": {
+        "en": "Luke 11:4",
+        "pt": "Lucas 11,4"
+      }
+    },
+    {
+      "title": {
+        "en": "What closes the prayer?",
+        "pt": "Como termina a oração?"
+      },
+      "references": [
+        "three-times-a-day",
+        "before-communion"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "The Didache praises God’s power and glory.",
+        "pt": "A Didaqué louva o poder e a glória de Deus."
+      },
+      "afterLead": {
+        "en": "The Apostolic Constitutions also name the kingdom.",
+        "pt": "As Constituições Apostólicas também mencionam o reino."
+      }
+    },
+    {
+      "title": {
+        "en": "Who said the prayer around 600?",
+        "pt": "Quem rezava por volta do ano 600?"
+      },
+      "references": [
+        "who-speaks-in-rome"
+      ],
+      "kind": "parallel",
+      "beforeLead": {
+        "en": "The priest recited it alone.",
+        "pt": "O padre rezava sozinho."
+      },
+      "afterLead": {
+        "en": "The congregation joined in, according to Gregory I.",
+        "pt": "Segundo Gregório I, a assembleia também rezava."
+      },
+      "beforeDate": {
+        "en": "Rome",
+        "pt": "Roma"
+      },
+      "afterDate": {
+        "en": "Greek churches",
+        "pt": "Igrejas de língua grega"
+      }
+    },
+    {
+      "title": {
+        "en": "What changed in the French petition about temptation?",
+        "pt": "O que mudou no pedido sobre a tentação em francês?"
+      },
+      "references": [
+        "a-new-french-petition"
+      ],
+      "kind": "change",
+      "beforeLead": {
+        "en": "“Ne nous soumets pas”",
+        "pt": "“Ne nous soumets pas”"
+      },
+      "afterLead": {
+        "en": "“Ne nous laisse pas entrer”",
+        "pt": "“Ne nous laisse pas entrer”"
+      },
+      "beforeDate": {
+        "en": "France",
+        "pt": "França"
+      },
+      "afterDate": {
+        "en": "3 Dec 2017",
+        "pt": "3 dez. 2017"
+      }
+    }
+  ],
+  "apostles": [
+    {
+      "title": {
+        "en": "Did all churches mention the descent to the dead?",
+        "pt": "Todas as Igrejas mencionavam a descida à morada dos mortos?"
+      },
+      "references": [
+        "a-local-difference"
+      ],
+      "kind": "parallel",
+      "beforeLead": {
+        "en": "Rufinus says the Roman text lacked this clause.",
+        "pt": "Segundo Rufino, o texto romano não incluía essa frase."
+      },
+      "afterLead": {
+        "en": "He explains the clause in the local creed of Aquileia.",
+        "pt": "Ele explica a frase no credo de Aquileia."
+      },
+      "beforeDate": {
+        "en": "Rome, c. 404",
+        "pt": "Roma, c. 404"
+      },
+      "afterDate": {
+        "en": "Aquileia, c. 404",
+        "pt": "Aquileia, c. 404"
+      }
+    },
+    {
+      "title": {
+        "en": "How did the opening expand?",
+        "pt": "Como o início se ampliou?"
+      },
+      "references": [
+        "a-greek-witness-in-a-letter",
+        "the-longer-western-form"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "Marcellus’s profession omits the creation of heaven and earth.",
+        "pt": "A profissão de Marcelo omite a criação do céu e da terra."
+      },
+      "afterLead": {
+        "en": "The longer Western creed names God as creator of heaven and earth.",
+        "pt": "O credo ocidental ampliado chama Deus de criador do céu e da terra."
+      }
+    },
+    {
+      "title": {
+        "en": "Who professed the creed?",
+        "pt": "Quem professava o credo?"
+      },
+      "references": [
+        "a-greek-witness-in-a-letter",
+        "shared-morning-prayer"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "Marcellus sent his profession to the bishop of Rome.",
+        "pt": "Marcelo enviou sua profissão de fé ao bispo de Roma."
+      },
+      "afterLead": {
+        "en": "The English prayer book directs minister and people to recite it together at Morning Prayer.",
+        "pt": "O livro de oração inglês pede que ministro e fiéis o recitem juntos na oração da manhã."
+      }
+    }
+  ],
+  "nicene": [
+    {
+      "title": {
+        "en": "What did the councils define?",
+        "pt": "O que os concílios definiram?"
+      },
+      "references": [
+        "a-term-for-equality",
+        "a-fuller-account-of-the-spirit"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "Nicaea affirmed that the Son shares the Father’s divine substance.",
+        "pt": "Niceia afirmou que o Filho tem a mesma substância divina do Pai."
+      },
+      "afterLead": {
+        "en": "The longer creed calls the Spirit the giver of life who proceeds from the Father.",
+        "pt": "O credo ampliado chama o Espírito de doador da vida que procede do Pai."
+      }
+    },
+    {
+      "title": {
+        "en": "Where was the creed heard during the Eucharist?",
+        "pt": "Onde se ouvia o credo na Eucaristia?"
+      },
+      "references": [
+        "a-place-in-the-eucharist",
+        "a-disputed-latin-addition"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "Antioch and Constantinople already used the creed.",
+        "pt": "Antioquia e Constantinopla já usavam o credo."
+      },
+      "afterLead": {
+        "en": "A papal Mass in Rome used the Latin text with “and the Son”.",
+        "pt": "Uma missa papal em Roma usou o texto latino com “e do Filho”."
+      },
+      "beforeDate": {
+        "en": "Early 6th century",
+        "pt": "Início do século VI"
+      },
+      "afterDate": {
+        "en": "1014",
+        "pt": "1014"
+      }
+    },
+    {
+      "title": {
+        "en": "How did English render homoousios?",
+        "pt": "Como se traduziu homoousios para o inglês?"
+      },
+      "references": [
+        "from-greek-through-latin-to-english"
+      ],
+      "kind": "change",
+      "beforeLead": {
+        "en": "“One in being”",
+        "pt": "“One in being”"
+      },
+      "afterLead": {
+        "en": "“Consubstantial”",
+        "pt": "“Consubstantial”"
+      },
+      "beforeDate": {
+        "en": "United States",
+        "pt": "Estados Unidos"
+      },
+      "afterDate": {
+        "en": "2011",
+        "pt": "2011"
+      }
+    }
+  ],
+  "gloria": [
+    {
+      "title": {
+        "en": "When was the Gloria sung?",
+        "pt": "Quando se cantava o Glória?"
+      },
+      "references": [
+        "morning-prayer-in-greek",
+        "an-early-roman-permission"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "Greek sources place the hymn among morning prayers.",
+        "pt": "Fontes gregas incluem o hino nas orações da manhã."
+      },
+      "afterLead": {
+        "en": "A Roman account credits Symmachus with allowing it at bishops’ Masses on certain feast days.",
+        "pt": "Um relato romano atribui a Símaco a permissão de cantá-lo em missas episcopais em certos dias de festa."
+      }
+    },
+    {
+      "title": {
+        "en": "Who could lead the Gloria in Rome?",
+        "pt": "Quem podia entoar o Glória em Roma?"
+      },
+      "references": [
+        "an-early-roman-permission",
+        "priests-also-lead-the-hymn"
+      ],
+      "kind": "change",
+      "beforeLead": {
+        "en": "Earlier rules allowed priests only rare occasions, such as Easter.",
+        "pt": "As normas anteriores permitiam aos padres poucas ocasiões, como a Páscoa."
+      },
+      "afterLead": {
+        "en": "The Micrologus describes both priests and bishops reciting it on feast days.",
+        "pt": "O Micrologus descreve padres e bispos recitando o hino em dias de festa."
+      },
+      "beforeDate": {
+        "en": "Early Roman rules",
+        "pt": "Normas romanas antigas"
+      },
+      "afterDate": {
+        "en": "11th century",
+        "pt": "Século XI"
+      }
+    },
+    {
+      "title": {
+        "en": "Where did the English prayer book place the hymn?",
+        "pt": "Em que parte da celebração inglesa ficava o hino?"
+      },
+      "references": [
+        "two-positions-in-english-worship"
+      ],
+      "kind": "change",
+      "beforeLead": {
+        "en": "Near the beginning of Communion.",
+        "pt": "Perto do início da celebração da Comunhão."
+      },
+      "afterLead": {
+        "en": "After Communion, just before the blessing.",
+        "pt": "Depois da comunhão, antes da bênção."
+      },
+      "beforeDate": {
+        "en": "1549",
+        "pt": "1549"
+      },
+      "afterDate": {
+        "en": "1662",
+        "pt": "1662"
+      }
+    },
+    {
+      "title": {
+        "en": "How did the praise expand in English?",
+        "pt": "Como se ampliou o louvor em inglês?"
+      },
+      "references": [
+        "a-longer-succession-of-verbs"
+      ],
+      "kind": "change",
+      "beforeLead": {
+        "en": "The earlier English version condensed the praise.",
+        "pt": "A tradução inglesa anterior condensava o louvor."
+      },
+      "afterLead": {
+        "en": "The revision names praise, blessing, adoration and glorification separately.",
+        "pt": "A revisão distingue louvar, bendizer, adorar e glorificar."
+      },
+      "beforeDate": {
+        "en": "United States",
+        "pt": "Estados Unidos"
+      },
+      "afterDate": {
+        "en": "2011",
+        "pt": "2011"
+      }
+    }
+  ],
+  "confiteor": [
+    {
+      "title": {
+        "en": "Who set the wording?",
+        "pt": "Quem definia o texto?"
+      },
+      "references": [
+        "a-confession-at-the-altar",
+        "a-standard-roman-form"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "The Micrologus records one form of confession at the altar.",
+        "pt": "O Micrologus registra uma forma de confissão ao altar."
+      },
+      "afterLead": {
+        "en": "The Roman Missal narrowed the range of formulas. Some orders retained local versions.",
+        "pt": "O Missal Romano reduziu a variedade de fórmulas. Algumas ordens mantiveram versões próprias."
+      }
+    },
+    {
+      "title": {
+        "en": "Who speaks first?",
+        "pt": "Quem fala primeiro?"
+      },
+      "references": [
+        "a-standard-roman-form",
+        "one-communal-act"
+      ],
+      "kind": "change",
+      "beforeLead": {
+        "en": "The priest and those assisting him confessed in turn.",
+        "pt": "O padre e seus auxiliares se confessavam alternadamente."
+      },
+      "afterLead": {
+        "en": "The priest and assembly can make one confession together.",
+        "pt": "O padre e a assembleia podem se confessar juntos."
+      },
+      "beforeDate": {
+        "en": "Earlier Roman rite",
+        "pt": "Rito romano anterior"
+      },
+      "afterDate": {
+        "en": "1969",
+        "pt": "1969"
+      }
+    },
+    {
+      "title": {
+        "en": "How is fault acknowledged in two translations?",
+        "pt": "Como duas traduções reconhecem a culpa?"
+      },
+      "references": [
+        "the-triple-acknowledgment-in-english",
+        "a-change-in-brazilian-portuguese"
+      ],
+      "kind": "parallel",
+      "beforeLead": {
+        "en": "The English text repeats the admission three times, ending with “most grievous”.",
+        "pt": "O texto inglês repete a admissão três vezes e termina com “most grievous”."
+      },
+      "afterLead": {
+        "en": "The Brazilian text also repeats culpa three times and ends with “minha tão grande culpa”.",
+        "pt": "O texto brasileiro também repete culpa três vezes e termina com “minha tão grande culpa”."
+      }
+    }
+  ],
+  "ave": [
+    {
+      "title": {
+        "en": "Who was expected to learn the greeting?",
+        "pt": "Quem deveria aprender a saudação?"
+      },
+      "references": [
+        "two-greetings-in-the-office",
+        "a-lesson-for-parishioners"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "Manuscripts of the Little Office preserve the two greetings from Luke.",
+        "pt": "Manuscritos do Pequeno Ofício preservam as duas saudações de Lucas."
+      },
+      "afterLead": {
+        "en": "The bishop of Paris asked clergy to teach the greeting to parishioners.",
+        "pt": "O bispo de Paris pediu ao clero que ensinasse a saudação aos paroquianos."
+      }
+    },
+    {
+      "title": {
+        "en": "How did the ending grow?",
+        "pt": "Como a oração ganhou um novo final?"
+      },
+      "references": [
+        "naming-the-child",
+        "a-nearly-familiar-ending"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "Some texts end by naming Jesus Christ and saying Amen.",
+        "pt": "Alguns textos terminam com o nome de Jesus Cristo e amém."
+      },
+      "afterLead": {
+        "en": "Savonarola’s printed prayer asks for help at the hour of death.",
+        "pt": "A oração impressa de Savonarola pede ajuda na hora da morte."
+      }
+    },
+    {
+      "title": {
+        "en": "Whose hour of death?",
+        "pt": "A hora da morte de quem?"
+      },
+      "references": [
+        "a-nearly-familiar-ending",
+        "the-roman-breviary"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "Savonarola’s printed form omits nostrae, meaning “our”.",
+        "pt": "A versão de Savonarola omite nostrae, que significa “nossa”."
+      },
+      "afterLead": {
+        "en": "The Roman Breviary adopts the fuller prayer with “our death”.",
+        "pt": "O Breviário Romano adota a forma completa com “nossa morte”."
+      }
+    }
+  ],
+  "rosary": [
+    {
+      "title": {
+        "en": "What did people count?",
+        "pt": "O que os fiéis contavam?"
+      },
+      "references": [
+        "counting-greetings",
+        "fifty-scenes"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "Medieval accounts describe sets of 50 or 150 Marian greetings.",
+        "pt": "Relatos medievais descrevem séries de 50 ou 150 saudações a Maria."
+      },
+      "afterLead": {
+        "en": "Dominic of Prussia added 50 short scenes from the life of Jesus.",
+        "pt": "Domingos da Prússia acrescentou 50 cenas breves da vida de Jesus."
+      }
+    },
+    {
+      "title": {
+        "en": "What did popes ask people to pray?",
+        "pt": "O que os papas pediram aos fiéis?"
+      },
+      "references": [
+        "an-established-practice-wins-papal-support",
+        "an-appeal-for-the-church"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "Pius V endorsed 150 Hail Marys in decades with meditation.",
+        "pt": "Pio V apoiou a prática de 150 ave-marias em dezenas com meditação."
+      },
+      "afterLead": {
+        "en": "For a month, Leo XIII asked parishes for five decades and a litany daily.",
+        "pt": "Por um mês, Leão XIII pediu às paróquias cinco dezenas e uma ladainha por dia."
+      }
+    },
+    {
+      "title": {
+        "en": "Which mysteries joined the Rosary?",
+        "pt": "Quais mistérios passaram a integrar o rosário?"
+      },
+      "references": [
+        "an-established-practice-wins-papal-support",
+        "the-mysteries-of-light"
+      ],
+      "kind": "change",
+      "beforeLead": {
+        "en": "The traditional cycle contained three sets of mysteries.",
+        "pt": "O ciclo tradicional tinha três grupos de mistérios."
+      },
+      "afterLead": {
+        "en": "John Paul II proposed a fourth, optional set on Jesus’ public ministry.",
+        "pt": "João Paulo II propôs um quarto grupo opcional sobre a vida pública de Jesus."
+      },
+      "beforeDate": {
+        "en": "Traditional cycle",
+        "pt": "Ciclo tradicional"
+      },
+      "afterDate": {
+        "en": "2002",
+        "pt": "2002"
+      }
+    }
+  ],
+  "angelus": [
+    {
+      "title": {
+        "en": "When did the bells ring?",
+        "pt": "Quando tocavam os sinos?"
+      },
+      "references": [
+        "a-bell-at-dusk",
+        "noon-on-fridays"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "Evening prayer and a morning signal are both recorded.",
+        "pt": "Há registros da oração da tarde e de um toque pela manhã."
+      },
+      "afterLead": {
+        "en": "Prague and Mainz record a Friday bell at noon.",
+        "pt": "Praga e Mainz registram um toque ao meio-dia de sexta-feira."
+      }
+    },
+    {
+      "title": {
+        "en": "How did the dialogue end?",
+        "pt": "Como terminava o diálogo?"
+      },
+      "references": [
+        "a-dialogue-takes-shape"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "A Venetian catechism prints the three verses.",
+        "pt": "Um catecismo de Veneza traz os três versículos."
+      },
+      "afterLead": {
+        "en": "A fuller form includes a closing prayer.",
+        "pt": "Uma versão mais extensa traz uma oração final."
+      },
+      "beforeDate": {
+        "en": "1560",
+        "pt": "1560"
+      },
+      "afterDate": {
+        "en": "1612",
+        "pt": "1612"
+      }
+    },
+    {
+      "title": {
+        "en": "When does the Easter greeting replace the Angelus?",
+        "pt": "Quando a saudação pascal substitui o Ângelus?"
+      },
+      "references": [
+        "a-different-easter-greeting",
+        "prayer-in-a-changing-day"
+      ],
+      "kind": "change",
+      "beforeLead": {
+        "en": "The Angelus recalls the announcement to Mary.",
+        "pt": "O Ângelus recorda o anúncio a Maria."
+      },
+      "afterLead": {
+        "en": "Benedict XIV prescribed the Regina caeli during Eastertide.",
+        "pt": "Bento XIV prescreveu a Regina caeli durante o tempo pascal."
+      },
+      "beforeDate": {
+        "en": "Usual practice",
+        "pt": "Prática habitual"
+      },
+      "afterDate": {
+        "en": "1742",
+        "pt": "1742"
+      }
+    }
+  ],
+  "memorare": [
+    {
+      "title": {
+        "en": "Was the Memorare a separate prayer?",
+        "pt": "O Lembrai-vos era uma oração independente?"
+      },
+      "references": [
+        "a-passage-within-a-prayer",
+        "the-words-in-print"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "The petition appears inside a longer prayer.",
+        "pt": "A súplica aparece dentro de uma oração mais longa."
+      },
+      "afterLead": {
+        "en": "Verepaeus still prints it within Ad sanctitatis tuae pedes.",
+        "pt": "Verepaeus ainda a publica em Ad sanctitatis tuae pedes."
+      }
+    },
+    {
+      "title": {
+        "en": "How did the prayer spread?",
+        "pt": "Como se difundiu a oração?"
+      },
+      "references": [
+        "prayer-leaflets-in-prisons",
+        "an-indulgence-for-recitation"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "Claude Bernard distributed leaflets in several languages to prisoners.",
+        "pt": "Claude Bernard distribuiu folhetos em várias línguas aos presos."
+      },
+      "afterLead": {
+        "en": "Pius IX granted an indulgence for recitation with a contrite heart.",
+        "pt": "Pio IX concedeu indulgência a quem a rezasse de coração contrito."
+      }
+    },
+    {
+      "title": {
+        "en": "How does the first word translate?",
+        "pt": "Como se traduz a primeira palavra?"
+      },
+      "references": [
+        "a-prayer-in-translation"
+      ],
+      "kind": "parallel",
+      "beforeLead": {
+        "en": "Memorare",
+        "pt": "Memorare"
+      },
+      "afterLead": {
+        "en": "“Remember” · “Lembrai-vos”",
+        "pt": "“Remember” · “Lembrai-vos”"
+      },
+      "beforeDate": {
+        "en": "Latin",
+        "pt": "Latim"
+      },
+      "afterDate": {
+        "en": "Compendium · 2005",
+        "pt": "Compêndio · 2005"
+      }
+    }
+  ],
+  "michael": [
+    {
+      "title": {
+        "en": "Was Michael in the original list?",
+        "pt": "Miguel estava na lista inicial?"
+      },
+      "references": [
+        "the-first-list-of-prayers",
+        "a-new-appeal-for-protection"
+      ],
+      "kind": "change",
+      "beforeLead": {
+        "en": "The decree listing prayers after Low Mass does not name Michael.",
+        "pt": "O decreto das orações após a missa rezada não cita Miguel."
+      },
+      "afterLead": {
+        "en": "The prayer asking Michael to defend worshippers in battle was added around this time.",
+        "pt": "A oração que pede a Miguel proteção no combate foi acrescentada por volta dessa época."
+      }
+    },
+    {
+      "title": {
+        "en": "Was the prayer required?",
+        "pt": "Era obrigatório rezar?"
+      },
+      "references": [
+        "a-new-appeal-for-protection",
+        "the-obligation-ends"
+      ],
+      "kind": "change",
+      "beforeLead": {
+        "en": "The prayer was part of the prescribed prayers after Low Mass.",
+        "pt": "A oração fazia parte das preces prescritas após a missa rezada."
+      },
+      "afterLead": {
+        "en": "The obligation ended. Private recitation continued.",
+        "pt": "A obrigação acabou. A oração particular continuou."
+      },
+      "beforeDate": {
+        "en": "Leonine prayers",
+        "pt": "Preces leoninas"
+      },
+      "afterDate": {
+        "en": "7 Mar 1965",
+        "pt": "7 mar. 1965"
+      }
+    },
+    {
+      "title": {
+        "en": "How did the invitation change?",
+        "pt": "Como mudou o convite?"
+      },
+      "references": [
+        "an-invitation-to-keep-praying",
+        "a-month-of-prayer-for-the-church"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "John Paul II encouraged continued use after the obligation ended.",
+        "pt": "João Paulo II incentivou o uso após o fim da obrigação."
+      },
+      "afterLead": {
+        "en": "Francis invited Catholics to end the Rosary with two prayers, including this one, that October.",
+        "pt": "Francisco convidou os fiéis a concluir o rosário daquele outubro com duas orações, entre elas esta."
+      }
+    }
+  ],
+  "preaching": [
+    {
+      "title": {
+        "en": "Who explained the reading?",
+        "pt": "Quem explicava a leitura?"
+      },
+      "references": [
+        "explaining-the-torah-in-public",
+        "who-speaks-after-the-reading"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "Nehemiah depicts Levites helping listeners understand the Law.",
+        "pt": "Neemias descreve levitas ajudando o povo a entender a Lei."
+      },
+      "afterLead": {
+        "en": "Luke portrays Jesus reading Isaiah and addressing the synagogue in Nazareth.",
+        "pt": "Lucas descreve Jesus lendo Isaías e falando na sinagoga de Nazaré."
+      },
+      "beforeDate": {
+        "en": "Nehemiah 8",
+        "pt": "Neemias 8"
+      },
+      "afterDate": {
+        "en": "Luke 4",
+        "pt": "Lucas 4"
+      }
+    },
+    {
+      "title": {
+        "en": "Who spoke after the reader?",
+        "pt": "Quem falava após o leitor?"
+      },
+      "references": [
+        "who-speaks-after-the-reading",
+        "a-christian-sunday-gathering"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "In Acts, synagogue leaders invite Paul and his companions to speak.",
+        "pt": "Em Atos, os dirigentes da sinagoga convidam Paulo e seus companheiros a falar."
+      },
+      "afterLead": {
+        "en": "Justin describes the person presiding at a Christian Sunday gathering urging listeners to act.",
+        "pt": "Justino descreve o presidente da reunião cristã de domingo convidando os ouvintes a agir."
+      }
+    },
+    {
+      "title": {
+        "en": "How did preachers use Scripture?",
+        "pt": "Como os pregadores usavam as Escrituras?"
+      },
+      "references": [
+        "a-christian-sunday-gathering",
+        "origen-explains-scripture-verse-by-verse"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "Justin describes an appeal to imitate the examples just read.",
+        "pt": "Justino relata um convite a imitar os exemplos da leitura."
+      },
+      "afterLead": {
+        "en": "Origen guides listeners through a passage verse by verse, exploring several meanings.",
+        "pt": "Orígenes explica o trecho versículo por versículo e explora vários sentidos."
+      }
+    },
+    {
+      "title": {
+        "en": "How did sermons reach a wider audience?",
+        "pt": "Como os sermões chegavam a mais pessoas?"
+      },
+      "references": [
+        "origen-explains-scripture-verse-by-verse",
+        "from-the-pulpit-to-the-page"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "Origen explained Scripture to listeners in Caesarea.",
+        "pt": "Orígenes explicava as Escrituras aos ouvintes em Cesareia."
+      },
+      "afterLead": {
+        "en": "Scribes recorded Augustine’s sermons as he spoke. Other preachers received copies.",
+        "pt": "Escribas anotavam os sermões de Agostinho enquanto ele falava. Outros pregadores recebiam cópias."
+      }
+    },
+    {
+      "title": {
+        "en": "How could people follow an unfamiliar language?",
+        "pt": "Como acompanhar uma língua desconhecida?"
+      },
+      "references": [
+        "interpreters-in-jerusalem",
+        "preaching-in-local-languages"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "In Jerusalem a priest interpreted the bishop’s Greek into Syriac.",
+        "pt": "Em Jerusalém, um padre traduzia para o siríaco o grego do bispo."
+      },
+      "afterLead": {
+        "en": "The Council of Tours asked bishops to make homilies available in local Romance or Germanic speech.",
+        "pt": "O Concílio de Tours pediu homilias nas línguas românicas ou germânicas locais."
+      }
+    },
+    {
+      "title": {
+        "en": "How could a bishop reach a whole diocese?",
+        "pt": "Como o bispo alcançava a diocese inteira?"
+      },
+      "references": [
+        "preaching-in-local-languages",
+        "bishops-share-the-work-of-preaching"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "Tours addressed language barriers.",
+        "pt": "Tours tratou das barreiras de idioma."
+      },
+      "afterLead": {
+        "en": "Lateran IV asked bishops to appoint and support other preachers where necessary.",
+        "pt": "Latrão IV pediu que os bispos nomeassem e sustentassem outros pregadores quando necessário."
+      }
+    },
+    {
+      "title": {
+        "en": "When did the homily become part of the liturgy?",
+        "pt": "Quando a homilia foi reconhecida como parte da liturgia?"
+      },
+      "references": [
+        "trent-and-the-language-of-instruction",
+        "vatican-ii-places-the-homily-within-the-liturgy"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "Trent asked pastors to explain the readings frequently during Mass.",
+        "pt": "Trento pediu aos párocos que explicassem com frequência as leituras durante a missa."
+      },
+      "afterLead": {
+        "en": "Vatican II explicitly included the homily in the liturgy and called for it on Sundays and holy days, with limited exceptions.",
+        "pt": "O Vaticano II incluiu expressamente a homilia na liturgia e a pediu aos domingos e dias santos, com exceções restritas."
+      }
+    },
+    {
+      "title": {
+        "en": "Who may preach at Mass?",
+        "pt": "Quem pode fazer a homilia na missa?"
+      },
+      "references": [
+        "who-may-give-the-homily",
+        "from-the-day-s-readings-to-daily-life"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "The Latin code reserves the homily to priests and deacons.",
+        "pt": "O código latino reserva a homilia aos padres e diáconos."
+      },
+      "afterLead": {
+        "en": "The celebrant normally preaches. He can ask a concelebrant or, when appropriate, a deacon.",
+        "pt": "Em geral o celebrante prega. Ele pode pedir a um concelebrante ou, quando oportuno, a um diácono."
+      }
+    }
+  ],
+  "origins": [
+    {
+      "title": {
+        "en": "How did the Torah reach Greek readers?",
+        "pt": "Como a Torá chegou aos leitores de grego?"
+      },
+      "references": [
+        "origins",
+        "septuagint"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "Writers and editors assembled the Hebrew Scriptures over centuries.",
+        "pt": "Autores e editores reuniram as Escrituras hebraicas ao longo de séculos."
+      },
+      "afterLead": {
+        "en": "Jewish translators began with the Torah. Other books followed in Greek.",
+        "pt": "Tradutores judeus começaram pela Torá. Outros livros ganharam versões gregas depois."
+      },
+      "topic": "texts"
+    },
+    {
+      "title": {
+        "en": "Which came first, the letters or the Gospels?",
+        "pt": "O que veio primeiro, as cartas ou os Evangelhos?"
+      },
+      "references": [
+        "greek"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "Paul wrote in Greek to early Christian communities.",
+        "pt": "Paulo escreveu em grego às primeiras comunidades cristãs."
+      },
+      "afterLead": {
+        "en": "Mark’s Gospel is usually dated about two decades later.",
+        "pt": "O Evangelho de Marcos costuma ser datado de cerca de duas décadas depois."
+      },
+      "beforeDate": {
+        "en": "50s CE",
+        "pt": "Década de 50 d.C."
+      },
+      "afterDate": {
+        "en": "c. 70 CE",
+        "pt": "c. 70 d.C."
+      },
+      "topic": "texts"
+    },
+    {
+      "title": {
+        "en": "How much of the New Testament survives?",
+        "pt": "Quanto do Novo Testamento sobreviveu?"
+      },
+      "references": [
+        "witnesses"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "The Rylands fragment preserves part of John. Its date is uncertain.",
+        "pt": "O fragmento Rylands preserva parte de João. A data é incerta."
+      },
+      "afterLead": {
+        "en": "Codex Sinaiticus preserves the whole New Testament with corrections by several hands.",
+        "pt": "O Códice Sinaítico preserva todo o Novo Testamento com correções de várias mãos."
+      },
+      "beforeDate": {
+        "en": "Possibly 2nd century",
+        "pt": "Talvez século II"
+      },
+      "afterDate": {
+        "en": "4th century",
+        "pt": "Século IV"
+      },
+      "topic": "texts"
+    },
+    {
+      "title": {
+        "en": "What did Jerome translate from?",
+        "pt": "De que línguas Jerônimo traduziu?"
+      },
+      "references": [
+        "vulgate"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "Damasus asked Jerome to revise the Latin text. He checked the Gospels against Greek.",
+        "pt": "Dâmaso pediu a Jerônimo uma revisão latina. Ele confrontou os Evangelhos com o grego."
+      },
+      "afterLead": {
+        "en": "Jerome also translated from Hebrew. The Vulgate includes other translators’ work.",
+        "pt": "Jerônimo também traduziu do hebraico. A Vulgata inclui o trabalho de outros tradutores."
+      },
+      "beforeDate": {
+        "en": "From 382",
+        "pt": "A partir de 382"
+      },
+      "afterDate": {
+        "en": "Later work",
+        "pt": "Trabalho posterior"
+      },
+      "topic": "texts"
+    },
+    {
+      "title": {
+        "en": "Which text lay behind the English New Testament?",
+        "pt": "Qual texto serviu de base para o Novo Testamento em inglês?"
+      },
+      "references": [
+        "wycliffe",
+        "tyndale"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "The Wycliffite translators worked from the Latin Vulgate.",
+        "pt": "Os tradutores ligados a Wycliffe partiram da Vulgata latina."
+      },
+      "afterLead": {
+        "en": "Tyndale translated from Greek.",
+        "pt": "Tyndale traduziu do grego."
+      },
+      "topic": "editions"
+    },
+    {
+      "title": {
+        "en": "What appeared alongside the verses?",
+        "pt": "O que acompanhava os versículos?"
+      },
+      "references": [
+        "tyndale",
+        "geneva"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "Tyndale published a complete English New Testament.",
+        "pt": "Tyndale publicou um Novo Testamento completo em inglês."
+      },
+      "afterLead": {
+        "en": "The Geneva Bible supplied historical, geographical and moral notes alongside the biblical text.",
+        "pt": "A Bíblia de Genebra trazia notas históricas, geográficas e morais junto ao texto."
+      },
+      "topic": "editions"
+    },
+    {
+      "title": {
+        "en": "Did English translators use the same sources?",
+        "pt": "Os tradutores ingleses usaram as mesmas fontes?"
+      },
+      "references": [
+        "douay",
+        "kjv"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "The Catholic Douay–Rheims translators worked from the Vulgate.",
+        "pt": "Os tradutores católicos da Douay–Rheims partiram da Vulgata."
+      },
+      "afterLead": {
+        "en": "The King James revisers consulted earlier English Bibles and Beza’s Greek editions.",
+        "pt": "Os revisores da King James consultaram Bíblias inglesas anteriores e as edições gregas de Beza."
+      },
+      "topic": "editions"
+    },
+    {
+      "title": {
+        "en": "When did the printed Greek text acquire its familiar name?",
+        "pt": "Quando o texto grego impresso ganhou seu nome conhecido?"
+      },
+      "references": [
+        "tr"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "Erasmus printed his Greek New Testament.",
+        "pt": "Erasmo publicou seu Novo Testamento grego."
+      },
+      "afterLead": {
+        "en": "An Elzevir preface gave this family of editions the name Textus Receptus.",
+        "pt": "Um prefácio dos Elzevir deu a essa família de edições o nome Textus Receptus."
+      },
+      "beforeDate": {
+        "en": "1516",
+        "pt": "1516"
+      },
+      "afterDate": {
+        "en": "1633",
+        "pt": "1633"
+      },
+      "topic": "texts"
+    },
+    {
+      "title": {
+        "en": "How much could readers find in Portuguese?",
+        "pt": "Quanto já se podia ler em português?"
+      },
+      "references": [
+        "porto",
+        "almeida"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "A Porto printer published Gospel and Epistle selections with explanations.",
+        "pt": "Um impressor do Porto publicou trechos dos Evangelhos e das Epístolas com explicações."
+      },
+      "afterLead": {
+        "en": "Almeida’s complete New Testament appeared in print. Both Testaments were available by 1753.",
+        "pt": "O Novo Testamento completo de Almeida saiu impresso. Em 1753 já se dispunha dos dois Testamentos."
+      },
+      "beforeDate": {
+        "en": "1497",
+        "pt": "1497"
+      },
+      "afterDate": {
+        "en": "1681–1753",
+        "pt": "1681–1753"
+      },
+      "topic": "editions"
+    },
+    {
+      "title": {
+        "en": "What changed beneath the English wording?",
+        "pt": "O que mudou na base do texto inglês?"
+      },
+      "references": [
+        "kjv",
+        "rv"
+      ],
+      "kind": "change",
+      "beforeLead": {
+        "en": "The King James translators drew on Beza’s Greek New Testament.",
+        "pt": "Os tradutores da King James recorreram ao Novo Testamento grego de Beza."
+      },
+      "afterLead": {
+        "en": "The Revised Version used newer critical editions. A change in English can reflect a different Greek reading.",
+        "pt": "A Revised Version usou edições críticas mais recentes. Uma mudança em inglês pode refletir outra leitura grega."
+      },
+      "topic": "revisions"
+    },
+    {
+      "title": {
+        "en": "What did the American revisers emphasize?",
+        "pt": "O que os revisores americanos priorizaram?"
+      },
+      "references": [
+        "rv",
+        "asv"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "British and American revisers worked on the Revised Version.",
+        "pt": "Revisores britânicos e americanos trabalharam na Revised Version."
+      },
+      "afterLead": {
+        "en": "The American edition sought greater consistency when translating repeated Greek words.",
+        "pt": "A edição americana buscou mais consistência ao traduzir palavras gregas repetidas."
+      },
+      "topic": "revisions"
+    },
+    {
+      "title": {
+        "en": "Why revise the NIV?",
+        "pt": "Por que revisar a NIV?"
+      },
+      "references": [
+        "niv"
+      ],
+      "kind": "change",
+      "beforeLead": {
+        "en": "The complete translation appeared in print.",
+        "pt": "A tradução completa foi publicada."
+      },
+      "afterLead": {
+        "en": "Revisers considered changes in English usage and new research.",
+        "pt": "As revisões consideraram mudanças no uso do inglês e novas pesquisas."
+      },
+      "beforeDate": {
+        "en": "1978",
+        "pt": "1978"
+      },
+      "afterDate": {
+        "en": "1984 & 2011",
+        "pt": "1984 e 2011"
+      },
+      "topic": "revisions"
+    },
+    {
+      "title": {
+        "en": "How did a Brazilian revision address the reader?",
+        "pt": "Como uma revisão brasileira se dirigiu ao leitor?"
+      },
+      "references": [
+        "almeida",
+        "brazil"
+      ],
+      "kind": "change",
+      "beforeLead": {
+        "en": "Almeida Revista e Atualizada · “tu” and “vós”",
+        "pt": "Almeida Revista e Atualizada · “tu” e “vós”"
+      },
+      "afterLead": {
+        "en": "Nova Almeida Atualizada · “você” and “vocês”, with exceptions in prayers and Psalms.",
+        "pt": "Nova Almeida Atualizada · “você” e “vocês”, com exceções em orações e salmos."
+      },
+      "beforeDate": {
+        "en": "Earlier edition",
+        "pt": "Edição anterior"
+      },
+      "afterDate": {
+        "en": "2017",
+        "pt": "2017"
+      },
+      "topic": "revisions"
+    },
+    {
+      "title": {
+        "en": "What changed in the World English Bible?",
+        "pt": "O que mudou na World English Bible?"
+      },
+      "references": [
+        "asv",
+        "web"
+      ],
+      "kind": "change",
+      "beforeLead": {
+        "en": "The American Standard Version supplied the base text.",
+        "pt": "A American Standard Version forneceu o texto de partida."
+      },
+      "afterLead": {
+        "en": "The editors modernized the language and adopted some Byzantine majority readings.",
+        "pt": "Os editores atualizaram a linguagem e adotaram algumas leituras majoritárias bizantinas."
+      },
+      "topic": "revisions"
+    },
+    {
+      "title": {
+        "en": "What could the Dead Sea Scrolls change?",
+        "pt": "O que os Manuscritos do Mar Morto podiam mudar?"
+      },
+      "references": [
+        "scrolls",
+        "nrsv"
+      ],
+      "kind": "records",
+      "beforeLead": {
+        "en": "The Qumran caves preserved many copies, including 35 manuscripts of Psalms.",
+        "pt": "As cavernas de Qumran preservaram muitas cópias, inclusive 35 manuscritos dos Salmos."
+      },
+      "afterLead": {
+        "en": "The NRSV editors reconsidered readings in light of ancient witnesses, including these scrolls.",
+        "pt": "Os revisores da NRSV reconsideraram leituras à luz de testemunhos antigos, inclusive esses manuscritos."
+      },
+      "beforeDate": {
+        "en": "c. 250 BCE–68 CE",
+        "pt": "c. 250 a.C.–68 d.C."
+      },
+      "afterDate": {
+        "en": "2021",
+        "pt": "2021"
+      },
+      "topic": "revisions"
+    }
+  ]
+}

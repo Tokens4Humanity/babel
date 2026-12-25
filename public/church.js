@@ -21,9 +21,10 @@ const Church = (() => {
       all.map((p) => [p.id, tr(p.name)]),
       r.id,
     )}
+ <details class="prayer-context"><summary>${T("Origins, authorship and purpose", "Origem, autoria e finalidade")}</summary>
  <div class="prayer-origin"><div><h3>${T("Earliest evidence", "Primeiros registros")}</h3><p>${tr(r.origin)}</p></div><div><h3>${T("Authorship", "Autoria")}</h3><p>${tr(r.author)}</p></div><div><h3>${T("Why it was used", "Por que se rezava")}</h3><p>${tr(r.purpose)}</p></div></div>
- ${citations(r)}
- <h2>${T("How it changed", "Como mudou")}</h2>${Liturgy.events(r.events)}
+ ${refs(r.sources)}</details>
+ ${Timeline.archive(r.id, r.events)}
  ${profile("language")}<a href="#church/curia">${T("Explore the Roman Curia", "Explorar a Cúria Romana")} →</a></section>`;
   }
   function photo(key, name, wide = false) {
@@ -153,76 +154,18 @@ const Church = (() => {
 
   function historyView() {
     const topics = {
-      all: T("All topics", "Todos os temas"),
       bishops: T("Local bishops", "Bispos locais"),
       pope: T("Papal authority", "Autoridade papal"),
       east: T("East & West", "Oriente e Ocidente"),
       missions: T("Missions & empire", "Missões e império"),
       participation: T("Participation", "Participação"),
     };
-    const topic = route()[1];
-    return `<div class="history-tools">
-      <select id="history-topic" aria-label="${T("Topic", "Tema")}">${Object.entries(
-        topics,
-      )
-        .map(
-          ([id, label]) =>
-            `<option value="${id}" ${topic === id ? "selected" : ""}>${label}</option>`,
-        )
-        .join("")}</select>
-      <select id="history-order" aria-label="${T("Sort by later date", "Ordem pela data mais recente de cada par")}"><option value="old">${T("Oldest first", "Mais antigos")}</option><option value="new" ${route()[2] === "new" ? "selected" : ""}>${T("Newest first", "Mais recentes")}</option></select>
-    </div><div id="church-timeline"></div>`;
-  }
-  function comparison(e) {
-    const labels = e.contrast
-      ? [
-          T("Earlier account", "Registro anterior"),
-          T("Later account", "Registro posterior"),
-        ]
-      : [T("Before", "Antes"), T("After", "Depois")];
-    const branch = {
-      curia: T("Roman Curia", "Cúria Romana"),
-      counsel: T("Advisory bodies", "Órgãos consultivos"),
-      cardinals: T("College of Cardinals", "Colégio Cardinalício"),
-      east: T("Eastern Churches", "Igrejas orientais"),
-    }[e.chart];
-    return `<article class="church-change" id="change-${e.id}">
-      <h2>${tr(e.title)}</h2>
-      <div class="then-now">${["before", "after"]
-        .map(
-          (side, i) => `<div class="stage">
-        <div class="moment">${labels[i]} · ${tr(e[side + "Date"])}</div>
-        <h3>${tr(e[side + "Lead"])}</h3>
-        <p>${tr(e[side])}</p>
-      </div>`,
-        )
-        .join("")}</div>
-      <details><summary>${T("Evidence and sources", "Evidências e fontes")}</summary><p>${tr(e.text)}</p>${refs(e.sources)}
-        ${branch ? `<a class="today" href="#church/chart/${e.chart}">${T("In today’s chart", "No organograma atual")} · ${branch} →</a>` : ""}
-      </details>
-    </article>`;
-  }
-  function bindHistory() {
-    const topic = $("#history-topic"),
-      order = $("#history-order");
-    function show() {
-      const pairs = records("history").filter(
-        (e) => topic.value === "all" || e.topic === topic.value,
-      );
-      if (order.value === "new") pairs.reverse();
-      $("#church-timeline").innerHTML = pairs.map(comparison).join("");
-    }
-    topic.onchange = order.onchange = () => {
-      const suffix =
-        order.value === "new"
-          ? "/" + topic.value + "/new"
-          : topic.value === "all"
-            ? ""
-            : "/" + topic.value;
-      history.replaceState(history.state, "", "#church/history" + suffix);
-      show();
-    };
-    show();
+    return Timeline.sequence(
+      records("history"),
+      topics,
+      Timeline.article,
+      "#church/history",
+    );
   }
 
   function html() {
@@ -284,7 +227,6 @@ const Church = (() => {
   }
   function bind() {
     if ($("#organization")) return Organization.bind();
-    if ($("#church-timeline")) return bindHistory();
     const input = $("#directory");
     if (!input) return;
     const [view, id] = route(),

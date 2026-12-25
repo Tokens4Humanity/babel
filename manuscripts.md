@@ -893,6 +893,10 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
 [gen.1.1](https://hermeneutics.stackexchange.com/questions/8331) · [user2910](https://hermeneutics.stackexchange.com/a/8336) (CC BY-SA 3.0) · [user862](https://hermeneutics.stackexchange.com/a/8337) (CC BY-SA 3.0)
 
+## Historical comparisons
+
+[Comparison method](CONTRIBUTING.md#compare-historical-records) · [Bible origins, prayers and preaching](data/history-pairs.json) · [Institutional history](data/church-history.json) · [Mass responses](data/mass-comparisons.json) · [Book witnesses](data/book-evidence.json)
+
 ## Church and prayers
 
 [Coverage, dated appointments and rights](docs/CHURCH.md) · [Worldwide index](data/church-atlas.json) · [Extraction](scripts/atlas.py) · [Wikipedia contributors, adapted under CC BY-SA 4.0](https://en.wikipedia.org/w/index.php?title=List_of_Catholic_dioceses&oldid=1390504464)
@@ -2944,6 +2948,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [data/evidence.json](data/evidence.json)
 - [data/folios.json](data/folios.json)
 - [data/glosses.json](data/glosses.json)
+- [data/history-pairs.json](data/history-pairs.json)
 - [data/homily.json](data/homily.json)
 - [data/inputs.json](data/inputs.json)
 - [data/interpretations.json](data/interpretations.json)
@@ -3003,6 +3008,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [tests/player.cjs](tests/player.cjs)
 - [tests/speech.mjs](tests/speech.mjs)
 - [tests/theme.cjs](tests/theme.cjs)
+- [tests/timelines.cjs](tests/timelines.cjs)
 - [tests/video.mjs](tests/video.mjs)
 - [tests/voices.py](tests/voices.py)
 

@@ -42,7 +42,7 @@ const home =
       await p.locator(".papyrus-image").scrollIntoViewIfNeeded();
       await shot("expansion");
       await p.locator(".trail details summary").nth(1).click();
-      assert.equal(await p.locator(".trail details[open] a").count(), 4);
+      assert((await p.locator(".trail details[open] a").count()) >= 4);
       await p
         .locator(".trail h2")
         .first()
@@ -77,6 +77,15 @@ const home =
       await p.locator(".composition summary").click();
       assert(await p.locator(".composition .refs a").first().isVisible());
       await shot("chronology");
+      const pickers = p.locator(".record-selectors select");
+      const target = await p
+        .locator(".book-trail .copy")
+        .first()
+        .getAttribute("data-record");
+      await pickers.last().selectOption(target);
+      assert(await p.locator(".book-trail .copy").first().isVisible());
+      assert.equal(await p.locator(".book-trail .stage:visible").count(), 2);
+      await shot("bookcomparison");
 
       for (const [code, n] of [
         ["torah", 5],

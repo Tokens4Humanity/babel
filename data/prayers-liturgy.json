@@ -50,7 +50,8 @@
             "url": "https://bible.usccb.org/bible/luke/11",
             "title": "NABRE · Luke 11:1–4"
           }
-        ]
+        ],
+        "id": "debts-and-sins"
       },
       {
         "date": {
@@ -74,7 +75,8 @@
             "url": "https://www.saet.ac.uk/Christianity/TheLordsPrayer",
             "title": "St Andrews Encyclopaedia of Theology · The Lord’s Prayer, §§2.3–2.4 and Eucharistic use"
           }
-        ]
+        ],
+        "id": "three-times-a-day"
       },
       {
         "date": {
@@ -102,7 +104,8 @@
             "url": "https://ccdl.claremont.edu/digital/api/collection/cce/id/176/download#page=1",
             "title": "The Coptic Encyclopedia · Apostolic Constitutions, pp. 179b–180a"
           }
-        ]
+        ],
+        "id": "before-communion"
       },
       {
         "date": {
@@ -126,7 +129,8 @@
             "url": "https://www.saet.ac.uk/Christianity/TheLordsPrayer",
             "title": "St Andrews Encyclopaedia of Theology · The Lord’s Prayer, §§2.3–2.4 and Eucharistic use"
           }
-        ]
+        ],
+        "id": "who-speaks-in-rome"
       },
       {
         "date": {
@@ -150,7 +154,8 @@
             "url": "https://www.vaticannews.va/pt/igreja/news/2017-11/bispos-franceses-propoem-nova-versao-do--pai-nosso-.html",
             "title": "Vatican News · Bispos franceses propõem nova versão do Pai-Nosso"
           }
-        ]
+        ],
+        "id": "a-new-french-petition"
       }
     ]
   },
@@ -213,7 +218,8 @@
             "url": "https://ccdl.claremont.edu/digital/api/collection/cce/id/175/download#page=1",
             "title": "The Coptic Encyclopedia · Apostles’ Creed, pp. 178b–179a"
           }
-        ]
+        ],
+        "id": "a-greek-witness-in-a-letter"
       },
       {
         "date": {
@@ -237,7 +243,8 @@
             "url": "https://www.fourthcentury.com/the-apostles-creed/",
             "title": "Fourth Century Christianity · The Apostles’ Creed, Greek and Latin witnesses"
           }
-        ]
+        ],
+        "id": "a-local-difference"
       },
       {
         "date": {
@@ -261,7 +268,8 @@
             "url": "https://www.fourthcentury.com/the-apostles-creed/",
             "title": "Fourth Century Christianity · The Apostles’ Creed, Greek and Latin witnesses"
           }
-        ]
+        ],
+        "id": "the-longer-western-form"
       },
       {
         "date": {
@@ -281,7 +289,8 @@
             "url": "https://www.churchofengland.org/liturgy/book-of-common-prayer/order-morning-prayer",
             "title": "Church of England · Book of Common Prayer 1662, Morning Prayer, after the canticles"
           }
-        ]
+        ],
+        "id": "shared-morning-prayer"
       }
     ]
   },
@@ -336,7 +345,8 @@
             "url": "https://www.usccb.org/resources/filioque-a-church-dividing-issue.pdf",
             "title": "North American Orthodox–Catholic Theological Consultation · The Filioque, §II, 2003"
           }
-        ]
+        ],
+        "id": "a-term-for-equality"
       },
       {
         "date": {
@@ -356,7 +366,8 @@
             "url": "https://www.usccb.org/resources/filioque-a-church-dividing-issue.pdf",
             "title": "North American Orthodox–Catholic Theological Consultation · The Filioque, §II, 2003"
           }
-        ]
+        ],
+        "id": "a-fuller-account-of-the-spirit"
       },
       {
         "date": {
@@ -376,7 +387,8 @@
             "url": "https://www.usccb.org/resources/filioque-a-church-dividing-issue.pdf",
             "title": "North American Orthodox–Catholic Theological Consultation · The Filioque, §II, 2003"
           }
-        ]
+        ],
+        "id": "a-place-in-the-eucharist"
       },
       {
         "date": {
@@ -396,7 +408,8 @@
             "url": "https://www.usccb.org/resources/filioque-a-church-dividing-issue.pdf",
             "title": "North American Orthodox–Catholic Theological Consultation · The Filioque, §II, 2003"
           }
-        ]
+        ],
+        "id": "a-disputed-latin-addition"
       },
       {
         "date": {
@@ -420,7 +433,8 @@
             "url": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-foreword",
             "title": "USCCB · Foreword to the U.S. edition, 27 November 2011"
           }
-        ]
+        ],
+        "id": "from-greek-through-latin-to-english"
       }
     ]
   },
@@ -479,7 +493,8 @@
             "url": "https://www.newadvent.org/cathen/06583a.htm",
             "title": "Catholic Encyclopedia · Gloria in Excelsis Deo, early witnesses and Roman use"
           }
-        ]
+        ],
+        "id": "morning-prayer-in-greek"
       },
       {
         "date": {
@@ -503,7 +518,8 @@
             "url": "https://www.newadvent.org/cathen/06583a.htm",
             "title": "Catholic Encyclopedia · Gloria in Excelsis Deo, early witnesses and Roman use"
           }
-        ]
+        ],
+        "id": "an-early-roman-permission"
       },
       {
         "date": {
@@ -527,7 +543,8 @@
             "url": "https://theo-logos.pl/server/api/core/bitstreams/d237d626-1511-40d6-8600-35085f085487/content#page=5",
             "title": "Jacek Nowak · Liturgia w Liber Pontificalis, §1.3, Liturgia Sacra 28 (2021)"
           }
-        ]
+        ],
+        "id": "priests-also-lead-the-hymn"
       },
       {
         "date": {
@@ -551,7 +568,8 @@
             "url": "https://www.churchofengland.org/liturgy/book-of-common-prayer/lords-supper-or-holy-communion",
             "title": "Church of England · Book of Common Prayer 1662, Holy Communion, after reception"
           }
-        ]
+        ],
+        "id": "two-positions-in-english-worship"
       },
       {
         "date": {
@@ -575,7 +593,8 @@
             "url": "https://www.usccb.org/prayer-and-worship/the-mass/general-instruction-of-the-roman-missal/girm-foreword",
             "title": "USCCB · Foreword to the U.S. edition, 27 November 2011"
           }
-        ]
+        ],
+        "id": "a-longer-succession-of-verbs"
       }
     ]
   },
@@ -630,7 +649,8 @@
             "url": "https://www.newadvent.org/cathen/04222a.htm",
             "title": "Catholic Encyclopedia · Confiteor, medieval forms and Roman Missal"
           }
-        ]
+        ],
+        "id": "a-confession-at-the-altar"
       },
       {
         "date": {
@@ -654,7 +674,8 @@
             "url": "https://www.newadvent.org/cathen/04222a.htm",
             "title": "Catholic Encyclopedia · Confiteor, medieval forms and Roman Missal"
           }
-        ]
+        ],
+        "id": "a-standard-roman-form"
       },
       {
         "date": {
@@ -686,7 +707,8 @@
             "url": "https://www.liturgyoffice.org.uk/Missal/Text/MCN.pdf#page=1",
             "title": "Liturgy Office, England and Wales · The Order of Mass, Penitential Act"
           }
-        ]
+        ],
+        "id": "one-communal-act"
       },
       {
         "date": {
@@ -710,7 +732,8 @@
             "url": "https://www.stjames-cathedral.org/liturgy/romanmissal/Roman%20Missal%20Inserts%203.pdf#page=1",
             "title": "St James Cathedral, Seattle · Roman Missal Inserts, The Penitential Act"
           }
-        ]
+        ],
+        "id": "the-triple-acknowledgment-in-english"
       },
       {
         "date": {
@@ -734,7 +757,8 @@
             "url": "https://diocesefranca.org.br/app/?id=3588&menu=noticia_detalhe",
             "title": "Diocese de Franca · Terceira Edição do Missal Romano, 20 de novembro de 2023"
           }
-        ]
+        ],
+        "id": "a-change-in-brazilian-portuguese"
       }
     ]
   }

@@ -25,7 +25,8 @@
         "title": "The Bible and Interpretation · The Nature and Origins of the 1st-Century Synagogue",
         "url": "https://bibleinterp.arizona.edu/articles/2004/07/run288001"
       }
-    ]
+    ],
+    "id": "explaining-the-torah-in-public"
   },
   {
     "date": {
@@ -53,7 +54,8 @@
         "title": "The Bible and Interpretation · The Nature and Origins of the 1st-Century Synagogue",
         "url": "https://bibleinterp.arizona.edu/articles/2004/07/run288001"
       }
-    ]
+    ],
+    "id": "who-speaks-after-the-reading"
   },
   {
     "date": {
@@ -81,7 +83,8 @@
         "title": "Oxford · homily, word origin",
         "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/homily"
       }
-    ]
+    ],
+    "id": "a-christian-sunday-gathering"
   },
   {
     "date": {
@@ -109,7 +112,8 @@
         "title": "Indiana University · Origen, Homilies on the Psalms, Codex Monacensis Graecus 314",
         "url": "https://iucat.iu.edu/iui/19043620"
       }
-    ]
+    ],
+    "id": "origen-explains-scripture-verse-by-verse"
   },
   {
     "date": {
@@ -137,7 +141,8 @@
         "title": "Review of Ecumenical Studies · Egeria’s Itinerarium, discussion of 47.4",
         "url": "https://sciendo.com/2/v2/download/article/10.2478/ress-2021-0020.pdf#page=8"
       }
-    ]
+    ],
+    "id": "interpreters-in-jerusalem"
   },
   {
     "date": {
@@ -165,7 +170,8 @@
         "title": "Benedict XVI · Augustine of Hippo IV, 20 February 2008, sermons and transcription",
         "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2008/documents/hf_ben-xvi_aud_20080220.html"
       }
-    ]
+    ],
+    "id": "from-the-pulpit-to-the-page"
   },
   {
     "date": {
@@ -185,7 +191,8 @@
         "title": "Joseph Lupi · The Homily, Melita Theologica 64/2, p. 81, nn. 1–2",
         "url": "https://www.um.edu.mt/library/oar/bitstream/123456789/15290/1/MT%2064.2%20%282014%29%2081-83%20Lupi%20Joseph%2C%20The%20Homily.pdf#page=1"
       }
-    ]
+    ],
+    "id": "preaching-in-local-languages"
   },
   {
     "date": {
@@ -205,7 +212,8 @@
         "title": "Fourth Lateran Council · canon 10, Fordham Medieval Sourcebook",
         "url": "https://sourcebooks.web.fordham.edu/basis/lateran4.asp"
       }
-    ]
+    ],
+    "id": "bishops-share-the-work-of-preaching"
   },
   {
     "date": {
@@ -229,7 +237,8 @@
         "title": "Council of Trent · Session XXIV, Decree on Reformation, ch. VII",
         "url": "https://history.hanover.edu/texts/trent/CT24REF1.html"
       }
-    ]
+    ],
+    "id": "trent-and-the-language-of-instruction"
   },
   {
     "date": {
@@ -249,7 +258,8 @@
         "title": "Second Vatican Council · Sacrosanctum Concilium, §§36, 52–54",
         "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_en.html"
       }
-    ]
+    ],
+    "id": "vatican-ii-places-the-homily-within-the-liturgy"
   },
   {
     "date": {
@@ -273,7 +283,8 @@
         "title": "John Paul II · Sacrae Disciplinae Leges, promulgation, 25 January 1983",
         "url": "https://www.vatican.va/content/john-paul-ii/en/apost_constitutions/documents/hf_jp-ii_apc_25011983_sacrae-disciplinae-leges.html"
       }
-    ]
+    ],
+    "id": "who-may-give-the-homily"
   },
   {
     "date": {
@@ -301,6 +312,7 @@
         "title": "Catechism of the Catholic Church · §§1345, 1349",
         "url": "https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_3/iv_the_liturgical_celebration_of_the_eucharist.index.html"
       }
-    ]
+    ],
+    "id": "from-the-day-s-readings-to-daily-life"
   }
 ]

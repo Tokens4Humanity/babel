@@ -5,7 +5,7 @@ def read(name):return json.loads(Path(name+'.json').read_text())
 def build():
     db={k:read(k) for k in ('history','lexicon','witnesses')}
     for k in ('passages','analysis','editions','audit','folios','glosses','usage','series','evidence','books-ot','books-nt','collections','openings','psalm','book-dates','book-evidence','authors','interpretations','rites','mass-comparisons'):db[k]=read('data/'+k)
-    for key in ('church-history','church-ordinations','church-atlas','church-photos','church-parishes','curia','east','prayers-devotion','prayers-liturgy','church-roles'):
+    for key in ('history-pairs','church-history','church-ordinations','church-atlas','church-photos','church-parishes','curia','east','prayers-devotion','prayers-liturgy','church-roles'):
         db[key]=read('data/'+key)
     for key in ('church-history','church-parishes','curia','east','prayers-devotion','prayers-liturgy','church-roles'):
         rows=db[key]
@@ -33,6 +33,17 @@ def build():
         for row in db[key]:
             assert all(row[field][lang].strip() for lang in ('en','pt') for field in fields)
             assert row['sources'] and all(s['url'].startswith('https://') and s['title'] for s in row['sources'])
+    histories = {r['id']: r['events'] for k in ('prayers-devotion','prayers-liturgy') for r in db[k]}
+    histories.update(origins=db['history'], preaching=db['homily'])
+    assert histories.keys()==db['history-pairs'].keys()
+    for key, rows in histories.items():
+        pairs = db['history-pairs'][key]
+        ids = {r['id'] for r in rows}
+        assert len(rows)==len(ids) and ids=={i for e in pairs for i in e['references']}, key
+        for e in pairs:
+            assert e['references'] and e['kind'] in ('change','records','parallel')
+            assert all(e[k][l].strip() for k in ('beforeLead','afterLead','title') for l in ('en','pt'))
+            assert all(len(e['references'])>1 or e[k] for k in ('beforeDate','afterDate'))
     events = db['church-history']
     assert len({e['id'] for e in events}) == len(events)
     for e in events:

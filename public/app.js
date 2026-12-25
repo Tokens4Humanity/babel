@@ -1225,24 +1225,12 @@ function origins() {
       "A manuscript can preserve a reading older than the copy itself. The dates below mark different events, from composition to publication.",
       "Um manuscrito pode preservar uma leitura mais antiga que a própria cópia. As datas indicam eventos diversos, da composição à publicação.",
     ) +
-    "</p></div><section>" +
-    db.history
-      .map(
-        (x) =>
-          '<article class="entry"><span>' +
-          tr(x.date) +
-          "</span><div><h3>" +
-          tr(x.title) +
-          "</h3><p>" +
-          tr(x.text) +
-          "</p><details><summary>" +
-          T("Sources", "Fontes") +
-          "</summary>" +
-          refs(x.sources) +
-          "</details></div></article>",
-      )
-      .join("") +
-    "</section>"
+    "</p></div>" +
+    Timeline.archive("origins",db.history,{
+      texts:T("Early texts","Textos antigos"),
+      editions:T("Translations","Traduções"),
+      revisions:T("Revisions","Revisões")
+    })
   );
 }
 const methodLinks = [
@@ -1405,12 +1393,14 @@ function render() {
   )();
   draw();
   bindViewer();
+  Timeline.bind();
   ConnectionMap.init();
   if (page() === "interpret") Interpret.bind();
   if (page() === "church") Church.bind();
   if (page() === "homily") Liturgy.bind();
   if (page() === "authors") Authorship.bind(authorState);
   if (page() === "books") {
+    bindBookTrail();
     const next = $(".book-scroll");
     if (
       prior?.dataset.collection === next.dataset.collection &&

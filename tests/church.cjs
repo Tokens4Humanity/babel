@@ -176,22 +176,23 @@ const home =
         await shot(name);
       }
       await click("church/history");
-      assert.equal(await p.locator(".church-change").count(), 20);
+      assert.equal(await p.locator(".history-pair").count(), 20);
       assert.equal(await p.locator(".stage").count(), 40);
       await shot("churchhistory");
       await p.selectOption("#history-topic", "pope");
-      assert.equal(await p.locator(".church-change").count(), 3);
+      assert.equal(await p.locator(".history-pair").count(), 3);
       await p.locator("#change-pope-election summary").click();
       await shot("election");
       await p.selectOption("#history-order", "new");
       assert.equal(
-        await p.locator(".church-change").first().getAttribute("id"),
+        await p.locator(".history-pair").first().getAttribute("id"),
         "change-infallibility",
       );
       await p.locator("#theme-switch").click();
       await shot("historyfilter");
       await p.locator("#theme-switch").click();
       await click("prayers");
+      await p.locator(".prayer-context summary").click();
       await p.locator(".prayer-origin").waitFor();
       await shot("prayer");
       await click("prayers/rosary");

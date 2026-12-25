@@ -1,14 +1,5 @@
 "use strict";
 const Liturgy = (() => {
-  function events(rows, show = false) {
-    return rows
-      .map(
-        (e) =>
-          `<article class="entry"><span>${tr(e.date)}</span><div><h3>${tr(e.title)}</h3><p>${tr(e.text)}</p>${show ? refs(e.sources) : citations(e)}</div></article>`,
-      )
-      .join("");
-  }
-
   function speaker(k) {
     return T(
       k,
@@ -42,27 +33,41 @@ const Liturgy = (() => {
  <div class="rite-meta">${r.before.length ? `<details><summary>${T("Compare with 1844", "Comparar com 1844")}</summary><div class="prior-script"><div class="rite-title"><b>1844 · ${T("Gahan’s manual", "Manual de Gahan")}</b></div>${box(r, "before")}</div></details>` : ""}${citations(r)}</div></article>`;
   }
   function compare(r) {
-    const half = (side) => {
-      const rec = r[side];
-      return `<div class="compare-half"><b>${rec.year}</b>${words(r.id + "-" + side, rec.role, rec.words)}</div>`;
-    };
     const sources = [r.before, r.after, r.rule]
       .filter(Boolean)
       .map((x) => ({ url: x.url, title: x.locator }));
-    return `<article class="rite-change"><h3>${tr(r.title)}</h3><div class="change-pair">${half("before")}${half("after")}</div><p>${tr(r.why)}</p>${citations({ sources })}</article>`;
+    return Timeline.pair({
+      id: r.id,
+      title: tr(r.title),
+      extra: "rite-change",
+      stages: ["before", "after"].map((side) => {
+        const rec = r[side];
+        return {
+          date: rec.year,
+          content: words(r.id + "-" + side, rec.role, rec.words),
+        };
+      }),
+      context: `<p>${tr(r.why)}</p>${refs(sources)}`,
+    });
   }
   function comparisons(old) {
-    const all = db["mass-comparisons"];
-    return `<div class="change-list">${["1973", "1844", "1962"]
-      .filter((y) => !old || y === "1844")
-      .map(
-        (y) =>
-          `<section><h2>${{ 1973: T("English revision · 1973 to 2011", "Revisão inglesa · 1973 a 2011"), 1844: T("The server and the congregation", "O coroinha e a assembleia"), 1962: T("The order of the rite", "A ordem do rito") }[y]}</h2>${all
-            .filter((r) => r.before.year === y)
-            .map(compare)
-            .join("")}</section>`,
-      )
-      .join("")}</div>`;
+    const all = db["mass-comparisons"]
+      .filter((r) => !old || r.before.year === "1844")
+      .map((r) => ({ ...r, topic: r.before.year }))
+      .sort(
+        (a, b) => a.after.year - b.after.year || a.before.year - b.before.year,
+      );
+    return Timeline.sequence(
+      all,
+      old
+        ? null
+        : {
+            1844: T("1844 server’s manual", "Manual de 1844"),
+            1962: T("1962 order of Mass", "Rito de 1962"),
+            1973: T("English revision", "Revisão inglesa"),
+          },
+      compare,
+    );
   }
   function html() {
     const id = location.hash.split("/")[1],
@@ -92,7 +97,7 @@ const Liturgy = (() => {
           : T("The homily", "A homilia");
     const status = `<div class="speech-bar">${key === "order" ? `<button id="play-rite">▶ ${T("Play in order", "Ouvir em sequência")}</button>` : ""}<span id="speech-status" role="status"></span><button id="speech-stop">■ ${T("Stop", "Parar")}</button><small>${T("Live AI voices", "Vozes de IA ao vivo")}</small></div>`;
     let body;
-    if (key === "preaching") body = events(db.homily);
+    if (key === "preaching") body = Timeline.archive("preaching", db.homily);
     else if (key === "history") body = status + comparisons(id === "1844");
     else
       body = `<p class="rite-context">${T("Roman Rite · Recurring prayers and responses in English. Readings and prayers for the day vary.", "Rito romano · Orações e respostas recorrentes em inglês. As leituras e orações do dia variam.")}</p>
@@ -113,5 +118,5 @@ const Liturgy = (() => {
     for (const b of document.querySelectorAll("[data-jump]"))
       b.onclick = () => $("#part-" + b.dataset.jump).scrollIntoView();
   }
-  return { html, bind, events };
+  return { html, bind };
 })();

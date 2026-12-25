@@ -12,19 +12,23 @@ function citations(record) {
 
 function evidence() {
   const d = db.evidence;
-  const item = (id, when) => {
-    const x = d[id];
-    return (
-      '<article class="entry"><span>' +
-      when +
-      "</span><div><h3>" +
-      tr(x.title) +
-      "</h3><p>" +
-      tr(x.text) +
-      "</p>" +
-      citations(x) +
-      "</div></article>"
-    );
+  const comparison = (id, title, left, right, kind = "records") => {
+    const records = id.split(" ").map((k) => d[k]);
+    return Timeline.pair({
+      id: id.replaceAll(" ", "-"),
+      title,
+      kind,
+      stages: [left, right].map(([date, words]) => ({
+        date,
+        content: `<h3>${words}</h3>`,
+      })),
+      context: records
+        .map(
+          (r) =>
+            `<div class="history-record"><b>${tr(r.title)}</b><p>${tr(r.text)}</p>${refs(r.sources)}</div>`,
+        )
+        .join(""),
+    });
   };
   return `<div class="block record"><h1>${tr(d.overview.title)}</h1>
     <p class="lead">${tr(d.overview.text)}</p>${citations(d.overview)}</div>
@@ -44,15 +48,115 @@ function evidence() {
       <details><summary>${T("Expand the abbreviations", "Ver as palavras por extenso")}</summary><p class="verse" lang="grc">διὰ Ἰησοῦ Χριστοῦ</p>
       <p>${T("through Jesus Christ", "por meio de Jesus Cristo")}</p></details></div>
     </section>
-    <section class="trail"><h2>${T("Who wrote about him?", "Quem escreveu sobre ele?")}</h2>
-    ${item("paul", T("c. 50s CE", "Década de 50 d.C."))}
-    ${item("josephus", T("93–94 CE", "93–94 d.C."))}
-    ${item("tacitus", T("Early 2nd century", "Início do século II"))}
-    </section><section class="trail"><h2>${T("What can a name tell us?", "O que um nome pode revelar?")}</h2>
-    ${item("title", T("Isaiah 45 · John 1", "Isaías 45 · João 1"))}
-    ${item("joshua", T("Acts 7:45", "Atos 7:45"))}
-    ${item("jude", T("Jude 5", "Judas 5"))}
-    ${item("fragment", "P52 · Codex Sinaiticus")}
+    <section class="trail">
+    ${comparison(
+      "paul josephus",
+      T(
+        "How did two writers identify James?",
+        "Como dois autores identificaram Tiago?",
+      ),
+      [
+        T("Paul · 50s CE", "Paulo · Década de 50 d.C."),
+        T(
+          "Paul recalls meeting James, whom he calls the Lord’s brother.",
+          "Paulo conta que conheceu Tiago, a quem chama de irmão do Senhor.",
+        ),
+      ],
+      [
+        T("Josephus · 93–94 CE", "Josefo · 93–94 d.C."),
+        T(
+          "Josephus identifies James through Jesus, whom others called Christ.",
+          "Josefo identifica Tiago por sua relação com Jesus, a quem chamavam Cristo.",
+        ),
+      ],
+    )}
+    ${comparison(
+      "josephus tacitus",
+      T(
+        "What did later historians report?",
+        "O que relataram os historiadores posteriores?",
+      ),
+      [
+        T("Josephus · 93–94 CE", "Josefo · 93–94 d.C."),
+        T(
+          "Josephus reports the title people used for Jesus.",
+          "Josefo registra o título que as pessoas usavam para Jesus.",
+        ),
+      ],
+      [
+        T("Tacitus · Early 2nd century", "Tácito · Início do século II"),
+        T(
+          "Tacitus places the execution of Christus under Pontius Pilate. His source is unknown.",
+          "Tácito situa a execução de Christus sob Pôncio Pilatos. Sua fonte é desconhecida.",
+        ),
+      ],
+    )}
+    ${comparison(
+      "title",
+      T("Whom does the title refer to?", "A quem o título se refere?"),
+      [
+        T("Isaiah 45:1", "Isaías 45,1"),
+        T(
+          "The Greek text calls Cyrus the anointed one.",
+          "O texto grego chama Ciro de ungido.",
+        ),
+      ],
+      [
+        T("John 1:41–42", "João 1,41–42"),
+        T(
+          "Andrew identifies Jesus as the Messiah.",
+          "André identifica Jesus como o Messias.",
+        ),
+      ],
+      "parallel",
+    )}
+    ${comparison(
+      "joshua",
+      T("Who led Israel in Acts 7:45?", "Quem conduziu Israel em Atos 7,45?"),
+      [
+        "King James",
+        T(
+          "“With Jesus” · The Greek name can also mean Joshua.",
+          "“With Jesus” · O nome grego também pode indicar Josué.",
+        ),
+      ],
+      [
+        "American Standard Version",
+        T(
+          "“With Joshua” · The referent is the same.",
+          "“With Joshua” · A referência continua sendo Josué.",
+        ),
+      ],
+      "parallel",
+    )}
+    ${comparison(
+      "jude",
+      T(
+        "Whose name did editors print in Jude 5?",
+        "Que nome os editores publicaram em Judas 5?",
+      ),
+      ["Nestle–Aland 27", T("Lord", "Senhor")],
+      ["Nestle–Aland 28", T("Jesus", "Jesus")],
+      "change",
+    )}
+    ${comparison(
+      "fragment",
+      T("How much of John survives?", "Quanto de João sobreviveu?"),
+      [
+        "P52",
+        T(
+          "A fragment preserves parts of John 18. Missing letters cannot show how the scribe wrote the name.",
+          "Um fragmento preserva partes de João 18. As lacunas não revelam como o copista escreveu o nome.",
+        ),
+      ],
+      [
+        T("Sinaiticus · 4th century", "Sinaítico · Século IV"),
+        T(
+          "A complete New Testament survives in this codex.",
+          "Este códice preserva um Novo Testamento completo.",
+        ),
+      ],
+    )}
     <a class="explore-link" href="?lang=${pt ? "pt" : "en"}&amp;editions=${seriesId}&amp;topic=christ&amp;usage=el#translations">${T("Compare Messiah and Christ", "Comparar Messias e Cristo")} →</a></section>`;
 }
 
@@ -197,12 +301,44 @@ function bookTrail(key) {
     .filter((e) => e.books.includes(key))
     .concat(codex)
     .sort((a, b) => a.range[0] - b.range[0]);
-  const entry = (e) => {
-    const when = e.date ? tr(e.date) : years(e.range);
-    return `<li class="${e.kind}"><div><strong>${when}</strong><span>${e.label ? tr(e.label) : labels[e.kind]}</span></div>
-      <p>${tr(e)}</p>${e.sources.length === 1 ? refs(e.sources) : citations(e)}</li>`;
-  };
-  return `<ol class="book-trail">${entry({ ...db["book-dates"][key], kind: "composition" })}${history.map(entry).join("")}</ol>`;
+  const rows = [{ ...db["book-dates"][key], kind: "composition" }, ...history];
+  const date = (e) => (e.date ? tr(e.date) : years(e.range));
+  const title = (e) => (e.label ? tr(e.label) : labels[e.kind]);
+  const picker = (selected, label) =>
+    `<select aria-label="${label}">${rows
+      .map(
+        (r, i) =>
+          `<option value="${i}" ${i === selected ? "selected" : ""}>${date(r)} · ${title(r)}</option>`,
+      )
+      .join("")}</select>`;
+  return `<div class="book-trail"><h3>${T("Compare historical records", "Comparar registros históricos")}</h3>
+    <div class="record-selectors">${picker(0, T("First record", "Primeiro registro"))}${picker(1, T("Second record", "Segundo registro"))}</div>
+    <div class="then-now parallel">${rows
+      .map(
+        (
+          e,
+          i,
+        ) => `<div data-record="${i}" class="stage ${e.kind}" ${i > 1 ? "hidden" : ""}>
+      <div class="moment">${date(e)}</div><b>${title(e)}</b><p>${tr(e)}</p>${citations(e)}</div>`,
+      )
+      .join("")}</div></div>`;
+}
+function bindBookTrail() {
+  const panel = $(".book-trail");
+  if (!panel) return;
+  const pickers = [...panel.querySelectorAll("select")],
+    grid = panel.querySelector(".then-now");
+  const stages = [...grid.children];
+  function update() {
+    const indices = pickers.map((s) => s.selectedIndex);
+    pickers.forEach((s, i) =>
+      [...s.options].forEach((o, j) => (o.disabled = j === indices[1 - i])),
+    );
+    stages.forEach((el, i) => (el.hidden = !indices.includes(i)));
+    grid.prepend(...indices.map((i) => stages[i]));
+  }
+  pickers.forEach((s) => (s.onchange = update));
+  update();
 }
 
 function books() {
@@ -284,7 +420,7 @@ function books() {
     mark: "#manuscripts",
   }[key];
   return `<div class="block books-top"><div class="book-heading"><h1>${T("Books and authors", "Livros e autores")}</h1><a class="map-preview" href="#connections"><img src="assets/map-preview.png" width="92" height="52" alt=""><span>${T("Cross-references", "Referências cruzadas")} →</span></a></div>
-${subviews(true,key)}
+${subviews(true, key)}
 <p class="lead">${T("Select a book to compare its traditional author with the evidence for when it was written, copied and accepted as Scripture.", "Escolha um livro para comparar a autoria tradicional com as evidências de quando foi escrito, copiado e aceito como Escritura.")}</p>
 <div class="shelf">${links.join("")}</div></div>
 <section class="library"><div class="index">${bookChart(set, code, active, title, parts)}
@@ -292,9 +428,9 @@ ${subviews(true,key)}
 <details class="reading-key"><summary>${T("About this collection", "Sobre esta coleção")}</summary><p>${tr(set.about)}</p>${refs(set.sources)}</details></div>
 <article id="book-detail"><button class="back-index" data-act="backIndex">↑ ${T("All books", "Todos os livros")}</button><h2>${tr(record)}</h2>
 <p>${tr(record.about)}</p>
-<div class="byline"><strong>${T("Traditional attribution","Atribuição tradicional")}</strong> · ${tr(db.authors[key].name)}
+<div class="byline"><strong>${T("Traditional attribution", "Atribuição tradicional")}</strong> · ${tr(db.authors[key].name)}
 <p>${tr(db.authors[key].assessment)}</p>
-<a class="explore-link book-writer" href="#authors/${key}">${T("Authorship evidence","Evidências de autoria")} →</a>
+<a class="explore-link book-writer" href="#authors/${key}">${T("Authorship evidence", "Evidências de autoria")} →</a>
 </div>
 ${Object.hasOwn(db.openings[key], "KJV") ? `<a class="explore-link" href="#connections/${key}">${T("Map cross-references", "Mapear referências cruzadas")} →</a>` : ""}
 ${split}

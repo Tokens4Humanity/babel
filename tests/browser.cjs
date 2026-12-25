@@ -304,7 +304,7 @@ fs.mkdirSync(out, { recursive: true });
     }
     await p.locator('nav a[href="#sources"]').click();
     await p.locator('a[href="#origins"]').click();
-    await p.locator(".entry summary").first().click();
+    await p.locator(".history-pair summary").first().click();
     await shot("origins");
     await p.locator('a[href="#sources"]').click();
     await shot("sources");
