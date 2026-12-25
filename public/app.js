@@ -982,7 +982,7 @@ function sources() {
     ) +
     " " +
     out(
-      "https://github.com/Tokens4Humanity/babel/blob/main/CONTRIBUTING.md",
+      "https://github.com/Tokens4Humanity/babel",
       T("Contribute to Babel", "Contribua com o Babel"),
     ) +
     "</p>" +

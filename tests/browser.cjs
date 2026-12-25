@@ -131,7 +131,18 @@ fs.mkdirSync(out, { recursive: true });
     await shot("origins");
     await p.locator('a[href="#sources"]').click();
     await shot("sources");
-    await p.locator('a[href$="/CONTRIBUTING.md"]').waitFor();
+    const checkContribution = async (name) => {
+      const link = p.getByRole("link", { name, exact: true });
+      assert.equal(
+        await link.getAttribute("href"),
+        "https://github.com/Tokens4Humanity/babel",
+      );
+    };
+    await checkContribution("Contribua com o Babel");
+    await act("en");
+    await checkContribution("Contribute to Babel");
+    await shot("sources-en");
+    await act("pt");
     await p.locator('nav a[href="#translations"]').click();
     await p.setViewportSize({ width: 375, height: 812 });
     for (const k of ["hell", "metanoia", "pistis", "hamartia", "ekklesia"]) {
