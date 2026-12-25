@@ -46,7 +46,7 @@ The default locator is the displayed book, chapter and verse. See [extract.py](.
 - Wycliffe Romans 6:23 is the part of its 6:22 record beginning “For the wagis”. The preceding context ends immediately before it. The analysis stops at chapter boundaries.
 - The supplied Tyndale file has no usable text for Galatians 2:16 or Psalm 16:10. No interpolation or zero score is used. A missing digital record does not establish a manuscript omission.
 - The comparison of *pistis* includes the English preposition to expose a grammatical decision. Galatians 2:16 contains two matching nouns. The corresponding Latin forms are fidem and fide. The verb of believing stays outside the alignment. Text with a vertical bar in the TSV lists alternative forms within a single verse.
-- Only a few passages have been checked. The USFM parser and the boundary rules target this sample. Review additional books before enlarging the study.
+- Only a few passages have been checked. The USFM parser and the boundary rules target this sample. Review additional books before expanding the research.
 
 ## Model and visual material
 

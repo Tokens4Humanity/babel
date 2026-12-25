@@ -1,5 +1,5 @@
 ---
-name: Suggest a manuscript or study
+name: Suggest a manuscript or research question
 about: Bring a text, passage or question into Babel.
 ---
 

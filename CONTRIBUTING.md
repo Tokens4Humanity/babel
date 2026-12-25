@@ -2,7 +2,7 @@
 
 Anyone can start with one passage and one question. Readers, translators, historians and programmers all have a place here. No academic credentials or coding experience are needed to [open an issue](https://github.com/Tokens4Humanity/babel/issues/new/choose).
 
-## Suggest a new study
+## Propose new research
 
 Tell us which text you want to explore, where to start reading and why the question matters today. A photograph, shelfmark, catalog entry or link to a trustworthy edition helps another person follow your lead. If you have only the question, bring it anyway.
 
@@ -39,6 +39,6 @@ python3 scripts/bundle.py
 python3 tests/check.py
 ~~~
 
-Commit the regenerated public/library.js with its inputs. For changes to passages or alignments, first [rerun the analysis](README.md#reproduce-the-study). Update the sample checks when extending coverage. For interface changes, test the affected interactions and attach desktop and phone screenshots. You can open public/index.html directly without Cloudflare access.
+Commit the regenerated public/library.js with its inputs. For changes to passages or alignments, first [rerun the analysis](README.md#reproduce-the-research). Update the sample checks when extending coverage. For interface changes, test the affected interactions and attach desktop and phone screenshots. You can open public/index.html directly without Cloudflare access.
 
 All committed files are public. Keep restricted working notes in the ignored private/ directory and downloaded source archives in raw/. Review the public bundle before submitting. The contributor workflow needs no deployment credentials.

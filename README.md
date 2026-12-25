@@ -1,25 +1,25 @@
 # Babel
 
-Babel is a [Tokens4Humanity](https://github.com/Tokens4Humanity) project dedicated to the study of the world’s most important manuscripts.
+Babel is a [Tokens4Humanity](https://github.com/Tokens4Humanity) project dedicated to research on the world’s most important manuscripts and how their texts have mutated over the centuries.
 
-## What we’re studying now
+## Current research
 
 We’re tracing how the Bible has changed over the centuries and what its earliest readers might have understood. By comparing surviving manuscripts, historical translations and the ways people used words at the time, we can ask which original meanings the evidence supports and where more than one reading remains possible.
 
-Our first study follows five concepts across 11 passages and examines three places where Greek texts differ. When translators used “hell” for *Gehenna*, *Hades* and *Sheol*, which distinctions could readers still hear?
+Our research follows five concepts across 11 passages and examines three places where Greek texts differ. When translators used “hell” for *Gehenna*, *Hades* and *Sheol*, which distinctions could readers still hear?
 
-## What we might study next
+## Future research
 
 - **[The Quran](https://corpus.quran.com/translation.jsp?chapter=4&verse=135)** · How have translators conveyed the demand for justice in 4:135 when telling the truth could harm someone in your own family?
 - **[The Analects of Confucius](https://plato.stanford.edu/entries/confucius/)** · What changes when translators render 仁 (*rén*) as “benevolence” or “humaneness”? What would each reading ask of a leader?
 
 ## Help shape Babel
 
-Anyone can [suggest a manuscript, question a translation or share a source](https://github.com/Tokens4Humanity/babel/issues/new/choose). You can start with one passage and a question. The [contribution guide](CONTRIBUTING.md) explains how to add a reading, document uncertainty or propose a study from another tradition.
+Anyone can [suggest a manuscript, question a translation or share a source](https://github.com/Tokens4Humanity/babel/issues/new/choose). You can start with one passage and a question. The [contribution guide](CONTRIBUTING.md) explains how to add a reading, document uncertainty or propose research on another tradition.
 
-## Explore the Bible study
+## Explore the Bible research
 
-**[Open Babel](https://babel.tokens4humanity.com/)** or [download the repository](https://github.com/Tokens4Humanity/babel/archive/refs/heads/main.zip), unzip it and open **public/index.html** in a browser. The study runs offline. The [source register](docs/SOURCES.md) documents the editions and evidence behind it.
+**[Open Babel](https://babel.tokens4humanity.com/)** or [download the repository](https://github.com/Tokens4Humanity/babel/archive/refs/heads/main.zip), unzip it and open **public/index.html** in a browser. Babel runs offline. The [source register](docs/SOURCES.md) documents the editions and evidence behind it.
 
 ![Babel compares three terms across Geneva, the King James Version and the World English Bible](docs/preview.png)
 
@@ -32,16 +32,16 @@ Anyone can [suggest a manuscript, question a translation or share a source](http
 
 ## Evidence and limits
 
-- [Readings](docs/READINGS.md) compare specific copies and printed texts. The continuous Greek is a normalized exercise. Only Mark has a facsimile in this study. No surviving manuscript can give direct access to an author's first draft or a first reader's experience.
+- [Readings](docs/READINGS.md) compare specific copies and printed texts. The continuous Greek is a normalized exercise. The current research includes a facsimile for Mark. No surviving manuscript can give direct access to an author's first draft or a first reader's experience.
 - [History](history.md) separates milestones from modern electronic editions. [Lexicon](lexicon.md) records alternative interpretations and compares dictionary entries from 1828 and today.
 - [Sources and licenses](docs/SOURCES.md) document text, images, fonts, model and transformations. [Method](docs/METHOD.md) describes the calculations, known mistakes and a protocol for independent review.
 - This is a purposive pilot. It cannot date a doctrinal shift, measure its prevalence, reconstruct a family tree or establish a translator’s motives. The examples, glosses and annotations were assembled with AI assistance. They await independent specialist review.
 
 ## Where the work lives
 
-Only [public/](public/) is served at [babel.tokens4humanity.com](https://babel.tokens4humanity.com/). The repository includes the [passages and annotations](data/), [research notes](docs/), [analysis scripts](scripts/) and [tests](tests/). Anyone can inspect the published evidence or reproduce the study. See [deployment notes](docs/DEPLOYMENT.md) for the release process.
+Only [public/](public/) is served at [babel.tokens4humanity.com](https://babel.tokens4humanity.com/). The repository includes the [passages and annotations](data/), [research notes](docs/), [analysis scripts](scripts/) and [tests](tests/). Anyone can inspect the published evidence or reproduce the research. See [deployment notes](docs/DEPLOYMENT.md) for the release process.
 
-## Reproduce the study
+## Reproduce the research
 
 Opening the app needs no server, account, model or API key. To check the shipped sample from the project root, run the following with Python 3.9 or later.
 

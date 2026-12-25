@@ -1,4 +1,4 @@
-"""Rebuild the study sample using named coordinates, never array positions."""
+"""Rebuild the research sample using named coordinates, never array positions."""
 import json,re,zipfile
 from pathlib import Path
 from collections import defaultdict

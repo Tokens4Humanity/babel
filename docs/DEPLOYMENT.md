@@ -16,7 +16,7 @@ git status --short
 npx wrangler@4.177.0 deploy --dry-run
 ~~~
 
-Review the public files, including untracked files. Confirm the bundled evidence is suitable for redistribution. Check the hostname and inspect the screenshots under raw/review/. For the Chrome dependency, see [the testing instructions](../README.md#reproduce-the-study).
+Review the public files, including untracked files. Confirm the bundled evidence is suitable for redistribution. Check the hostname and inspect the screenshots under raw/review/. For the Chrome dependency, see [the testing instructions](../README.md#reproduce-the-research).
 
 ~~~sh
 npx wrangler@4.177.0 deploy
