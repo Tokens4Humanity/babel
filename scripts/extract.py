@@ -1,5 +1,6 @@
 """Rebuild the research sample using named coordinates, never array positions."""
 import json,re,zipfile
+from almeida import extract_almeida
 from pathlib import Path
 from collections import defaultdict
 def save(path,data):
@@ -11,10 +12,10 @@ selection=[
  ('pistis','Ro3.22','πίστις','Pistis','G4102'),('pistis','Ga2.16','πίστις','Pistis','G4102'),
  ('hamartia','Jn1.29','ἁμαρτία','Hamartia','G266'),('hamartia','Ro6.23','ἁμαρτία','Hamartia','G266'),
  ('ekklesia','Mt16.18','ἐκκλησία','Ekklēsia','G1577'),('ekklesia','Ac19.32','ἐκκλησία','Ekklēsia','G1577')]
-editions='WLC VulgClementine Wycliffe Tyndale Geneva1599 DRC KJV RV ASV WEB PorBLivre'.split()
-corpus={}
+editions='WLC VulgClementine Wycliffe Tyndale Geneva1599 DRC KJV RV ASV WEB PorAlmeida1911 PorBLivre PorNVA'.split()
+corpus={'PorAlmeida1911':extract_almeida('raw/PorAlmeida1911.zip')}
 for ed in editions:
-    if ed in ('RV','WEB'): continue
+    if ed in ('RV','WEB','PorAlmeida1911'): continue
     a=json.load(open(f'raw/{ed}.json'))
     corpus[ed]={(b['name'],c['chapter'],v['verse']):v['text'].strip() for b in a['books'] if b['name'] in [k[0] for k in books.values()] for c in b['chapters'] for v in c['verses']}
 
@@ -54,7 +55,10 @@ for concept,key,lemma,roman,strong in selection:
     row=dict(id=key,concept=concept,ref=dict(en=f"{'Psalm' if book=='Psalms' else book} {c}:{v}",pt=f'{pt} {c}:{v}'),lemma=lemma,roman=roman,strong=strong,source='SBLGNT' if tokens else 'WLC',tokens=tokens,verses={'source':src})
     for ed in editions[1:]:
         row['verses'][ed]=get(ed,book,c,v)
-    row['context']={ed:[get(ed,book,c,v-1),get(ed,book,c,v+1)] for ed in editions[2:-1] if row['verses'][ed]}
+    row['context']={ed:[get(ed,book,c,v-1),get(ed,book,c,v+1)] for ed in editions[2:] if row['verses'][ed]}
+    if key == 'Ga2.16':
+        # The middle "fé em" in NVA renders the Greek verb, outside the two nouns.
+        row['occurrences'] = {'PorNVA':[1,3]}
     rows.append(row)
     print(key,'\n'+'\n'.join(f'{ed} {val}' for ed,val in row['verses'].items()))
 save('data/passages.json',rows)

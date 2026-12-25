@@ -154,6 +154,23 @@
           "cos": 0.27574
         }
       ],
+      "PorAlmeida1911": [
+        {
+          "word": "inferno",
+          "offset": 218,
+          "cos": 0.32991
+        },
+        {
+          "word": "encolerisar",
+          "offset": 53,
+          "cos": 0.29293
+        },
+        {
+          "word": "synhedrio",
+          "offset": 155,
+          "cos": 0.25359
+        }
+      ],
       "PorBLivre": [
         {
           "word": "inferno",
@@ -169,6 +186,23 @@
           "word": "julgamento",
           "offset": 75,
           "cos": 0.17461
+        }
+      ],
+      "PorNVA": [
+        {
+          "word": "inferno",
+          "offset": 250,
+          "cos": 0.37539
+        },
+        {
+          "word": "fogo",
+          "offset": 242,
+          "cos": 0.2771
+        },
+        {
+          "word": "Seu",
+          "offset": 213,
+          "cos": 0.24517
         }
       ]
     },
@@ -252,6 +286,21 @@
         "RV": 0.16822,
         "ASV": 0.16822,
         "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.03871,
+        "PorNVA": 0.04993
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.03871,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.0292
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.04993,
+        "PorBLivre": 0.0292,
+        "PorNVA": 0.0
       }
     },
     "control": {
@@ -334,6 +383,21 @@
         "RV": 0.03852,
         "ASV": 0.03852,
         "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.03314,
+        "PorNVA": 0.03953
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.03314,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.03265
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.03953,
+        "PorBLivre": 0.03265,
+        "PorNVA": 0.0
       }
     }
   },
@@ -492,6 +556,23 @@
           "cos": 0.15986
         }
       ],
+      "PorAlmeida1911": [
+        {
+          "word": "inferno",
+          "offset": 34,
+          "cos": 0.36465
+        },
+        {
+          "word": "alma",
+          "offset": 26,
+          "cos": 0.232
+        },
+        {
+          "word": "Sancto",
+          "offset": 69,
+          "cos": 0.20577
+        }
+      ],
       "PorBLivre": [
         {
           "word": "mundo",
@@ -507,6 +588,23 @@
           "word": "mortos",
           "offset": 48,
           "cos": 0.21798
+        }
+      ],
+      "PorNVA": [
+        {
+          "word": "alma",
+          "offset": 27,
+          "cos": 0.22852
+        },
+        {
+          "word": "Hades",
+          "offset": 35,
+          "cos": 0.22356
+        },
+        {
+          "word": "Santo",
+          "offset": 67,
+          "cos": 0.1954
         }
       ]
     },
@@ -590,6 +688,21 @@
         "RV": 0.02693,
         "ASV": 0.02634,
         "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.09554,
+        "PorNVA": 0.1486
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.09554,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.12721
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.1486,
+        "PorBLivre": 0.12721,
+        "PorNVA": 0.0
       }
     },
     "control": {
@@ -672,6 +785,21 @@
         "RV": 0.02977,
         "ASV": 0.0298,
         "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.02945,
+        "PorNVA": 0.03406
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.02945,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.01802
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.03406,
+        "PorBLivre": 0.01802,
+        "PorNVA": 0.0
       }
     }
   },
@@ -813,6 +941,23 @@
           "cos": 0.31293
         }
       ],
+      "PorAlmeida1911": [
+        {
+          "word": "alma",
+          "offset": 26,
+          "cos": 0.47622
+        },
+        {
+          "word": "inferno",
+          "offset": 34,
+          "cos": 0.33423
+        },
+        {
+          "word": "Sancto",
+          "offset": 69,
+          "cos": 0.27672
+        }
+      ],
       "PorBLivre": [
         {
           "word": "alma",
@@ -828,6 +973,23 @@
           "word": "mortos",
           "offset": 49,
           "cos": 0.28198
+        }
+      ],
+      "PorNVA": [
+        {
+          "word": "Sheol",
+          "offset": 37,
+          "cos": 0.52668
+        },
+        {
+          "word": "alma",
+          "offset": 29,
+          "cos": 0.47327
+        },
+        {
+          "word": "fiel",
+          "offset": 69,
+          "cos": 0.25139
         }
       ]
     },
@@ -894,6 +1056,21 @@
         "RV": 0.03887,
         "ASV": 0.0331,
         "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.09874,
+        "PorNVA": 0.2087
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.09874,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.19948
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.2087,
+        "PorBLivre": 0.19948,
+        "PorNVA": 0.0
       }
     },
     "control": {
@@ -959,6 +1136,21 @@
         "RV": 0.02991,
         "ASV": 0.02736,
         "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.02353,
+        "PorNVA": 0.05372
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.02353,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.03764
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.05372,
+        "PorBLivre": 0.03764,
+        "PorNVA": 0.0
       }
     }
   },
@@ -1117,6 +1309,23 @@
           "cos": 0.03288
         }
       ],
+      "PorAlmeida1911": [
+        {
+          "word": "Arrependei",
+          "offset": 11,
+          "cos": 0.29586
+        },
+        {
+          "word": "vos",
+          "offset": 22,
+          "cos": 0.14717
+        },
+        {
+          "word": "dizendo",
+          "offset": 2,
+          "cos": 0.10881
+        }
+      ],
       "PorBLivre": [
         {
           "word": "Arrependei",
@@ -1132,6 +1341,23 @@
           "word": "dizendo",
           "offset": 2,
           "cos": 0.09281
+        }
+      ],
+      "PorNVA": [
+        {
+          "word": "Arrependei",
+          "offset": 1,
+          "cos": 0.26364
+        },
+        {
+          "word": "próximo",
+          "offset": 44,
+          "cos": 0.08604
+        },
+        {
+          "word": "vos",
+          "offset": 12,
+          "cos": 0.07521
         }
       ]
     },
@@ -1215,6 +1441,21 @@
         "RV": 0.02391,
         "ASV": 0.0179,
         "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.02993,
+        "PorNVA": 0.04842
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.02993,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.0236
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.04842,
+        "PorBLivre": 0.0236,
+        "PorNVA": 0.0
       }
     },
     "control": {
@@ -1297,6 +1538,21 @@
         "RV": 0.0224,
         "ASV": 0.02792,
         "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.03099,
+        "PorNVA": 0.06638
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.03099,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.03403
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.06638,
+        "PorBLivre": 0.03403,
+        "PorNVA": 0.0
       }
     }
   },
@@ -1455,6 +1711,23 @@
           "cos": 0.04594
         }
       ],
+      "PorAlmeida1911": [
+        {
+          "word": "arrependimento",
+          "offset": 31,
+          "cos": 0.26202
+        },
+        {
+          "word": "dignos",
+          "offset": 21,
+          "cos": -0.02935
+        },
+        {
+          "word": "fructos",
+          "offset": 13,
+          "cos": -0.03085
+        }
+      ],
       "PorBLivre": [
         {
           "word": "arrependimento",
@@ -1470,6 +1743,23 @@
           "word": "fruto",
           "offset": 11,
           "cos": 0.00173
+        }
+      ],
+      "PorNVA": [
+        {
+          "word": "arrependimento",
+          "offset": 32,
+          "cos": 0.25863
+        },
+        {
+          "word": "frutos",
+          "offset": 15,
+          "cos": 0.01353
+        },
+        {
+          "word": "dignos",
+          "offset": 22,
+          "cos": -0.01893
         }
       ]
     },
@@ -1553,6 +1843,21 @@
         "RV": 0.01922,
         "ASV": 0.01922,
         "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.05215,
+        "PorNVA": 0.03614
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.05215,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.03314
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.03614,
+        "PorBLivre": 0.03314,
+        "PorNVA": 0.0
       }
     },
     "control": {
@@ -1635,6 +1940,21 @@
         "RV": 0.01596,
         "ASV": 0.01596,
         "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.03484,
+        "PorNVA": 0.02289
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.03484,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.02429
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.02289,
+        "PorBLivre": 0.02429,
+        "PorNVA": 0.0
       }
     }
   },
@@ -1793,6 +2113,23 @@
           "cos": 0.43045
         }
       ],
+      "PorAlmeida1911": [
+        {
+          "word": "Christo",
+          "offset": 43,
+          "cos": 0.42503
+        },
+        {
+          "word": "Jesus",
+          "offset": 37,
+          "cos": 0.42179
+        },
+        {
+          "word": "fé",
+          "offset": 31,
+          "cos": 0.38677
+        }
+      ],
       "PorBLivre": [
         {
           "word": "Cristo",
@@ -1808,6 +2145,23 @@
           "word": "fé",
           "offset": 38,
           "cos": 0.36262
+        }
+      ],
+      "PorNVA": [
+        {
+          "word": "Jesus",
+          "offset": 38,
+          "cos": 0.46468
+        },
+        {
+          "word": "Cristo",
+          "offset": 44,
+          "cos": 0.45933
+        },
+        {
+          "word": "fé",
+          "offset": 32,
+          "cos": 0.37646
         }
       ]
     },
@@ -1891,6 +2245,21 @@
         "RV": 0.05792,
         "ASV": 0.05792,
         "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.03424,
+        "PorNVA": 0.04758
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.03424,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.02806
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.04758,
+        "PorBLivre": 0.02806,
+        "PorNVA": 0.0
       }
     },
     "control": {
@@ -1973,6 +2342,21 @@
         "RV": 0.03971,
         "ASV": 0.03971,
         "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.02039,
+        "PorNVA": 0.03311
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.02039,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.03235
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.03311,
+        "PorBLivre": 0.03235,
+        "PorNVA": 0.0
       }
     }
   },
@@ -2114,6 +2498,23 @@
           "cos": 0.47618
         }
       ],
+      "PorAlmeida1911": [
+        {
+          "word": "Christo",
+          "offset": 118,
+          "cos": 0.49278
+        },
+        {
+          "word": "Jesus",
+          "offset": 112,
+          "cos": 0.48838
+        },
+        {
+          "word": "Christo",
+          "offset": 163,
+          "cos": 0.48713
+        }
+      ],
       "PorBLivre": [
         {
           "word": "Cristo",
@@ -2129,6 +2530,23 @@
           "word": "Cristo",
           "offset": 178,
           "cos": 0.4792
+        }
+      ],
+      "PorNVA": [
+        {
+          "word": "Cristo",
+          "offset": 66,
+          "cos": 0.49533
+        },
+        {
+          "word": "Jesus",
+          "offset": 73,
+          "cos": 0.47602
+        },
+        {
+          "word": "Cristo",
+          "offset": 99,
+          "cos": 0.45851
         }
       ]
     },
@@ -2195,6 +2613,21 @@
         "RV": 0.03534,
         "ASV": 0.03343,
         "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.0482,
+        "PorNVA": 0.04337
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.0482,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.04116
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.04337,
+        "PorBLivre": 0.04116,
+        "PorNVA": 0.0
       }
     },
     "control": {
@@ -2260,6 +2693,21 @@
         "RV": 0.02712,
         "ASV": 0.02479,
         "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.02012,
+        "PorNVA": 0.02132
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.02012,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.01989
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.02132,
+        "PorBLivre": 0.01989,
+        "PorNVA": 0.0
       }
     }
   },
@@ -2418,6 +2866,23 @@
           "cos": 0.28454
         }
       ],
+      "PorAlmeida1911": [
+        {
+          "word": "peccado",
+          "offset": 104,
+          "cos": 0.43145
+        },
+        {
+          "word": "tira",
+          "offset": 97,
+          "cos": 0.31207
+        },
+        {
+          "word": "Cordeiro",
+          "offset": 75,
+          "cos": 0.25667
+        }
+      ],
       "PorBLivre": [
         {
           "word": "tira",
@@ -2433,6 +2898,23 @@
           "word": "Cordeiro",
           "offset": 58,
           "cos": 0.24627
+        }
+      ],
+      "PorNVA": [
+        {
+          "word": "tira",
+          "offset": 90,
+          "cos": 0.29899
+        },
+        {
+          "word": "pecado",
+          "offset": 97,
+          "cos": 0.24225
+        },
+        {
+          "word": "Cordeiro",
+          "offset": 69,
+          "cos": 0.20809
         }
       ]
     },
@@ -2516,6 +2998,21 @@
         "RV": 0.02322,
         "ASV": 0.02071,
         "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.06708,
+        "PorNVA": 0.07282
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.06708,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.01504
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.07282,
+        "PorBLivre": 0.01504,
+        "PorNVA": 0.0
       }
     },
     "control": {
@@ -2598,6 +3095,21 @@
         "RV": 0.0257,
         "ASV": 0.02187,
         "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.02105,
+        "PorNVA": 0.02371
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.02105,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.01812
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.02371,
+        "PorBLivre": 0.01812,
+        "PorNVA": 0.0
       }
     }
   },
@@ -2756,6 +3268,23 @@
           "cos": 0.14404
         }
       ],
+      "PorAlmeida1911": [
+        {
+          "word": "peccado",
+          "offset": 20,
+          "cos": 0.27083
+        },
+        {
+          "word": "morte",
+          "offset": 32,
+          "cos": 0.19132
+        },
+        {
+          "word": "eterna",
+          "offset": 75,
+          "cos": 0.09088
+        }
+      ],
       "PorBLivre": [
         {
           "word": "morte",
@@ -2771,6 +3300,23 @@
           "word": "gratuito",
           "offset": 48,
           "cos": 0.10503
+        }
+      ],
+      "PorNVA": [
+        {
+          "word": "morte",
+          "offset": 29,
+          "cos": 0.25845
+        },
+        {
+          "word": "pecado",
+          "offset": 18,
+          "cos": 0.22582
+        },
+        {
+          "word": "salário",
+          "offset": 7,
+          "cos": 0.12391
         }
       ]
     },
@@ -2854,6 +3400,21 @@
         "RV": 0.01154,
         "ASV": 0.00879,
         "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.07703,
+        "PorNVA": 0.07704
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.07703,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.00867
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.07704,
+        "PorBLivre": 0.00867,
+        "PorNVA": 0.0
       }
     },
     "control": {
@@ -2936,6 +3497,21 @@
         "RV": 0.00651,
         "ASV": 0.00717,
         "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.01334,
+        "PorNVA": 0.01241
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.01334,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.00901
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.01241,
+        "PorBLivre": 0.00901,
+        "PorNVA": 0.0
       }
     }
   },
@@ -3094,6 +3670,23 @@
           "cos": 0.32584
         }
       ],
+      "PorAlmeida1911": [
+        {
+          "word": "egreja",
+          "offset": 75,
+          "cos": 0.43828
+        },
+        {
+          "word": "inferno",
+          "offset": 98,
+          "cos": 0.36274
+        },
+        {
+          "word": "contra",
+          "offset": 123,
+          "cos": 0.30729
+        }
+      ],
       "PorBLivre": [
         {
           "word": "igreja",
@@ -3109,6 +3702,23 @@
           "word": "mortos",
           "offset": 108,
           "cos": 0.27555
+        }
+      ],
+      "PorNVA": [
+        {
+          "word": "rocha",
+          "offset": 50,
+          "cos": 0.38183
+        },
+        {
+          "word": "inferno",
+          "offset": 97,
+          "cos": 0.33069
+        },
+        {
+          "word": "igreja",
+          "offset": 75,
+          "cos": 0.32018
         }
       ]
     },
@@ -3192,6 +3802,21 @@
         "RV": 0.19355,
         "ASV": 0.18932,
         "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.12909,
+        "PorNVA": 0.12412
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.12909,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.02394
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.12412,
+        "PorBLivre": 0.02394,
+        "PorNVA": 0.0
       }
     },
     "control": {
@@ -3274,6 +3899,21 @@
         "RV": 0.02741,
         "ASV": 0.02801,
         "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.03328,
+        "PorNVA": 0.01779
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.03328,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.03103
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.01779,
+        "PorBLivre": 0.03103,
+        "PorNVA": 0.0
       }
     }
   },
@@ -3432,6 +4072,23 @@
           "cos": 0.20586
         }
       ],
+      "PorAlmeida1911": [
+        {
+          "word": "ajuntamento",
+          "offset": 59,
+          "cos": 0.31686
+        },
+        {
+          "word": "causa",
+          "offset": 121,
+          "cos": 0.28168
+        },
+        {
+          "word": "ajuntado",
+          "offset": 137,
+          "cos": 0.24984
+        }
+      ],
       "PorBLivre": [
         {
           "word": "aglomeração",
@@ -3447,6 +4104,23 @@
           "word": "causa",
           "offset": 123,
           "cos": 0.25998
+        }
+      ],
+      "PorNVA": [
+        {
+          "word": "clamavam",
+          "offset": 7,
+          "cos": 0.26309
+        },
+        {
+          "word": "confusa",
+          "offset": 72,
+          "cos": 0.19305
+        },
+        {
+          "word": "outra",
+          "offset": 42,
+          "cos": 0.18183
         }
       ]
     },
@@ -3530,6 +4204,21 @@
         "RV": 0.03447,
         "ASV": 0.01182,
         "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.12098,
+        "PorNVA": 0.13705
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.12098,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.11732
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.13705,
+        "PorBLivre": 0.11732,
+        "PorNVA": 0.0
       }
     },
     "control": {
@@ -3612,6 +4301,21 @@
         "RV": 0.03392,
         "ASV": 0.01649,
         "WEB": 0.0
+      },
+      "PorAlmeida1911": {
+        "PorAlmeida1911": 0.0,
+        "PorBLivre": 0.02997,
+        "PorNVA": 0.04348
+      },
+      "PorBLivre": {
+        "PorAlmeida1911": 0.02997,
+        "PorBLivre": 0.0,
+        "PorNVA": 0.02906
+      },
+      "PorNVA": {
+        "PorAlmeida1911": 0.04348,
+        "PorBLivre": 0.02906,
+        "PorNVA": 0.0
       }
     }
   }

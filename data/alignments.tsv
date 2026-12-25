@@ -1,12 +1,12 @@
-id	source	VulgClementine	Wycliffe	Tyndale	Geneva1599	DRC	KJV	RV	ASV	WEB	PorBLivre
-Mt5.22	γέενναν	gehennæ	helle	hell	hell	hell	hell	hell	hell	Gehenna	inferno
-Ac2.27	ᾅδην	inferno	helle	hell	graue	hell	hell	Hades	Hades	Hades	mundo dos mortos
-Ps16.10	לִשְׁא֑וֹל	inferno	helle		graue	hell	hell	Sheol	Sheol	Sheol	mundo dos mortos
-Mt3.2	Μετανοεῖτε	Pœnitentiam agite	Do ye penaunce	Repet	Repent	Do penance	Repent	Repent	Repent	Repent	Arrependei-vos
-Mt3.8	μετανοίας	pœnitentiæ	penaunce	repentauce	amendment of life	penance	repentance	repentance	repentance	repentance	arrependimento
-Ro3.22	πίστεως	fidem	feith of	fayth of	faith of	faith of	faith of	faith in	faith in	faith in	fé em
-Ga2.16	πίστεως	fidem|fide	feith of		faith of	faith of	faith of	faith in	faith in	faith in	fé em
-Jn1.29	ἁμαρτίαν	peccatum	synnes	synne	sinne	sin	sin	sin	sin	sin	pecado
-Ro6.23	ἁμαρτίας	peccati	synne	synne	sinne	sin	sin	sin	sin	sin	pecado
-Mt16.18	ἐκκλησίαν	Ecclesiam	chirche	congregacion	Church	church	church	church	church	assembly	igreja
-Ac19.32	ἐκκλησία	ecclesia	chirche	congregacion	assemblie	assembly	assembly	assembly	assembly	assembly	aglomeração
+id	source	VulgClementine	Wycliffe	Tyndale	Geneva1599	DRC	KJV	RV	ASV	WEB	PorBLivre	PorAlmeida1911	PorNVA
+Mt5.22	γέενναν	gehennæ	helle	hell	hell	hell	hell	hell	hell	Gehenna	inferno	inferno	inferno
+Ac2.27	ᾅδην	inferno	helle	hell	graue	hell	hell	Hades	Hades	Hades	mundo dos mortos	inferno	Hades
+Ps16.10	לִשְׁא֑וֹל	inferno	helle		graue	hell	hell	Sheol	Sheol	Sheol	mundo dos mortos	inferno	Sheol
+Mt3.2	Μετανοεῖτε	Pœnitentiam agite	Do ye penaunce	Repet	Repent	Do penance	Repent	Repent	Repent	Repent	Arrependei-vos	Arrependei-vos	Arrependei-vos
+Mt3.8	μετανοίας	pœnitentiæ	penaunce	repentauce	amendment of life	penance	repentance	repentance	repentance	repentance	arrependimento	arrependimento	arrependimento
+Ro3.22	πίστεως	fidem	feith of	fayth of	faith of	faith of	faith of	faith in	faith in	faith in	fé em	fé de	fé em
+Ga2.16	πίστεως	fidem|fide	feith of		faith of	faith of	faith of	faith in	faith in	faith in	fé em	fé de	fé em|fé Nele
+Jn1.29	ἁμαρτίαν	peccatum	synnes	synne	sinne	sin	sin	sin	sin	sin	pecado	peccado	pecado
+Ro6.23	ἁμαρτίας	peccati	synne	synne	sinne	sin	sin	sin	sin	sin	pecado	peccado	pecado
+Mt16.18	ἐκκλησίαν	Ecclesiam	chirche	congregacion	Church	church	church	church	church	assembly	igreja	egreja	igreja
+Ac19.32	ἐκκλησία	ecclesia	chirche	congregacion	assemblie	assembly	assembly	assembly	assembly	assembly	aglomeração	ajuntamento	multidão

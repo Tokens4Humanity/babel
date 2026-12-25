@@ -81,6 +81,52 @@ fs.mkdirSync(out, { recursive: true });
       }
     }
     await act("pt");
+    await act("concept:hell");
+    const editionValues = (key) =>
+      p
+        .locator('select[data-act^="' + key + '"]')
+        .evaluateAll((els) => els.map((el) => el.value));
+    const ptEditions = ["PorAlmeida1911", "PorBLivre", "PorNVA"];
+    assert.deepEqual(await editionValues("column"), ptEditions);
+    assert.deepEqual(await editionValues("version"), [
+      ptEditions[0],
+      ptEditions[2],
+    ]);
+    assert.equal(
+      await p
+        .locator(".chart .node")
+        .getByText("hell", { exact: true })
+        .count(),
+      0,
+    );
+    assert.deepEqual(
+      await p.locator(".chart .node:not(.left)").allTextContents(),
+      ["inferno", "inferno", "mundo dos mortos", "inferno", "Hades", "Sheol"],
+    );
+    await shot("pt-desktop");
+    await act("node:PorAlmeida1911:0,1,2");
+    await act("node:PorAlmeida1911:1");
+    assert.deepEqual(
+      await p.locator("#compare .compare mark").allTextContents(),
+      ["inferno", "Hades"],
+    );
+    await act("heat:2:1");
+    assert.deepEqual(await editionValues("version"), ptEditions.slice(1));
+    assert.deepEqual(
+      await p.locator("#compare .compare mark").allTextContents(),
+      ["mundo dos mortos", "Sheol"],
+    );
+    await select("column0", "PorNVA");
+    assert.deepEqual(await editionValues("column"), [...ptEditions].reverse());
+    await act("en");
+    assert.deepEqual(await editionValues("column"), [
+      "Geneva1599",
+      "KJV",
+      "WEB",
+    ]);
+    await act("pt");
+    assert.deepEqual(await editionValues("column"), [...ptEditions].reverse());
+    await select("column0", "PorAlmeida1911");
     await p.locator('a[href="#manuscripts"]').click();
     await shot("mark");
     const divider = p.locator(".folio input");
@@ -148,7 +194,16 @@ fs.mkdirSync(out, { recursive: true });
     for (const k of ["hell", "metanoia", "pistis", "hamartia", "ekklesia"]) {
       await act("concept:" + k);
       await top();
+      assert.deepEqual(await editionValues("column"), ptEditions);
+      assert.equal(await p.locator("#heat thead th").count(), 3);
       await shot("pt-" + k);
+      if (k === "pistis") {
+        await select("row", "1");
+        assert.deepEqual(
+          await p.locator("#compare .compare mark").allTextContents(),
+          ["fé de", "fé de", "fé em", "fé Nele"],
+        );
+      }
     }
     await act("en");
     await act("concept:hell");

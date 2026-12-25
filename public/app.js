@@ -18,11 +18,11 @@ const texts = () => ({
     T("Hell", "Inferno"),
     T(
       "When do three words become “hell”?",
-      "Quando três palavras viram “hell”?",
+      "Quando três palavras viram “inferno”?",
     ),
     T(
       "Follow Gehenna, Hades and Sheol through three English translations.",
-      "Acompanhe Geena, Hades e Sheol em três traduções para o inglês.",
+      "Veja como três edições em português traduzem Geena, Hades e Sheol.",
     ),
   ],
   metanoia: [
@@ -46,7 +46,7 @@ const texts = () => ({
   ],
   hamartia: [
     T("Sin", "Pecado"),
-    T("One sin, or many?", "Um pecado ou muitos?"),
+    T("One sin, or many?", "O que muda de “peccado” para “pecado”?"),
     T(
       "Read how John and Paul describe what is taken away and what pays wages.",
       "Veja como João e Paulo descrevem o que se tira do mundo e o que paga um salário.",
@@ -54,7 +54,7 @@ const texts = () => ({
   ],
   ekklesia: [
     T("Church", "Igreja"),
-    T("When is an assembly a church?", "Quando uma assembleia é uma igreja?"),
+    T("When is an assembly a church?", "Igreja, ajuntamento ou multidão?"),
     T(
       "The same Greek noun names both a community and a crowd in uproar.",
       "O mesmo substantivo grego nomeia uma comunidade e uma multidão em tumulto.",
@@ -71,7 +71,16 @@ const english = [
   "ASV",
   "WEB",
 ];
-const all = ["source", "VulgClementine", ...english, "PorBLivre"];
+const portuguese = ["PorAlmeida1911", "PorBLivre", "PorNVA"];
+const series = () => (pt ? portuguese : english);
+const all = ["source", "VulgClementine", ...english, ...portuguese];
+const chartColumns = { en: ["Geneva1599", "KJV", "WEB"], pt: [...portuguese] };
+const defaultPair = (topic) =>
+  pt
+    ? ["PorAlmeida1911", "PorNVA"]
+    : topic === "metanoia"
+      ? ["Geneva1599", "KJV"]
+      : ["KJV", "WEB"];
 const short = {
   Geneva1599: "Geneva",
   DRC: "Douay",
@@ -80,13 +89,15 @@ const short = {
   WEB: "WEB",
   VulgClementine: "Vulgata",
   PorBLivre: "BLIVRE",
+  PorAlmeida1911: "Almeida",
+  PorNVA: "NVA",
 };
 const compact = (ed) => short[ed] || ed;
 const palette = ["#244fbd", "#b64d1a", "#087967"];
 let concept = "hell",
   row = 1,
-  cols = ["Geneva1599", "KJV", "WEB"],
-  pair = ["KJV", "WEB"],
+  cols = tr(chartColumns),
+  pair = defaultPair(concept),
   metric = "distances",
   wi = 2,
   spaced = false,
@@ -144,13 +155,15 @@ const link = (a, n) =>
   '<button class="link" data-act="' + a + '">' + n + "</button>";
 const section = (s) => '<section class="section">' + s + "</section>";
 const sourceURL = (ed) =>
-  ed === "SBLGNT"
-    ? "https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d"
-    : ed === "WEB" || ed === "RV"
-      ? "https://ebible.org/Bible/details.php?id=eng-" + ed.toLowerCase()
-      : "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/" +
-        ed +
-        ".json";
+  ed === "PorAlmeida1911"
+    ? "https://crosswire.org/sword/modules/ModInfo.jsp?modName=PorAlmeida1911"
+    : ed === "SBLGNT"
+      ? "https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d"
+      : ed === "WEB" || ed === "RV"
+        ? "https://ebible.org/Bible/details.php?id=eng-" + ed.toLowerCase()
+        : "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/" +
+          ed +
+          ".json";
 function editionLink(ed) {
   return out(sourceURL(ed), E[ed][3] + " · " + E[ed][1]);
 }
@@ -183,8 +196,9 @@ function nav() {
   document.documentElement.lang = T("en", "pt-BR");
   document.title = "Babel · " + pages[page()];
 }
+const displayTerm = (p) => (pt && p.roman === "Gehenna" ? "Geena" : p.roman);
 function diagram() {
-  const opts = Object.fromEntries(english.map((e) => [e, E[e][0]]));
+  const opts = Object.fromEntries(series().map((e) => [e, E[e][0]]));
   return (
     '<div class="diagram"><div class="grid heads"><div><div class="pick">' +
     T("Source terms", "Termos") +
@@ -245,7 +259,10 @@ function draw() {
       const y =
         H *
         (count === 1 ? 0.5 : count === 3 ? 0.17 + 0.33 * j : 0.28 + 0.44 * j);
-      const value = c === 0 ? label : ps[i].terms[ed] || "—";
+      const value =
+        c === 0
+          ? displayTerm(ps[i])
+          : (ps[i].terms[ed] || "—").replaceAll("|", " / ");
       const color = ids.length === 1 ? palette[i] : "#17202e";
       const sub = c === 0 ? "<small>" + ps[i].lemma + "</small>" : "";
       const pos = mobile
@@ -347,11 +364,15 @@ function draw() {
       "</svg>",
   );
 }
-function highlight(text, term) {
+function highlight(text, term, occurrences) {
+  let index = 0;
   if (!term) return "—";
   return text.replace(
     new RegExp("(?<![\\p{L}\\p{M}])(" + term + ")(?![\\p{L}\\p{M}])", "gu"),
-    "<mark>$1</mark>",
+    (word) =>
+      !occurrences || occurrences.includes(++index)
+        ? "<mark>" + word + "</mark>"
+        : word,
   );
 }
 function compare() {
@@ -383,7 +404,7 @@ function compare() {
       '</div><p class="verse" lang="' +
       E[ed][2] +
       '" dir="auto">' +
-      highlight(p.verses[id], p.terms[id]) +
+      highlight(p.verses[id], p.terms[id], p.occurrences?.[id]) +
       "</p></article>"
     );
   }
@@ -453,13 +474,14 @@ function compare() {
   );
 }
 function heatmap() {
+  const editions = series();
   const control = metric === "control",
     ps = rows();
-  const head = english
+  const head = editions
     .slice(1)
     .map(
       (ed, i) =>
-        "<th>" + compact(english[i]) + " →<br>" + compact(ed) + "</th>",
+        "<th>" + compact(editions[i]) + " →<br>" + compact(ed) + "</th>",
     )
     .join("");
   return (
@@ -482,10 +504,10 @@ function heatmap() {
           "<tr><th>" +
           tr(p.ref) +
           "</th>" +
-          english
+          editions
             .slice(1)
             .map((ed, i) => {
-              const d = db.analysis[p.id][metric][english[i]]?.[ed];
+              const d = db.analysis[p.id][metric][editions[i]]?.[ed];
               if (d == null) return "<td>—</td>";
               const amount = Math.min(1, d / 0.25);
               return (
@@ -500,13 +522,13 @@ function heatmap() {
                 '" aria-label="' +
                 tr(p.ref) +
                 " " +
-                english[i] +
+                editions[i] +
                 " → " +
                 ed +
                 " " +
                 d +
                 '">' +
-                d.toFixed(3) +
+                d.toFixed(3).replace(".", T(".", ",")) +
                 "</button></td>"
               );
             })
@@ -525,13 +547,16 @@ function heatmap() {
 }
 function researchNotes() {
   const lex = db.lexicon[concept],
-    audit = db.audit[concept];
-  const counts = english
+    audit = db.audit[concept],
+    positive = pt ? audit.positivePt : audit.positive;
+  const counts = series()
     .map((ed) => {
       const ps = rows().filter((p) => p.terms[ed]);
       return (
         "<td>" +
-        ps.filter((p) => audit.positive.includes(p.terms[ed])).length +
+        ps.filter((p) =>
+          p.terms[ed].split("|").some((term) => positive.includes(term)),
+        ).length +
         "/" +
         ps.length +
         "</td>"
@@ -543,16 +568,22 @@ function researchNotes() {
     T("Reading the evidence", "Leitura das evidências") +
     '</h2><p class="lead">' +
     tr(lex) +
-    "</p><p>" +
-    tr(lex.usage) +
-    '</p><div class="callout"><h3>' +
+    "</p>" +
+    (pt
+      ? "<details><summary>Uso da palavra em inglês</summary><p>" +
+        tr(lex.usage) +
+        "</p></details>"
+      : "<p>" + tr(lex.usage) + "</p>") +
+    '<div class="callout"><h3>' +
     T("An interpretation to test", "Uma interpretação a testar") +
     "</h3><p>" +
     tr(audit) +
     "</p><details><summary>" +
     audit.axis[pt ? 1 : 0] +
     '</summary><div class="scroll"><table><thead><tr>' +
-    english.map((ed) => "<th>" + compact(ed) + "</th>").join("") +
+    series()
+      .map((ed) => "<th>" + compact(ed) + "</th>")
+      .join("") +
     "</tr></thead><tbody><tr>" +
     counts +
     '</tr></tbody></table></div><p class="small">' +
@@ -561,7 +592,7 @@ function researchNotes() {
       "Classificação com auxílio de IA, pendente de revisão acadêmica. Passagens com estas expressões / passagens disponíveis",
     ) +
     " · " +
-    audit.positive.join(", ") +
+    positive.join(", ") +
     "</p></details></div>" +
     refs(lex.sources)
   );
@@ -934,6 +965,11 @@ const methodLinks = [
     title: "Bíblia Livre · CC BY 3.0 Brasil",
     url: "https://github.com/blivre/BibliaLivre/blob/master/LICENCA.md",
   },
+  {
+    title: "Bíblia NVA · CC BY-SA 4.0",
+    url: "https://crosswire.org/sword/modules/ModInfo.jsp?modName=PorNVA",
+  },
+  { title: "PorAlmeida1911 · GPL", url: sourceURL("PorAlmeida1911") },
   { title: "Codex Sinaiticus · Mark", url: scanURL },
 ];
 function modelHelp() {
@@ -941,7 +977,7 @@ function modelHelp() {
     "<p>" +
     T(
       "E5 ranks possible translations by comparing word vectors after subtracting the average for each verse. Its first choice matched a word in the editorial phrase in ",
-      "O E5 compara vetores de palavras após subtrair a média de cada versículo. A primeira sugestão fez parte da expressão editorial em ",
+      "O E5 compara vetores de palavras após subtrair a média de cada versículo. No conjunto de todas as traduções, a primeira sugestão fez parte da expressão editorial em ",
     ) +
     db.test.hits +
     T(" of ", " de ") +
@@ -993,7 +1029,7 @@ function sources() {
         '</h2><p class="lead">' +
         T(
           "The explorer uses transcriptions of specific editions. For example, the King James text here follows 1769 spelling. The original translation appeared in 1611.",
-          "O explorador usa transcrições de edições específicas. A Bíblia King James aqui segue a grafia de 1769. A primeira edição saiu em 1611.",
+          "O explorador usa transcrições de edições específicas. Almeida segue a reimpressão de 1911. Para a Bíblia Livre e a NVA, as datas indicam as versões digitais. A Bíblia King James aqui segue a grafia de 1769. A primeira edição saiu em 1611.",
         ) +
         '</p><div class="refs">' +
         Object.keys(E).map(editionLink).join("") +
@@ -1053,8 +1089,9 @@ function render() {
 }
 function refreshPair(scroll = false) {
   const el = $("#compare");
-  pair = pair.map((ed) => (rows()[row].verses[ed] ? ed : "KJV"));
-  if (pair[0] === pair[1]) pair[1] = pair[0] === "WEB" ? "KJV" : "WEB";
+  const fallback = defaultPair(concept);
+  pair = pair.map((ed) => (rows()[row].verses[ed] ? ed : fallback[0]));
+  if (pair[0] === pair[1]) pair[1] = fallback.find((ed) => ed !== pair[0]);
   el.innerHTML = compare();
   if (scroll) el.scrollIntoView({ block: "center" });
 }
@@ -1072,7 +1109,7 @@ function change(a, value) {
         "</p><p>" +
         T(
           "Source labels are transliterations of lemmas. The manuscript dates and the modern source editions belong to different histories. A dash means the file lacks a usable verse.",
-          "Os rótulos iniciais são transliterações dos lemas. As datas dos manuscritos e as edições modernas pertencem a histórias diferentes. O traço indica que o arquivo não traz um versículo utilizável.",
+          "Os rótulos iniciais identificam as palavras gregas e hebraicas. Almeida usa a grafia da reimpressão de 1911. As datas da Bíblia Livre e da NVA identificam suas versões digitais. As datas dos manuscritos e as edições modernas pertencem a histórias diferentes. O traço indica que o arquivo não traz um versículo utilizável.",
         ) +
         "</p>",
     );
@@ -1094,13 +1131,17 @@ function change(a, value) {
         ),
     );
   if (key === "en" || key === "pt") {
-    pt = key === "pt";
+    if (pt !== (key === "pt")) {
+      pt = key === "pt";
+      cols = tr(chartColumns);
+      pair = defaultPair(concept);
+    }
     localStorage.setItem("babel-language", key);
   }
   if (key === "concept") {
     concept = b;
     row = b === "hell" || b === "metanoia" ? 1 : 0;
-    pair = b === "metanoia" ? ["Geneva1599", "KJV"] : ["KJV", "WEB"];
+    pair = defaultPair(b);
   }
   if (key.startsWith("column")) {
     const i = +key.slice(-1),
@@ -1135,7 +1176,7 @@ function change(a, value) {
             .map((i) =>
               link(
                 "node:" + b + ":" + i,
-                tr(rows()[i].ref) + " · " + rows()[i].roman,
+                tr(rows()[i].ref) + " · " + displayTerm(rows()[i]),
               ),
             )
             .join("") +
@@ -1151,12 +1192,21 @@ function change(a, value) {
           "Não há texto utilizável nesta passagem do arquivo. A lacuna não permite inferir o texto original.",
         ),
       );
-    pair = [b, b === "WEB" ? "KJV" : "WEB"];
+    pair = [
+      b,
+      pt
+        ? b === "PorNVA"
+          ? "PorAlmeida1911"
+          : "PorNVA"
+        : b === "WEB"
+          ? "KJV"
+          : "WEB",
+    ];
     return refreshPair(true);
   }
   if (key === "heat") {
     row = +b;
-    pair = english.slice(+c, +c + 2);
+    pair = series().slice(+c, +c + 2);
     return refreshPair(true);
   }
   if (key === "target" || key === "control") {

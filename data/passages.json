@@ -218,7 +218,9 @@
       "RV": "but I say unto you, that every one who is angry with his brother shall be in danger of the judgment; and whosoever shall say to his brother, Raca, shall be in danger of the council; and whosoever shall say, Thou fool, shall be in danger of the hell of fire.",
       "ASV": "but I say unto you, that every one who is angry with his brother shall be in danger of the judgment; and whosoever shall say to his brother, Raca, shall be in danger of the council; and whosoever shall say, Thou fool, shall be in danger of the hell of fire.",
       "WEB": "But I tell you that everyone who is angry with his brother without a cause will be in danger of the judgment. Whoever says to his brother, ‘Raca!’ will be in danger of the council. Whoever says, ‘You fool!’ will be in danger of the fire of Gehenna.",
-      "PorBLivre": "Porém eu vos digo que qualquer um que se irar contra seu irmão será réu do julgamento. E qualquer um que disser a seu irmão: “Idiota!” será réu do tribunal. E qualquer que lhe disser: “Louco!” será réu do fogo do inferno."
+      "PorAlmeida1911": "Eu vos digo, porém, que qualquer que, sem motivo, se encolerisar contra seu irmão, será réu de juizo; e qualquer que disser a seu irmão: Raca, será réu do synhedrio; qualquer que lhe disser: Louco, será réu do fogo do inferno.",
+      "PorBLivre": "Porém eu vos digo que qualquer um que se irar contra seu irmão será réu do julgamento. E qualquer um que disser a seu irmão: “Idiota!” será réu do tribunal. E qualquer que lhe disser: “Louco!” será réu do fogo do inferno.",
+      "PorNVA": "Mas Eu vos digo que qualquer um que se irar contra seu irmão estará sujeito a julgamento; e qualquer que disser para seu irmão: 'Tu és um idiota!' estará sujeito a ser julgado no tribunal; e qualquer que disser: 'Seu tolo!' estará sujeito ao fogo do inferno."
     },
     "context": {
       "Wycliffe": [
@@ -252,6 +254,18 @@
       "WEB": [
         "“You have heard that it was said to the ancient ones, ‘You shall not murder;’ and ‘Whoever murders will be in danger of the judgment.’",
         "“If therefore you are offering your gift at the altar, and there remember that your brother has anything against you,"
+      ],
+      "PorAlmeida1911": [
+        "Ouvistes que foi dito aos antigos: Não matarás; mas qualquer que matar será réu de juizo.",
+        "Portanto, se trouxeres a tua offerta ao altar, e ahi te lembrares de que teu irmão tem alguma coisa contra ti,"
+      ],
+      "PorBLivre": [
+        "Ouvistes o que foi dito aos antigos: “Não cometerás homicídio”; “mas qualquer um que cometer homicídio será réu do julgamento”.",
+        "Portanto, se trouxeres tua oferta ao altar, e ali te lembrares que teu irmão tem algo contra ti,"
+      ],
+      "PorNVA": [
+        "Ouvistes o que foi dito nos tempos antigos: 'Não matarás', e 'Qualquer um que matar estará sujeito a julgamento.'",
+        "Portanto se estiveres levando a tua oferta para o altar e ali te lembrares que o teu irmão tem algo contra ti,"
       ]
     }
   },
@@ -354,7 +368,9 @@
       "RV": "Because thou wilt not leave my soul in Hades, Neither wilt thou give thy Holy One to see corruption.",
       "ASV": "Because thou wilt not leave my soul unto Hades, Neither wilt thou give thy Holy One to see corruption.",
       "WEB": "because you will not leave my soul in Hades, neither will you allow your Holy One to see decay.",
-      "PorBLivre": "Pois tu não abandonarás minha alma no mundo dos mortos, nem entregarás a teu santo, para que veja corrupção."
+      "PorAlmeida1911": "Pois não deixarás a minha alma no inferno, nem permittirás que o teu Sancto veja a corrupção:",
+      "PorBLivre": "Pois tu não abandonarás minha alma no mundo dos mortos, nem entregarás a teu santo, para que veja corrupção.",
+      "PorNVA": "Pois não abandonarás minha alma no Hades, nem permitirás que o Teu Santo sofra corrupção."
     },
     "context": {
       "Wycliffe": [
@@ -388,6 +404,18 @@
       "WEB": [
         "Therefore my heart was glad, and my tongue rejoiced. Moreover my flesh also will dwell in hope,",
         "You made known to me the ways of life. You will make me full of gladness with your presence.’"
+      ],
+      "PorAlmeida1911": [
+        "Por isso se alegrou o meu coração, e a minha lingua exultou; e ainda a minha carne ha de repousar em esperança;",
+        "Fizeste-me conhecidos os caminhos da vida; com a tua face me encherás de jubilo."
+      ],
+      "PorBLivre": [
+        "Por isso meu coração está contente, e minha língua se alegra, e até mesmo minha carne repousará em esperança.",
+        "Tu tens me feito conhecer os caminhos da vida; tu me encherás de alegria com tua face."
+      ],
+      "PorNVA": [
+        "Portanto, meu coração se alegrou e minha língua se regozijou, até mesmo minha carne há de repousar em esperança.",
+        "Tu me revelaste os caminhos da vida; Tu me encherás de alegria na Tua presença'."
       ]
     }
   },
@@ -414,7 +442,9 @@
       "RV": "For thou wilt not leave my soul to Sheol; neither wilt thou suffer thine holy one to see corruption.",
       "ASV": "For thou wilt not leave my soul to Sheol; Neither wilt thou suffer thy holy one to see corruption.",
       "WEB": "For you will not leave my soul in Sheol, neither will you allow your holy one to see corruption.",
-      "PorBLivre": "Porque tu não deixarás a minha alma no mundo dos mortos, nem permitirás que teu Santo veja corrupção."
+      "PorAlmeida1911": "Pois não deixarás a minha alma no inferno, nem permittirás que o teu Sancto veja corrupção.",
+      "PorBLivre": "Porque tu não deixarás a minha alma no mundo dos mortos, nem permitirás que teu Santo veja corrupção.",
+      "PorNVA": "Pois não abandonarás a minha alma no Sheol, nem permitirás que o Teu fiel experimente a decomposição."
     },
     "context": {
       "Wycliffe": [
@@ -444,6 +474,18 @@
       "WEB": [
         "Therefore my heart is glad, and my tongue rejoices. My body shall also dwell in safety.",
         "You will show me the path of life. In your presence is fullness of joy. In your right hand there are pleasures forever more."
+      ],
+      "PorAlmeida1911": [
+        "Portanto está alegre o meu coração e se regozija a minha gloria: tambem a minha carne repousará segura.",
+        "Far-me-has ver a vereda da vida; na tua presença ha fartura de alegrias; á tua mão direita ha delicias perpetuamente."
+      ],
+      "PorBLivre": [
+        "Por isso meu coração está contente, e minha glória se alegra; certamente minha carne habitará em segurança.",
+        "Tu me farás conhecer o caminho da vida; fartura de alegrias há em tua presença; agrados estão em tua mão direita para sempre."
+      ],
+      "PorNVA": [
+        "Portanto, o meu coração se alegra e o meu espírito exulta. Certamente, vou viver em segurança.",
+        "Tu me ensinas o caminho da vida; na Tua presença, há alegria abundante; na Tua mão direita, há prazer eterno."
       ]
     }
   },
@@ -516,7 +558,9 @@
       "RV": "saying, Repent ye; for the kingdom of heaven is at hand.",
       "ASV": "Repent ye; for the kingdom of heaven is at hand.",
       "WEB": "“Repent, for the Kingdom of Heaven is at hand!”",
-      "PorBLivre": "E dizendo: Arrependei-vos, porque perto está o Reino dos céus."
+      "PorAlmeida1911": "E dizendo: Arrependei-vos, porque é chegado o reino dos céus;",
+      "PorBLivre": "E dizendo: Arrependei-vos, porque perto está o Reino dos céus.",
+      "PorNVA": "\"Arrependei-vos, pois o Reino dos Céus está próximo\"."
     },
     "context": {
       "Wycliffe": [
@@ -550,6 +594,18 @@
       "WEB": [
         "In those days, John the Baptizer came, preaching in the wilderness of Judea, saying,",
         "For this is he who was spoken of by Isaiah the prophet, saying, “The voice of one crying in the wilderness, make the way of the Lord ready! Make his paths straight!”"
+      ],
+      "PorAlmeida1911": [
+        "E, n'aquelles dias, appareceu João Baptista prégando no deserto da Judea,",
+        "Porque é este o annunciado pelo propheta Isaias, que disse: Voz do que clama no deserto: preparae o caminho do Senhor, endireitae as suas veredas."
+      ],
+      "PorBLivre": [
+        "E naqueles dias veio João Batista, pregando no deserto da Judeia,",
+        "Porque este é aquele que foi declarado pelo profeta Isaías, que disse: Voz do que clama no deserto: “Preparai o caminho do Senhor; endireitai suas veredas”."
+      ],
+      "PorNVA": [
+        "Naqueles dias, surgiu João Batista pregando no deserto da Judeia, dizendo:",
+        "Pois este é aquele sobre o qual o profeta Isaías falou: \"A voz do que clama no deserto: 'Preparai o caminho do Senhor, fazei retos os Seus caminhos'\"."
       ]
     }
   },
@@ -607,7 +663,9 @@
       "RV": "Bring forth therefore fruit worthy of repentance:",
       "ASV": "Bring forth therefore fruit worthy of repentance:",
       "WEB": "Therefore produce fruit worthy of repentance!",
-      "PorBLivre": "Dai, pois, fruto condizente com o arrependimento."
+      "PorAlmeida1911": "Produzi pois fructos dignos de arrependimento;",
+      "PorBLivre": "Dai, pois, fruto condizente com o arrependimento.",
+      "PorNVA": "Produzi, pois, frutos dignos de arrependimento."
     },
     "context": {
       "Wycliffe": [
@@ -641,6 +699,18 @@
       "WEB": [
         "But when he saw many of the Pharisees and Sadducees coming for his baptism, he said to them, “You offspring of vipers, who warned you to flee from the wrath to come?",
         "Don’t think to yourselves, ‘We have Abraham for our father,’ for I tell you that God is able to raise up children to Abraham from these stones."
+      ],
+      "PorAlmeida1911": [
+        "E, vendo elle muitos dos phariseos e dos sadduceos, que vinham ao seu baptismo, dizia-lhes: Raça de viboras, quem vos ensinou a fugir da ira futura?",
+        "E não presumaes de vós mesuros, dizendo: Temos por pae a Abrahão; porque eu vos digo que mesmo d'estas pedras Deus pode suscitar filhos a Abrahão."
+      ],
+      "PorBLivre": [
+        "Mas quando ele viu muitos dos fariseus e dos saduceus que vinham ao batismo, disse-lhes: Ninhada de víboras! Quem vos ensinou a fugir da ira futura?",
+        "E não imagineis, dizendo em vós mesmos: “Temos por pai a Abraão”, porque eu vos digo que até destas pedras Deus pode fazer surgir filhos a Abraão."
+      ],
+      "PorNVA": [
+        "Quando ele viu muitos dos fariseus e dos saduceus, vindo a ele para serem batizados, disse-lhes: \"Raça de víboras, quem vos induziu a tentar fugir da ira que está vindo?",
+        "E não penseis em dizer entre vós: 'Nós temos Abraão como nosso pai'. Pois eu vos digo que Deus é capaz de fazer surgir filhos a Abraão até mesmo dessas pedras."
       ]
     }
   },
@@ -743,7 +813,9 @@
       "RV": "even the righteousness of God through faith in Jesus Christ unto all them that believe; for there is no distinction;",
       "ASV": "even the righteousness of God through faith in Jesus Christ unto all them that believe; for there is no distinction;",
       "WEB": "even the righteousness of God through faith in Jesus Christ to all and on all those who believe. For there is no distinction,",
-      "PorBLivre": "isto é, a justiça de Deus por meio da fé em Jesus Cristo, para todos os que creem; pois não há diferença;"
+      "PorAlmeida1911": "Isto é, a justiça de Deus pela fé de Jesus Christo para todos e sobre todos os que crêem; porque não ha differença,",
+      "PorBLivre": "isto é, a justiça de Deus por meio da fé em Jesus Cristo, para todos os que creem; pois não há diferença;",
+      "PorNVA": "isto é, a justiça de Deus, pela fé em Jesus Cristo, para todos os que acreditam. Pois não há distinção."
     },
     "context": {
       "Wycliffe": [
@@ -777,6 +849,18 @@
       "WEB": [
         "But now apart from the law, a righteousness of God has been revealed, being testified by the law and the prophets;",
         "for all have sinned, and fall short of the glory of God;"
+      ],
+      "PorAlmeida1911": [
+        "Mas agora se manifestou sem a lei a justiça de Deus, tendo o testemunho da lei e dos prophetas;",
+        "Porque todos peccaram e destituidos estão da gloria de Deus;"
+      ],
+      "PorBLivre": [
+        "Mas agora, independentemente da Lei, a justiça de Deus se manifestou, tendo testemunho da Lei e dos Profetas;",
+        "porque todos pecaram, e estão destituídos da glória de Deus;"
+      ],
+      "PorNVA": [
+        "Mas agora, sem Lei, a justiça de Deus se manifestou testemunhada pela Lei e pelos profetas,",
+        "Porque todos pecaram e estão destituídos da Glória de Deus,"
       ]
     }
   },
@@ -999,7 +1083,9 @@
       "RV": "yet knowing that a man is not justified by the works of the law, save through faith in Jesus Christ, even we believed on Christ Jesus, that we might be justified by faith in Christ, and not by the works of the law: because by the works of the law shall no flesh be justified.",
       "ASV": "yet knowing that a man is not justified by the works of the law but through faith in Jesus Christ, even we believed on Christ Jesus, that we might be justified by faith in Christ, and not by the works of the law: because by the works of the law shall no flesh be justified.",
       "WEB": "yet knowing that a man is not justified by the works of the law but through faith in Jesus Christ, even we believed in Christ Jesus, that we might be justified by faith in Christ and not by the works of the law, because no flesh will be justified by the works of the law.",
-      "PorBLivre": "sabemos que o ser humano não é justificado pelas obras da Lei, mas sim pela fé em Cristo Jesus. Também nós temos crido em Cristo Jesus, para que fôssemos justificados pela fé em Cristo, e não pelas obras da Lei; pois ninguém se justificará pelas obras da Lei."
+      "PorAlmeida1911": "Sabendo que o homem não é justificado pelas obras da lei, mas pela fé de Jesus Christo, havemos tambem crido em Jesus Christo, para sermos justificados pela fé de Christo, e não pelas obras da lei; porquanto pelas obras da lei nenhuma carne será justificada.",
+      "PorBLivre": "sabemos que o ser humano não é justificado pelas obras da Lei, mas sim pela fé em Cristo Jesus. Também nós temos crido em Cristo Jesus, para que fôssemos justificados pela fé em Cristo, e não pelas obras da Lei; pois ninguém se justificará pelas obras da Lei.",
+      "PorNVA": "sabemos que ninguém é justificado pela obra da Lei mas pela fé em Cristo Jesus. Nós viemos à fé em Cristo para que possamos ser justificados pela fé Nele e não pelas obras da Lei. Porque pelas obras da Lei nenhuma carne será justificada."
     },
     "context": {
       "Wycliffe": [
@@ -1029,6 +1115,24 @@
       "WEB": [
         "“We, being Jews by nature and not Gentile sinners,",
         "But if while we sought to be justified in Christ, we ourselves also were found sinners, is Christ a servant of sin? Certainly not!"
+      ],
+      "PorAlmeida1911": [
+        "Nós somos judeos por natureza e não peccadores d'entre os gentios.",
+        "Pois, se nós que procuramos ser justificados em Christo, nós mesmos tambem somos achados peccadores, é porventura Christo ministro do peccado? De maneira nenhuma."
+      ],
+      "PorBLivre": [
+        "Nós, que somos judeus por natureza, e não pecadores dentre os gentios,",
+        "Mas se nós, que buscamos ser justificados em Cristo, também nós mesmos somos achados pecadores, por isso Cristo contribui com o pecado? De maneira nenhuma!"
+      ],
+      "PorNVA": [
+        "Nós, que somos judeus por nascimento e não \"pecadores gentios\",",
+        "Mas, se quando buscamos ser justificados em Cristo, fomos também nós mesmos achados pecadores, assim Cristo se tornaria um ministro do pecado? Certo que não!"
+      ]
+    },
+    "occurrences": {
+      "PorNVA": [
+        1,
+        3
       ]
     }
   },
@@ -1161,7 +1265,9 @@
       "RV": "On the morrow he seeth Jesus coming unto him, and saith, Behold, the Lamb of God, which taketh away the sin of the world!",
       "ASV": "On the morrow he seeth Jesus coming unto him, and saith, Behold, the Lamb of God, that taketh away the sin of the world!",
       "WEB": "The next day, he saw Jesus coming to him, and said, “Behold, the Lamb of God, who takes away the sin of the world!",
-      "PorBLivre": "O dia seguinte viu João a Jesus vir a ele, e disse: Eis o Cordeiro de Deus, que tira o pecado do mundo."
+      "PorAlmeida1911": "No dia seguinte João viu a Jesus, que vinha para elle, e disse: Eis aqui o Cordeiro de Deus, que tira o peccado do mundo.",
+      "PorBLivre": "O dia seguinte viu João a Jesus vir a ele, e disse: Eis o Cordeiro de Deus, que tira o pecado do mundo.",
+      "PorNVA": "No dia seguinte, João viu Jesus aproximando-Se dele, e disse: \"Eis o Cordeiro de Deus que tira o pecado do mundo!"
     },
     "context": {
       "Wycliffe": [
@@ -1195,6 +1301,18 @@
       "WEB": [
         "These things were done in Bethany beyond the Jordan, where John was baptizing.",
         "This is he of whom I said, ‘After me comes a man who is preferred before me, for he was before me.’"
+      ],
+      "PorAlmeida1911": [
+        "Estas coisas aconteceram em Bethania, da outra banda do Jordão, onde João estava baptizando.",
+        "Este é aquelle do qual eu disse: Após mim vem um varão que já foi antes de mim; porque já era primeiro do que eu."
+      ],
+      "PorBLivre": [
+        "Estas coisas aconteceram em Betábara, do outro lado do Jordão, onde João estava batizando.",
+        "Este é aquele do qual eu disse: Após mim vem um homem que já foi antes de mim; porque já era primeiro que eu."
+      ],
+      "PorNVA": [
+        "Essas coisas aconteceram em Betânia, no outro lado do Jordão, onde João estava batizando.",
+        "Foi a respeito Dele que eu disse: 'Aquele que vem depois de mim é superior a mim, pois existia antes de mim'."
       ]
     }
   },
@@ -1317,7 +1435,9 @@
       "RV": "For the wages of sin is death; but the free gift of God is eternal life in Christ Jesus our Lord.",
       "ASV": "For the wages of sin is death; but the free gift of God is eternal life in Christ Jesus our Lord.",
       "WEB": "For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord.",
-      "PorBLivre": "porque o salário do pecado é a morte, mas o dom gratuito de Deus é a vida eterna em Cristo Jesus nosso Senhor."
+      "PorAlmeida1911": "Porque o salario do peccado é a morte, mas o dom gratuito de Deus é a vida eterna, por Christo Jesus nosso Senhor.",
+      "PorBLivre": "porque o salário do pecado é a morte, mas o dom gratuito de Deus é a vida eterna em Cristo Jesus nosso Senhor.",
+      "PorNVA": "Pois o salário do pecado é a morte, mas o dom gratuito de Deus é a vida eterna em Cristo Jesus, nosso Senhor."
     },
     "context": {
       "Wycliffe": [
@@ -1350,6 +1470,18 @@
       ],
       "WEB": [
         "But now, being made free from sin and having become servants of God, you have your fruit of sanctification and the result of eternal life.",
+        ""
+      ],
+      "PorAlmeida1911": [
+        "Mas agora, libertados do peccado, e feitos servos de Deus, tendes o vosso fructo para sanctificação, e por fim a vida eterna.",
+        ""
+      ],
+      "PorBLivre": [
+        "Mas agora, libertos do pecado, e feitos servos de Deus, tendes o vosso fruto para a santificação, e por fim a vida eterna;",
+        ""
+      ],
+      "PorNVA": [
+        "Mas agora, que fostes libertos do pecado e feitos escravos de Deus, tendes o vosso fruto para santificação, e o resultado é a vida eterna.",
         ""
       ]
     }
@@ -1493,7 +1625,9 @@
       "RV": "And I also say unto thee, that thou art Peter, and upon this rock I will build my church; and the gates of Hades shall not prevail against it.",
       "ASV": "And I also say unto thee, that thou art Peter, and upon this rock I will build my church; and the gates of Hades shall not prevail against it.",
       "WEB": "I also tell you that you are Peter, and on this rock I will build my assembly, and the gates of Hades will not prevail against it.",
-      "PorBLivre": "E eu também te digo que tu és Pedro, e sobre esta pedra edificarei a minha igreja; e as portas do mundo dos mortos não prevalecerão contra ela."
+      "PorAlmeida1911": "E tambem eu te digo que tu és Pedro, e sobre esta pedra edificarei a minha egreja, e as portas do inferno não prevalecerão contra ella:",
+      "PorBLivre": "E eu também te digo que tu és Pedro, e sobre esta pedra edificarei a minha igreja; e as portas do mundo dos mortos não prevalecerão contra ela.",
+      "PorNVA": "E também Eu te digo que tu és Pedro, e sobre esta rocha edificarei a Minha igreja e as portas do inferno não prevalecerão contra ela."
     },
     "context": {
       "Wycliffe": [
@@ -1527,6 +1661,18 @@
       "WEB": [
         "Jesus answered him, “Blessed are you, Simon Bar Jonah, for flesh and blood has not revealed this to you, but my Father who is in heaven.",
         "I will give to you the keys of the Kingdom of Heaven, and whatever you bind on earth will have been bound in heaven; and whatever you release on earth will have been released in heaven.”"
+      ],
+      "PorAlmeida1911": [
+        "E Jesus, respondendo, disse-lhe: Bemaventurado és tu, Simão Barjonas, porque t'o não revelou a carne e o sangue, mas meu Pae, que está nos céus.",
+        "E eu te darei as chaves do reino dos céus; e tudo o que ligares na terra será ligado nos céus, e tudo o que desligares na terra será desligado nos céus."
+      ],
+      "PorBLivre": [
+        "E Jesus lhe replicou: Bendito és tu, Simão, filho de Jonas; pois não foi carne e sangue que o revelou a ti, mas sim meu Pai, que está nos céus.",
+        "A ti darei as chaves do Reino dos céus; e tudo o que ligares na terra terá sido ligado nos céus; e tudo o que desligares na terra terá sido desligado nos céus."
+      ],
+      "PorNVA": [
+        "E Jesus lhe respondeu: \"És abençoado, Simão Barjonas, pois não foi carne e sangue que te revelaram isso, mas O Meu Pai que está no céu.",
+        "Eu te darei as chaves do Reino do Céu. O que ligares na terra terá sido ligado nos céus e o que desligares na terra terá sido desligado no céu\"."
       ]
     }
   },
@@ -1649,7 +1795,9 @@
       "RV": "Some therefore cried one thing, and some another: for the assembly was in confusion; and the more part knew not wherefore they were come together.",
       "ASV": "Some therefore cried one thing, and some another: for the assembly was in confusion; and the more part knew not wherefore they were come together.",
       "WEB": "Some therefore cried one thing, and some another, for the assembly was in confusion. Most of them didn’t know why they had come together.",
-      "PorBLivre": "Então gritavam, alguns de uma maneira, outros de outra; porque a aglomeração estava confusa; e a maioria não sabia por que causa estavam aglomerados."
+      "PorAlmeida1911": "Uns pois clamavam de uma maneira, outros d'outra, porque o ajuntamento era confuso; e os mais d'elles não sabiam por que causa se tinham ajuntado.",
+      "PorBLivre": "Então gritavam, alguns de uma maneira, outros de outra; porque a aglomeração estava confusa; e a maioria não sabia por que causa estavam aglomerados.",
+      "PorNVA": "Alguns clamavam de uma maneira, outros de outra, pois a multidão estava confusa. Muitos deles não sabiam nem porque estavam reunidos."
     },
     "context": {
       "Wycliffe": [
@@ -1683,6 +1831,18 @@
       "WEB": [
         "Certain also of the Asiarchs, being his friends, sent to him and begged him not to venture into the theater.",
         "They brought Alexander out of the multitude, the Jews putting him forward. Alexander beckoned with his hand, and would have made a defense to the people."
+      ],
+      "PorAlmeida1911": [
+        "E tambem alguns dos principaes da Asia, que eram seus amigos, lhe enviaram, rogando que não se apresentasse no theatro.",
+        "Então tiraram Alexandre d'entre a multidão, impellindo-o os judeos para diante; e Alexandre, acenando com a mão, queria dar razão d'isto ao povo."
+      ],
+      "PorBLivre": [
+        "E também alguns dos líderes da Ásia, que eram amigos dele, enviaram-lhe aviso, rogando -lhe para que não se apresentasse no teatro.",
+        "E tiraram da multidão a Alexandre, os judeus o pondo para a frente. E Alexandre, acenando com a mão, queria se defender ao povo."
+      ],
+      "PorNVA": [
+        "Também alguns dos oficiais da província da Ásia, que eram seus amigos, enviaram-lhe uma mensagem rogando que não entrasse no teatro.",
+        "Os judeus tiraram Alexandre para fora da multidão, trazendo-o diante das pessoas. Alexandre, acenando com a mão, queria dar uma explicação ao povo."
       ]
     }
   }

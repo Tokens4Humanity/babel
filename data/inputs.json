@@ -70,5 +70,13 @@
   "web.zip": {
     "url": "https://ebible.org/Scriptures/eng-web_usfm.zip",
     "sha256": "a12508411d99565f17597fc7bc48758db0a28e9370c08bbe24cd7c888939487f"
+  },
+  "PorAlmeida1911.zip": {
+    "url": "https://www.crosswire.org/ftpmirror/pub/sword/packages/rawzip/PorAlmeida1911.zip",
+    "sha256": "c67fcf72f22a7916b695034f2da48c10e38432463aa6c60f6cb48f992ace5fda"
+  },
+  "PorNVA.json": {
+    "url": "https://raw.githubusercontent.com/scrollmapper/bible_databases/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/PorNVA.json",
+    "sha256": "636555248a52398aa138015fa02e459f7dc30a38120ce636f6f1fb70550db04f"
   }
 }

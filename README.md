@@ -25,6 +25,8 @@ Anyone can [suggest a manuscript, question a translation or share a source](http
 
 ![Babel compares three terms across Geneva, the King James Version and the World English Bible](docs/preview.png)
 
+[Compare Portuguese editions](https://babel.tokens4humanity.com/?lang=pt#translations) to follow *inferno* across Almeida, Bíblia Livre and NVA. In Acts 2:27 the wording changes from *inferno* to *mundo dos mortos* to *Hades*. The lines connect corresponding passages and leave open how the translations are related.
+
 ## Read a passage
 
 1. Open [**Manuscripts**](https://babel.tokens4humanity.com/#manuscripts) and choose Mark. Drag the divider over the page to compare the scan with a modern translation, Greek transcription or Latin Vulgate. Look for ΓΑΡ near the top of the second column. Reveal the gloss and the 1550 printed reading. The date of a physical copy cannot establish the date of every reading it contains.
@@ -64,7 +66,7 @@ python3 -m venv .venv
 .venv/bin/python tests/check.py
 ~~~
 
-The fetch script checks all 18 digests. eBible regenerates archives, so the script stops on upstream changes. The checked-in passage files are sufficient to rerun measurements with just the model and tokenizer in raw/. Regenerate public/library.js after changing data. To exercise the UI with Google Chrome installed, run `npm install --no-save --package-lock=false playwright`, then `node tests/browser.cjs`. Screenshots go to raw/review/.
+The fetch script checks all 20 digests. eBible regenerates archives, so the script stops on upstream changes. The checked-in passage files are sufficient to rerun measurements with just the model and tokenizer in raw/. Regenerate public/library.js after changing data. To exercise the UI with Google Chrome installed, run `npm install --no-save --package-lock=false playwright`, then `node tests/browser.cjs`. Screenshots go to raw/review/.
 
 ## Extending Babel
 

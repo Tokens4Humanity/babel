@@ -46,16 +46,21 @@ for row in json.load(open('data/passages.json')):
         prefix=('query: '+before+' ')
         context=prefix+text+' '+after
         pooled=encode(context)
-        v=np.mean([pooled(len(prefix)+a,len(prefix)+b) for a,b in spans(aligned[ed],text)],axis=0)
+        selected = spans(aligned[ed],text)
+        indices = row.get("occurrences", {}).get(ed)
+        if indices:
+            selected = [selected[i - 1] for i in indices]
+        v=np.mean([pooled(len(prefix)+a,len(prefix)+b) for a,b in selected],axis=0)
         vecs[ed]=v/np.linalg.norm(v)
         # Keep the context fixed, replace the selected expressions with a shared token.
         masked=text
-        for a,b in reversed(spans(aligned[ed],text)):
+        for a,b in reversed(selected):
             masked=masked[:a]+'X'+masked[b:]
         start=len(prefix)+masked.index('X')
         controls[ed]=encode(prefix+masked+' '+after)(start,start+1)
     def pairwise(vecs):
-        return {a:{b:round(max(0.,float(1-va@vb)),5) for b,vb in vecs.items()} for a,va in vecs.items()}
+        # Distances compare editions within the same target language only.
+        return {a:{b:round(max(0.,float(1-va@vb)),5) for b,vb in vecs.items() if a.startswith("Por") == b.startswith("Por")} for a,va in vecs.items()}
     results[key]=dict(candidates=pred,distances=pairwise(vecs),control=pairwise(controls))
     print(key,flush=True)
 Path('data/analysis.json').write_text(json.dumps(results,indent=2,ensure_ascii=False,allow_nan=False)+'\n')
