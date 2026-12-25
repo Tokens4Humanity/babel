@@ -63,11 +63,11 @@ const sections = {
     "Compare Matthew and Luke, trace the ending of the Lord’s Prayer and explore the origins and revisions of ten prayers and creeds.",
   ],
   "/church": [
-    "The Church Org Chart",
+    "The Catholic Church · Org Chart",
     "Trace Catholic offices from the pope through dioceses and parishes. Find clergy by name or place and inspect their documented career records.",
   ],
   "/church/changes": [
-    "Catholic appointments and transfers",
+    "Career changes in the Catholic Church",
     "Search announcements of appointments, resignations, transfers and other changes in Church offices by person, place and year.",
   ],
   "/church/history": [

@@ -129,8 +129,9 @@ fs.mkdirSync("raw/review", { recursive: true });
       await p.waitForSelector(".org-pope");
       assert.equal(
         await p.locator("main h1").textContent(),
-        lang === "en" ? "The Church Org Chart" : "Organograma da Igreja",
+        lang === "en" ? "The Catholic Church" : "A Igreja Católica",
       );
+      assert.deepEqual(await p.locator(".church-page .reading-tabs a").allTextContents(),lang==="en" ? ["Org Chart","Career changes","History"] : ["Organograma","Mudanças na carreira","História"]);
       await shot("newchart");
       await go("/#church/person/local-joao_paulo_ferreira_ielo");
       await check("/church/person/local-joao_paulo_ferreira_ielo");
