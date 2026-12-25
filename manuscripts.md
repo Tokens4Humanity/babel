@@ -87,7 +87,7 @@ Each term links to a full-page image in this repository. The year links to the s
 
 ## Complete volumes and search files
 
-PDFs can be large. The [archive manifest](research/volumes.json) records the provider’s exact filenames and digests. Machine-readable OCR can contain misread words, broken abbreviations and different page offsets.
+[Download the three verified scans from GitHub](https://github.com/Tokens4Humanity/babel/releases/tag/research-volumes-2026-12-25). The [archive manifest](research/volumes.json) records the provider’s exact filenames and digests. Machine-readable OCR can contain misread words, broken abbreviations and different page offsets.
 
 ### Lake · Codex Sinaiticus · 1911
 
@@ -107,13 +107,13 @@ PDFs can be large. The [archive manifest](research/volumes.json) records the pro
 - [pageindex.json.gz · 6.9 kB](https://archive.org/download/PORBAP_DBS_HS/Portuguese-%281681%29-Novo-Testamento-Almeida_hocr_pageindex.json.gz) · [Repository copy](research/ocr/1681-hocr_pageindex.json.gz)
 - [searchtext.txt.gz · 0.52 MB](https://archive.org/download/PORBAP_DBS_HS/Portuguese-%281681%29-Novo-Testamento-Almeida_hocr_searchtext.txt.gz) · [Repository copy](research/ocr/1681-hocr_searchtext.txt.gz)
 - [scandata.xml · 0.20 MB](https://archive.org/download/PORBAP_DBS_HS/Portuguese-%281681%29-Novo-Testamento-Almeida_scandata.xml)
-- [Searchable PDF · 80.40 MB](https://archive.org/download/PORBAP_DBS_HS/Portuguese-%281681%29-Novo-Testamento-Almeida_text.pdf)
+- [Searchable PDF · 80.40 MB](https://archive.org/download/PORBAP_DBS_HS/Portuguese-%281681%29-Novo-Testamento-Almeida_text.pdf) · [GitHub download](https://github.com/Tokens4Humanity/babel/releases/download/research-volumes-2026-12-25/almeida-1681.pdf)
 
 ### Almeida · Bible · 1819
 
 [Reader](https://archive.org/details/biblia_almeida_1819) · [Catalogue metadata](https://archive.org/metadata/biblia_almeida_1819)
 
-- [Full PDF · 143.45 MB](https://archive.org/download/biblia_almeida_1819/biblia_almeida_1819.pdf)
+- [Full PDF · 143.45 MB](https://archive.org/download/biblia_almeida_1819/biblia_almeida_1819.pdf) · [GitHub download](https://github.com/Tokens4Humanity/babel/releases/download/research-volumes-2026-12-25/almeida-1819.pdf)
 - [djvu.txt · 4.29 MB](https://archive.org/download/biblia_almeida_1819/biblia_almeida_1819_djvu.txt)
 - [djvu.xml · 62.29 MB](https://archive.org/download/biblia_almeida_1819/biblia_almeida_1819_djvu.xml)
 - [pageindex.json.gz · 15.1 kB](https://archive.org/download/biblia_almeida_1819/biblia_almeida_1819_hocr_pageindex.json.gz) · [Repository copy](research/ocr/1819-hocr_pageindex.json.gz)
@@ -124,7 +124,7 @@ PDFs can be large. The [archive manifest](research/volumes.json) records the pro
 
 [Reader](https://archive.org/details/santabibliaconte00pere) · [Catalogue metadata](https://archive.org/metadata/santabibliaconte00pere)
 
-- [Full PDF · 81.69 MB](https://archive.org/download/santabibliaconte00pere/santabibliaconte00pere.pdf)
+- [Full PDF · 81.69 MB](https://archive.org/download/santabibliaconte00pere/santabibliaconte00pere.pdf) · [GitHub download](https://github.com/Tokens4Humanity/babel/releases/download/research-volumes-2026-12-25/figueiredo-1828.pdf)
 - [djvu.txt · 5.43 MB](https://archive.org/download/santabibliaconte00pere/santabibliaconte00pere_djvu.txt)
 - [djvu.xml · 68.85 MB](https://archive.org/download/santabibliaconte00pere/santabibliaconte00pere_djvu.xml)
 - [pageindex.json.gz · 13.1 kB](https://archive.org/download/santabibliaconte00pere/santabibliaconte00pere_hocr_pageindex.json.gz) · [Repository copy](research/ocr/1828-hocr_pageindex.json.gz)

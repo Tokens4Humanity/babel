@@ -92,7 +92,7 @@ def catalog():
         table.append("| " + " | ".join(cells) + " |")
     add("\n".join(table))
     add("## Complete volumes and search files")
-    add("PDFs can be large. The [archive manifest](research/volumes.json) records the provider’s exact filenames and digests. Machine-readable OCR can contain misread words, broken abbreviations and different page offsets.")
+    add("[Download the three verified scans from GitHub](https://github.com/Tokens4Humanity/babel/releases/tag/research-volumes-2026-12-25). The [archive manifest](research/volumes.json) records the provider’s exact filenames and digests. Machine-readable OCR can contain misread words, broken abbreviations and different page offsets.")
     for date, label in [("1911","Lake · Codex Sinaiticus"),("1681","Almeida · New Testament"),("1819","Almeida · Bible"),("1828","Figueiredo · Bible")]:
         v = volumes[date]
         add("### " + label + " · " + date)
@@ -109,6 +109,9 @@ def catalog():
                 kind = name.rsplit("_",1)[-1]
             amount = f"{size/1e6:.2f} MB" if size>=100000 else f"{size/1000:.1f} kB"
             row = link(f"{kind} · {amount}",f["url"])
+            if "github" in f:
+                assert re.fullmatch(r"[a-f0-9]{64}",f["sha256"])
+                row += " · " + link("GitHub download",f["github"])
             if "local" in f:
                 local = ROOT / f["local"]
                 content = local.read_bytes()

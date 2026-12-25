@@ -98,7 +98,9 @@
         "size": "80402539",
         "md5": "6551db52ab5b778308a2c1f4a20b9916",
         "sha1": "3c3fe46045e9ffcc35ba73bf5090cd5c27848476",
-        "url": "https://archive.org/download/PORBAP_DBS_HS/Portuguese-%281681%29-Novo-Testamento-Almeida_text.pdf"
+        "url": "https://archive.org/download/PORBAP_DBS_HS/Portuguese-%281681%29-Novo-Testamento-Almeida_text.pdf",
+        "github": "https://github.com/Tokens4Humanity/babel/releases/download/research-volumes-2026-12-25/almeida-1681.pdf",
+        "sha256": "2de058867a0dd79cb0f944d3c63952bbe405f64ea80419740cd79fbf840519ae"
       }
     ]
   },
@@ -112,7 +114,9 @@
         "size": "143452857",
         "md5": "6fcdbb6854d32eff3f852b3b4aa84c32",
         "sha1": "978b6fbfa6a0cf02e2efb92cfc801c7c364a8557",
-        "url": "https://archive.org/download/biblia_almeida_1819/biblia_almeida_1819.pdf"
+        "url": "https://archive.org/download/biblia_almeida_1819/biblia_almeida_1819.pdf",
+        "github": "https://github.com/Tokens4Humanity/babel/releases/download/research-volumes-2026-12-25/almeida-1819.pdf",
+        "sha256": "4379f8e109ff043cc699482a8506f3dc4d4e12c9ec31a144df4ec652d8148452"
       },
       {
         "name": "biblia_almeida_1819_djvu.txt",
@@ -163,7 +167,9 @@
         "size": "81693408",
         "md5": "119eaebafea94bb8dc1e946d2711c1b0",
         "sha1": "593c7d55c4c2ebe0b354b1ca00eda605571841da",
-        "url": "https://archive.org/download/santabibliaconte00pere/santabibliaconte00pere.pdf"
+        "url": "https://archive.org/download/santabibliaconte00pere/santabibliaconte00pere.pdf",
+        "github": "https://github.com/Tokens4Humanity/babel/releases/download/research-volumes-2026-12-25/figueiredo-1828.pdf",
+        "sha256": "186b07298f9538259ab878ef0849496eb53c39984a120b3fd9f88805ccebd4ea"
       },
       {
         "name": "santabibliaconte00pere_djvu.txt",
