@@ -27,6 +27,8 @@ Anyone can [suggest a manuscript, question a translation or share a source](http
 
 [Compare Portuguese editions](https://babel.tokens4humanity.com/?lang=pt#translations) to follow *inferno* across Almeida, Bíblia Livre and NVA. In Acts 2:27 the wording changes from *inferno* to *mundo dos mortos* to *Hades*. The lines connect corresponding passages and leave open how the translations are related.
 
+On first visit, Babel uses PT-BR when the browser’s preferred language is Portuguese and English otherwise. A language switch is saved locally when storage is available. Links with `?lang=pt` or `?lang=en` take priority for that visit.
+
 ## Read a passage
 
 1. Open [**Manuscripts**](https://babel.tokens4humanity.com/#manuscripts) and choose Mark. Drag the divider over the page to compare the scan with a modern translation, Greek transcription or Latin Vulgate. Look for ΓΑΡ near the top of the second column. Reveal the gloss and the 1550 printed reading. The date of a physical copy cannot establish the date of every reading it contains.

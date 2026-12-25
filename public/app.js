@@ -2,9 +2,18 @@
 const db = window.BABEL,
   $ = (s) => document.querySelector(s),
   E = db.editions;
-let pt =
-  location.search.includes("lang=pt") ||
-  localStorage.getItem("babel-language") === "pt";
+function initialLanguage() {
+  const requested = new URLSearchParams(location.search).get("lang");
+  if (requested && /^(pt|en)(-|$)/i.test(requested)) return requested;
+  try {
+    const saved = localStorage.getItem("babel-language");
+    if (saved === "pt" || saved === "en") return saved;
+  } catch {
+    // Browsers can disable storage for private or local files.
+  }
+  return navigator.language || navigator.languages?.[0] || "en";
+}
+let pt = /^pt(-|$)/i.test(initialLanguage());
 const T = (en, br) => (pt ? br : en),
   tr = (o) => o[pt ? "pt" : "en"];
 const arrow =
@@ -1136,7 +1145,16 @@ function change(a, value) {
       cols = tr(chartColumns);
       pair = defaultPair(concept);
     }
-    localStorage.setItem("babel-language", key);
+    try {
+      localStorage.setItem("babel-language", key);
+    } catch {
+      // The switch still applies for this visit.
+    }
+    const url = new URL(location.href);
+    if (url.searchParams.has("lang") && url.protocol !== "file:") {
+      url.searchParams.set("lang", key);
+      history.replaceState(history.state, "", url);
+    }
   }
   if (key === "concept") {
     concept = b;

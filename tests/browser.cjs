@@ -7,7 +7,10 @@ fs.mkdirSync(out, { recursive: true });
 (async () => {
   const browser = await chromium.launch({ channel: "chrome", headless: true });
   try {
-    const p = await browser.newPage({ viewport: { width: 1350, height: 940 } });
+    const p = await browser.newPage({
+      locale: "en-US",
+      viewport: { width: 1350, height: 940 },
+    });
     p.setDefaultTimeout(4500);
     const errors = [];
     p.on("pageerror", (e) => errors.push(String(e)));
@@ -210,6 +213,7 @@ fs.mkdirSync(out, { recursive: true });
     await shot("phone");
     await footer("Created by", "footer-phone");
     const phone = await browser.newPage({
+      locale: "en-US",
       viewport: { width: 375, height: 812 },
       isMobile: true,
       hasTouch: true,
@@ -237,6 +241,71 @@ fs.mkdirSync(out, { recursive: true });
     assert(Math.abs(Number(await slider.inputValue()) - 96) <= 1);
     await phone.screenshot({ path: out + "/overlay-phone.png" });
     await phone.close();
+    const home =
+      process.env.BABEL_URL ||
+      pathToFileURL(process.cwd() + "/public/index.html").href;
+    for (const locale of [
+      "pt",
+      "pt-BR",
+      "pt-PT",
+      "pt-AO",
+      "en-US",
+      "es-MX",
+      "ja-JP",
+    ]) {
+      const first = await browser.newPage({
+        locale,
+        viewport: { width: 390, height: 844 },
+      });
+      if (locale === "pt-AO") {
+        await first.addInitScript(() =>
+          Object.defineProperty(window, "localStorage", {
+            get() {
+              throw new DOMException("Unavailable", "SecurityError");
+            },
+          }),
+        );
+      }
+      if (locale === "en-US") {
+        await first.addInitScript(() =>
+          Object.defineProperty(navigator, "languages", {
+            value: ["en-US", "pt-BR"],
+          }),
+        );
+      }
+      await first.goto(home);
+      const language = () => first.locator("html").getAttribute("lang");
+      const isPT = locale.startsWith("pt");
+      assert.equal(await language(), isPT ? "pt-BR" : "en", locale);
+      assert.equal(
+        await first.locator('[data-act="column0"]').inputValue(),
+        isPT ? "PorAlmeida1911" : "Geneva1599",
+      );
+      if (locale === "pt-PT" || locale === "es-MX") {
+        await first.evaluate(() => document.fonts.ready);
+        await first.screenshot({ path: out + "/auto-" + locale + ".png" });
+      }
+      if (isPT) {
+        await first.locator('[data-act="en"]').click();
+        assert.equal(await language(), "en");
+        await first.reload();
+        assert.equal(await language(), locale === "pt-AO" ? "pt-BR" : "en");
+      } else {
+        await first.locator('[data-act="pt"]').click();
+        await first.reload();
+        assert.equal(await language(), "pt-BR");
+        await first.goto(home + "?lang=en#sources");
+        assert.equal(await language(), "en");
+        await first.goto(home + "?lang=pt#translations");
+        assert.equal(await language(), "pt-BR");
+        await first.locator('[data-act="en"]').click();
+        if (process.env.BABEL_URL) {
+          await first.reload();
+          assert.equal(await language(), "en");
+        }
+      }
+      await first.close();
+    }
     assert.deepEqual(errors, []);
     console.log("Browser checks passed");
   } finally {
