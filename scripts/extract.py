@@ -17,7 +17,9 @@ selection=[
  ('god','Ps82.1','אֱלֹהִים','Elohim','H430'),('god','Jn1.1','θεός','Theos','G2316'),
  ('christ','Ps2.2','מָשִׁיחַ','Mashiach','H4899'),('christ','Ac4.26','Χριστός','Christos','G5547'),
  ('christ','Jn1.41','Μεσσίας','Messias','G3323'),('christ','Ro1.1','Χριστός','Christos','G5547')]
-editions='WLC VulgClementine Wycliffe Tyndale Geneva1599 DRC KJV RV ASV WEB PorAlmeida1911 PorBLivre PorNVA'.split()
+series=json.load(open("data/series.json"))
+editions=['WLC','VulgClementine'] + [ed for group in series.values() for ed in group['editions']
+                                   if ed not in group.get('verseOnly',[])]
 corpus={'PorAlmeida1911':extract_almeida('raw/PorAlmeida1911.zip')}
 for ed in editions:
     if ed in ('RV','WEB','PorAlmeida1911'): continue
@@ -54,7 +56,7 @@ def get(ed,book,c,v):
         if v==10: return value.split('.')[0]+'.'
         if v==11: return corpus[ed][book,c,10].split('. ',1)[1]
     return value
-historical=json.load(open("data/portuguese.json"))
+historical=json.load(open("data/transcriptions.json"))
 rows=[]
 for concept,key,lemma,roman,strong in selection:
     book,pt,_=books[key[:2]]

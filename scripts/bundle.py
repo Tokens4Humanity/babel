@@ -4,9 +4,22 @@ from pathlib import Path
 def read(name):return json.loads(Path(name+'.json').read_text())
 def build():
     db={k:read(k) for k in ('history','lexicon','witnesses')}
-    for k in ('passages','analysis','editions','audit','folios','glosses','usage'):db[k]=read('data/'+k)
-    historical = read("data/portuguese")
+    for k in ('passages','analysis','editions','audit','folios','glosses','usage','series','evidence','books-ot','books-nt','collections','openings','psalm'):db[k]=read('data/'+k)
+    registered=set()
+    for lang, group in db["series"].items():
+        ids=set(group["editions"])
+        assert len(ids)==len(group["editions"]) and not registered.intersection(ids),lang
+        assert ids <= set(db["editions"]) and set(group.get("openings",[])) <= ids,lang
+        assert len(set(group["columns"]))==len(group["columns"]) in (3,4),lang
+        assert set(group["columns"])<=ids and set(group.get("verseOnly",[]))<=ids,lang
+        for pair in [group["pair"],*group.get("pairs",{}).values()]:
+            assert len(pair)==len(set(pair))==2 and set(pair)<=ids,lang
+        for topic in db["audit"].values():
+            assert lang in topic and all(k in topic[lang] for k in ("axis","positive","en","pt")),lang
+        registered.update(ids)
+    historical = read("data/transcriptions")
     for p in db["passages"]:
+        assert set(p["verses"])==registered | {"VulgClementine","source"}, p["id"]
         p["prints"] = {}
         for ed, records in historical.items():
             record = records[p["id"]]

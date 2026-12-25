@@ -1,0 +1,440 @@
+{
+  "sets": {
+    "torah": {
+      "en": "Torah",
+      "pt": "Torá",
+      "groups": [
+        {
+          "en": "Torah",
+          "pt": "Torá",
+          "books": [
+            "gen",
+            "exod",
+            "lev",
+            "num",
+            "deut"
+          ]
+        }
+      ],
+      "about": {
+        "en": "The written Torah opens the Tanakh. These five books also open Christian Bibles as the Pentateuch. Their stories run from creation to the death of Moses.",
+        "pt": "A Torá escrita abre o Tanakh. Esses cinco livros também abrem as Bíblias cristãs com o nome de Pentateuco. A narrativa vai da criação à morte de Moisés."
+      },
+      "sources": [
+        {
+          "title": "Sefaria · Tanakh",
+          "url": "https://www.sefaria.org/texts/Tanakh"
+        },
+        {
+          "title": "SBL · Introduction to the Hebrew Bible",
+          "url": "https://www.sbl-site.org/wp-content/uploads/2024/10/IntrotoHebrewBible_FP.pdf#page=15"
+        },
+        {
+          "title": "USCCB · Books of the Bible",
+          "url": "https://bible.usccb.org/bible"
+        }
+      ]
+    },
+    "tanakh": {
+      "en": "Tanakh",
+      "pt": "Tanakh",
+      "groups": [
+        {
+          "en": "Torah",
+          "pt": "Torá",
+          "books": [
+            "gen",
+            "exod",
+            "lev",
+            "num",
+            "deut"
+          ]
+        },
+        {
+          "en": "Prophets",
+          "pt": "Profetas",
+          "books": [
+            "josh",
+            "judg",
+            "sam",
+            "kgs",
+            "isa",
+            "jer",
+            "ezek",
+            "twelve"
+          ]
+        },
+        {
+          "en": "Writings",
+          "pt": "Escritos",
+          "books": [
+            "ps",
+            "prov",
+            "job",
+            "song",
+            "ruth",
+            "lam",
+            "eccl",
+            "esth",
+            "dan",
+            "ezraneh",
+            "chr"
+          ]
+        }
+      ],
+      "about": {
+        "en": "The Tanakh counts 24 books. The same works fill 39 places in most Protestant Old Testaments. Select Samuel or the Twelve to see how one book can become several.",
+        "pt": "O Tanakh reúne 24 livros. As mesmas obras ocupam 39 posições na maioria dos Antigos Testamentos protestantes. Selecione Samuel ou os Doze para ver como um livro pode se dividir em vários."
+      },
+      "sources": [
+        {
+          "title": "Sefaria · Tanakh",
+          "url": "https://www.sefaria.org/texts/Tanakh"
+        },
+        {
+          "title": "SBL · Introduction to the Hebrew Bible",
+          "url": "https://www.sbl-site.org/wp-content/uploads/2024/10/IntrotoHebrewBible_FP.pdf#page=15"
+        },
+        {
+          "title": "King James Version · contents",
+          "url": "https://www.biblegateway.com/versions/King-James-Version-KJV-Bible/"
+        }
+      ]
+    },
+    "protestant": {
+      "en": "Protestant Bible",
+      "pt": "Bíblia protestante",
+      "groups": [
+        {
+          "en": "Old Testament",
+          "pt": "Antigo Testamento",
+          "books": [
+            "gen",
+            "exod",
+            "lev",
+            "num",
+            "deut",
+            "josh",
+            "judg",
+            "ruth",
+            "1sam",
+            "2sam",
+            "1kgs",
+            "2kgs",
+            "1chr",
+            "2chr",
+            "ezra",
+            "neh",
+            "esth",
+            "job",
+            "ps",
+            "prov",
+            "eccl",
+            "song",
+            "isa",
+            "jer",
+            "lam",
+            "ezek",
+            "dan",
+            "hos",
+            "joel",
+            "amos",
+            "obad",
+            "jonah",
+            "mic",
+            "nah",
+            "hab",
+            "zeph",
+            "hag",
+            "zech",
+            "mal"
+          ]
+        },
+        {
+          "en": "New Testament",
+          "pt": "Novo Testamento",
+          "books": [
+            "matt",
+            "mark",
+            "luke",
+            "john",
+            "acts",
+            "rom",
+            "1cor",
+            "2cor",
+            "gal",
+            "eph",
+            "phil",
+            "col",
+            "1thess",
+            "2thess",
+            "1tim",
+            "2tim",
+            "titus",
+            "phlm",
+            "heb",
+            "jas",
+            "1pet",
+            "2pet",
+            "1john",
+            "2john",
+            "3john",
+            "jude",
+            "rev"
+          ]
+        }
+      ],
+      "about": {
+        "en": "A common Protestant arrangement counts 39 books in the Old Testament and 27 in the New. Daniel moves from the Writings in the Tanakh to a place among the prophets.",
+        "pt": "Uma organização protestante comum reúne 39 livros no Antigo Testamento e 27 no Novo. Daniel passa dos Escritos do Tanakh para um lugar entre os profetas."
+      },
+      "sources": [
+        {
+          "title": "King James Version · contents",
+          "url": "https://www.biblegateway.com/versions/King-James-Version-KJV-Bible/"
+        },
+        {
+          "title": "Practical Resources for Churches · Bible Basics",
+          "url": "https://www.prcli.org/wp-content/uploads/2024/12/Bible-Basics-Old-Testament-booklet-1.pdf#page=3"
+        },
+        {
+          "title": "Sefaria · Tanakh",
+          "url": "https://www.sefaria.org/texts/Tanakh"
+        }
+      ]
+    },
+    "catholic": {
+      "en": "Catholic Bible",
+      "pt": "Bíblia católica",
+      "groups": [
+        {
+          "en": "Old Testament",
+          "pt": "Antigo Testamento",
+          "books": [
+            "gen",
+            "exod",
+            "lev",
+            "num",
+            "deut",
+            "josh",
+            "judg",
+            "ruth",
+            "1sam",
+            "2sam",
+            "1kgs",
+            "2kgs",
+            "1chr",
+            "2chr",
+            "ezra",
+            "neh",
+            "tob",
+            "jdt",
+            "esth",
+            "1macc",
+            "2macc",
+            "job",
+            "ps",
+            "prov",
+            "eccl",
+            "song",
+            "wis",
+            "sir",
+            "isa",
+            "jer",
+            "lam",
+            "bar",
+            "ezek",
+            "dan",
+            "hos",
+            "joel",
+            "amos",
+            "obad",
+            "jonah",
+            "mic",
+            "nah",
+            "hab",
+            "zeph",
+            "hag",
+            "zech",
+            "mal"
+          ]
+        },
+        {
+          "en": "New Testament",
+          "pt": "Novo Testamento",
+          "books": [
+            "matt",
+            "mark",
+            "luke",
+            "john",
+            "acts",
+            "rom",
+            "1cor",
+            "2cor",
+            "gal",
+            "eph",
+            "phil",
+            "col",
+            "1thess",
+            "2thess",
+            "1tim",
+            "2tim",
+            "titus",
+            "phlm",
+            "heb",
+            "jas",
+            "1pet",
+            "2pet",
+            "1john",
+            "2john",
+            "3john",
+            "jude",
+            "rev"
+          ]
+        }
+      ],
+      "about": {
+        "en": "The Catholic Old Testament counts 46 books. It includes seven more books than the Protestant list shown here, plus longer forms of Esther and Daniel. Both lists count 27 New Testament books.",
+        "pt": "O Antigo Testamento católico reúne 46 livros. Inclui sete livros a mais que a lista protestante apresentada aqui, além de versões mais longas de Ester e Daniel. As duas listas contam 27 livros no Novo Testamento."
+      },
+      "sources": [
+        {
+          "title": "USCCB · Books of the Bible",
+          "url": "https://bible.usccb.org/bible"
+        },
+        {
+          "title": "Catechism of the Catholic Church · §120",
+          "url": "https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_3/iv_the_canon_of_scripture.html"
+        },
+        {
+          "title": "King James Version · contents",
+          "url": "https://www.biblegateway.com/versions/King-James-Version-KJV-Bible/"
+        }
+      ]
+    }
+  },
+  "joined": {
+    "sam": {
+      "en": "Samuel",
+      "pt": "Samuel",
+      "parts": [
+        "1sam",
+        "2sam"
+      ]
+    },
+    "kgs": {
+      "en": "Kings",
+      "pt": "Reis",
+      "parts": [
+        "1kgs",
+        "2kgs"
+      ]
+    },
+    "twelve": {
+      "en": "The Twelve",
+      "pt": "Os Doze",
+      "parts": [
+        "hos",
+        "joel",
+        "amos",
+        "obad",
+        "jonah",
+        "mic",
+        "nah",
+        "hab",
+        "zeph",
+        "hag",
+        "zech",
+        "mal"
+      ]
+    },
+    "ezraneh": {
+      "en": "Ezra–Nehemiah",
+      "pt": "Esdras–Neemias",
+      "parts": [
+        "ezra",
+        "neh"
+      ]
+    },
+    "chr": {
+      "en": "Chronicles",
+      "pt": "Crônicas",
+      "parts": [
+        "1chr",
+        "2chr"
+      ]
+    }
+  },
+  "notes": {
+    "dan": {
+      "en": "Daniel in Greek includes the story of Susanna. In the Catholic arrangement shown here it is chapter 13. The Hebrew and Aramaic book ends with chapter 12.",
+      "pt": "A versão grega de Daniel inclui a história de Susana. Na organização católica adotada aqui, ela ocupa o capítulo 13. O livro em hebraico e aramaico termina no capítulo 12.",
+      "sources": [
+        {
+          "title": "Daniel · Greek additions",
+          "url": "https://bible.usccb.org/bible/daniel/0"
+        }
+      ]
+    },
+    "esth": {
+      "en": "The Greek Esther includes six extra sections, among them prayers by Mordecai and Esther. Some editions weave these into the story. The Vulgate places them at the end.",
+      "pt": "A versão grega de Ester inclui seis trechos adicionais, entre eles as orações de Mardoqueu e Ester. Algumas edições os intercalam na história. A Vulgata os reúne no fim.",
+      "sources": [
+        {
+          "title": "Esther · Hebrew and Greek versions",
+          "url": "https://bible.usccb.org/bible/esther/0"
+        }
+      ]
+    },
+    "song": {
+      "en": "Compare the opening lines. Wycliffe and Douay–Rheims begin verse 1 with a kiss. The King James text counts the heading as verse 1 and puts the kiss in verse 2.",
+      "pt": "Compare o início. Wycliffe e Douay–Rheims começam o versículo 1 com um beijo. A King James conta o título como versículo 1 e traz o beijo no versículo 2.",
+      "sources": [
+        {
+          "title": "Song of Solomon 1:1–2 · KJV",
+          "url": "https://www.biblegateway.com/passage/?search=Song+of+Solomon+1%3A1-2&version=KJV"
+        }
+      ]
+    },
+    "mark": {
+      "en": "Codex Sinaiticus ends Mark at 16:8. Other witnesses continue the story. Compare the final lines of the manuscript with the printed Greek text of 1550.",
+      "pt": "O Evangelho de Marcos termina em 16:8 no Códice Sinaítico. Outras cópias continuam a história. Compare as linhas finais do manuscrito com o texto grego impresso em 1550.",
+      "sources": [
+        {
+          "title": "Mark 16 · Codex Sinaiticus",
+          "url": "https://babel.tokens4humanity.com/#manuscripts"
+        }
+      ]
+    },
+    "acts": {
+      "en": "In Acts 7:45 the King James text calls Joshua “Jesus.” Later English translations often use “Joshua” to distinguish two people who share a Greek name.",
+      "pt": "Em Atos 7:45, a King James chama Josué de “Jesus”. Traduções inglesas posteriores costumam usar “Joshua” para distinguir duas pessoas com o mesmo nome em grego.",
+      "sources": [
+        {
+          "title": "Acts 7:45 · Greek",
+          "url": "https://biblehub.com/lexicon/acts/7-45.htm"
+        }
+      ]
+    },
+    "jude": {
+      "en": "Compare the words for the one who led Israel out of Egypt in verse 5. Greek copies differ between Jesus, Lord and God, among other readings.",
+      "pt": "Compare quem teria conduzido Israel para fora do Egito no versículo 5. As cópias gregas trazem Jesus, Senhor ou Deus, entre outras leituras.",
+      "sources": [
+        {
+          "title": "Jude 5 · textual note",
+          "url": "https://www.biblegateway.com/passage/?search=Jude+5&version=NET"
+        }
+      ]
+    },
+    "gal": {
+      "en": "Papyrus 46 shows a scribe abbreviating Jesus and Christ in this greeting. Look for the two strokes above the letters on line two.",
+      "pt": "O Papiro 46 mostra como o copista abreviou Jesus e Cristo nessa saudação. Procure os dois traços acima das letras na segunda linha.",
+      "sources": [
+        {
+          "title": "University of Michigan · P46",
+          "url": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/wholetext.html"
+        }
+      ]
+    }
+  }
+}

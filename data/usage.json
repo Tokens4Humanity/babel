@@ -128,10 +128,36 @@
   },
   "christ": {
     "title": {
-      "en": "A title, a name or an honorific?",
-      "pt": "Título, nome ou forma de tratamento?"
+      "en": "Jesus, Messiah, Christ · Who does each passage mean?",
+      "pt": "Jesus, Messias, Cristo · De quem fala cada passagem?"
     },
     "examples": [
+      {
+        "ref": {
+          "en": "Psalm 2:2",
+          "pt": "Salmos 2:2"
+        },
+        "passage": "Ps2.2",
+        "quote": "יִ֥תְיַצְּב֨וּ ׀ מַלְכֵי־אֶ֗רֶץ וְרוֹזְנִ֥ים נֽוֹסְדוּ־יָ֑חַד עַל־יְ֝הוָה וְעַל־מְשִׁיחֽוֹ׃",
+        "term": "מְשִׁיחֽוֹ",
+        "language": "he",
+        "url": "https://bible.usccb.org/bible/psalms/2",
+        "en": "The kings oppose the Lord and his anointed one. Verse 6 calls this figure the king installed on Zion. The psalm gives no personal name.",
+        "pt": "Os reis se opõem ao Senhor e ao seu ungido. No versículo 6, o ungido é o rei estabelecido em Sião. O salmo não diz seu nome."
+      },
+      {
+        "ref": {
+          "en": "Acts 4:26",
+          "pt": "Atos 4:26"
+        },
+        "passage": "Ac4.26",
+        "quote": "παρέστησαν οἱ βασιλεῖς τῆς γῆς καὶ οἱ ἄρχοντες συνήχθησαν ἐπὶ τὸ αὐτὸ κατὰ τοῦ κυρίου καὶ κατὰ τοῦ χριστοῦ αὐτοῦ.",
+        "term": "χριστοῦ",
+        "language": "grc",
+        "url": "https://bible.usccb.org/bible/acts/4",
+        "en": "The community quotes Psalm 2 in a prayer. In verse 27 the speakers name Jesus as the one God anointed. This is how they read the psalm.",
+        "pt": "A comunidade cita o Salmo 2 numa oração. No versículo 27, identifica Jesus como aquele que Deus ungiu. É assim que a comunidade interpreta o salmo."
+      },
       {
         "ref": {
           "en": "John 1:41",
@@ -141,8 +167,9 @@
         "quote": "εὑρίσκει οὗτος πρῶτον τὸν ἀδελφὸν τὸν ἴδιον Σίμωνα καὶ λέγει αὐτῷ· Εὑρήκαμεν τὸν Μεσσίαν (ὅ ἐστιν μεθερμηνευόμενον χριστός).",
         "term": "Μεσσίαν",
         "language": "grc",
-        "en": "John supplies a translation within the sentence. The chart tracks the word he explains, Messias. His explanation is Christos.",
-        "pt": "João oferece uma tradução na própria frase. O gráfico acompanha a palavra que ele explica, Messias. A explicação é Christos."
+        "url": "https://bible.usccb.org/bible/john/1",
+        "en": "Andrew tells Simon he has found the Messiah. John translates Messias as Christos. In verse 42 Andrew takes Simon to Jesus. Both titles refer to him.",
+        "pt": "André diz a Simão que encontrou o Messias. João traduz Messias por Christos. No versículo 42, André leva Simão até Jesus. Os dois títulos se referem a Jesus."
       },
       {
         "ref": {
@@ -153,13 +180,22 @@
         "quote": "Παῦλος δοῦλος Χριστοῦ Ἰησοῦ, κλητὸς ἀπόστολος, ἀφωρισμένος εἰς εὐαγγέλιον θεοῦ",
         "term": "Χριστοῦ",
         "language": "grc",
-        "en": "The Greek edition used here places Christ before Jesus. Read the opening of the letter aloud in both orders. Does the emphasis change?",
-        "pt": "Nesta edição grega, Cristo vem antes de Jesus. Leia o início da carta em voz alta nas duas ordens. A ênfase muda?"
+        "url": "https://bible.usccb.org/bible/romans/1",
+        "en": "Paul calls himself a servant of Christ Jesus. Verse 4 reverses the order to Jesus Christ. The person stays the same. What does the title add?",
+        "pt": "Paulo se apresenta como servo de Cristo Jesus. No versículo 4, a ordem se inverte para Jesus Cristo. A pessoa é a mesma. O que o título acrescenta?"
       }
     ],
-    "en": "The Catholic Catechism (§436) explains why “Christ” became a name for Jesus in Catholic teaching. Matthew Novenson argues that Paul used it as an honorific. These readings address different questions. Neither establishes when ordinary speakers changed their usage.",
-    "pt": "O Catecismo da Igreja Católica (§436) explica por que “Cristo” se tornou nome de Jesus na doutrina católica. Matthew Novenson propõe que Paulo usava o termo como título honorífico. As leituras tratam de questões distintas e não datam uma mudança na fala cotidiana.",
+    "en": "Another king provides a test. Isaiah 45:1 calls Cyrus “his anointed.” The Greek translation uses a form of Christos for Cyrus. In Paul’s letters, Matthew Novenson reads Christos as an honorific. The Catholic Catechism (§436) explains how it came to function as a name in Christian usage.",
+    "pt": "Outro rei ajuda a entender a diferença. Isaías 45:1 chama Ciro de “seu ungido”. A tradução grega usa uma forma de Christos para Ciro. Para Matthew Novenson, Paulo usa Christos como título honorífico. O Catecismo da Igreja Católica (§436) explica como o título passou a funcionar como nome no uso cristão.",
     "sources": [
+      {
+        "title": "Isaiah 45:1 · Hebrew",
+        "url": "https://biblehub.com/interlinear/isaiah/45-1.htm"
+      },
+      {
+        "title": "Isaiah 45:1 · Swete, Septuagint",
+        "url": "https://biblehub.com/sepd/isaiah/45.htm"
+      },
       {
         "title": "Catechism of the Catholic Church · §436",
         "url": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_two/article_2/ii_christ.html"

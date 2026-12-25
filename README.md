@@ -8,9 +8,15 @@ Babel is a [Tokens4Humanity](https://github.com/Tokens4Humanity) project dedicat
 
 We’re tracing how the Bible has changed over the centuries and what its earliest readers might have understood. By comparing surviving manuscripts, historical translations and the ways people used words at the time, we can ask which original meanings the evidence supports and where more than one reading remains possible.
 
-Our research follows seven concepts across 20 passages and examines three places where Greek texts differ. When translators used “hell” for *Gehenna*, *Hades* and *Sheol*, which distinctions could readers still hear?
+Our translation research follows seven concepts across 20 passages. The manuscript viewer also examines three Greek variants and a psalm in two languages. When translators used “hell” for *Gehenna*, *Hades* and *Sheol*, which distinctions could readers still hear?
 
 [God](https://babel.tokens4humanity.com/?topic=god) follows YHWH, Adonai, Kyrios, Elohim and Theos. Compare the written name in Psalm 110:1 with the title in verse 5. [Christ](https://babel.tokens4humanity.com/?topic=christ) compares a king’s anointing in Psalm 2 with the quotation in Acts and the use of Christ alongside Jesus in Romans. Both topics distinguish religious teaching from evidence for how people understood the words.
+
+[Books](https://babel.tokens4humanity.com/#books) connects the written Torah, the Tanakh and two Christian collections. Select Samuel to see how readers count its parts, or Daniel to compare the forms of the text. Each book includes a summary and opening verses from the available editions.
+
+[Evidence](https://babel.tokens4humanity.com/#evidence) asks what historians can establish about Jesus. Compare the dates of Paul’s letters with a surviving copy of Galatians, expand the scribe’s abbreviations and read the arguments about Josephus and Tacitus.
+
+[Compare Psalm 110 in Hebrew and Greek](https://babel.tokens4humanity.com/#manuscripts/psalm-110). The Greek scribe uses the same abbreviation for two different Hebrew expressions. Which marks distinguish the speaker from the person addressed?
 
 ## Future research
 
@@ -29,11 +35,7 @@ Anyone can [suggest a manuscript, question a translation or share a source](http
 
 [Follow one word in Greek](https://babel.tokens4humanity.com/?topic=ekklesia&usage=el) from Thucydides to the Greek Constitution. Acts and Matthew already show two uses of *ekklēsia*. When reading a passage, select the Greek or Hebrew phrase beside the Latin to see both in context.
 
-[Compare Portuguese editions](https://babel.tokens4humanity.com/?lang=pt&editions=pt) across Almeida (1681 for the New Testament, 1819 for the Psalm), Figueiredo (1828), Bíblia Livre and NVA. In Acts 2:27 the two early printings use *inferno*. Bíblia Livre uses *mundo dos mortos* and NVA uses *Hades*. See the [page images and transcription notes](docs/PORTUGUESE.md).
-
-Changing the interface language preserves the selected editions. The [PT-BR view](https://babel.tokens4humanity.com/?lang=pt) gives reading aids above the English words. Select the editions menu to change the texts being compared.
-
-On first visit, Babel uses PT-BR when the browser’s preferred language is Portuguese and English otherwise. A language switch is saved locally when storage is available. Links with `?lang=pt` or `?lang=en` take priority for that visit.
+[Compare edition series](https://babel.tokens4humanity.com/?editions=pt) or [add a language](docs/LANGUAGES.md). Each series has its own sources, chronology, alignments and interpretation. Switching the interface language preserves the selected editions. The browser preference sets the initial interface, and readers can override it.
 
 ## Read a passage
 
@@ -69,12 +71,13 @@ python3 -m venv .venv
 .venv/bin/python -m pip install -r requirements.txt
 .venv/bin/python scripts/fetch.py
 .venv/bin/python scripts/extract.py
+.venv/bin/python scripts/openings.py
 .venv/bin/python scripts/measure.py
 .venv/bin/python scripts/bundle.py
 .venv/bin/python tests/check.py
 ~~~
 
-The fetch script checks all 20 digests and prefers the [archived editions](research/editions/) to network downloads. Run `python3 scripts/catalog.py --check` to verify the research catalogue and its file checksums. The checked-in passage files are sufficient to rerun measurements with just the model and tokenizer in raw/. Regenerate public/library.js after changing data. To exercise the UI with Google Chrome installed, run `npm install --no-save --package-lock=false playwright`, then `node tests/browser.cjs`. Screenshots go to raw/review/.
+The fetch script checks all 20 digests and prefers the [archived editions](research/editions/) to network downloads. Run `python3 scripts/catalog.py --check` to verify the research catalogue and its file checksums. The checked-in passage files are sufficient to rerun measurements with just the model and tokenizer in raw/. Regenerate public/library.js after changing data. To exercise the UI with Google Chrome installed, run `npm install --no-save --package-lock=false playwright`, then `node tests/browser.cjs` and `node tests/explore.cjs`. Screenshots go to raw/review/.
 
 ## Extending Babel
 

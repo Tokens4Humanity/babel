@@ -1,0 +1,416 @@
+{
+  "gen": {
+    "en": "Genesis",
+    "pt": "Gênesis",
+    "about": {
+      "en": "Stories of creation and the flood give way to the journeys of Abraham, Sarah and their descendants.",
+      "pt": "Depois da criação e do dilúvio, a narrativa acompanha as viagens de Abraão, Sara e seus descendentes."
+    },
+    "url": "https://bible.usccb.org/bible/genesis/0"
+  },
+  "exod": {
+    "en": "Exodus",
+    "pt": "Êxodo",
+    "about": {
+      "en": "Moses leads the Israelites out of slavery in Egypt, and they make a covenant at Sinai.",
+      "pt": "Moisés conduz os israelitas da escravidão no Egito até o monte Sinai, onde celebram uma aliança."
+    },
+    "url": "https://bible.usccb.org/bible/exodus/0"
+  },
+  "lev": {
+    "en": "Leviticus",
+    "pt": "Levítico",
+    "about": {
+      "en": "Laws on offerings and ritual purity sit alongside rules for farming and treating neighbors fairly.",
+      "pt": "Leis sobre oferendas e pureza ritual convivem com regras de cultivo e de justiça nas relações com o próximo."
+    },
+    "url": "https://bible.usccb.org/bible/leviticus/0"
+  },
+  "num": {
+    "en": "Numbers",
+    "pt": "Números",
+    "about": {
+      "en": "Two censuses mark the passage of a generation as Israel journeys through the wilderness.",
+      "pt": "Dois recenseamentos marcam a passagem de uma geração durante a travessia de Israel pelo deserto."
+    },
+    "url": "https://bible.usccb.org/bible/numbers/0"
+  },
+  "deut": {
+    "en": "Deuteronomy",
+    "pt": "Deuteronômio",
+    "about": {
+      "en": "Before Israel enters Canaan, Moses recalls the desert journey and explains the laws of the covenant.",
+      "pt": "Antes da entrada em Canaã, Moisés relembra a travessia do deserto e explica as leis da aliança."
+    },
+    "url": "https://bible.usccb.org/bible/deuteronomy/0"
+  },
+  "josh": {
+    "en": "Joshua",
+    "pt": "Josué",
+    "about": {
+      "en": "Joshua leads Israel across the Jordan, and the tribes divide the land of Canaan.",
+      "pt": "Josué conduz Israel na travessia do Jordão, e as tribos repartem entre si as terras de Canaã."
+    },
+    "url": "https://bible.usccb.org/bible/joshua/0"
+  },
+  "judg": {
+    "en": "Judges",
+    "pt": "Juízes",
+    "about": {
+      "en": "Before Israel has kings, local leaders emerge in times of crisis to resist foreign rulers.",
+      "pt": "Antes da monarquia em Israel, líderes locais surgem em momentos de crise para enfrentar governantes estrangeiros."
+    },
+    "url": "https://bible.usccb.org/bible/judges/0"
+  },
+  "ruth": {
+    "en": "Ruth",
+    "pt": "Rute",
+    "about": {
+      "en": "Ruth, a widow from Moab, follows her mother-in-law Naomi to Bethlehem and marries Boaz.",
+      "pt": "Rute, uma viúva moabita, acompanha a sogra Noemi até Belém e se casa com Boaz."
+    },
+    "url": "https://bible.usccb.org/bible/ruth/0"
+  },
+  "1sam": {
+    "en": "1 Samuel",
+    "pt": "1 Samuel",
+    "about": {
+      "en": "Samuel anoints Saul as Israel’s first king and later chooses David to succeed him.",
+      "pt": "Samuel unge Saul como primeiro rei de Israel e mais tarde escolhe Davi para sucedê-lo."
+    },
+    "url": "https://bible.usccb.org/bible/1samuel/0"
+  },
+  "2sam": {
+    "en": "2 Samuel",
+    "pt": "2 Samuel",
+    "about": {
+      "en": "David’s reign unravels as his son Absalom wins popular support and forces him to flee Jerusalem.",
+      "pt": "Davi foge de Jerusalém quando seu filho Absalão ganha apoio popular e ameaça tomar o trono."
+    },
+    "url": "https://bible.usccb.org/bible/2samuel/15"
+  },
+  "1kgs": {
+    "en": "1 Kings",
+    "pt": "1 Reis",
+    "about": {
+      "en": "Solomon builds the Temple in Jerusalem, and after his death the kingdom splits in two.",
+      "pt": "Salomão constrói o Templo de Jerusalém e, após sua morte, o reino se divide em dois."
+    },
+    "url": "https://bible.usccb.org/bible/1kings/0"
+  },
+  "2kgs": {
+    "en": "2 Kings",
+    "pt": "2 Reis",
+    "about": {
+      "en": "The account of Judah’s last kings culminates in Jerusalem’s destruction and the exile of its people.",
+      "pt": "A história dos últimos reis de Judá culmina na destruição de Jerusalém e no exílio de seu povo."
+    },
+    "url": "https://bible.usccb.org/bible/2kings/25"
+  },
+  "1chr": {
+    "en": "1 Chronicles",
+    "pt": "1 Crônicas",
+    "about": {
+      "en": "Genealogies trace Israel’s families before the narrative turns to David’s plans for worship in Jerusalem.",
+      "pt": "Após as genealogias de Israel, o relato apresenta os planos de Davi para o culto em Jerusalém."
+    },
+    "url": "https://bible.usccb.org/bible/1chronicles/0"
+  },
+  "2chr": {
+    "en": "2 Chronicles",
+    "pt": "2 Crônicas",
+    "about": {
+      "en": "The history of Judah’s kings closes with Cyrus authorizing the rebuilding of Jerusalem’s Temple.",
+      "pt": "A história dos reis de Judá termina com a autorização de Ciro para reconstruir o Templo de Jerusalém."
+    },
+    "url": "https://bible.usccb.org/bible/2chronicles/36"
+  },
+  "ezra": {
+    "en": "Ezra",
+    "pt": "Esdras",
+    "about": {
+      "en": "Exiles return to rebuild Jerusalem’s Temple, and Ezra teaches the community the law of Moses.",
+      "pt": "Exilados retornam para reconstruir o Templo de Jerusalém, e Esdras ensina à comunidade a lei de Moisés."
+    },
+    "url": "https://bible.usccb.org/bible/ezra/0"
+  },
+  "neh": {
+    "en": "Nehemiah",
+    "pt": "Neemias",
+    "about": {
+      "en": "Nehemiah leaves the Persian court to organize the rebuilding of Jerusalem’s walls despite local opposition.",
+      "pt": "Neemias deixa a corte persa e enfrenta oposição local ao organizar a reconstrução das muralhas de Jerusalém."
+    },
+    "url": "https://bible.usccb.org/bible/nehemiah/0"
+  },
+  "esth": {
+    "en": "Esther",
+    "pt": "Ester",
+    "about": {
+      "en": "At the Persian court, Queen Esther risks her life to thwart a plot against the Jews.",
+      "pt": "Na corte persa, a rainha Ester arrisca a vida para impedir uma conspiração contra os judeus."
+    },
+    "url": "https://bible.usccb.org/bible/esther/0"
+  },
+  "job": {
+    "en": "Job",
+    "pt": "Jó",
+    "about": {
+      "en": "Job challenges his friends’ claim that his suffering must be punishment for something he did.",
+      "pt": "Jó contesta a ideia dos amigos de que seu sofrimento só pode ser castigo por algum erro."
+    },
+    "url": "https://bible.usccb.org/bible/job/0"
+  },
+  "ps": {
+    "en": "Psalms",
+    "pt": "Salmos",
+    "about": {
+      "en": "Individuals and communities address God in songs of praise, cries of distress and prayers of thanks.",
+      "pt": "Pessoas e comunidades se dirigem a Deus em cantos de louvor, lamentos e orações de agradecimento."
+    },
+    "url": "https://bible.usccb.org/bible/psalms/0"
+  },
+  "prov": {
+    "en": "Proverbs",
+    "pt": "Provérbios",
+    "about": {
+      "en": "Parents and teachers offer advice on choosing friends, speaking wisely and earning a living.",
+      "pt": "Pais e mestres aconselham sobre a escolha de amigos, o uso das palavras e o trabalho."
+    },
+    "url": "https://bible.usccb.org/bible/proverbs/0"
+  },
+  "eccl": {
+    "en": "Ecclesiastes",
+    "pt": "Eclesiastes",
+    "about": {
+      "en": "The speaker asks what people gain from work, wealth and pleasure when everyone must die.",
+      "pt": "Diante da certeza da morte, o autor pergunta o que se ganha com trabalho, riqueza e prazer."
+    },
+    "url": "https://bible.usccb.org/bible/ecclesiastes/0"
+  },
+  "song": {
+    "en": "Song of Songs",
+    "pt": "Cântico dos Cânticos",
+    "about": {
+      "en": "Two lovers describe their longing for each other through images of gardens, vineyards and springtime.",
+      "pt": "Dois amantes expressam o desejo que sentem um pelo outro com imagens de jardins, vinhedos e primavera."
+    },
+    "url": "https://bible.usccb.org/bible/songofsongs/0"
+  },
+  "isa": {
+    "en": "Isaiah",
+    "pt": "Isaías",
+    "about": {
+      "en": "Prophetic poems confront injustice in Judah and imagine a future of peace for Jerusalem.",
+      "pt": "Poemas proféticos denunciam a injustiça em Judá e imaginam um futuro de paz para Jerusalém."
+    },
+    "url": "https://bible.usccb.org/bible/isaiah/0"
+  },
+  "jer": {
+    "en": "Jeremiah",
+    "pt": "Jeremias",
+    "about": {
+      "en": "As Babylon threatens Jerusalem, Jeremiah warns Judah’s rulers against trusting promises of a swift victory.",
+      "pt": "Diante da ameaça babilônica, Jeremias alerta os governantes de Judá contra promessas de vitória rápida."
+    },
+    "url": "https://bible.usccb.org/bible/jeremiah/0"
+  },
+  "lam": {
+    "en": "Lamentations",
+    "pt": "Lamentações",
+    "about": {
+      "en": "Five poems mourn Jerusalem’s destruction through the voices of survivors and the city itself.",
+      "pt": "Cinco poemas lamentam a destruição de Jerusalém nas vozes dos sobreviventes e da própria cidade."
+    },
+    "url": "https://bible.usccb.org/bible/lamentations/0"
+  },
+  "ezek": {
+    "en": "Ezekiel",
+    "pt": "Ezequiel",
+    "about": {
+      "en": "In Babylon, Ezekiel describes visions of Jerusalem’s ruin and the renewal of Israel in its homeland.",
+      "pt": "Na Babilônia, Ezequiel relata visões da ruína de Jerusalém e da restauração de Israel em sua terra."
+    },
+    "url": "https://bible.usccb.org/bible/ezekiel/0"
+  },
+  "dan": {
+    "en": "Daniel",
+    "pt": "Daniel",
+    "about": {
+      "en": "Stories of Daniel at foreign courts lead into visions of empires rising and falling.",
+      "pt": "Relatos sobre Daniel em cortes estrangeiras dão lugar a visões da ascensão e queda de impérios."
+    },
+    "url": "https://bible.usccb.org/bible/daniel/0"
+  },
+  "hos": {
+    "en": "Hosea",
+    "pt": "Oseias",
+    "about": {
+      "en": "Hosea uses the breakdown of his marriage to portray Israel’s troubled relationship with God.",
+      "pt": "Oseias usa a ruptura de seu casamento para retratar a relação conturbada entre Israel e Deus."
+    },
+    "url": "https://bible.usccb.org/bible/hosea/0"
+  },
+  "joel": {
+    "en": "Joel",
+    "pt": "Joel",
+    "about": {
+      "en": "A plague of locusts prompts Joel to call for repentance and describe a renewed land.",
+      "pt": "Uma praga de gafanhotos leva Joel a pedir arrependimento e a descrever uma terra renovada."
+    },
+    "url": "https://bible.usccb.org/bible/joel/0"
+  },
+  "amos": {
+    "en": "Amos",
+    "pt": "Amós",
+    "about": {
+      "en": "Amos confronts prosperous Israelites who exploit the poor while observing religious festivals.",
+      "pt": "Amós confronta os israelitas ricos que exploram os pobres enquanto celebram as festas religiosas."
+    },
+    "url": "https://bible.usccb.org/bible/amos/0"
+  },
+  "obad": {
+    "en": "Obadiah",
+    "pt": "Abdias",
+    "about": {
+      "en": "Obadiah condemns Edom for taking advantage of Jerusalem’s defeat and turning against its people.",
+      "pt": "Abdias condena Edom por tirar proveito da derrota de Jerusalém e atacar seus habitantes."
+    },
+    "url": "https://bible.usccb.org/bible/obadiah/0"
+  },
+  "jonah": {
+    "en": "Jonah",
+    "pt": "Jonas",
+    "about": {
+      "en": "Jonah tries to escape his mission to Nineveh and resents God’s mercy toward its people.",
+      "pt": "Jonas tenta fugir de sua missão em Nínive e se irrita quando Deus poupa os moradores."
+    },
+    "url": "https://bible.usccb.org/bible/jonah/0"
+  },
+  "mic": {
+    "en": "Micah",
+    "pt": "Miqueias",
+    "about": {
+      "en": "Micah accuses Judah’s leaders of injustice and envisions a time when nations will live in peace.",
+      "pt": "Miqueias acusa os líderes de Judá de injustiça e prevê um tempo de paz entre as nações."
+    },
+    "url": "https://bible.usccb.org/bible/micah/0"
+  },
+  "nah": {
+    "en": "Nahum",
+    "pt": "Naum",
+    "about": {
+      "en": "Nahum portrays the fall of Nineveh as a reckoning for the violence of Assyrian rule.",
+      "pt": "Naum apresenta a queda de Nínive como consequência da violência do domínio assírio."
+    },
+    "url": "https://bible.usccb.org/bible/nahum/0"
+  },
+  "hab": {
+    "en": "Habakkuk",
+    "pt": "Habacuque",
+    "about": {
+      "en": "Habakkuk asks God why violent rulers prosper and how their victims can hope for justice.",
+      "pt": "Habacuque pergunta a Deus por que governantes violentos prosperam e como suas vítimas podem esperar justiça."
+    },
+    "url": "https://bible.usccb.org/bible/habakkuk/0"
+  },
+  "zeph": {
+    "en": "Zephaniah",
+    "pt": "Sofonias",
+    "about": {
+      "en": "Zephaniah warns Jerusalem and its neighbors of the destruction that the day of the Lord will bring.",
+      "pt": "Sofonias alerta Jerusalém e os povos vizinhos para a destruição que virá no dia do Senhor."
+    },
+    "url": "https://bible.usccb.org/bible/zephaniah/0"
+  },
+  "hag": {
+    "en": "Haggai",
+    "pt": "Ageu",
+    "about": {
+      "en": "Haggai urges the people of Judah to rebuild the Temple as their harvests fail.",
+      "pt": "Em meio a colheitas ruins, Ageu pede ao povo de Judá que reconstrua o Templo."
+    },
+    "url": "https://bible.usccb.org/bible/haggai/0"
+  },
+  "zech": {
+    "en": "Zechariah",
+    "pt": "Zacarias",
+    "about": {
+      "en": "Zechariah’s visions explore the future of Jerusalem and its leaders as work resumes on the Temple.",
+      "pt": "As visões de Zacarias exploram o futuro de Jerusalém e de seus líderes durante a reconstrução do Templo."
+    },
+    "url": "https://bible.usccb.org/bible/zechariah/0"
+  },
+  "mal": {
+    "en": "Malachi",
+    "pt": "Malaquias",
+    "about": {
+      "en": "Malachi challenges priests and worshippers who bring inferior offerings or withhold their tithes.",
+      "pt": "Malaquias questiona sacerdotes e fiéis que apresentam oferendas de má qualidade ou deixam de entregar o dízimo."
+    },
+    "url": "https://bible.usccb.org/bible/malachi/0"
+  },
+  "tob": {
+    "en": "Tobit",
+    "pt": "Tobias",
+    "about": {
+      "en": "Guided by the angel Raphael, a young traveler rescues Sarah and restores his father’s sight.",
+      "pt": "Guiado pelo anjo Rafael, um jovem viajante salva Sara e devolve a visão ao pai."
+    },
+    "url": "https://bible.usccb.org/bible/tobit/0"
+  },
+  "jdt": {
+    "en": "Judith",
+    "pt": "Judite",
+    "about": {
+      "en": "Judith, a widow, enters the enemy camp and kills the general besieging her town.",
+      "pt": "Judite, uma viúva, entra no acampamento inimigo e mata o general que cerca sua cidade."
+    },
+    "url": "https://bible.usccb.org/bible/judith/0"
+  },
+  "1macc": {
+    "en": "1 Maccabees",
+    "pt": "1 Macabeus",
+    "about": {
+      "en": "Judas Maccabeus and his brothers lead a Jewish revolt against the Seleucid kings.",
+      "pt": "Judas Macabeu e seus irmãos lideram uma revolta judaica contra os reis selêucidas."
+    },
+    "url": "https://bible.usccb.org/bible/1maccabees/0"
+  },
+  "2macc": {
+    "en": "2 Maccabees",
+    "pt": "2 Macabeus",
+    "about": {
+      "en": "Accounts of persecution include seven brothers who face death in the hope of resurrection.",
+      "pt": "Entre as vítimas da perseguição, sete irmãos enfrentam a morte na esperança da ressurreição."
+    },
+    "url": "https://bible.usccb.org/bible/2maccabees/7"
+  },
+  "wis": {
+    "en": "Wisdom",
+    "pt": "Sabedoria",
+    "about": {
+      "en": "Speaking in Solomon’s voice, the writer praises wisdom and asks how rulers should govern.",
+      "pt": "Na voz de Salomão, o autor elogia a sabedoria e pergunta como os governantes devem exercer o poder."
+    },
+    "url": "https://bible.usccb.org/bible/wisdom/0"
+  },
+  "sir": {
+    "en": "Sirach",
+    "pt": "Eclesiástico",
+    "about": {
+      "en": "Ben Sira teaches his students about friendship, the use of wealth and responsibilities to family.",
+      "pt": "Ben Sira ensina seus alunos sobre amizade, uso da riqueza e responsabilidades com a família."
+    },
+    "url": "https://bible.usccb.org/bible/sirach/0"
+  },
+  "bar": {
+    "en": "Baruch",
+    "pt": "Baruc",
+    "about": {
+      "en": "Prayers of Jewish exiles in Babylon accompany poems about wisdom and words of comfort for Jerusalem.",
+      "pt": "Orações de judeus exilados na Babilônia acompanham poemas sobre a sabedoria e palavras de consolo para Jerusalém."
+    },
+    "url": "https://bible.usccb.org/bible/baruch/0"
+  }
+}

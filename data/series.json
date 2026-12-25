@@ -1,0 +1,75 @@
+{
+  "en": {
+    "label": {
+      "en": "English editions",
+      "pt": "Edições em inglês"
+    },
+    "editions": [
+      "Wycliffe",
+      "Tyndale",
+      "Geneva1599",
+      "DRC",
+      "KJV",
+      "RV",
+      "ASV",
+      "WEB"
+    ],
+    "columns": [
+      "Geneva1599",
+      "KJV",
+      "WEB"
+    ],
+    "pair": [
+      "KJV",
+      "WEB"
+    ],
+    "pairs": {
+      "christ": [
+        "Geneva1599",
+        "KJV"
+      ],
+      "metanoia": [
+        "Geneva1599",
+        "KJV"
+      ]
+    },
+    "openings": [
+      "Wycliffe",
+      "DRC",
+      "KJV",
+      "ASV",
+      "WEB"
+    ]
+  },
+  "pt": {
+    "label": {
+      "en": "Portuguese editions",
+      "pt": "Edições em português"
+    },
+    "editions": [
+      "PorAlmeida",
+      "PorFigueiredo",
+      "PorAlmeida1911",
+      "PorBLivre",
+      "PorNVA"
+    ],
+    "columns": [
+      "PorAlmeida",
+      "PorFigueiredo",
+      "PorBLivre",
+      "PorNVA"
+    ],
+    "pair": [
+      "PorAlmeida",
+      "PorNVA"
+    ],
+    "verseOnly": [
+      "PorAlmeida",
+      "PorFigueiredo"
+    ],
+    "openings": [
+      "PorBLivre",
+      "PorNVA"
+    ]
+  }
+}

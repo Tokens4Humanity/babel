@@ -23,7 +23,11 @@ const external =
 const help =
   '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="8" cy="8" r="6.5"/><path d="M8 7v5M8 4v1.5"/></svg>';
 const query = new URLSearchParams(location.search);
-let portugueseTexts = query.get("editions") === "pt";
+const defaultSeries = Object.keys(db.series)[0];
+let seriesId = Object.hasOwn(db.series, query.get("editions"))
+  ? query.get("editions")
+  : defaultSeries;
+const collection = () => db.series[seriesId];
 const texts = () => ({
   hell: [
     T("Hell", "Inferno"),
@@ -91,33 +95,21 @@ const texts = () => ({
     ),
   ],
 });
-const english = [
-  "Wycliffe",
-  "Tyndale",
-  "Geneva1599",
-  "DRC",
-  "KJV",
-  "RV",
-  "ASV",
-  "WEB",
-];
-const recentPortuguese = ["PorAlmeida1911", "PorBLivre", "PorNVA"];
-const portuguese = ["PorAlmeida", "PorFigueiredo", ...recentPortuguese];
 let neighbors = false;
+const series = () => collection().editions;
+const needsVerse = () => !!collection().verseOnly?.length;
 const heatSeries = () =>
-  portugueseTexts && neighbors ? recentPortuguese : series();
-const series = () => (portugueseTexts ? portuguese : english);
-const all = ["source", "VulgClementine", ...english, ...portuguese];
-const chartColumns = {
-  en: ["Geneva1599", "KJV", "WEB"],
-  pt: ["PorAlmeida", "PorFigueiredo", "PorBLivre", "PorNVA"],
-};
-const defaultPair = (topic) =>
-  portugueseTexts
-    ? ["PorAlmeida", "PorNVA"]
-    : topic === "metanoia" || topic === "christ"
-      ? ["Geneva1599", "KJV"]
-      : ["KJV", "WEB"];
+  neighbors && needsVerse()
+    ? series().filter((ed) => !collection().verseOnly.includes(ed))
+    : series();
+const all = [
+  "source",
+  "VulgClementine",
+  ...Object.values(db.series).flatMap((g) => g.editions),
+];
+const defaultPair = (topic) => [
+  ...(collection().pairs?.[topic] || collection().pair),
+];
 const short = {
   Geneva1599: "Geneva",
   DRC: "Douay",
@@ -136,7 +128,7 @@ const palette = ["#244fbd", "#b64d1a", "#087967", "#834799", "#7d5321"];
 const startTopic = query.get("topic");
 let concept = Object.hasOwn(texts(), startTopic) ? startTopic : "hell",
   row = concept === "hell" || concept === "metanoia" ? 1 : 0,
-  cols = chartColumns[portugueseTexts ? "pt" : "en"],
+  cols = [...collection().columns],
   pair = defaultPair(concept),
   metric = "distances",
   wi = 2,
@@ -195,7 +187,8 @@ const link = (a, n) =>
   '<button class="link" data-act="' + a + '">' + n + "</button>";
 const section = (s) => '<section class="section">' + s + "</section>";
 const sourceURL = (ed) =>
-  ed === "PorAlmeida"
+  E[ed][4] ||
+  (ed === "PorAlmeida"
     ? "https://archive.org/details/PORBAP_DBS_HS"
     : ed === "PorFigueiredo"
       ? "https://archive.org/details/santabibliaconte00pere"
@@ -207,7 +200,7 @@ const sourceURL = (ed) =>
             ? "https://ebible.org/Bible/details.php?id=eng-" + ed.toLowerCase()
             : "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/" +
               ed +
-              ".json";
+              ".json");
 function editionLink(ed) {
   if (ed === "PorAlmeida")
     return (
@@ -223,7 +216,9 @@ function editionLink(ed) {
 function nav() {
   const pages = {
     translations: T("Translations", "Traduções"),
+    books: T("Books", "Livros"),
     manuscripts: T("Manuscripts", "Manuscritos"),
+    evidence: T("Evidence", "Evidências"),
     origins: T("Origins", "Origens"),
     sources: T("Sources", "Fontes"),
   };
@@ -257,18 +252,17 @@ function diagram() {
     '<div class="series">' +
     pick(
       "series",
-      {
-        en: T("English editions", "Edições em inglês"),
-        pt: T("Portuguese editions", "Edições em português"),
-      },
-      portugueseTexts ? "pt" : "en",
+      Object.fromEntries(
+        Object.entries(db.series).map(([id, g]) => [id, tr(g.label)]),
+      ),
+      seriesId,
       T("Editions", "Edições"),
     ) +
-    (pt && !portugueseTexts
+    (pt && seriesId === "en"
       ? "<span>Tradução livre acima do termo inglês</span>"
       : "") +
     '</div><div class="diagram' +
-    (portugueseTexts ? " four" : "") +
+    (cols.length === 4 ? " four" : "") +
     '"><div class="grid heads"><div><div class="pick">' +
     T("Source terms", "Termos") +
     '</div><div class="date">' +
@@ -347,7 +341,8 @@ function draw() {
           ? displayTerm(ps[i])
           : (ps[i].terms[ed] || "—").replaceAll("|", " / ");
       const color = ids.length === 1 ? palette[i] : "#17202e";
-      const gloss = pt && english.includes(ed) ? db.glosses[printed] : null;
+      const gloss =
+        pt && db.series.en.editions.includes(ed) ? db.glosses[printed] : null;
       const modern = ps[i].prints[ed]?.modern;
       const value = gloss || printed;
       const secondary =
@@ -536,7 +531,7 @@ function compare() {
       highlight(p.verses[id], p.terms[id], p.occurrences?.[id]) +
       "</p>" +
       printedDetail(print, p.id) +
-      (pt && english.includes(ed)
+      (pt && db.series.en.editions.includes(ed)
         ? '<p class="small">Tradução livre de “' +
           p.terms[id] +
           "” · " +
@@ -675,21 +670,21 @@ function heatmap() {
       "Células mais escuras indicam maior diferença na representação do modelo. Selecione uma célula para comparar os versículos.",
     ) +
     "</p>" +
-    (portugueseTexts
+    (needsVerse() && series().length - collection().verseOnly.length >= 2
       ? '<p class="small">' +
         (neighbors
           ? T(
-              "Three editions with adjacent verses available. ",
-              "Três edições com versículos vizinhos disponíveis. ",
+              "Only editions with adjacent verses. ",
+              "Apenas edições com versículos vizinhos. ",
             )
           : T(
-              "Five editions, same verse in each. ",
-              "Cinco edições, com o mesmo versículo em cada edição. ",
+              "The same verse in every edition. ",
+              "O mesmo versículo em cada edição. ",
             )) +
         link(
           "neighbors",
           neighbors
-            ? T("Show all five editions", "Voltar à série histórica")
+            ? T("Show all editions", "Voltar à série histórica")
             : T("Include adjacent verses", "Incluir versículos vizinhos"),
         ) +
         "</p>"
@@ -707,7 +702,7 @@ function heatmap() {
             .slice(1)
             .map((ed, i) => {
               const a = db.analysis[p.id];
-              const d = (portugueseTexts && !neighbors ? a.verse : a)[metric][
+              const d = (needsVerse() && !neighbors ? a.verse : a)[metric][
                 editions[i]
               ]?.[ed];
               if (d == null) return "<td>—</td>";
@@ -749,7 +744,7 @@ function heatmap() {
 }
 function researchNotes() {
   const lex = db.lexicon[concept],
-    audit = portugueseTexts ? db.audit[concept].portuguese : db.audit[concept],
+    audit = db.audit[concept][seriesId],
     positive = audit.positive;
   const counts = series()
     .map((ed) => {
@@ -846,6 +841,22 @@ function translations() {
     lead +
     "</p>" +
     sourceUsage() +
+    (concept === "god"
+      ? '<a href="#manuscripts/psalm-110" class="explore-link">' +
+        T(
+          "Compare Hebrew and Greek manuscripts",
+          "Comparar manuscritos em hebraico e grego",
+        ) +
+        " →</a>"
+      : "") +
+    (concept === "christ"
+      ? '<a href="#evidence" class="explore-link">' +
+        T(
+          "What evidence survives for Jesus?",
+          "Que evidências temos da existência de Jesus?",
+        ) +
+        " →</a>"
+      : "") +
     diagram() +
     '<div id="compare">' +
     compare() +
@@ -1083,6 +1094,15 @@ function bindViewer() {
 }
 
 function manuscripts() {
+  const paired = location.hash === "#manuscripts/psalm-110";
+  const tabs =
+    '<div class="tabs">' +
+    db.witnesses
+      .map((x, i) => btn("w:" + i, tr(x.ref), !paired && i === wi))
+      .join("") +
+    btn("psalm", T("Psalm 110", "Salmo 110"), paired) +
+    "</div>";
+  if (paired) return tabs + psalmComparison();
   const w = db.witnesses[wi];
   const difference = (s, other) =>
     s
@@ -1107,9 +1127,8 @@ function manuscripts() {
     .join("");
   const hasScan = !!db.folios[w.id];
   return (
-    '<div class="tabs">' +
-    db.witnesses.map((x, i) => btn("w:" + i, tr(x.ref), i === wi)).join("") +
-    "</div><h1>" +
+    tabs +
+    "<h1>" +
     tr(w.ref) +
     "</h1>" +
     (hasScan
@@ -1285,6 +1304,7 @@ function sources() {
         [
           ...Object.entries(db.lexicon).map(([k, v]) => [texts()[k][0], v]),
           ...db.witnesses.map((v) => [tr(v.ref), v]),
+          ...Object.values(db.evidence).map((v) => [tr(v.title), v]),
           ...db.history.map((v) => [tr(v.title), v]),
         ]
           .map(
@@ -1321,7 +1341,8 @@ function render() {
   nav();
   $("#created").textContent = T("Created by", "Criado por");
   $("main").innerHTML = (
-    { translations, manuscripts, origins, sources }[page()] || translations
+    { translations, manuscripts, books, evidence, origins, sources }[page()] ||
+    translations
   )();
   draw();
   bindViewer();
@@ -1336,6 +1357,13 @@ function refreshPair(scroll = false) {
 }
 function change(a, value) {
   const [key, b, c] = a.split(":");
+  if (key === "backIndex")
+    return $(".shelf").scrollIntoView({ block: "start" });
+  if (key === "openingSeries") {
+    change("series", value);
+    $(".opening-choice select").focus({ preventScroll: true });
+    return;
+  }
   if (key === "close") return $("dialog").close();
   if (key === "graphHelp")
     return modal(
@@ -1410,16 +1438,20 @@ function change(a, value) {
     );
   }
   if (key === "series") {
-    portugueseTexts = value === "pt";
-    cols = chartColumns[value];
+    if (!Object.hasOwn(db.series, value)) return;
+    seriesId = value;
+    neighbors = false;
+    cols = [...collection().columns];
     pair = defaultPair(concept);
   }
   if (key === "concept" || key === "series") {
     if (location.protocol !== "file:") {
       const url = new URL(location.href);
-      if (portugueseTexts) url.searchParams.set("editions", "pt");
+      if (seriesId !== defaultSeries)
+        url.searchParams.set("editions", seriesId);
       else url.searchParams.delete("editions");
-      url.searchParams.set("topic", key === "concept" ? b : concept);
+      if (page() === "translations")
+        url.searchParams.set("topic", key === "concept" ? b : concept);
       history.replaceState(history.state, "", url);
     }
   }
@@ -1477,16 +1509,7 @@ function change(a, value) {
           "Não há texto utilizável nesta passagem do arquivo. A lacuna não permite inferir o texto original.",
         ),
       );
-    pair = [
-      b,
-      portugueseTexts
-        ? b === "PorNVA"
-          ? "PorAlmeida"
-          : "PorNVA"
-        : b === "WEB"
-          ? "KJV"
-          : "WEB",
-    ];
+    pair = [b, collection().pair.find((id) => id !== b)];
     return refreshPair(true);
   }
   if (key === "heat") {
@@ -1512,7 +1535,20 @@ function change(a, value) {
     if (position === 0) position = 52;
   }
   if (key === "focusVerse") focusVerse = value;
+  if (key === "psalm") {
+    location.hash = "manuscripts/psalm-110";
+    return;
+  }
+  if (key === "psalmLine") {
+    psalmLine = Number(b);
+    $(".psalm").outerHTML = psalmComparison();
+    document
+      .querySelector('[data-act="' + a + '"]')
+      .focus({ preventScroll: true });
+    return;
+  }
   if (key === "w") {
+    if (location.hash !== "#manuscripts") location.hash = "manuscripts";
     wi = +b;
     focusVerse = db.folios[db.witnesses[wi].id]?.focus;
     position = 52;
@@ -1550,7 +1586,10 @@ document.addEventListener("pointerover", (e) => {
 });
 window.addEventListener("hashchange", () => {
   render();
-  window.scrollTo(0, 0);
+  if (page() === "books" && location.hash.split("/")[2]) {
+    if (innerWidth <= 700) $("#book-detail").scrollIntoView({ block: "start" });
+    else $(".shelf").scrollIntoView({ block: "nearest" });
+  } else window.scrollTo(0, 0);
 });
 window.addEventListener("resize", () => {
   if ($(".diagram")) {

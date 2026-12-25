@@ -70,7 +70,7 @@ fs.mkdirSync(out, { recursive: true });
         k === "god" ? ["Lord", "Yahweh"] : ["Christ", "anointed"],
       );
       await p.locator(".usage summary").click();
-      assert.equal(await p.locator(".usage mark").count(), k === "god" ? 4 : 2);
+      assert.equal(await p.locator(".usage mark").count(), 4);
       await shot("reading-" + k);
       await p.locator(".usage summary").click();
       if (k === "god") {

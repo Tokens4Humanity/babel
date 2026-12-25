@@ -1,0 +1,245 @@
+{
+  "matt": {
+    "en": "Matthew",
+    "pt": "Mateus",
+    "about": {
+      "en": "Matthew connects Jesus’ life and teaching with Israel’s scriptures through five major discourses.",
+      "pt": "Mateus relaciona a vida e os ensinamentos de Jesus às Escrituras de Israel em cinco grandes discursos."
+    },
+    "url": "https://bible.usccb.org/bible/matthew/0"
+  },
+  "mark": {
+    "en": "Mark",
+    "pt": "Marcos",
+    "about": {
+      "en": "Mark follows Jesus toward Jerusalem as his disciples struggle to understand why he must suffer.",
+      "pt": "Marcos acompanha Jesus rumo a Jerusalém enquanto os discípulos tentam entender por que ele precisa sofrer."
+    },
+    "url": "https://bible.usccb.org/bible/mark/0"
+  },
+  "luke": {
+    "en": "Luke",
+    "pt": "Lucas",
+    "about": {
+      "en": "Luke tells how Jesus brings Israel’s hope of salvation to the poor and to outsiders.",
+      "pt": "Lucas conta como Jesus leva a esperança de salvação de Israel aos pobres e aos excluídos."
+    },
+    "url": "https://bible.usccb.org/bible/luke/0"
+  },
+  "john": {
+    "en": "John",
+    "pt": "João",
+    "about": {
+      "en": "John uses signs and conversations to explore who Jesus is and what believing in him means.",
+      "pt": "João usa sinais e diálogos para explorar quem é Jesus e o que significa crer nele."
+    },
+    "url": "https://bible.usccb.org/bible/john/0"
+  },
+  "acts": {
+    "en": "Acts",
+    "pt": "Atos",
+    "about": {
+      "en": "Acts traces the spread of the message about Jesus from Jerusalem to Rome through Peter and Paul.",
+      "pt": "Atos acompanha a difusão da mensagem de Jesus de Jerusalém até Roma por meio de Pedro e Paulo."
+    },
+    "url": "https://bible.usccb.org/bible/acts/0"
+  },
+  "rom": {
+    "en": "Romans",
+    "pt": "Romanos",
+    "about": {
+      "en": "Paul explores how faith, grace and the law shape the lives of Jews and Gentiles.",
+      "pt": "Paulo examina como a fé, a graça e a lei moldam a vida de judeus e gentios."
+    },
+    "url": "https://bible.usccb.org/bible/romans/0"
+  },
+  "1cor": {
+    "en": "1 Corinthians",
+    "pt": "1 Coríntios",
+    "about": {
+      "en": "Paul answers questions about divisions, shared meals, spiritual gifts and resurrection in Corinth.",
+      "pt": "Paulo responde a perguntas sobre divisões, refeições em comunidade, dons espirituais e ressurreição em Corinto."
+    },
+    "url": "https://bible.usccb.org/bible/1corinthians/0"
+  },
+  "2cor": {
+    "en": "2 Corinthians",
+    "pt": "2 Coríntios",
+    "about": {
+      "en": "Paul defends his ministry and asks the Corinthians to support fellow believers in Jerusalem.",
+      "pt": "Paulo defende seu ministério e pede aos coríntios que ajudem os irmãos de Jerusalém."
+    },
+    "url": "https://bible.usccb.org/bible/2corinthians/0"
+  },
+  "gal": {
+    "en": "Galatians",
+    "pt": "Gálatas",
+    "about": {
+      "en": "Paul challenges the demand that Gentile converts undergo circumcision and follow the law of Moses.",
+      "pt": "Paulo contesta a exigência de que os gentios convertidos se circuncidem e sigam a lei de Moisés."
+    },
+    "url": "https://bible.usccb.org/bible/galatians/0"
+  },
+  "eph": {
+    "en": "Ephesians",
+    "pt": "Efésios",
+    "about": {
+      "en": "The letter pictures Jews and Gentiles as members of one body united in Christ.",
+      "pt": "A carta apresenta judeus e gentios como membros de um só corpo unido em Cristo."
+    },
+    "url": "https://bible.usccb.org/bible/ephesians/0"
+  },
+  "phil": {
+    "en": "Philippians",
+    "pt": "Filipenses",
+    "about": {
+      "en": "Writing from prison, Paul thanks the Philippians for their support and urges them to remain united.",
+      "pt": "Da prisão, Paulo agradece o apoio dos filipenses e pede que permaneçam unidos."
+    },
+    "url": "https://bible.usccb.org/bible/philippians/0"
+  },
+  "col": {
+    "en": "Colossians",
+    "pt": "Colossenses",
+    "about": {
+      "en": "The letter places Christ at the center of creation and challenges rules about food and worship.",
+      "pt": "A carta põe Cristo no centro da criação e questiona regras sobre alimentação e culto."
+    },
+    "url": "https://bible.usccb.org/bible/colossians/0"
+  },
+  "1thess": {
+    "en": "1 Thessalonians",
+    "pt": "1 Tessalonicenses",
+    "about": {
+      "en": "Paul comforts those mourning believers who died before the expected return of Jesus.",
+      "pt": "Paulo consola quem perdeu pessoas da comunidade que morreram antes da esperada volta de Jesus."
+    },
+    "url": "https://bible.usccb.org/bible/1thessalonians/0"
+  },
+  "2thess": {
+    "en": "2 Thessalonians",
+    "pt": "2 Tessalonicenses",
+    "about": {
+      "en": "The letter cautions readers against alarming reports that the day of the Lord is at hand.",
+      "pt": "A carta pede cautela diante de rumores alarmantes sobre a chegada do dia do Senhor."
+    },
+    "url": "https://bible.usccb.org/bible/2thessalonians/2"
+  },
+  "1tim": {
+    "en": "1 Timothy",
+    "pt": "1 Timóteo",
+    "about": {
+      "en": "Timothy receives guidance on worship, the selection of leaders and care for widows.",
+      "pt": "Timóteo recebe orientações sobre o culto, a escolha de líderes e o cuidado com as viúvas."
+    },
+    "url": "https://bible.usccb.org/bible/1timothy/0"
+  },
+  "2tim": {
+    "en": "2 Timothy",
+    "pt": "2 Timóteo",
+    "about": {
+      "en": "Facing death, Paul urges Timothy to keep teaching the gospel despite opposition and hardship.",
+      "pt": "Diante da morte, Paulo incentiva Timóteo a continuar ensinando o evangelho apesar da oposição e das dificuldades."
+    },
+    "url": "https://bible.usccb.org/bible/2timothy/0"
+  },
+  "titus": {
+    "en": "Titus",
+    "pt": "Tito",
+    "about": {
+      "en": "The letter advises Titus on appointing elders in Crete and encouraging good conduct.",
+      "pt": "A carta orienta Tito a escolher presbíteros em Creta e a incentivar a boa conduta."
+    },
+    "url": "https://bible.usccb.org/bible/titus/0"
+  },
+  "phlm": {
+    "en": "Philemon",
+    "pt": "Filemom",
+    "about": {
+      "en": "Paul asks Philemon to welcome Onesimus, an enslaved man, as a beloved brother.",
+      "pt": "Paulo pede a Filemom que acolha Onésimo, um homem escravizado, como irmão querido."
+    },
+    "url": "https://bible.usccb.org/bible/philemon/0"
+  },
+  "heb": {
+    "en": "Hebrews",
+    "pt": "Hebreus",
+    "about": {
+      "en": "Hebrews draws on Israel’s priesthood and sacrifices to explain Jesus’ role as high priest.",
+      "pt": "Hebreus recorre ao sacerdócio e aos sacrifícios de Israel para explicar o papel de Jesus como sumo sacerdote."
+    },
+    "url": "https://bible.usccb.org/bible/hebrews/0"
+  },
+  "jas": {
+    "en": "James",
+    "pt": "Tiago",
+    "about": {
+      "en": "James asks how faith shapes everyday speech, treatment of the poor and practical acts of care.",
+      "pt": "Tiago examina como a fé orienta a fala, o tratamento dos pobres e os gestos de cuidado."
+    },
+    "url": "https://bible.usccb.org/bible/james/0"
+  },
+  "1pet": {
+    "en": "1 Peter",
+    "pt": "1 Pedro",
+    "about": {
+      "en": "The letter encourages Christians in Asia Minor to endure hostility and maintain hope amid suffering.",
+      "pt": "A carta incentiva os cristãos da Ásia Menor a enfrentar a hostilidade e manter a esperança no sofrimento."
+    },
+    "url": "https://bible.usccb.org/bible/1peter/0"
+  },
+  "2pet": {
+    "en": "2 Peter",
+    "pt": "2 Pedro",
+    "about": {
+      "en": "The author challenges false teachers and addresses doubts about the delay in Christ’s return.",
+      "pt": "O autor contesta falsos mestres e responde a dúvidas sobre a demora da volta de Cristo."
+    },
+    "url": "https://bible.usccb.org/bible/2peter/0"
+  },
+  "1john": {
+    "en": "1 John",
+    "pt": "1 João",
+    "about": {
+      "en": "The letter connects belief in Jesus as a human being with love for one another.",
+      "pt": "A carta relaciona a fé na humanidade de Jesus ao amor de uns pelos outros."
+    },
+    "url": "https://bible.usccb.org/bible/1john/0"
+  },
+  "2john": {
+    "en": "2 John",
+    "pt": "2 João",
+    "about": {
+      "en": "The elder urges mutual love and warns against welcoming teachers who deny Jesus came in the flesh.",
+      "pt": "O ancião recomenda o amor mútuo e adverte contra acolher mestres que negam a encarnação de Jesus."
+    },
+    "url": "https://bible.usccb.org/bible/2john/0"
+  },
+  "3john": {
+    "en": "3 John",
+    "pt": "3 João",
+    "about": {
+      "en": "The elder praises Gaius for welcoming traveling missionaries and criticizes Diotrephes for turning them away.",
+      "pt": "O ancião elogia Gaio por acolher missionários itinerantes e critica Diótrefes por se recusar a recebê-los."
+    },
+    "url": "https://bible.usccb.org/bible/3john/0"
+  },
+  "jude": {
+    "en": "Jude",
+    "pt": "Judas",
+    "about": {
+      "en": "Jude draws on stories of divine judgment to warn readers about misconduct within their community.",
+      "pt": "Judas recorre a relatos de juízo divino para alertar os leitores sobre abusos na comunidade."
+    },
+    "url": "https://bible.usccb.org/bible/jude/0"
+  },
+  "rev": {
+    "en": "Revelation",
+    "pt": "Apocalipse",
+    "about": {
+      "en": "John’s visions use symbolic images of beasts and cities to confront imperial power and imagine renewal.",
+      "pt": "Nas visões de João, imagens de feras e cidades desafiam o poder imperial e anunciam renovação."
+    },
+    "url": "https://bible.usccb.org/bible/revelation/0"
+  }
+}

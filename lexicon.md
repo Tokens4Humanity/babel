@@ -117,3 +117,17 @@ Webster in 1828 explains “Christ” through anointing. Merriam-Webster also re
 - [G3323 · Μεσσίας](https://biblehub.com/greek/3323.htm)
 - [Webster · 1828 · Christ](https://webstersdictionary1828.com/Dictionary/christ)
 - [Merriam-Webster · Christ](https://www.merriam-webster.com/dictionary/Christ)
+
+## Can Kyrios identify the Hebrew word?
+
+Compare the [Hebrew of Psalm 110:1](https://biblehub.com/interlinear/psalms/110-1.htm) and [110:5](https://biblehub.com/interlinear/psalms/110-5.htm) with [Swete’s Greek edition, Psalm 109 in Septuagint numbering](https://biblehub.com/sepd/psalms/110.htm). These are editions. They do not form a pair of surviving originals.
+
+| Passage | Hebrew reading | Greek wording | Role |
+| --- | --- | --- | --- |
+| 110:1 | YHWH | ὁ κύριος | Speaker |
+| 110:1 | la’adoni | τῷ κυρίῳ μου | Addressee, “to my lord” |
+| 110:5 | Adonai | κύριος | The Lord at the right hand |
+
+The Masoretic vowels distinguish *adoni* and *Adonai*. Both have the same consonants in the base word. Greek marks the grammatical difference between *kyrios* and *kyriō*. The Jewish practice of reading Adonai for the written name is another distinction. [Sefaria’s explanation](https://www.sefaria.org/Genesis.2.7?lang2=en&namedEntity=the-tetragrammaton&namedEntityText=%D7%99%D7%94%D7%95%D7%94&with=Lexicon) concerns how the name is read.
+
+[Jeremy Corley, p. 68](https://summa.upsa.es/high.raw?id=0000045851&name=00000001.original.pdf#page=28) reports no preserved text of Psalm 110 at Qumran. [P.Oxy. 5101](https://septuaginta.uni-goettingen.de/static/ioscs/pdf/volumes/jscs45.pdf#page=5) preserves other Greek psalms with the divine name in Hebrew script. It gives evidence of another scribal practice. It cannot settle how the first Greek translator of this psalm wrote the name.

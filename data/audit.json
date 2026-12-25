@@ -1,17 +1,19 @@
 {
   "hell": {
-    "en": "Two explanations fit the shared English word. A translator could see one destination, or use one familiar label for several destinations. The wording alone cannot distinguish them. Acts quotes the psalm, so these two examples are related.",
-    "pt": "Há duas explicações para a escolha de uma só palavra em inglês. O tradutor poderia imaginar um destino único ou usar o mesmo termo familiar para destinos diferentes. O texto não resolve a questão. Atos cita o salmo, portanto os exemplos estão relacionados.",
-    "axis": [
-      "Named places preserved",
-      "Nomes próprios preservados"
-    ],
-    "positive": [
-      "Gehenna",
-      "Hades",
-      "Sheol"
-    ],
-    "portuguese": {
+    "en": {
+      "en": "Two explanations fit the shared English word. A translator could see one destination, or use one familiar label for several destinations. The wording alone cannot distinguish them. Acts quotes the psalm, so these two examples are related.",
+      "pt": "Há duas explicações para a escolha de uma só palavra em inglês. O tradutor poderia imaginar um destino único ou usar o mesmo termo familiar para destinos diferentes. O texto não resolve a questão. Atos cita o salmo, portanto os exemplos estão relacionados.",
+      "axis": [
+        "Named places preserved",
+        "Nomes próprios preservados"
+      ],
+      "positive": [
+        "Gehenna",
+        "Hades",
+        "Sheol"
+      ]
+    },
+    "pt": {
       "en": "In Acts 2:27 Almeida gives “inferno” in the text and “Vida no sepulchro” in the margin. Bíblia Livre uses “mundo dos mortos” in Acts and the quoted Psalm but keeps “inferno” in Matthew. NVA distinguishes Hades and Sheol.",
       "pt": "Em Atos 2:27, Almeida traz “inferno” no texto e “Vida no sepulchro” na margem. A Bíblia Livre usa “mundo dos mortos” em Atos e no salmo citado, mas mantém “inferno” em Mateus. A NVA distingue “Hades” e “Sheol”.",
       "axis": [
@@ -25,16 +27,18 @@
     }
   },
   "metanoia": {
-    "en": "Geneva makes changed conduct explicit in Matthew 3:8. Its command in 3:2 still reads “Repent.” A reference to penance alone cannot tell us whether the translator had a sacrament in mind.",
-    "pt": "A Bíblia de Genebra explicita a mudança de conduta em Mateus 3:8 e mantém “Repent” em 3:2. A palavra “penitência” por si só não revela se o tradutor tinha um sacramento em mente.",
-    "axis": [
-      "Explicit change of life",
-      "Mudança de vida explícita"
-    ],
-    "positive": [
-      "amendment of life"
-    ],
-    "portuguese": {
+    "en": {
+      "en": "Geneva makes changed conduct explicit in Matthew 3:8. Its command in 3:2 still reads “Repent.” A reference to penance alone cannot tell us whether the translator had a sacrament in mind.",
+      "pt": "A Bíblia de Genebra explicita a mudança de conduta em Mateus 3:8 e mantém “Repent” em 3:2. A palavra “penitência” por si só não revela se o tradutor tinha um sacramento em mente.",
+      "axis": [
+        "Explicit change of life",
+        "Mudança de vida explícita"
+      ],
+      "positive": [
+        "amendment of life"
+      ]
+    },
+    "pt": {
       "en": "Compare “conversaõ” (today “conversão”), “penitencia” and “arrependimento” in Matthew 3:8. Figueiredo translated from the Latin Vulgate. How much does that explain?",
       "pt": "Em Mateus 3:8, compare “conversaõ” (hoje “conversão”), “penitencia” e “arrependimento”. Figueiredo traduziu a Vulgata latina. Quanto da diferença se deve ao texto de partida?",
       "axis": [
@@ -48,16 +52,18 @@
     }
   },
   "pistis": {
-    "en": "The English preposition “in” presents Christ as the object of trust. “Of” can leave more than one reading open. Counting prepositions cannot resolve the Greek genitive or establish what readers believed.",
-    "pt": "A preposição inglesa “in” apresenta Cristo como objeto da confiança. “Of” pode admitir mais de uma leitura. Contar preposições não resolve o genitivo grego nem revela a crença dos leitores.",
-    "axis": [
-      "Faith with “in”",
-      "Fé com a preposição “in”"
-    ],
-    "positive": [
-      "faith in"
-    ],
-    "portuguese": {
+    "en": {
+      "en": "The English preposition “in” presents Christ as the object of trust. “Of” can leave more than one reading open. Counting prepositions cannot resolve the Greek genitive or establish what readers believed.",
+      "pt": "A preposição inglesa “in” apresenta Cristo como objeto da confiança. “Of” pode admitir mais de uma leitura. Contar preposições não resolve o genitivo grego nem revela a crença dos leitores.",
+      "axis": [
+        "Faith with “in”",
+        "Fé com a preposição “in”"
+      ],
+      "positive": [
+        "faith in"
+      ]
+    },
+    "pt": {
       "en": "Almeida and Figueiredo use “fé de Jesu Christo”. Bíblia Livre and NVA use “fé em”, emphasizing the object of trust. A preposition alone cannot resolve the Greek.",
       "pt": "Almeida e Figueiredo escrevem “fé de Jesu Christo”. A Bíblia Livre e a NVA usam “fé em”, que destaca em quem se confia. A preposição sozinha não resolve o sentido do grego.",
       "axis": [
@@ -70,16 +76,18 @@
     }
   },
   "hamartia": {
-    "en": "Wycliffe uses a plural in John and a singular in Romans. One possible reading distinguishes individual acts from a power that pays wages. Compare the Latin singular in both verses before generalizing.",
-    "pt": "O texto de Wycliffe usa o plural em João e o singular em Romanos. Uma leitura possível distingue atos individuais de um poder que paga salários. Compare o singular em latim nos dois versículos antes de generalizar.",
-    "axis": [
-      "Plural renderings",
-      "Traduções no plural"
-    ],
-    "positive": [
-      "synnes"
-    ],
-    "portuguese": {
+    "en": {
+      "en": "Wycliffe uses a plural in John and a singular in Romans. One possible reading distinguishes individual acts from a power that pays wages. Compare the Latin singular in both verses before generalizing.",
+      "pt": "O texto de Wycliffe usa o plural em João e o singular em Romanos. Uma leitura possível distingue atos individuais de um poder que paga salários. Compare o singular em latim nos dois versículos antes de generalizar.",
+      "axis": [
+        "Plural renderings",
+        "Traduções no plural"
+      ],
+      "positive": [
+        "synnes"
+      ]
+    },
+    "pt": {
       "en": "The 1681 printing uses “peccado” in John and “pecado” in Romans. Both are singular. Spelling alone cannot establish a change in meaning.",
       "pt": "A edição de 1681 já usa duas grafias, “peccado” em João e “pecado” em Romanos. Ambas estão no singular. A grafia sozinha não indica uma mudança de sentido.",
       "axis": [
@@ -93,18 +101,20 @@
     }
   },
   "ekklesia": {
-    "en": "An assembly may also be a community of believers. In Matthew the speaker calls it “my” assembly. Acts describes a confused crowd. The English word “church” alone cannot establish that the translator pictured a building or a hierarchy.",
-    "pt": "Uma assembleia também pode ser uma comunidade de fiéis. Em Mateus, Jesus diz que a assembleia é sua. Atos descreve uma multidão confusa. O termo inglês “church” não prova que o tradutor imaginava um edifício ou uma hierarquia.",
-    "axis": [
-      "Church vocabulary",
-      "Vocabulário de igreja"
-    ],
-    "positive": [
-      "church",
-      "Church",
-      "chirche"
-    ],
-    "portuguese": {
+    "en": {
+      "en": "An assembly may also be a community of believers. In Matthew the speaker calls it “my” assembly. Acts describes a confused crowd. The English word “church” alone cannot establish that the translator pictured a building or a hierarchy.",
+      "pt": "Uma assembleia também pode ser uma comunidade de fiéis. Em Mateus, Jesus diz que a assembleia é sua. Atos descreve uma multidão confusa. O termo inglês “church” não prova que o tradutor imaginava um edifício ou uma hierarquia.",
+      "axis": [
+        "Church vocabulary",
+        "Vocabulário de igreja"
+      ],
+      "positive": [
+        "church",
+        "Church",
+        "chirche"
+      ]
+    },
+    "pt": {
       "en": "Compare “ajuntamento”, “concurrencia de povo”, “aglomeração” and “multidão” in Acts. What does each suggest about the gathering? All five texts use forms of “igreja” in Matthew.",
       "pt": "Em Atos, compare “ajuntamento”, “concurrencia de povo”, “aglomeração” e “multidão”. Que imagem da reunião cada expressão sugere? Em Mateus, as cinco edições usam formas de “igreja”.",
       "axis": [
@@ -119,18 +129,20 @@
     }
   },
   "god": {
-    "en": "Geneva and the KJV already used “Lord” in Psalm 110 centuries before the 2008 directive. What could show whether a particular authority influenced an edition?",
-    "pt": "Genebra e a King James já usavam “Lord” no Salmo 110 séculos antes da orientação de 2008. Que documento poderia mostrar se uma autoridade influenciou uma edição específica?",
-    "axis": [
-      "Forms of Lord",
-      "Formas de Lord"
-    ],
-    "positive": [
-      "Lord",
-      "Lorde",
-      "LORD"
-    ],
-    "portuguese": {
+    "en": {
+      "en": "Geneva and the KJV already used “Lord” in Psalm 110 centuries before the 2008 directive. What could show whether a particular authority influenced an edition?",
+      "pt": "Genebra e a King James já usavam “Lord” no Salmo 110 séculos antes da orientação de 2008. Que documento poderia mostrar se uma autoridade influenciou uma edição específica?",
+      "axis": [
+        "Forms of Lord",
+        "Formas de Lord"
+      ],
+      "positive": [
+        "Lord",
+        "Lorde",
+        "LORD"
+      ]
+    },
+    "pt": {
       "en": "Almeida’s 1819 Psalm prints “JEHOVAH”. Its quotation in the 1681 New Testament reads “Senhor”. Compare these different source languages before treating the dates as a change of policy.",
       "pt": "O salmo de Almeida de 1819 traz “JEHOVAH”. A citação no Novo Testamento de 1681 traz “Senhor”. Os textos de partida estão em línguas diferentes. Que evidência indicaria uma mudança de orientação?",
       "axis": [
@@ -144,17 +156,19 @@
     }
   },
   "christ": {
-    "en": "Geneva uses “Christ” in both the psalm and its quotation. The KJV uses “anointed” in the psalm and “Christ” in Acts. Would a reader still recognize the quotation?",
-    "pt": "Genebra usa “Christ” no salmo e na citação. A King James usa “anointed” no salmo e “Christ” em Atos. O leitor ainda reconheceria a citação?",
-    "axis": [
-      "Forms of Christ",
-      "Formas de Christ"
-    ],
-    "positive": [
-      "Crist",
-      "Christ"
-    ],
-    "portuguese": {
+    "en": {
+      "en": "Geneva uses “Christ” in both the psalm and its quotation. The KJV uses “anointed” in the psalm and “Christ” in Acts. Would a reader still recognize the quotation?",
+      "pt": "Genebra usa “Christ” no salmo e na citação. A King James usa “anointed” no salmo e “Christ” em Atos. O leitor ainda reconheceria a citação?",
+      "axis": [
+        "Forms of Christ",
+        "Formas de Christ"
+      ],
+      "positive": [
+        "Crist",
+        "Christ"
+      ]
+    },
+    "pt": {
       "en": "Figueiredo prints “Christo” in both passages. The NVA has “Messias” in Psalm 2 and “Ungido” in Acts. Compare the heading above Figueiredo’s psalm with the words of the verse.",
       "pt": "Figueiredo usa “Christo” nos dois trechos. A NVA traz “Messias” no Salmo 2 e “Ungido” em Atos. Compare o título do salmo de Figueiredo com as palavras do próprio versículo.",
       "axis": [

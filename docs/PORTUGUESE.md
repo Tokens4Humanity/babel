@@ -1,6 +1,6 @@
 # Reading the Portuguese printings
 
-Page images checked 25 December 2026. These 40 readings are first-pass transcriptions, open to independent correction. Each link opens the Internet Archive leaf used for the passage. The [transcription file](../data/portuguese.json) records dates, notes and page URLs. Compare the [alignment table](../data/alignments.tsv) before proposing a change.
+Page images checked 25 December 2026. These 40 readings are first-pass transcriptions, open to independent correction. Each link opens the Internet Archive leaf used for the passage. The [transcription file](../data/transcriptions.json) records dates, notes and page URLs. Compare the [alignment table](../data/alignments.tsv) before proposing a change.
 
 [Portugal had printed biblical readings in 1497](../history.md#1497--biblical-selections-printed-in-porto). We found no complete 1599 Portuguese counterpart to the Geneva Bible. João Ferreira de Almeida’s [1681 New Testament](https://archive.org/details/PORBAP_DBS_HS) was printed in Amsterdam. The [Sociedade Bíblica do Brasil](https://www.sbb.org.br/nova-traducao-na-linguagem-de-hoje/historia-da-biblia-sagrada/a-biblia-em-portugues) describes the earlier fragments and the publication history. The first column uses **1681** for the fifteen New Testament passages and an [1819 Almeida printing](https://archive.org/details/biblia_almeida_1819/page/n554/mode/1up) for five Psalm passages. Each reading links to the actual printing used. [Browse the local page images](../manuscripts.md#portuguese-printings).
 

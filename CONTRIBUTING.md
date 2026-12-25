@@ -23,6 +23,9 @@ Fork the repository, create a branch, and open a pull request describing what yo
 
 | Change | Where to start |
 | --- | --- |
+| An edition series in another language | [Adding a language](docs/LANGUAGES.md) and [edition series](data/series.json) |
+| A book, grouping or alternate order | [Collection map](data/collections.json), [book coordinates](data/book-keys.json) and [opening samples](scripts/openings.py) |
+| A historical source or a challenge to a claim | [Evidence records](data/evidence.json) and [source notes](docs/SOURCES.md) |
 | A manuscript reading or gloss | [witnesses.json](witnesses.json) and [the reading notes](docs/READINGS.md) |
 | A date or historical claim | [history.json](history.json) and [history.md](history.md) |
 | A word or alternative meaning | [lexicon.json](lexicon.json) and [lexicon.md](lexicon.md) |

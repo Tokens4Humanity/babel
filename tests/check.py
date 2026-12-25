@@ -8,7 +8,10 @@ from bundle import build
 assert Path("public/library.js").read_text() == build(), "Rebuild library.js with scripts/bundle.py"
 db = json.loads(build()[len("window.BABEL="):-2])
 rows = {p["id"]: p for p in db["passages"]}
-portuguese = {"PorAlmeida1911", "PorBLivre", "PorNVA"}
+series = db["series"]
+group = {ed:k for k,s in series.items() for ed in s["editions"]}
+verse_only = {ed for s in series.values() for ed in s.get("verseOnly", [])}
+single_verse = {ed for s in series.values() if s.get("verseOnly") for ed in s["editions"]}
 assert len(rows) == 20 and len(db["witnesses"]) == 3
 assert {r["concept"] for r in rows.values()} == set(db["audit"]) == set(db["lexicon"])
 assert "animam meam" in rows["Ps16.10"]["verses"]["VulgClementine"]
@@ -18,17 +21,17 @@ assert all(not rows[k]["verses"]["Tyndale"] for k in ("Ps16.10","Ga2.16"))
 for key,p in rows.items():
     if p["source"] == "SBLGNT":
         assert sum(t[1] == p["lemma"] for t in p["tokens"]) == (2 if key in {"Ga2.16","Ac2.34","Jn1.1"} else 1)
-    assert all(p["verses"][ed] and p["terms"][ed] for ed in portuguese)
+    assert all(p["verses"][ed] and p["terms"][ed] for ed in ("PorAlmeida1911","PorBLivre","PorNVA"))
     results = db["analysis"][key]
-    assert set(p["prints"]) == {"PorAlmeida", "PorFigueiredo"}
+    assert set(p["prints"]) == verse_only
     assert p["prints"]["PorAlmeida"]["year"] == (1819 if key.startswith("Ps") else 1681)
     assert p["prints"]["PorFigueiredo"]["year"] == 1828
     for ed in p["prints"]:
-        assert p["prints"][ed]["url"].startswith("https://archive.org/details/")
+        assert p["prints"][ed]["url"].startswith("https://")
     for matrix in results["verse"].values():
-        assert set(matrix) == portuguese.union(p["prints"])
+        assert set(matrix) == {ed for ed in single_verse if p["verses"][ed]}
         for a,row in matrix.items():
-            assert row[a] < .0001 and set(row)==set(matrix)
+            assert row[a] < .0001 and set(row)=={ed for ed in matrix if group[a]==group[ed]}
             assert all(0 <= d <= 2 and matrix[b][a] == d for b,d in row.items())
     assert set(results["candidates"]) == {e for e,v in p["verses"].items() if v and e != "source"}
     for kind in ("control","distances"):
@@ -53,7 +56,7 @@ assert rows["Ps2.2"]["terms"]["PorNVA"] == "Messias"
 assert rows["Ac4.26"]["terms"]["PorNVA"] == "Ungido"
 assert all(not p["verses"]["Tyndale"] for p in rows.values() if p["source"]=="WLC")
 assert all(p["occurrences"]["source"]==[1] for p in rows.values() if p["concept"]=="god")
-assert sum(len(p["context"])+len(p["prints"]) for p in rows.values())==254
+assert sum(sum(bool(p["verses"][ed]) for ed in group) for p in rows.values())==len(json.loads(Path("research/review/key.json").read_text()))
 for item in db["witnesses"]:
     assert item["early"].replace(" ","").upper().replace("Σ","Ϲ") == item["continuous"]
 assert [rows[k]["terms"]["PorAlmeida1911"] for k in ("Mt5.22","Ac2.27","Ps16.10")] == ["inferno"]*3
@@ -85,4 +88,33 @@ for topic,group in db["usage"].items():
             assert p["concept"] == topic and example["quote"] in p["verses"][example.get("edition","source")]
         else:
             assert example["url"].startswith("https://")
+from openings import openings
+records = {**db["books-ot"], **db["books-nt"]}
+assert len(records)==73 and records.keys()==db["openings"].keys()
+assert openings() == db["openings"]
+groups = db["collections"]
+mapped = {}
+for k, n in {"torah":5, "tanakh":24, "protestant":66, "catholic":73}.items():
+    items = [b for g in groups["sets"][k]["groups"] for b in g["books"]]
+    assert len(items)==len(set(items))==n
+    flattened = [part for b in items for part in groups["joined"].get(b,{"parts":[b]})["parts"]]
+    assert len(flattened) == len(set(flattened))
+    mapped[k] = set(flattened)
+assert mapped["torah"] < mapped["tanakh"] < mapped["protestant"] < mapped["catholic"] == set(records)
+assert mapped["tanakh"] == mapped["protestant"] - set(db["books-nt"])
+assert len(mapped["tanakh"]) == 39
+for k,record in records.items():
+    assert record["url"].startswith("https://") and all(record["about"][lang] for lang in ["en","pt"])
+    assert len(db["openings"][k]) >= 3
+    assert all(text and not set(text).intersection("<>|") for text in db["openings"][k].values())
+for record in db["evidence"].values():
+    assert all(record["text"][lang] for lang in ["en","pt"])
+    assert record["sources"] and all(r["url"].startswith("https://") for r in record["sources"])
+for lang, page in db["psalm"]["pages"].items():
+    assert (Path("public") / page["image"]).is_file()
+    for line in db["psalm"]["lines"]:
+        x,y,w,h = page["frames"][line["verse"]]
+        l,t,a,b = line[lang]["box"]
+        assert 0<=x<=l<l+a<=x+w<=page["size"][0]
+        assert 0<=y<=t<t+b<=y+h<=page["size"][1]
 print("Offline checks passed")

@@ -39,6 +39,8 @@ def link(label, url):
 
 
 def scan(record, key):
+    if "scan" in record:
+        return record["scan"]
     leaf = record["url"].split("/page/n")[1].split("/")[0]
     if record["year"] == 1681 and key in ("Mt3.2", "Mt3.8"):
         return "public/assets/almeida-1681-" + key.lower().replace(".", "-") + ".jpg"
@@ -49,7 +51,7 @@ def catalog():
     out = []
     add = out.append
     passages = read("data/passages.json")
-    prints = read("data/portuguese.json")
+    prints = read("data/transcriptions.json")
     volumes = read("research/volumes.json")
     inputs = read("data/inputs.json")
     lexicon = read("lexicon.json")
@@ -61,8 +63,12 @@ def catalog():
         alignment = {r["id"]: r for r in csv.DictReader(stream, delimiter="\t")}
 
     add("# Manuscripts and research files")
-    add("Start with a [manuscript page](#codex-sinaiticus), a [Portuguese verse](#portuguese-printings), a [downloadable text](#edition-files) or a [research question](#research-by-topic). [Open Babel](https://babel.tokens4humanity.com/) to compare the readings.")
+    add("Start with [books](#books-and-collections), [historical evidence](#evidence-for-jesus), a [manuscript page](#codex-sinaiticus), a [printed verse](#historical-printings), a [downloadable text](#edition-files) or a [research question](#research-by-topic). [Open Babel](https://babel.tokens4humanity.com/) to compare the readings.")
     add("A handwritten page, a printed edition and an electronic transcription answer different questions. The page links below open the actual images used by Babel. The complete-volume links open the holding archive. See [file checksums](research/SHA256SUMS), [archive notes](research/README.md) and [credits and reuse terms](docs/SOURCES.md).")
+    add("## Psalm 110 in Hebrew and Greek")
+    add("[Compare the pages](https://babel.tokens4humanity.com/#manuscripts/psalm-110) · [Readings and coordinates](data/psalm.json) · [Research notes](lexicon.md#can-kyrios-identify-the-hebrew-word)")
+    add("[Aleppo page](public/assets/aleppo-ps110.jpg) · [Complete Aleppo Psalms scan](research/scans/Aleppo-HighRes3-Ketuvim2-Psalms.pdf) · [Sinaiticus page](public/assets/sinaiticus-ps109.jpg) · [Lake facsimile, full volume](https://archive.org/details/per_the-ancient-biblical-manuscripts_codex-sinaiticus-the-ol_helen-and-kirsopp-lake)")
+    add("\n".join("- "+link(r["title"],r["url"]) for r in read("data/psalm.json")["sources"]))
     add("## Codex Sinaiticus")
     add("The three readings come from one fourth-century manuscript. The Lake photographs were published in 1911. The separate comparison text is Stephanus’s Greek edition of 1550. [Transcriptions](witnesses.json) · [Reading notes](docs/READINGS.md) · [Overlay coordinates and translations](data/folios.json)")
     for witness in witnesses:
@@ -76,11 +82,12 @@ def catalog():
         add("\n".join("- " + link(title, url) for url, title in sources.items()))
     add("[Adjacent Lake photograph](research/scans/sinaiticus/n131.jpg) · " + link("Leaf n131", volumes["1911"]["record"] + "/page/n131/mode/1up") + ". This reference page has no scored passage.")
     add("For comparison, consult [Codex Vaticanus, Vat. gr. 1209](https://digi.vatlib.it/view/MSS_Vat.gr.1209) and the [Vatican Library IIIF manifest](https://digi.vatlib.it/iiif/MSS_Vat.gr.1209/manifest.json). The John correction is discussed in the [apparatus notes](docs/READINGS.md#john-134--joão-134).")
-    add("## Portuguese printings")
-    add("Each term links to a full-page image in this repository. The year links to the same leaf at Internet Archive. The first column uses Almeida’s 1681 New Testament and the 1819 Psalms. The second uses Figueiredo’s 1828 London printing. Numbers in parentheses identify alternate verse numbering. See [transcriptions](data/portuguese.json) and [editorial notes](docs/PORTUGUESE.md).")
+    add("## Historical printings")
+    add("Each term links to a full-page image in this repository. The year links to the same leaf at Internet Archive. The first column uses Almeida’s 1681 New Testament and the 1819 Psalms. The second uses Figueiredo’s 1828 London printing. Numbers in parentheses identify alternate verse numbering. See [transcriptions](data/transcriptions.json) and [editorial notes](docs/PORTUGUESE.md).")
     add("[Almeida title page](research/scans/1681/n0.jpg) · [Archive](https://archive.org/details/PORBAP_DBS_HS/page/n0/mode/1up) · [Figueiredo title page](research/scans/1828/n4.jpg) · [Archive](https://archive.org/details/santabibliaconte00pere/page/n4/mode/1up)")
     names = {"hell":"Hell","metanoia":"Repentance","pistis":"Faith","hamartia":"Sin","ekklesia":"Church"}
-    table = ["| Passage | Topic | Almeida | Figueiredo |", "| --- | --- | --- | --- |"]
+    labels = read("data/editions.json")
+    table = ["| Passage | Topic | " + " | ".join(labels[ed][0] for ed in prints)+" |", "|"+" --- |"*(2+len(prints))]
     for p in passages:
         key = p["id"]
         cells = [p["ref"]["en"], names.get(p["concept"], p["concept"].capitalize())]
@@ -122,7 +129,7 @@ def catalog():
             files.append("- " + row)
         add("\n".join(files))
     add("## Edition files")
-    add("The 18 text files are byte-for-byte copies of the inputs in [data/inputs.json](data/inputs.json). The Greek files contain one book each. For large files, use GitHub’s download button. [Edition details and licenses](docs/SOURCES.md#exact-editions-and-attribution) · [Display names and dates](data/editions.json)")
+    add("The archived texts are byte-for-byte copies of the inputs in [data/inputs.json](data/inputs.json). The Greek files contain one book each. For large files, use GitHub’s download button. [Edition details and licenses](docs/SOURCES.md#exact-editions-and-attribution) · [Display names and dates](data/editions.json)")
     editions = read("data/editions.json")
     books = {"61-Mt":"Matthew","64-Jn":"John","65-Ac":"Acts","66-Ro":"Romans","69-Ga":"Galatians"}
     aliases = {"rv":"RV","web":"WEB"}
@@ -158,6 +165,22 @@ def catalog():
         for entry in group.get("sources",[]):
             citations[entry["url"]] = entry["title"]
         add("\n".join("- "+link(title,url) for url,title in citations.items()))
+    add("## Evidence for Jesus")
+    add("[Research records](data/evidence.json) · [P46 · Galatians 1:1–5](public/assets/galatians-p46.jpg) · [Image credit and transcription](docs/SOURCES.md#book-collections-and-historical-evidence)")
+    for record in read("data/evidence.json").values():
+        add("**"+record["title"]["en"]+"**\n\n"+record["text"]["en"]+"\n\n"+"\n".join("- "+link(r["title"],r["url"]) for r in record["sources"]))
+    add("## Books and collections")
+    add("[Collection map](data/collections.json) · [Book identifiers](data/book-keys.json) · [Opening verses](data/openings.json) · [Edition series](data/series.json) · [Add a language](docs/LANGUAGES.md)")
+    groups = read("data/collections.json")
+    for record in groups["sets"].values():
+        add("**"+record["en"]+"** · "+" · ".join(link(r["title"],r["url"]) for r in record["sources"]))
+    books = {**read("data/books-ot.json"),**read("data/books-nt.json")}
+    table = ["| Book | Overview | Additional evidence |","| --- | --- | --- |"]
+    for k,b in books.items():
+        note = groups["notes"].get(k,{})
+        more = " · ".join(link(r["title"],r["url"]) for r in note.get("sources",[]))
+        table.append("| "+link(b["en"],b["url"])+" | "+b["about"]["en"]+" | "+more+" |")
+    add("\n".join(table))
     add("## Historical references")
     add("[Bilingual chronology](history.md) · [Event records](history.json)")
     for e in history:

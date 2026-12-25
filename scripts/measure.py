@@ -27,6 +27,8 @@ def encode(text):
 def spans(term,text):
     return [m.span() for m in re.finditer(r'(?<!\w)(?:'+'|'.join(map(re.escape,term.split('|')))+r')(?!\w)',text)]
 targets={r['id']:r for r in csv.DictReader(open('data/alignments.tsv'),delimiter='\t')}
+series=json.load(open("data/series.json"))
+languages={ed:code for code,group in series.items() for ed in group['editions']}
 results={}
 for row in json.load(open('data/passages.json')):
     key=row['id']
@@ -60,12 +62,12 @@ for row in json.load(open('data/passages.json')):
         if ed in row['context']:
             before,after=row['context'][ed]
             score('query: '+before+' ', ' '+after, vecs, controls)
-        if ed.startswith("Por"):
-            # Compare exactly the same window for every Portuguese edition.
+        if ed in languages and series[languages[ed]].get("verseOnly"):
+            # Compare like windows when part of this series lacks adjacent verses.
             score("query: ", "", verse_vecs, verse_controls)
     def pairwise(vecs):
         # Distances compare editions within the same target language only.
-        return {a:{b:round(max(0.,float(1-va@vb)),5) for b,vb in vecs.items() if a.startswith("Por") == b.startswith("Por")} for a,va in vecs.items()}
+        return {a:{b:round(max(0.,float(1-va@vb)),5) for b,vb in vecs.items() if languages[a] == languages[b]} for a,va in vecs.items()}
     results[key]=dict(candidates=pred,distances=pairwise(vecs),control=pairwise(controls),
                       verse=dict(distances=pairwise(verse_vecs),control=pairwise(verse_controls)))
     print(key,flush=True)

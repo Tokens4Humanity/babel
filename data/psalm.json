@@ -1,0 +1,229 @@
+{
+  "pages": {
+    "he": {
+      "name": {
+        "en": "Aleppo Codex",
+        "pt": "Códice de Alepo"
+      },
+      "label": {
+        "en": "Hebrew · c. 930 CE",
+        "pt": "Hebraico · c. 930 d.C."
+      },
+      "image": "assets/aleppo-ps110.jpg",
+      "size": [
+        2370,
+        2878
+      ],
+      "locator": "43",
+      "frames": {
+        "1": [
+          1670,
+          533,
+          640,
+          220
+        ],
+        "5": [
+          1670,
+          1028,
+          640,
+          220
+        ]
+      }
+    },
+    "grc": {
+      "name": {
+        "en": "Codex Sinaiticus",
+        "pt": "Códice Sinaítico"
+      },
+      "label": {
+        "en": "Greek · 4th century",
+        "pt": "Grego · século IV"
+      },
+      "image": "assets/sinaiticus-ps109.jpg",
+      "size": [
+        2691,
+        2993
+      ],
+      "locator": "n354",
+      "frames": {
+        "1": [
+          214,
+          1965,
+          640,
+          220
+        ],
+        "5": [
+          1059,
+          896,
+          640,
+          220
+        ]
+      }
+    }
+  },
+  "lines": [
+    {
+      "verse": "1",
+      "label": {
+        "en": "1 · Speaker",
+        "pt": "1 · Quem fala"
+      },
+      "he": {
+        "box": [
+          2000,
+          615,
+          121,
+          63
+        ],
+        "letters": "יהוה",
+        "reading": "YHWH",
+        "gloss": {
+          "en": "Divine name",
+          "pt": "Nome divino"
+        }
+      },
+      "grc": {
+        "box": [
+          398,
+          2058,
+          56,
+          31
+        ],
+        "letters": "ΚϹ",
+        "reading": "kyrios",
+        "gloss": {
+          "en": "Lord",
+          "pt": "Senhor"
+        }
+      },
+      "note": {
+        "en": "The Hebrew scribe writes the divine name. Jewish readers traditionally say Adonai here. The Greek scribe writes two letters for kyrios, the speaker.",
+        "pt": "O copista hebraico escreve o nome divino. Na tradição judaica, lê-se Adonai aqui. O copista grego usa duas letras para kyrios, o Senhor que fala."
+      }
+    },
+    {
+      "verse": "1",
+      "label": {
+        "en": "1 · Addressee",
+        "pt": "1 · Quem ouve"
+      },
+      "he": {
+        "box": [
+          1865,
+          579,
+          135,
+          103
+        ],
+        "letters": "לאדני",
+        "reading": "la’adoni",
+        "gloss": {
+          "en": "to my lord",
+          "pt": "ao meu senhor"
+        }
+      },
+      "grc": {
+        "box": [
+          454,
+          2060,
+          259,
+          36
+        ],
+        "letters": "ΤΩ ΚΩ ΜΟΥ",
+        "reading": "tō kyriō mou",
+        "gloss": {
+          "en": "to my lord",
+          "pt": "ao meu senhor"
+        }
+      },
+      "note": {
+        "en": "The speaker addresses someone else. The Hebrew points to adoni, “my lord.” Greek uses the same noun as before, now in the dative. The words tō and mou frame the abbreviation ΚΩ.",
+        "pt": "Quem fala se dirige a outra pessoa. A leitura hebraica é adoni, “meu senhor”. O grego usa o mesmo substantivo de antes, agora no dativo. As palavras tō e mou cercam a abreviação ΚΩ."
+      }
+    },
+    {
+      "verse": "5",
+      "label": {
+        "en": "5 · Adonai",
+        "pt": "5 · Adonai"
+      },
+      "he": {
+        "box": [
+          2096,
+          1116,
+          130,
+          73
+        ],
+        "letters": "אדני",
+        "reading": "Adonai",
+        "gloss": {
+          "en": "Lord",
+          "pt": "Senhor"
+        }
+      },
+      "grc": {
+        "box": [
+          1116,
+          980,
+          60,
+          35
+        ],
+        "letters": "ΚϹ",
+        "reading": "kyrios",
+        "gloss": {
+          "en": "Lord",
+          "pt": "Senhor"
+        }
+      },
+      "note": {
+        "en": "Here the Hebrew text itself has Adonai. The Greek page shows the same abbreviation as for YHWH in verse 1. Seeing ΚϹ alone would not tell us which Hebrew expression lay behind it.",
+        "pt": "Aqui o próprio texto hebraico traz Adonai. A página grega mostra a mesma abreviação usada para YHWH no versículo 1. Só com ΚϹ não seria possível saber qual expressão hebraica estava por trás dela."
+      }
+    }
+  ],
+  "limits": {
+    "en": "These pages preserve the same lines of Psalm 110, numbered 109 in Greek. The Greek copy is older than this Hebrew copy. The Hebrew composition predates its Greek translation. Neither page is the translator’s original. No surviving Qumran text of this psalm has been identified in the research cited here. Other early Greek psalms sometimes keep YHWH in Hebrew letters.",
+    "pt": "Estas páginas preservam os mesmos trechos do Salmo 110, que em grego recebe o número 109. A cópia grega é anterior a esta cópia hebraica. A composição em hebraico antecede a tradução grega. Nenhuma das páginas é o original do tradutor. A pesquisa citada aqui não identifica nenhum trecho preservado deste salmo em Qumran. Outras cópias gregas antigas dos Salmos às vezes mantêm YHWH em letras hebraicas."
+  },
+  "sources": [
+    {
+      "title": "Aleppo Codex · Psalms, p. 43",
+      "url": "https://commons.wikimedia.org/wiki/File:Aleppo-HighRes3-Ketuvim2-Psalms.pdf?page=43"
+    },
+    {
+      "title": "Aleppo Codex · date and tradition",
+      "url": "https://www.aleppocodex.org/"
+    },
+    {
+      "title": "Helen and Kirsopp Lake · Codex Sinaiticus, Old Testament · n354",
+      "url": "https://archive.org/details/per_the-ancient-biblical-manuscripts_codex-sinaiticus-the-ol_helen-and-kirsopp-lake/page/n354/mode/1up"
+    },
+    {
+      "title": "Codex Sinaiticus Project · dating",
+      "url": "https://codexsinaiticus.org/en/codex/default.aspx"
+    },
+    {
+      "title": "Psalm 110 · Aleppo consonantal transcription",
+      "url": "https://biblehub.com/ale/psalms/110.htm"
+    },
+    {
+      "title": "Psalm 109 · Swete’s Greek edition",
+      "url": "https://biblehub.com/sepd/psalms/110.htm"
+    },
+    {
+      "title": "Jeremy Corley · Psalm 110 at Qumran, p. 68",
+      "url": "https://summa.upsa.es/high.raw?id=0000045851&name=00000001.original.pdf#page=28"
+    },
+    {
+      "title": "P.Oxy. 5101 · other Greek psalms",
+      "url": "https://septuaginta.uni-goettingen.de/static/ioscs/pdf/volumes/jscs45.pdf#page=5"
+    },
+    {
+      "title": "Museum of the Bible · P.Bodmer XXIV, another early Psalter",
+      "url": "https://collections.museumofthebible.org/artifacts/42463-pbodmer-xxiv-rahlfs-2110"
+    },
+    {
+      "title": "Sefaria · The Tetragrammaton",
+      "url": "https://www.sefaria.org/Genesis.2.7?lang2=en&namedEntity=the-tetragrammaton&namedEntityText=%D7%99%D7%94%D7%95%D7%94&with=Lexicon"
+    }
+  ]
+}

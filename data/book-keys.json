@@ -1,0 +1,294 @@
+{
+  "gen": {
+    "name": "Genesis",
+    "usfm": "GEN"
+  },
+  "exod": {
+    "name": "Exodus",
+    "usfm": "EXO"
+  },
+  "lev": {
+    "name": "Leviticus",
+    "usfm": "LEV"
+  },
+  "num": {
+    "name": "Numbers",
+    "usfm": "NUM"
+  },
+  "deut": {
+    "name": "Deuteronomy",
+    "usfm": "DEU"
+  },
+  "josh": {
+    "name": "Joshua",
+    "usfm": "JOS"
+  },
+  "judg": {
+    "name": "Judges",
+    "usfm": "JDG"
+  },
+  "ruth": {
+    "name": "Ruth",
+    "usfm": "RUT"
+  },
+  "1sam": {
+    "name": "I Samuel",
+    "usfm": "1SA"
+  },
+  "2sam": {
+    "name": "II Samuel",
+    "usfm": "2SA"
+  },
+  "1kgs": {
+    "name": "I Kings",
+    "usfm": "1KI"
+  },
+  "2kgs": {
+    "name": "II Kings",
+    "usfm": "2KI"
+  },
+  "1chr": {
+    "name": "I Chronicles",
+    "usfm": "1CH"
+  },
+  "2chr": {
+    "name": "II Chronicles",
+    "usfm": "2CH"
+  },
+  "ezra": {
+    "name": "Ezra",
+    "usfm": "EZR"
+  },
+  "neh": {
+    "name": "Nehemiah",
+    "usfm": "NEH"
+  },
+  "esth": {
+    "name": "Esther",
+    "usfm": "EST"
+  },
+  "job": {
+    "name": "Job",
+    "usfm": "JOB"
+  },
+  "ps": {
+    "name": "Psalms",
+    "usfm": "PSA"
+  },
+  "prov": {
+    "name": "Proverbs",
+    "usfm": "PRO"
+  },
+  "eccl": {
+    "name": "Ecclesiastes",
+    "usfm": "ECC"
+  },
+  "song": {
+    "name": "Song of Solomon",
+    "usfm": "SNG"
+  },
+  "isa": {
+    "name": "Isaiah",
+    "usfm": "ISA"
+  },
+  "jer": {
+    "name": "Jeremiah",
+    "usfm": "JER"
+  },
+  "lam": {
+    "name": "Lamentations",
+    "usfm": "LAM"
+  },
+  "ezek": {
+    "name": "Ezekiel",
+    "usfm": "EZK"
+  },
+  "dan": {
+    "name": "Daniel",
+    "usfm": "DAN"
+  },
+  "hos": {
+    "name": "Hosea",
+    "usfm": "HOS"
+  },
+  "joel": {
+    "name": "Joel",
+    "usfm": "JOL"
+  },
+  "amos": {
+    "name": "Amos",
+    "usfm": "AMO"
+  },
+  "obad": {
+    "name": "Obadiah",
+    "usfm": "OBA"
+  },
+  "jonah": {
+    "name": "Jonah",
+    "usfm": "JON"
+  },
+  "mic": {
+    "name": "Micah",
+    "usfm": "MIC"
+  },
+  "nah": {
+    "name": "Nahum",
+    "usfm": "NAM"
+  },
+  "hab": {
+    "name": "Habakkuk",
+    "usfm": "HAB"
+  },
+  "zeph": {
+    "name": "Zephaniah",
+    "usfm": "ZEP"
+  },
+  "hag": {
+    "name": "Haggai",
+    "usfm": "HAG"
+  },
+  "zech": {
+    "name": "Zechariah",
+    "usfm": "ZEC"
+  },
+  "mal": {
+    "name": "Malachi",
+    "usfm": "MAL"
+  },
+  "tob": {
+    "name": "Tobit",
+    "usfm": "TOB"
+  },
+  "jdt": {
+    "name": "Judith",
+    "usfm": "JDT"
+  },
+  "1macc": {
+    "name": "I Maccabees",
+    "usfm": "1MA"
+  },
+  "2macc": {
+    "name": "II Maccabees",
+    "usfm": "2MA"
+  },
+  "wis": {
+    "name": "Wisdom",
+    "usfm": "WIS"
+  },
+  "sir": {
+    "name": "Sirach",
+    "usfm": "SIR"
+  },
+  "bar": {
+    "name": "Baruch",
+    "usfm": "BAR"
+  },
+  "matt": {
+    "name": "Matthew",
+    "usfm": "MAT"
+  },
+  "mark": {
+    "name": "Mark",
+    "usfm": "MRK"
+  },
+  "luke": {
+    "name": "Luke",
+    "usfm": "LUK"
+  },
+  "john": {
+    "name": "John",
+    "usfm": "JHN"
+  },
+  "acts": {
+    "name": "Acts",
+    "usfm": "ACT"
+  },
+  "rom": {
+    "name": "Romans",
+    "usfm": "ROM"
+  },
+  "1cor": {
+    "name": "I Corinthians",
+    "usfm": "1CO"
+  },
+  "2cor": {
+    "name": "II Corinthians",
+    "usfm": "2CO"
+  },
+  "gal": {
+    "name": "Galatians",
+    "usfm": "GAL"
+  },
+  "eph": {
+    "name": "Ephesians",
+    "usfm": "EPH"
+  },
+  "phil": {
+    "name": "Philippians",
+    "usfm": "PHP"
+  },
+  "col": {
+    "name": "Colossians",
+    "usfm": "COL"
+  },
+  "1thess": {
+    "name": "I Thessalonians",
+    "usfm": "1TH"
+  },
+  "2thess": {
+    "name": "II Thessalonians",
+    "usfm": "2TH"
+  },
+  "1tim": {
+    "name": "I Timothy",
+    "usfm": "1TI"
+  },
+  "2tim": {
+    "name": "II Timothy",
+    "usfm": "2TI"
+  },
+  "titus": {
+    "name": "Titus",
+    "usfm": "TIT"
+  },
+  "phlm": {
+    "name": "Philemon",
+    "usfm": "PHM"
+  },
+  "heb": {
+    "name": "Hebrews",
+    "usfm": "HEB"
+  },
+  "jas": {
+    "name": "James",
+    "usfm": "JAS"
+  },
+  "1pet": {
+    "name": "I Peter",
+    "usfm": "1PE"
+  },
+  "2pet": {
+    "name": "II Peter",
+    "usfm": "2PE"
+  },
+  "1john": {
+    "name": "I John",
+    "usfm": "1JN"
+  },
+  "2john": {
+    "name": "II John",
+    "usfm": "2JN"
+  },
+  "3john": {
+    "name": "III John",
+    "usfm": "3JN"
+  },
+  "jude": {
+    "name": "Jude",
+    "usfm": "JUD"
+  },
+  "rev": {
+    "name": "Revelation of John",
+    "usfm": "REV"
+  }
+}

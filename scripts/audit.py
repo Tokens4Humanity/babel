@@ -28,10 +28,12 @@ questions = {
     "christ": "Does the expression translate anointing, retain a messianic title or accompany a personal name? What readings overlap?",
     "ekklesia": "Does the context suggest a civic gathering, a religious community, a building, or an unclear referent?",
 }
+series = json.loads(Path("data/series.json").read_text())
+targets = {ed for group in series.values() for ed in group["editions"]}
 cases = []
 for r in json.loads(Path("data/passages.json").read_text()):
     for ed in r["verses"]:
-        if ed not in r["context"] and ed not in ("PorAlmeida","PorFigueiredo"): continue
+        if ed not in targets or not r["verses"][ed]: continue
         cases.append((r,ed))
 rng.shuffle(cases)
 key = {}

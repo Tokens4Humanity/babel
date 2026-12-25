@@ -1,0 +1,631 @@
+{
+  "gen": {
+    "Wycliffe": "In the bigynnyng God made of nouyt heuene and erthe.",
+    "DRC": "In the beginning God created heaven, and earth.",
+    "KJV": "In the beginning God created the heaven and the earth.",
+    "ASV": "In the beginning God created the heavens and the earth.",
+    "WEB": "In the beginning, God created the heavens and the earth.",
+    "PorBLivre": "No princípio criou Deus os céus e a terra.",
+    "PorNVA": "No princípio, Deus criou os céus e a terra. A terra era sem forma e vazia."
+  },
+  "exod": {
+    "Wycliffe": "These ben the names of the sones of Israel, that entriden into Egipt with Jacob; alle entriden with her housis;",
+    "DRC": "These are the names of the children of Israel, that went into Egypt with Jacob: they went in every man with his household:",
+    "KJV": "Now these are the names of the children of Israel, which came into Egypt; every man and his household came with Jacob.",
+    "ASV": "Now these are the names of the sons of Israel, who came into Egypt (every man and his household came with Jacob):",
+    "WEB": "Now these are the names of the sons of Israel, who came into Egypt (every man and his household came with Jacob):",
+    "PorBLivre": "Estes são os nomes dos filhos de Israel que entraram em Egito com Jacó; cada um entrou com sua família:",
+    "PorNVA": "Estes são os nomes dos filhos de Israel que vieram para o Egito com Jacó, cada um com sua casa:"
+  },
+  "lev": {
+    "Wycliffe": "Forsothe the Lord clepide Moyses, and spak to him fro the tabernacle of witnessyng, `and seide,",
+    "DRC": "And the Lord called Moses, and spoke to him from the tabernacle of the testimony, saying:",
+    "KJV": "And the Lord called unto Moses, and spake unto him out of the tabernacle of the congregation, saying,",
+    "ASV": "And Jehovah called unto Moses, and spake unto him out of the tent of meeting, saying,",
+    "WEB": "Yahweh called to Moses, and spoke to him from the Tent of Meeting, saying,",
+    "PorBLivre": "E chamou o SENHOR a Moisés, e falou com ele desde o tabernáculo do testemunho, dizendo:",
+    "PorNVA": "Yahweh chamou Moisés e falou a ele na Tenda do Encontro, dizendo:"
+  },
+  "num": {
+    "Wycliffe": "And the Lord spak to Moises in the deseert of Synay, in the tabernacle of the boond of pees, in the firste day of the secounde monethe, in the tother yeer of her goyng out of Egipt,",
+    "DRC": "And the Lord spoke to Moses in the desert of Sinai in the tabernacle of the covenant, the first day of the second month, the second year of their going out of Egypt, saying:",
+    "KJV": "And the Lord spake unto Moses in the wilderness of Sinai, in the tabernacle of the congregation, on the first day of the second month, in the second year after they were come out of the land of Egypt, saying,",
+    "ASV": "And Jehovah spake unto Moses in the wilderness of Sinai, in the tent of meeting, on the first day of the second month, in the second year after they were come out of the land of Egypt, saying,",
+    "WEB": "Yahweh spoke to Moses in the wilderness of Sinai, in the Tent of Meeting, on the first day of the second month, in the second year after they had come out of the land of Egypt, saying,",
+    "PorBLivre": "E falou o SENHOR a Moisés no deserto de Sinai, no tabernáculo do testemunho, no primeiro dia do mês segundo, no segundo ano de sua saída da terra do Egito, dizendo:",
+    "PorNVA": "Yahweh falou a Moisés na Tenda do Encontro no deserto do Sinai, no primeiro dia do segundo mês durante o segundo ano após o povo de Israel ter saído da terra do Egito. Yahweh disse:"
+  },
+  "deut": {
+    "Wycliffe": "These ben the wordis whiche Moyses spak to al Israel ouer Jordan, in the wildirnesse of the feeld, ayens the reed see, bitwix Pharan and Tophel and Laban and Asseroth, where is ful myche gold,",
+    "DRC": "These are the words, which Moses spoke to all Israel beyond the Jordan, in the plain wilderness, over against the Red Sea, between Pharan and Thophel and Laban and Haseroth, where there is very much gold.",
+    "KJV": "These be the words which Moses spake unto all Israel on this side Jordan in the wilderness, in the plain over against the Red sea, between Paran, and Tophel, and Laban, and Hazeroth, and Dizahab.",
+    "ASV": "These are the words which Moses spake unto all Israel beyond the Jordan in the wilderness, in the Arabah over against Suph, between Paran, and Tophel, and Laban, and Hazeroth, and Di-zahab.",
+    "WEB": "These are the words which Moses spoke to all Israel beyond the Jordan in the wilderness, in the Arabah opposite Suf, between Paran, Tophel, Laban, Hazeroth, and Dizahab.",
+    "PorBLivre": "Estas são as palavras que falou Moisés a todo Israel desta parte do Jordão no deserto, na planície diante do mar Vermelho, entre Parã, e Tofel, e Labã, e Hazerote, e Di-Zaabe.",
+    "PorNVA": "Estas são as palavras que Moisés disse a todo Israel, além do Jordão, no deserto, na planície do vale do rio Jordão, defronte de Sufe, entre Parã, Tofel, Labã, Hazerote e Di-Zaabe."
+  },
+  "josh": {
+    "Wycliffe": "And it was doon aftir the deeth of Moyses, seruaunt of the Lord, that the Lord spak to Josue, sone of Nun, the mynystre of Moyses, and seide to hym, Moises, my seruaunt, is deed;",
+    "DRC": "Now it came to pass after the death of Moses, the servant of the Lord, that the Lord spoke to Joshua, the son of Nun, the minister of Moses, and said to him:",
+    "KJV": "Now after the death of Moses the servant of the Lord it came to pass, that the Lord spake unto Joshua the son of Nun, Moses’ minister, saying,",
+    "ASV": "Now it came to pass after the death of Moses the servant of Jehovah, that Jehovah spake unto Joshua the son of Nun, Moses’ minister, saying,",
+    "WEB": "Now after the death of Moses the servant of Yahweh, Yahweh spoke to Joshua the son of Nun, Moses’ servant, saying,",
+    "PorBLivre": "E aconteceu depois da morte de Moisés servo do SENHOR, que o SENHOR falou a Josué filho de Num, assistente de Moisés, dizendo:",
+    "PorNVA": "Aconteceu que, após a morte de Moisés, servo de Yahweh, Yahweh falou a Josué, filho de Num, auxiliar de Moisés, dizendo:"
+  },
+  "judg": {
+    "Wycliffe": "Aftir the deeth of Josue the sones of Israel counseliden the Lord, and seiden, Who schal stie bifor vs ayens Cananei, and schal be duik of the batel?",
+    "DRC": "After the death of Joshua, the children of Israel consulted the Lord, saying: Who shall go up before us against the Chanaanite, and shall be the leader of the war?",
+    "KJV": "Now after the death of Joshua it came to pass, that the children of Israel asked the Lord, saying, Who shall go up for us against the Canaanites first, to fight against them?",
+    "ASV": "And it came to pass after the death of Joshua, that the children of Israel asked of Jehovah, saying, Who shall go up for us first against the Canaanites, to fight against them?",
+    "WEB": "After the death of Joshua, the children of Israel asked of Yahweh, saying, “Who should go up for us first against the Canaanites, to fight against them?”",
+    "PorBLivre": "E aconteceu depois da morte de Josué, que os filhos de Israel consultaram ao SENHOR, dizendo: Quem subirá por nós primeiro para lutar contra os cananeus?",
+    "PorNVA": "Após a morte de Josué, o povo de Israel perguntou a Yahweh, dizendo: \"Quem de nós atacará primeiro os cananeus para lutar contra eles?\"."
+  },
+  "ruth": {
+    "Wycliffe": "In the daies of o iuge, whanne iugis weren souereynes, hungur was maad in the lond; and a man of Bethleem of Juda yede to be a pylgrym in the cuntrei of Moab, with his wijf and twey fre sones.",
+    "DRC": "In the days of the judges, when the judges ruled, there came a famine in the land. And a certain man of Bethlehem Juda, went to sojourn in the land of Moab with his wife and his two sons.",
+    "KJV": "Now it came to pass in the days when the judges ruled, that there was a famine in the land. And a certain man of Beth–lehem–judah went to sojourn in the country of Moab, he, and his wife, and his two sons.",
+    "ASV": "And it came to pass in the days when the judges judged, that there was a famine in the land. And a certain man of Beth-lehem-judah went to sojourn in the country of Moab, he, and his wife, and his two sons.",
+    "WEB": "In the days when the judges judged, there was a famine in the land. A certain man of Bethlehem Judah went to live in the country of Moab with his wife and his two sons.",
+    "PorBLivre": "E aconteceu nos dias que governavam os juízes, que houve fome na terra. E um homem de Belém de Judá, foi a peregrinar nos campos de Moabe, ele e sua mulher, e dois filhos seus.",
+    "PorNVA": "Nos dias em que os juízes julgavam, houve uma fome na terra; e um homem de Belém de Judá mudou-se para a terra de Moabe com sua mulher e seus dois filhos."
+  },
+  "1sam": {
+    "Wycliffe": "`A man was of `Ramathym of Sophym, of the hil of Effraym, and his name was Elchana, the sone of Jeroboam, sone of Elyud, sone of Thau, sone of Suph, of Effraym.",
+    "DRC": "There was a man of Ramathaimsophim, of Mount Ephraim, and his name was Elcana, the son of Jeroham, the son of Eliu, the son of Thohu, the son of Suph, an Ephraimite:",
+    "KJV": "Now there was a certain man of Ramathaim–zophim, of mount Ephraim, and his name was Elkanah, the son of Jeroham, the son of Elihu, the son of Tohu, the son of Zuph, an Ephrathite:",
+    "ASV": "Now there was a certain man of Ramathaim-zophim, of the hill-country of Ephraim, and his name was Elkanah, the son of Jeroham, the son of Elihu, the son of Tohu, the son of Zuph, an Ephraimite:",
+    "WEB": "Now there was a certain man of Ramathaim Zophim, of the hill country of Ephraim, and his name was Elkanah, the son of Jeroham, the son of Elihu, the son of Tohu, the son of Zuph, an Ephraimite.",
+    "PorBLivre": "Houve um homem de Ramataim de Zofim, do monte de Efraim, que se chamava Elcana, filho de Jeroão, filho de Eliú, filho de Toú, filho de Zufe, efraimita.",
+    "PorNVA": "Havia um certo homem de Ramataim-Zofim, da região montanhosa de Efraim; seu nome era Elcana, filho de Jeroão, filho de Eliú, filho de Toú, filho de Zufe, um efraimita."
+  },
+  "2sam": {
+    "Wycliffe": "Forsothe it was doon, after that Saul was deed, that Dauid turnede ayen fro the sleyng of Amalech, and dwellide twei daies in Sichelech.",
+    "DRC": "Now it came to pass, after Saul was dead, that David returned from the slaughter of the Amalecites, and abode two days in Siceleg.",
+    "KJV": "Now it came to pass after the death of Saul, when David was returned from the slaughter of the Amalekites, and David had abode two days in Ziklag;",
+    "ASV": "And it came to pass after the death of Saul, when David was returned from the slaughter of the Amalekites, and David had abode two days in Ziklag;",
+    "WEB": "After the death of Saul, when David had returned from the slaughter of the Amalekites, and David had stayed two days in Ziklag,",
+    "PorBLivre": "E aconteceu depois da morte de Saul, que quando Davi voltou da derrota dos amalequitas, ficou dois dias em Ziclague;",
+    "PorNVA": "Depois da morte de Saul, Davi retornou do ataque aos amalequitas e permaneceu em Ziclague por dois dias."
+  },
+  "1kgs": {
+    "Wycliffe": "And kyng Dauid wax eld, and hadde ful many daies of age; and whanne he was hilid with clothis, he was not maad hoot.",
+    "DRC": "Now king David was old, and advanced in years: and when he was covered with clothes he was not warm.",
+    "KJV": "Now king David was old and stricken in years; and they covered him with clothes, but he gat no heat.",
+    "ASV": "Now king David was old and stricken in years; and they covered him with clothes, but he gat no heat.",
+    "WEB": "Now King David was old and advanced in years; and they covered him with clothes, but he couldn’t keep warm.",
+    "PorBLivre": "Quando o rei Davi era velho, e de idade avançada, cobriam-lhe de roupas, mas não se aquecia.",
+    "PorNVA": "O rei Davi já estava velho e avançado em idade. Eles o cobriam com cobertores, mas ele não conseguia se manter aquecido."
+  },
+  "2kgs": {
+    "Wycliffe": "Forsothe Moab trespasside ayens Israel, after that Achab was deed.",
+    "DRC": "And Moab rebelled against Israel, after the death of Achab.",
+    "KJV": "Then Moab rebelled against Israel after the death of Ahab.",
+    "ASV": "And Moab rebelled against Israel after the death of Ahab.",
+    "WEB": "Moab rebelled against Israel after the death of Ahab.",
+    "PorBLivre": "Depois da morte de Acabe, Moabe rebelou-se contra Israel.",
+    "PorNVA": "Moabe rebelou-se contra Israel depois da morte de Acabe."
+  },
+  "1chr": {
+    "Wycliffe": "Adam gendride Seth; Enos,",
+    "DRC": "Adam, Seth, Enos,",
+    "KJV": "Adam, Sheth, Enosh,",
+    "ASV": "Adam, Seth, Enosh,",
+    "WEB": "Adam, Seth, Enosh,",
+    "PorBLivre": "Adão, Sete, Enos,",
+    "PorNVA": "Adão, Sete, Enos,"
+  },
+  "2chr": {
+    "Wycliffe": "Therfor Salomon, the sone of Dauid, was coumfortid in his rewme, and the Lord was with hym, and magnefiede hym an hiy.",
+    "DRC": "And Solomon the son of David was strengthened in his kingdom, and the Lord his God was with him, and magnified him to a high degree.",
+    "KJV": "And Solomon the son of David was strengthened in his kingdom, and the Lord his God was with him, and magnified him exceedingly.",
+    "ASV": "And Solomon the son of David was strengthened in his kingdom, and Jehovah his God was with him, and magnified him exceedingly.",
+    "WEB": "Solomon the son of David was firmly established in his kingdom, and Yahweh his God was with him, and made him exceedingly great.",
+    "PorBLivre": "E Salomão filho de Davi foi estabelecido em seu reino; e o SENHOR seu Deus foi com ele, e lhe engrandeceu muito.",
+    "PorNVA": "Salomão, filho de Davi, se fortaleceu no seu governo e Yahweh, seu Deus, era com ele e o engrandeceu muito."
+  },
+  "ezra": {
+    "Wycliffe": "In the firste yeer of Cirus, kyng of Persis, that the word of the Lord bi the mouth of Jeremye schulde be fillid, the Lord reiside the spirit of Cyrus, kyng of Persis; and he pupplischide a vois in al his rewme, ye, bi the scripture, and seide, Cirus,",
+    "DRC": "In the first year of Cyrus king of the Persians, that the word of the Lord by the mouth of Jeremias might be fulfilled, the Lord stirred up the spirit of Cyrus king of the Persians: and he made a proclamation throughout all his kingdom, and in writing also, saying:",
+    "KJV": "Now in the first year of Cyrus king of Persia, that the word of the Lord by the mouth of Jeremiah might be fulfilled, the Lord stirred up the spirit of Cyrus king of Persia, that he made a proclamation throughout all his kingdom, and put it also in writing, saying,",
+    "ASV": "Now in the first year of Cyrus king of Persia, that the word of Jehovah by the mouth of Jeremiah might be accomplished, Jehovah stirred up the spirit of Cyrus king of Persia, so that he made a proclamation throughout all his kingdom, and put it also in writing, saying,",
+    "WEB": "Now in the first year of Cyrus king of Persia, that Yahweh’s word by Jeremiah’s mouth might be accomplished, Yahweh stirred up the spirit of Cyrus king of Persia, so that he made a proclamation throughout all his kingdom, and put it also in writing, saying,",
+    "PorBLivre": "No primeiro ano de Ciro rei da Pérsia, para que se cumprisse a palavra do SENHOR pela boca de Jeremias, o SENHOR despertou o espírito de Ciro rei da Pérsia, o qual mandou proclamar por todo o seu reino, e também por escrito, dizendo:",
+    "PorNVA": "No primeiro ano de Ciro, rei da Pérsia, Yahweh cumpriu a Sua palavra que veio da boca de Jeremias e avivou o espírito de Ciro, rei da Pérsia. A voz de Ciro, foi ouvida por todo o seu reino. Isto é o que estava escrito e foi falado:"
+  },
+  "neh": {
+    "Wycliffe": "The wordis of Neemye, the sone of Helchie. And it was doon in the monethe Casleu, in the twentithe yeer, and Y was in the castel Susis;",
+    "DRC": "The words of Nehemiah the son of Helchias. And it came to pass in the month of Casleu, in the twentieth year, as I was in the castle of Susa,",
+    "KJV": "The words of Nehemiah the son of Hachaliah. And it came to pass in the month Chisleu, in the twentieth year, as I was in Shushan the palace,",
+    "ASV": "The words of Nehemiah the son of Hacaliah. Now it came to pass in the month Chislev, in the twentieth year, as I was in Shushan the palace,",
+    "WEB": "The words of Nehemiah the son of Hacaliah. Now in the month Chislev, in the twentieth year, as I was in Susa the palace,",
+    "PorBLivre": "Palavras de Neemias, filho de Hacalias.E aconteceu no mês de Quisleu, no ano vigésimo, enquanto eu estava na fortaleza de Susã,",
+    "PorNVA": "As palavras de Neemias, filho de Hacalias. Ora, aconteceu no mês de quisleu, no vigésimo ano, enquanto eu estava na fortaleza de Susã,"
+  },
+  "esth": {
+    "Wycliffe": "In the daies of kyng Assuerus, that regnede fro Ynde `til to Ethiopie, on an hundrid and seuene and twenti prouynces, whanne he sat in the seete of his rewme,",
+    "DRC": "In the days of Assuerus, who reigned from India to Ethiopia over a hundred and twenty seven provinces:",
+    "KJV": "Now it came to pass in the days of Ahasuerus, (this is Ahasuerus which reigned, from India even unto Ethiopia, over an hundred and seven and twenty provinces:)",
+    "ASV": "Now it came to pass in the days of Ahasuerus (this is Ahasuerus who reigned from India even unto Ethiopia, over a hundred and seven and twenty provinces),",
+    "WEB": "Now in the days of Ahasuerus (this is Ahasuerus who reigned from India even to Ethiopia, over one hundred twenty-seven provinces),",
+    "PorBLivre": "E aconteceu nos dias de Assuero (o Assuero que reinou desde a Índia até Cuxe sobre cento e vinte e sete províncias),",
+    "PorNVA": "Isto aconteceu nos dias de Xerxes (este é o Assuero que reinou da Índia até a Etiópia, sobre mais de cento e vinte e sete províncias)."
+  },
+  "job": {
+    "Wycliffe": "`A man, Joob bi name, was in the lond of Hus; and thilke man was symple, and riytful, and dredynge God, and goynge awey fro yuel.",
+    "DRC": "There was a man in the land of Hus, whose name was Job, and that man was simple and upright, and fearing God, and avoiding evil.",
+    "KJV": "There was a man in the land of Uz, whose name was Job; and that man was perfect and upright, and one that feared God, and eschewed evil.",
+    "ASV": "There was a man in the land of Uz, whose name was Job; and that man was perfect and upright, and one that feared God, and turned away from evil.",
+    "WEB": "There was a man in the land of Uz, whose name was Job. That man was blameless and upright, and one who feared God, and turned away from evil.",
+    "PorBLivre": "Havia um homem na terra de Uz, cujo nome era Jó; e este homem era íntegro e correto, temente a Deus, e que se afastava do mal.",
+    "PorNVA": "Havia um homem na terra de Uz chamado Jó. Homem íntegro e reto que temia a Deus e se afastava do mal."
+  },
+  "ps": {
+    "Wycliffe": "Blessid is the man, that yede not in the councel of wickid men; and stood not in the weie of synneris, and sat not in the chaier of pestilence.",
+    "DRC": "Blessed is the man who hath not walked in the counsel of the ungodly, nor stood in the way of sinners, nor sat in the chair of pestilence:",
+    "KJV": "Blessed is the man that walketh not in the counsel of the ungodly, nor standeth in the way of sinners, nor sitteth in the seat of the scornful.",
+    "ASV": "Blessed is the man that walketh not in the counsel of the wicked, Nor standeth in the way of sinners, Nor sitteth in the seat of scoffers:",
+    "WEB": "Blessed is the man who doesn’t walk in the counsel of the wicked, nor stand on the path of sinners, nor sit in the seat of scoffers;",
+    "PorBLivre": "Bem-aventurado o homem que não anda no conselho dos maus, nem fica parado no caminho dos pecadores, nem se senta junto dos escarnecedores.",
+    "PorNVA": "Como é abençoado o homem que não anda no conselho dos maus, não permanece no caminho dos pecadores, nem se assenta na roda dos zombadores."
+  },
+  "prov": {
+    "Wycliffe": "The parablis of Salomon, the sone of Dauid, king of Israel;",
+    "DRC": "The parables of Solomon, the son of David, king of Israel,",
+    "KJV": "The proverbs of Solomon the son of David, king of Israel;",
+    "ASV": "The proverbs of Solomon the son of David, king of Israel:",
+    "WEB": "The proverbs of Solomon, the son of David, king of Israel:",
+    "PorBLivre": "Provérbios de Salomão, filho de Davi, rei de Israel.",
+    "PorNVA": "Provérbios de Salomão, filho de Davi, rei de Israel."
+  },
+  "eccl": {
+    "Wycliffe": "The wordis of Ecclesiastes, sone of Dauid, the kyng of Jerusalem.",
+    "DRC": "The words of Ecclesiastes, the son of David, king of Jerusalem.",
+    "KJV": "The words of the Preacher, the son of David, king in Jerusalem.",
+    "ASV": "The words of the Preacher, the son of David, king in Jerusalem.",
+    "WEB": "The words of the Preacher, the son of David, king in Jerusalem:",
+    "PorBLivre": "Palavras do Pregador, filho de Davi, rei em Jerusalém.",
+    "PorNVA": "Estas são as palavras do pregador, o filho de Davi e rei em Jerusalém."
+  },
+  "song": {
+    "Wycliffe": "Kisse he me with the cos of his mouth.",
+    "DRC": "Let him kiss me with the kiss of his mouth: for thy breasts are better than wine,",
+    "KJV": "The song of songs, which is Solomon’s.",
+    "ASV": "The Song of songs, which is Solomon’s.",
+    "WEB": "The Song of songs, which is Solomon’s.",
+    "PorBLivre": "Cântico dos cânticos, que é de Salomão.",
+    "PorNVA": "O Cântico dos Cânticos, o qual é de Salomão. Uma jovem mulher falando para o seu amante:"
+  },
+  "isa": {
+    "Wycliffe": "The visioun, ether profesie, of Ysaie, the sone of Amos, which he siy on Juda and Jerusalem, in the daies of Osie, of Joathan, of Achas, and of Ezechie, kyngis of Juda.",
+    "DRC": "The vision of Isaiah the Son of Amos, which he saw concerning Juda and Jerusalem in the days of Ozias, Joathan, Achaz, and Ezechias, kings of Juda.",
+    "KJV": "The vision of Isaiah the son of Amoz, which he saw concerning Judah and Jerusalem in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah.",
+    "ASV": "The vision of Isaiah the son of Amoz, which he saw concerning Judah and Jerusalem, in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah.",
+    "WEB": "The vision of Isaiah the son of Amoz, which he saw concerning Judah and Jerusalem, in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah.",
+    "PorBLivre": "Visão de Isaías, filho de Amoz, a qual ele viu sobre Judá e Jerusalém, nos dias de Uzias, Jotão, Acaz e Ezequias, reis de Judá.",
+    "PorNVA": "Visão de Isaías, filho de Amoz, que teve a respeito de Judá e Jerusalém, nos dias de Uzias, Jotão, Acaz e Ezequias, reis de Judá."
+  },
+  "jer": {
+    "Wycliffe": "The wordis of Jeremye, sone of Helchie, of the preestis that weren in Anathot, in the lond of Beniamyn.",
+    "DRC": "The words of Jeremiah the son of Helcias, of the priests that were in Anathoth, in the land of Benjamin.",
+    "KJV": "The words of Jeremiah the son of Hilkiah, of the priests that were in Anathoth in the land of Benjamin:",
+    "ASV": "The words of Jeremiah the son of Hilkiah, of the priests that were in Anathoth in the land of Benjamin:",
+    "WEB": "The words of Jeremiah the son of Hilkiah, one of the priests who were in Anathoth in the land of Benjamin.",
+    "PorBLivre": "Palavras de Jeremias, filho de Hilquias, um dos sacerdotes que estiveram em Anatote, na terra de Benjamim.",
+    "PorNVA": "Estas são as palavras de Jeremias, filho de Hilquias, um dos sacerdotes em Anatote, na terra de Benjamim."
+  },
+  "lam": {
+    "Wycliffe": "Aleph. Hou sittith aloone the citee ful of puple? the ladi of folkis is maad as a widewe; the prince of prouynces is maad vndir tribute.",
+    "DRC": "Aleph. How doth the city sit solitary that was full of people! how is the mistress of the Gentiles become as a widow: the princes of provinces made tributary!",
+    "KJV": "How doth the city sit solitary, that was full of people! how is she become as a widow! she that was great among the nations, and princess among the provinces, how is she become tributary!",
+    "ASV": "How doth the city sit solitary, that was full of people! She is become as a widow, that was great among the nations! She that was a princess among the provinces is become tributary!",
+    "WEB": "How the city sits solitary, that was full of people! She has become as a widow, who was great among the nations! She who was a princess among the provinces has become a slave!",
+    "PorBLivre": "Como se senta solitária a cidade que era tão populosa! A grande entre as nações tornou-se como viúva, a senhora de províncias passou a ser escrava.",
+    "PorNVA": "A cidade que uma vez esteve cheia de habitantes agora está completamente solitária! Ela tornou-se como uma viúva, embora fosse uma nação poderosa. Era uma princesa entre as nações, mas agora é forçada à escravidão!"
+  },
+  "ezek": {
+    "Wycliffe": "And it was don, in the thrittithe yeer, in the fourthe monethe, in the fyuethe dai of the moneth, whanne Y was in the myddis of caitifs, bisidis the flood Chobar, heuenes weren openyd, and Y siy the reuelaciouns of God.",
+    "DRC": "Now it came to pass in the thirtieth year, in the fourth month, on the fifth day of the month, when I was in the midst of the captives by the river Chobar, the heavens were opened, and I saw the visions of God.",
+    "KJV": "Now it came to pass in the thirtieth year, in the fourth month, in the fifth day of the month, as I was among the captives by the river of Chebar, that the heavens were opened, and I saw visions of God.",
+    "ASV": "Now it came to pass in the thirtieth year, in the fourth month, in the fifth day of the month, as I was among the captives by the river Chebar, that the heavens were opened, and I saw visions of God.",
+    "WEB": "Now in the thirtieth year, in the fourth month, in the fifth day of the month, as I was among the captives by the river Chebar, the heavens were opened, and I saw visions of God.",
+    "PorBLivre": "E sucedeu que, aos trinta anos, no quarto mês, aos cinco do mês, estando eu em meio dos exilados, junto ao rio Quebar, os céus se abriram, e vi visões de Deus.",
+    "PorNVA": "No trigésimo ano, no quarto mês, ao quinto dia do mês, eu estava vivendo entre os cativos, no rio Quebar. Os céus se abriram e tive visões de Deus."
+  },
+  "dan": {
+    "Wycliffe": "In the thridde yeer of the rewme of Joachym, king of Juda, Nabugodonosor, the kyng of Babiloyne, cam to Jerusalem, and bisegide it.",
+    "DRC": "In the third year of the reign of Joakim, king of Juda, Nabuchodonosor, king of Babylon, came to Jerusalem, and beseiged it.",
+    "KJV": "In the third year of the reign of Jehoiakim king of Judah came Nebuchadnezzar king of Babylon unto Jerusalem, and besieged it.",
+    "ASV": "In the third year of the reign of Jehoiakim king of Judah came Nebuchadnezzar king of Babylon unto Jerusalem, and besieged it.",
+    "WEB": "In the third year of the reign of Jehoiakim king of Judah, Nebuchadnezzar king of Babylon came to Jerusalem and besieged it.",
+    "PorBLivre": "No ano terceiro do reinado de Jeoaquim, rei de Judá, Nabucodonosor, rei da Babilônia, veio a Jerusalém, e a cercou.",
+    "PorNVA": "No terceiro ano do reinado de Jeoaquim, rei de Judá, Nabucodonosor, rei da Babilônia, veio a Jerusalém e sitiou a cidade para lhe cortar o abastecimento."
+  },
+  "hos": {
+    "Wycliffe": "The word of the Lord that was maad to Osee, the sone of Bery, in the daies of Osie, Joathan, Achas, Ezechie, kingis of Juda, and in the daies of Jeroboam, sone of Joas, the kyng of Israel.",
+    "DRC": "The word of the Lord, that came to Hosea, the son of Beeri, in the days of Ozias, Joathan, Achaz, and Ezechias, kings of Juda, and in the days of Jeroboam, the son of Joas, king of Israel.",
+    "KJV": "The word of the Lord that came unto Hosea, the son of Beeri, in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah, and in the days of Jeroboam the son of Joash, king of Israel.",
+    "ASV": "The word of Jehovah that came unto Hosea the son of Beeri, in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah, and in the days of Jeroboam the son of Joash, king of Israel.",
+    "WEB": "Yahweh’s word that came to Hosea the son of Beeri, in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of Judah, and in the days of Jeroboam the son of Joash, king of Israel.",
+    "PorBLivre": "A palavra do SENHOR que veio a Oseias, filho de Beeri, nos dias de Uzias, Jotão, Acaz, e Ezequias, reis de Judá, e nos dias de Joeroboão, filho de Joás, rei de Israel.",
+    "PorNVA": "Esta é a palavra de Yahweh, que veio a Oseias, filho de Beeri, nos dias de Uzias, Jotão, Acaz e Ezequias, reis de Judá, e nos dias de Jeroboão, filho de Joás, rei de Israel."
+  },
+  "joel": {
+    "Wycliffe": "The word of the Lord is this, that was maad to Joel, the sone of Phatuel.",
+    "DRC": "The word of the Lord, that came to Joel, the son of Phatuel.",
+    "KJV": "The word of the Lord that came to Joel the son of Pethuel.",
+    "ASV": "The word of Jehovah that came to Joel the son of Pethuel.",
+    "WEB": "Yahweh’s word that came to Joel, the son of Pethuel.",
+    "PorBLivre": "Palavra do SENHOR que veio a Joel, filho de Petuel.",
+    "PorNVA": "Palavra de Yahweh que veio para Joel, filho de Petuel."
+  },
+  "amos": {
+    "Wycliffe": "The wordis of Amos ben these, that was in the schepherdis thingis of Thecue, whiche he siy on Israel, in the daies of Osie, king of Juda, and in the daies of Jeroboam, sone of Joas, kyng of Israel, bifor twei yeeris of the erthe mouynge.",
+    "DRC": "The words of Amos, who was among the herdsmen of Thecua: which he saw concerning Israel in the days of Ozias king of Juda, and in the days of Jeroboam the son of Joas king of Israel two years before the earthquake.",
+    "KJV": "The words of Amos, who was among the herdmen of Tekoa, which he saw concerning Israel in the days of Uzziah king of Judah, and in the days of Jeroboam the son of Joash king of Israel, two years before the earthquake.",
+    "ASV": "The words of Amos, who was among the herdsmen of Tekoa, which he saw concerning Israel in the days of Uzziah king of Judah, and in the days of Jeroboam the son of Joash king of Israel, two years before the earthquake.",
+    "WEB": "The words of Amos, who was among the herdsmen of Tekoa, which he saw concerning Israel in the days of Uzziah king of Judah and in the days of Jeroboam the son of Joash, king of Israel, two years before the earthquake.",
+    "PorBLivre": "As palavras de Amós, que estava entre os pastores de Tecoa, as quais ele viu sobre Israel nos dias de Uzias rei de Judá, e nos dias de Jeroboão, filho de Joás, rei de Israel, dois anos antes do terremoto.",
+    "PorNVA": "Palavras de Amós, um dos pastores em Tecoa, que recebeu em revelação, concernentes a Israel. Ele a recebeu nos dias de Uzias, rei de Judá, e também nos dias de Jeroboão, filho de Joás, rei de Israel, dois anos antes do terremoto."
+  },
+  "obad": {
+    "Wycliffe": "Visioun of Abdias. The Lord God seith these thingis to Edom. We herden an heryng of the Lord, and he sente a messanger to hethene men. Rise ye, and togidere rise we ayens hym in to batel.",
+    "DRC": "The vision of Obadiah. Thus saith the Lord God to Edom: We have heard a rumour from the Lord, and he hath sent an ambassador to the nations: Arise, and let us rise up to battle against him.",
+    "KJV": "The vision of Obadiah. Thus saith the Lord God concerning Edom; We have heard a rumour from the Lord, and an ambassador is sent among the heathen, Arise ye, and let us rise up against her in battle.",
+    "ASV": "The vision of Obadiah. Thus saith the Lord Jehovah concerning Edom: We have heard tidings from Jehovah, and an ambassador is sent among the nations, saying, Arise ye, and let us rise up against her in battle.",
+    "WEB": "The vision of Obadiah. This is what the Lord Yahweh says about Edom. We have heard news from Yahweh, and an ambassador is sent among the nations, saying, “Arise, and let’s rise up against her in battle.",
+    "PorBLivre": "Visão de Obadias. Assim diz o Senhor DEUS quanto a Edom: Temos ouvido notícias do SENHOR, e mensageiro foi enviado entre as nações; levantai-vos, e nos levantaremos em batalha contra ela.",
+    "PorNVA": "Visão de Obadias. Assim diz o Senhor Yahweh a respeito de Edom: \"Temos ouvido uma mensagem de Yahweh, e um mensageiro foi enviado entre as nações, dizendo: 'Levantai-vos! Levantemo-nos contra ele para a batalha!'"
+  },
+  "jonah": {
+    "Wycliffe": "And the word of the Lord was maad to Jonas,",
+    "DRC": "Now the word of the Lord came to Jonah, the son of Amathi, saying:",
+    "KJV": "Now the word of the Lord came unto Jonah the son of Amittai, saying,",
+    "ASV": "Now the word of Jehovah came unto Jonah the son of Amittai, saying,",
+    "WEB": "Now Yahweh’s word came to Jonah the son of Amittai, saying,",
+    "PorBLivre": "E veio a palavra do SENHOR a Jonas, filho de Amitai, dizendo:",
+    "PorNVA": "A palavra de Yahweh veio a Jonas, filho de Amitai, dizendo:"
+  },
+  "mic": {
+    "Wycliffe": "The word of the Lord, which was maad to `Mychee of Morasti, in the daies of Joathan, Achas, Ezechie, kyngis of Juda; which word he sai on Samarie, and Jerusalem.",
+    "DRC": "The word of the Lord, that came to Micah, the Morasthite, in the days of Joathan, Achaz, and Ezechias, kings of Juda: which he saw concerning Samaria and Jerusalem.",
+    "KJV": "The word of the Lord that came to Micah the Morasthite in the days of Jotham, Ahaz, and Hezekiah, kings of Judah, which he saw concerning Samaria and Jerusalem.",
+    "ASV": "The word of Jehovah that came to Micah the Morashtite in the days of Jotham, Ahaz, and Hezekiah, kings of Judah, which he saw concerning Samaria and Jerusalem.",
+    "WEB": "Yahweh’s word that came to Micah of Morasheth in the days of Jotham, Ahaz, and Hezekiah, kings of Judah, which he saw concerning Samaria and Jerusalem.",
+    "PorBLivre": "Palavra do SENHOR que veio a Miqueias, o morastita, nos dias de Jotão, Acaz, e Ezequias, reis de Judá; que ele viu sobre Samaria e Jerusalém.",
+    "PorNVA": "Esta é a palavra de Yahweh, vinda em visão a Miqueias, o morastita, nos dias de Jotão, Acaz e Ezequias, reis de Judá, a respeito de Samaria e Jerusalém."
+  },
+  "nah": {
+    "Wycliffe": "The birthun of Nynyue; the book of visioun of Naum Helcesei.",
+    "DRC": "The burden of Ninive. The book of the vision of Nahum, the Elcesite.",
+    "KJV": "The burden of Nineveh. The book of the vision of Nahum the Elkoshite.",
+    "ASV": "The burden of Nineveh. The book of the vision of Nahum the Elkoshite.",
+    "WEB": "A revelation about Nineveh. The book of the vision of Nahum the Elkoshite.",
+    "PorBLivre": "Revelação sobre Nínive. Livro da visão de Naum o elcosita.",
+    "PorNVA": "A mensagem de sentença acerca de Nínive. O livro da visão de Naum, o elcosita."
+  },
+  "hab": {
+    "Wycliffe": "The birthun that Abacuk, the profete, sai.",
+    "DRC": "The burden that Habakkuk the prophet saw.",
+    "KJV": "The burden which Habakkuk the prophet did see.",
+    "ASV": "The burden which Habakkuk the prophet did see.",
+    "WEB": "The revelation which Habakkuk the prophet saw.",
+    "PorBLivre": "Revelação que o profeta Habacuque viu.",
+    "PorNVA": "A mensagem que o profeta Habacuque recebeu:"
+  },
+  "zeph": {
+    "Wycliffe": "The word of the Lord, that was maad to Sofonye, sone of Chusi, sone of Godolie, sone of Amasie, sone of Ezechie, in the daies of Josie, the sone of Amon, king of Juda.",
+    "DRC": "The word of the Lord that came to Zephaniah the son of Chusi, the son of Godolias, the son of Amarias, the son of Ezechias, in the days of Josias, the son of Amon king of Juda.",
+    "KJV": "The word of the Lord which came unto Zephaniah the son of Cushi, the son of Gedaliah, the son of Amariah, the son of Hizkiah, in the days of Josiah the son of Amon, king of Judah.",
+    "ASV": "The word of Jehovah which came unto Zephaniah the son of Cushi, the son of Gedaliah, the son of Amariah, the son of Hezekiah, in the days of Josiah the son of Amon, king of Judah.",
+    "WEB": "Yahweh’s word which came to Zephaniah, the son of Cushi, the son of Gedaliah, the son of Amariah, the son of Hezekiah, in the days of Josiah, the son of Amon, king of Judah.",
+    "PorBLivre": "Palavra do SENHOR que veio a Sofonias filho de Cuxi, filho de Gedalias, filho de Amarias, filho de Ezequias, nos dias de Josias filho de Amom, rei de Judá.",
+    "PorNVA": "Esta é a palavra de Yahweh que veio a Sofonias, filho de Cuchi, filho de Gedalias, filho de Amarias, filho de Ezequias, nos dias de Josias, filho de Amom, rei de Judá."
+  },
+  "hag": {
+    "Wycliffe": "In the secounde yeer of Darius, kyng of Persis, in the sixte monethe, in the firste dai of the monethe, the word of the Lord was maad in the hond of Aggey, profete, to Sorobabel, sone of Salatiel, duyk of Juda, and to Jhesu, the greet preest, sone of Josedech,",
+    "DRC": "In the second year of Darius the king, in the sixth month, in the first day of the month, the word of the Lord came by the hand of Haggai the prophet, to Zorobabel the son of Salathiel, governor of Juda, and to Jesus the son of Josedec the high priest, saying:",
+    "KJV": "In the second year of Darius the king, in the sixth month, in the first day of the month, came the word of the Lord by Haggai the prophet unto Zerubbabel the son of Shealtiel, governor of Judah, and to Joshua the son of Josedech, the high priest, saying,",
+    "ASV": "In the second year of Darius the king, in the sixth month, in the first day of the month, came the word of Jehovah by Haggai the prophet unto Zerubbabel the son of Shealtiel, governor of Judah, and to Joshua the son of Jehozadak, the high priest, saying,",
+    "WEB": "In the second year of Darius the king, in the sixth month, in the first day of the month, Yahweh’s word came by Haggai the prophet, to Zerubbabel the son of Shealtiel, governor of Judah, and to Joshua the son of Jehozadak, the high priest, saying,",
+    "PorBLivre": "No segundo ano segundo do rei Dario, no sexto mês, no primeiro dia do mês, veio a palavra do SENHOR, por meio do profeta Ageu, a Zorobabel filho de Sealtiel, governador de Judá, e a Josué filho de Jeozadaque, sumo sacerdote, dizendo:",
+    "PorNVA": "No segundo ano do rei Dario, no sexto mês, no primeiro dia do mês, a palavra de Yahweh veio pelo profeta Ageu, para o governador de Judá, Zorobabel, filho de Sealtiel, e para o sumo sacerdote Josué, filho de Jozadaque, e disse:"
+  },
+  "zech": {
+    "Wycliffe": "In the eiythe monethe, in the secounde yeer of Darius, the word of the Lord was maad to Sacarie, the sone of Barachie, the sone of Addo,",
+    "DRC": "In the eighth month, in the second year of king Darius, the word of the Lord came to Zechariah the son of Barachias, the son of Addo, the prophet, saying:",
+    "KJV": "In the eighth month, in the second year of Darius, came the word of the Lord unto Zechariah, the son of Berechiah, the son of Iddo the prophet, saying,",
+    "ASV": "In the eighth month, in the second year of Darius, came the word of Jehovah unto Zechariah the son of Berechiah, the son of Iddo, the prophet, saying,",
+    "WEB": "In the eighth month, in the second year of Darius, Yahweh’s word came to the prophet Zechariah the son of Berechiah, the son of Iddo, saying,",
+    "PorBLivre": "No oitavo mês do segundo ano de Dario, a palavra do SENHOR veio ao profeta Zacarias, filho de Berequias, filho de Ido, dizendo:",
+    "PorNVA": "No oitavo mês do segundo ano do reinado de Dario, a palavra de Yahweh veio a Zacarias, filho de Baraquias, filho de Ido, o profeta."
+  },
+  "mal": {
+    "Wycliffe": "The birthun of the word of the Lord to Israel, in the hond of Malachie, the profete.",
+    "DRC": "The burden of the word of the Lord to Israel by the hand of Malachi.",
+    "KJV": "The burden of the word of the Lord to Israel by Malachi.",
+    "ASV": "The burden of the word of Jehovah to Israel by Malachi.",
+    "WEB": "A revelation, Yahweh’s word to Israel by Malachi.",
+    "PorBLivre": "Revelação da palavra do SENHOR a Israel, por meio de Malaquias.",
+    "PorNVA": "Palavra de Yahweh para Israel por intermédio de Malaquias."
+  },
+  "tob": {
+    "Wycliffe": "Tobie was of the lynage and citee of Neptalym, which is in the hiyere partis of Galilee, aboue Naason, bihynde the weie that ledith to the west, and hath in the lefte side the citee of Sapheth,",
+    "DRC": "Tobias of the tribe and city of Nephtali, (which is in the upper parts of Galilee above Naasson, beyond the way that leadeth to the west, having on the right hand the city of Sephet,)",
+    "WEB": "The book of the words of Tobit, the son of Tobiel, the son of Ananiel, the son of Aduel, the son of Gabael, of the seed of Asiel, of the tribe of Naphtali;"
+  },
+  "jdt": {
+    "Wycliffe": "`And so Arphaxat, kyng of Medeis, hadde maad suget many folkis to his empire; and he bildide a ful myyti citee, which he clepide Egbathanys.",
+    "DRC": "Now Arphaxad king of the Medes had brought many nations under his dominions, and he built a very strong city, which he called Ecbatana,",
+    "WEB": "In the twelfth year of the reign of Nebuchadnezzar, who reigned over the Assyrians in Nineveh, the great city, in the days of Arphaxad, who reigned over the Medes in Ecbatana,"
+  },
+  "1macc": {
+    "Wycliffe": "And it was don, aftir that Alisaundre of Filip, king of Macedoyne, which regnede first in Grece, and yede out of the lond of Sethym, smoot Darius, king of Perseis and of Medeis,",
+    "DRC": "Now it came to pass, after that Alexander the son of Philip the Macedonian, who first reigned in Greece, coming out of the land of Cethim, had overthrown Darius, king of the Persians and Medes:",
+    "WEB": "After Alexander the Macedonian, the son of Philip, who came out of the land of Chittim, and struck Darius king of the Persians and Medes, it came to pass, after he had struck him, that he reigned in his place, in former time, over Greece."
+  },
+  "2macc": {
+    "Wycliffe": "To britheren Jewis, that ben scaterid thorouy Egipt, britheren, that ben in Jerusalem, Jewis, and that ben in the cuntre of Judee, seien heelthe and good pees.",
+    "DRC": "To the brethren, the Jews that are throughout Egypt; the brethren, the Jews that are in Jerusalem, and in the land of Judea, send health and good peace.",
+    "WEB": "The kindred, the Jews who are in Jerusalem and those who are in the country of Judea, send greetings and good peace to the kindred, the Jews who are throughout Egypt."
+  },
+  "wis": {
+    "Wycliffe": "Ye that demen the erthe, loue riytfulnesse; feele ye of the Lord in goodnesse, and seke ye hym in the symplenesse of herte.",
+    "DRC": "Love justice, you that are the judges of the earth. Think of the Lord in goodness, and seek him in simplicity of heart:",
+    "WEB": "Love righteousness, all you who are judges of the earth. Think of the Lord with a good mind. Seek him in singleness of heart,"
+  },
+  "sir": {
+    "Wycliffe": "Al wisdom is of the Lord God, and was euere with hym, and is bifore the world.",
+    "DRC": "All wisdom is from the Lord God, and hath been always with him, and is before all time.",
+    "WEB": "All wisdom comes from the Lord, and is with him forever."
+  },
+  "bar": {
+    "Wycliffe": "And these ben the wordis of the book, which Baruk, the sone of Nerie, sone of Maasie, sone of Sedechie, sone of Sedei, sone of Helchie, wroot in Babilonye;",
+    "DRC": "And these are the words of the book, which Baruch the son of Nerias, the son of Maasias, the son of Sedecias, the son of Sedei, the son Helcias, wrote in Babylonia.",
+    "WEB": "These are the words of the book which Baruch the son of Nerias, the son of Maaseas, the son of Sedekias, the son of Asadias, the son of Helkias, wrote in Babylon,"
+  },
+  "matt": {
+    "Wycliffe": "The book of the generacioun of Jhesu Crist, the sone of Dauid, the sone of Abraham.",
+    "DRC": "The book of the generation of Jesus Christ, the son of David, the son of Abraham:",
+    "KJV": "The book of the generation of Jesus Christ, the son of David, the son of Abraham.",
+    "ASV": "The book of the generation of Jesus Christ, the son of David, the son of Abraham.",
+    "WEB": "The book of the genealogy of Jesus Christ, the son of David, the son of Abraham.",
+    "PorBLivre": "Livro da geração de Jesus Cristo, filho de Davi, filho de Abraão.",
+    "PorNVA": "Livro da genealogia de Jesus Cristo, Filho de Davi, Filho de Abraão."
+  },
+  "mark": {
+    "Wycliffe": "The bigynnyng of the gospel of Jhesu Crist, the sone of God.",
+    "DRC": "The beginning of the gospel of Jesus Christ, the Son of God.",
+    "KJV": "The beginning of the gospel of Jesus Christ, the Son of God;",
+    "ASV": "The beginning of the gospel of Jesus Christ, the Son of God.",
+    "WEB": "The beginning of the Good News of Jesus Christ, the Son of God.",
+    "PorBLivre": "Princípio do Evangelho de Jesus Cristo«, Filho de Deus».",
+    "PorNVA": "Este é o princípio do evangelho de Jesus Cristo, o Filho de Deus."
+  },
+  "luke": {
+    "Wycliffe": "Forsothe for manye men enforceden to ordeyne the tellyng of thingis, whiche ben fillid in vs,",
+    "DRC": "Forasmuch as many have taken in hand to set forth in order a narration of the things that have been accomplished among us,",
+    "KJV": "Forasmuch as many have taken in hand to set forth in order a declaration of those things which are most surely believed among us,",
+    "ASV": "Forasmuch as many have taken in hand to draw up a narrative concerning those matters which have been fulfilled among us,",
+    "WEB": "Since many have undertaken to set in order a narrative concerning those matters which have been fulfilled among us,",
+    "PorBLivre": "Como muitos empreenderam pôr em ordem o relato das coisas que entre nós se cumpriram,",
+    "PorNVA": "Uma vez que muitos tentaram colocar em ordem uma narrativa sobre os acontecimentos que se realizaram entre nós -"
+  },
+  "john": {
+    "Wycliffe": "In the bigynnyng was the word, and the word was at God, and God was the word.",
+    "DRC": "In the beginning was the Word: and the Word was with God: and the Word was God.",
+    "KJV": "In the beginning was the Word, and the Word was with God, and the Word was God.",
+    "ASV": "In the beginning was the Word, and the Word was with God, and the Word was God.",
+    "WEB": "In the beginning was the Word, and the Word was with God, and the Word was God.",
+    "PorBLivre": "No princípio era a Palavra, e a Palavra estava junto de Deus, e a Palavra era Deus.",
+    "PorNVA": "No princípio Aquele que é a Palavra já existia; e a Palavra estava com Deus; e a Palavra era Deus."
+  },
+  "acts": {
+    "Wycliffe": "Theofle, first `Y made a sermoun of alle thingis, that Jhesu bigan to do and to teche,",
+    "DRC": "The former treatise I made, O Theophilus, of all things which Jesus began to do and to teach,",
+    "KJV": "The former treatise have I made, O Theophilus, of all that Jesus began both to do and teach,",
+    "ASV": "The former treatise I made, O Theophilus, concerning all that Jesus began both to do and to teach,",
+    "WEB": "The first book I wrote, Theophilus, concerned all that Jesus began both to do and to teach,",
+    "PorBLivre": "Eu fiz o primeiro livro, ó Teófilo, sobre todas as coisas que Jesus começou, tanto a fazer como a ensinar;",
+    "PorNVA": "Eu escrevi o primeiro livro, Teófilo, contando tudo o que Jesus começou a fazer e a ensinar,"
+  },
+  "rom": {
+    "Wycliffe": "Poul, the seruaunt of Jhesu Crist, clepid an apostle, departid in to the gospel of God;",
+    "DRC": "Paul, a servant of Jesus Christ, called to be an apostle, separated unto the gospel of God.",
+    "KJV": "Paul, a servant of Jesus Christ, called to be an apostle, separated unto the gospel of God,",
+    "ASV": "Paul, a servant of Jesus Christ, called to be an apostle, separated unto the gospel of God,",
+    "WEB": "Paul, a servant of Jesus Christ, called to be an apostle, set apart for the Good News of God,",
+    "PorBLivre": "Paulo, servo de Cristo Jesus, chamado para ser apóstolo, separado para o evangelho de Deus,",
+    "PorNVA": "Paulo, servo de Jesus Cristo, chamado para ser apóstolo, separado para o Evangelho de Deus,"
+  },
+  "1cor": {
+    "Wycliffe": "Poul, clepid apostle of Jhesu Crist, bi the wille of God, and Sostenes, brothir, to the chirche of God that is at Corynthe,",
+    "DRC": "Paul, called to be an apostle of Jesus Christ by the will of God, and Sosthenes a brother,",
+    "KJV": "Paul, called to be an apostle of Jesus Christ through the will of God, and Sosthenes our brother,",
+    "ASV": "Paul, called to be an apostle of Jesus Christ through the will of God, and Sosthenes our brother,",
+    "WEB": "Paul, called to be an apostle of Jesus Christ through the will of God, and our brother Sosthenes,",
+    "PorBLivre": "Paulo, chamado apóstolo de Jesus Cristo pela vontade de Deus, e o irmão Sóstenes,",
+    "PorNVA": "Paulo, chamado por Jesus Cristo para ser um apóstolo pela vontade de Deus, e Sóstenes nosso irmão,"
+  },
+  "2cor": {
+    "Wycliffe": "Poul, apostle of Jhesu Crist, bi the wille of God, and Tymothe, brothir, to the chirche of God that is at Corinthi, with alle seyntis that ben in al Acaie, grace to you,",
+    "DRC": "Paul, an apostle of Jesus Christ by the will of God, and Timothy our brother: to the church of God that is at Corinth, with all the saints that are in all Achaia:",
+    "KJV": "Paul, an apostle of Jesus Christ by the will of God, and Timothy our brother, unto the church of God which is at Corinth, with all the saints which are in all Achaia:",
+    "ASV": "Paul, an apostle of Christ Jesus through the will of God, and Timothy our brother, unto the church of God which is at Corinth, with all the saints that are in the whole of Achaia:",
+    "WEB": "Paul, an apostle of Christ Jesus through the will of God, and Timothy our brother, to the assembly of God which is at Corinth, with all the saints who are in the whole of Achaia:",
+    "PorBLivre": "Paulo, apóstolo de Jesus Cristo, pela vontade de Deus, e o irmão Timóteo, para a igreja de Deus que está em Corinto, com todos os santos que estão em toda a Acaia.",
+    "PorNVA": "Paulo, apóstolo de Cristo Jesus pela vontade de Deus, e nosso irmão Timóteo, à igreja de Deus que está em Corinto e a todos os santos em toda a região da Acaia."
+  },
+  "gal": {
+    "Wycliffe": "Poul the apostle, not of men, ne bi man, but bi Jhesu Crist, and God the fadir,",
+    "DRC": "Paul, an apostle, not of men, neither by man, but by Jesus Christ and God the Father, who raised him from the dead:",
+    "KJV": "Paul, an apostle, (not of men, neither by man, but by Jesus Christ, and God the Father, who raised him from the dead;)",
+    "ASV": "Paul, an apostle (not from men, neither through man, but through Jesus Christ, and God the Father, who raised him from the dead),",
+    "WEB": "Paul, an apostle—not from men, nor through man, but through Jesus Christ, and God the Father, who raised him from the dead—",
+    "PorBLivre": "Paulo, apóstolo (não da parte dos seres humanos, nem por meio de homem algum, mas sim por Jesus Cristo, e por Deus Pai, que o ressuscitou dos mortos),",
+    "PorNVA": "Paulo, um apóstolo — não um apóstolo da parte de homens, nem por homem algum, mas por Jesus Cristo e por Deus, o Pai, que O ressuscitou dos mortos —,"
+  },
+  "eph": {
+    "Wycliffe": "Poul, the apostle of Jhesu Crist, bi the wille of God, to alle seyntis that ben at Effesie, and to the feithful men in Jhesu Crist,",
+    "DRC": "Paul, an apostle of Jesus Christ, by the will of God, to all the saints who are at Ephesus and to the faithful in Christ Jesus.",
+    "KJV": "Paul, an apostle of Jesus Christ by the will of God, to the saints which are at Ephesus, and to the faithful in Christ Jesus:",
+    "ASV": "Paul, an apostle of Christ Jesus through the will of God, to the saints that are at Ephesus, and the faithful in Christ Jesus:",
+    "WEB": "Paul, an apostle of Christ Jesus through the will of God, to the saints who are at Ephesus, and the faithful in Christ Jesus:",
+    "PorBLivre": "Paulo, apóstolo de Cristo Jesus pela vontade de Deus, aos santos que estão em Éfeso, e fiéis em Cristo Jesus.",
+    "PorNVA": "Paulo, apóstolo de Cristo Jesus, pela vontade de Deus, aos santos de Deus em Éfeso, e que são fiéis em Cristo Jesus."
+  },
+  "phil": {
+    "Wycliffe": "Poul and Tymothe, seruauntis of Jhesu Crist, to alle the hooli men in Crist Jhesu, that ben at Filippis, with bischopis and dekenes,",
+    "DRC": "Paul and Timothy, the servants of Jesus Christ: to all the saints in Christ Jesus who are at Philippi, with the bishops and deacons.",
+    "KJV": "Paul and Timotheus, the servants of Jesus Christ, to all the saints in Christ Jesus which are at Philippi, with the bishops and deacons:",
+    "ASV": "Paul and Timothy, servants of Christ Jesus, to all the saints in Christ Jesus that are at Philippi, with the bishops and deacons:",
+    "WEB": "Paul and Timothy, servants of Jesus Christ, to all the saints in Christ Jesus who are at Philippi, with the overseers and servants:",
+    "PorBLivre": "Paulo e Timóteo, servos de Cristo Jesus, a todos os santos em Cristo Jesus, que estão em Filipos, com os supervisores e servidores.",
+    "PorNVA": "Paulo e Timóteo, servos de Jesus Cristo, a todos os santos em Cristo Jesus que estão em Filipos, com os bispos e diáconos."
+  },
+  "col": {
+    "Wycliffe": "Poul, apostle of `Crist Jhesu, bi the wille of God,",
+    "DRC": "Paul, an apostle of Jesus Christ, by the will of God, and Timothy, a brother:",
+    "KJV": "Paul, an apostle of Jesus Christ by the will of God, and Timotheus our brother,",
+    "ASV": "Paul, an apostle of Christ Jesus through the will of God, and Timothy our brother,",
+    "WEB": "Paul, an apostle of Christ Jesus through the will of God, and Timothy our brother,",
+    "PorBLivre": "Paulo, apóstolo de Cristo Jesus pela vontade de Deus, e o irmão Timóteo,",
+    "PorNVA": "Paulo, apóstolo de Jesus Cristo, de acordo com a vontade de Deus, e Timóteo, nosso irmão,"
+  },
+  "1thess": {
+    "Wycliffe": "Poul, and Siluan, and Tymothe, to the chirche of Tessalonicensis, in God the fadir,",
+    "DRC": "Paul and Sylvanus and Timothy to the church of the Thessalonians: in God the Father and in the Lord Jesus Christ.",
+    "KJV": "Paul, and Silvanus, and Timotheus, unto the church of the Thessalonians which is in God the Father and in the Lord Jesus Christ: Grace be unto you, and peace, from God our Father, and the Lord Jesus Christ.",
+    "ASV": "Paul, and Silvanus, and Timothy, unto the church of the Thessalonians in God the Father and the Lord Jesus Christ: Grace to you and peace.",
+    "WEB": "Paul, Silvanus, and Timothy, to the assembly of the Thessalonians in God the Father and the Lord Jesus Christ: Grace to you and peace from God our Father and the Lord Jesus Christ.",
+    "PorBLivre": "Paulo, Silvano, e Timóteo, à igreja dos tessalonicenses, em Deus Pai, e no Senhor Jesus Cristo; haja convosco a graça e a paz.",
+    "PorNVA": "Paulo, Silvano e Timóteo à igreja de Tessalônica em Deus Pai, e no Senhor Jesus Cristo. Graça e paz a vós."
+  },
+  "2thess": {
+    "Wycliffe": "Poul, and Siluan, and Tymothe, to the chirche of Tessalonicensis, in God oure fadir,",
+    "DRC": "Paul and Sylvanus and Timothy, to the church of the Thessalonians. In God our Father and the Lord Jesus Christ,",
+    "KJV": "Paul, and Silvanus, and Timotheus, unto the church of the Thessalonians in God our Father and the Lord Jesus Christ:",
+    "ASV": "Paul, and Silvanus, and Timothy, unto the church of the Thessalonians in God our Father and the Lord Jesus Christ;",
+    "WEB": "Paul, Silvanus, and Timothy, to the assembly of the Thessalonians in God our Father and the Lord Jesus Christ:",
+    "PorBLivre": "Paulo, e Silvano, e Timóteo, à igreja dos tessalonicenses, em Deus nosso Pai, e no Senhor Jesus Cristo.",
+    "PorNVA": "Paulo, Silvano e Timóteo, à igreja dos tessalonicenses, em Deus, nosso Pai, e no Senhor Jesus Cristo."
+  },
+  "1tim": {
+    "Wycliffe": "Poul, apostle `of Jhesu Crist, bi the comaundement of God oure sauyour, and of Jhesu Crist oure hope,",
+    "DRC": "Paul, an apostle of Jesus Christ, according to the commandment of God our Saviour and Christ Jesus our hope:",
+    "KJV": "Paul, an apostle of Jesus Christ by the commandment of God our Saviour, and Lord Jesus Christ, which is our hope;",
+    "ASV": "Paul, an apostle of Christ Jesus according to the commandment of God our Saviour, and Christ Jesus our hope;",
+    "WEB": "Paul, an apostle of Jesus Christ according to the commandment of God our Savior and the Lord Jesus Christ our hope,",
+    "PorBLivre": "Paulo, apóstolo de Cristo Jesus segundo o mandado de Deus, nosso Salvador, e do Senhor Jesus Cristo, nossa esperança.",
+    "PorNVA": "Paulo, apóstolo de Cristo Jesus de acordo com a ordem de Deus, nosso Salvador, e de Cristo Jesus, nossa esperança,"
+  },
+  "2tim": {
+    "Wycliffe": "Poul, apostle of Jhesu Crist, bi the wille of God, bi the biheest of lijf that is in Crist Jhesu,",
+    "DRC": "Paul, an apostle of Jesus Christ, by the will of God, according to the promise of life which is in Christ Jesus:",
+    "KJV": "Paul, an apostle of Jesus Christ by the will of God, according to the promise of life which is in Christ Jesus,",
+    "ASV": "Paul, an apostle of Christ Jesus through the will of God, according to the promise of the life which is in Christ Jesus,",
+    "WEB": "Paul, an apostle of Jesus Christ through the will of God, according to the promise of the life which is in Christ Jesus,",
+    "PorBLivre": "Paulo, apóstolo de Cristo Jesus, pela vontade de Deus, segundo a promessa da vida que está em Cristo Jesus,",
+    "PorNVA": "Paulo, apóstolo de Cristo Jesus pela vontade de Deus, de acordo com a promessa da vida que está em Cristo Jesus,"
+  },
+  "titus": {
+    "Wycliffe": "Poul, the seruaunt of God, and apostle of Jhesu Crist, bi the feith of the chosun of God, and bi the knowing of the treuthe,",
+    "DRC": "Paul, a servant of God and an apostle of Jesus Christ, according to the faith of the elect of God and the acknowledging of the truth, which is according to godliness:",
+    "KJV": "Paul, a servant of God, and an apostle of Jesus Christ, according to the faith of God’s elect, and the acknowledging of the truth which is after godliness;",
+    "ASV": "Paul, a servant of God, and an apostle of Jesus Christ, according to the faith of God’s elect, and the knowledge of the truth which is according to godliness,",
+    "WEB": "Paul, a servant of God and an apostle of Jesus Christ, according to the faith of God’s chosen ones and the knowledge of the truth which is according to godliness,",
+    "PorBLivre": "Paulo, servo de Deus e apóstolo de Jesus Cristo, segundo a fé dos escolhidos de Deus, e o conhecimento da verdade, que é segundo a devoção divina;",
+    "PorNVA": "Paulo, servo de Deus e apóstolo de Jesus Cristo, segundo a fé dos eleitos de Deus e o conhecimento da verdade segundo a piedade,"
+  },
+  "phlm": {
+    "Wycliffe": "Poul, the boundun of Crist Jhesu, and Timothe, brother, to Filemon, bilouyd, and oure helpere, and to Appia,",
+    "DRC": "Paul, a prisoner of Christ Jesus, and Timothy, a brother: to Philemon, our beloved and fellow labourer,",
+    "KJV": "Paul, a prisoner of Jesus Christ, and Timothy our brother, unto Philemon our dearly beloved, and fellowlabourer,",
+    "ASV": "Paul, a prisoner of Christ Jesus, and Timothy our brother, to Philemon our beloved and fellow-worker,",
+    "WEB": "Paul, a prisoner of Christ Jesus, and Timothy our brother, to Philemon, our beloved fellow worker,",
+    "PorBLivre": "Paulo, prisioneiro de Cristo Jesus, e o irmão Timóteo, a Filemom, o amado, e nosso cooperador;",
+    "PorNVA": "Paulo, prisioneiro de Cristo Jesus, e o irmão Timóteo, para Filemom, nosso amado amigo e cooperador de trabalho,"
+  },
+  "heb": {
+    "Wycliffe": "God, that spak sum tyme bi prophetis in many maneres to oure fadris, at the",
+    "DRC": "God, who, at sundry times and in divers manners, spoke in times past to the fathers by the prophets, last of all,",
+    "KJV": "God, who at sundry times and in divers manners spake in time past unto the fathers by the prophets,",
+    "ASV": "God, having of old time spoken unto the fathers in the prophets by divers portions and in divers manners,",
+    "WEB": "God, having in the past spoken to the fathers through the prophets at many times and in various ways,",
+    "PorBLivre": "Deus falou antigamente muitas vezes, e de muitas maneiras, aos ancestrais pelos profetas.",
+    "PorNVA": "Há muito tempo, Deus falou aos nossos antepassados por meio de profetas, por muitas vezes e de várias formas."
+  },
+  "jas": {
+    "Wycliffe": "James, the seruaunt of God, and of oure Lord Jhesu Crist, to the twelue kinredis, that ben in scatering abrood, helthe.",
+    "DRC": "James, the servant of God and of our Lord Jesus Christ, to the twelve tribes which are scattered abroad, greeting.",
+    "KJV": "James, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are scattered abroad, greeting.",
+    "ASV": "James, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are of the Dispersion, greeting.",
+    "WEB": "James, a servant of God and of the Lord Jesus Christ, to the twelve tribes which are in the Dispersion: Greetings.",
+    "PorBLivre": "Tiago, servo de Deus e do Senhor Jesus Cristo, às doze tribos que estão na dispersão, saudações!",
+    "PorNVA": "Tiago, servo de Deus e do Senhor Jesus Cristo, às doze tribos da dispersão, saudações."
+  },
+  "1pet": {
+    "Wycliffe": "Petre, apostle of Jhesu Crist, to the chosun men, to the comelingis of scateryng abrood, of Ponte, of Galathie, of Capadosie,",
+    "DRC": "Peter, an apostle of Jesus Christ, to the strangers dispersed through Pontus, Cappadocia, Asia and Bithynia, elect,",
+    "KJV": "Peter, an apostle of Jesus Christ, to the strangers scattered throughout Pontus, Galatia, Cappadocia, Asia, and Bithynia,",
+    "ASV": "Peter, an apostle of Jesus Christ, to the elect who are sojourners of the Dispersion in Pontus, Galatia, Cappadocia, Asia, and Bithynia,",
+    "WEB": "Peter, an apostle of Jesus Christ, to the chosen ones who are living as foreigners in the Dispersion in Pontus, Galatia, Cappadocia, Asia, and Bithynia,",
+    "PorBLivre": "Pedro, apóstolo de Jesus Cristo, aos forasteiros que estão espalhados em Ponto, Galácia, Capadócia, Ásia e Bitínia,",
+    "PorNVA": "Pedro, apóstolo de Jesus Cristo, aos eleitos, estrangeiros dispersos em Ponto, Galácia, Capadócia, Ásia e Bitínia,"
+  },
+  "2pet": {
+    "Wycliffe": "Simount Petre, seruaunt and apostle of `Jhesu Crist, to hem that han take with vs the euene feith, in the riytwisnesse of oure God and sauyour Jhesu Crist,",
+    "DRC": "Simon Peter, servant and apostle of Jesus Christ: to them that have obtained equal faith with us in the justice of our God and Saviour Jesus Christ.",
+    "KJV": "Simon Peter, a servant and an apostle of Jesus Christ, to them that have obtained like precious faith with us through the righteousness of God and our Saviour Jesus Christ:",
+    "ASV": "Simon Peter, a servant and apostle of Jesus Christ, to them that have obtained a like precious faith with us in the righteousness of our God and the Saviour Jesus Christ:",
+    "WEB": "Simon Peter, a servant and apostle of Jesus Christ, to those who have obtained a like precious faith with us in the righteousness of our God and Savior, Jesus Christ:",
+    "PorBLivre": "Simão Pedro, servo e apóstolo de Jesus Cristo, aos que obtiveram conosco a igualmente preciosa fé pela justiça de nosso Deus e Salvador Jesus Cristo;",
+    "PorNVA": "Simão Pedro, servo e apóstolo de Jesus Cristo, àqueles que receberam a mesma preciosa fé como nós recebemos, fé na justiça do nosso Deus e Salvador Jesus Cristo."
+  },
+  "1john": {
+    "Wycliffe": "That thing that was fro the bigynnyng, which we herden, which we sayn with oure iyen, which we bihelden, and oure hondis touchiden, of the word of lijf; and the lijf is schewid.",
+    "DRC": "That which was from the beginning, which we have heard, which we have seen with our eyes, which we have looked upon and our hands have handled, of the word of life.",
+    "KJV": "That which was from the beginning, which we have heard, which we have seen with our eyes, which we have looked upon, and our hands have handled, of the Word of life;",
+    "ASV": "That which was from the beginning, that which we have heard, that which we have seen with our eyes, that which we beheld, and our hands handled, concerning the Word of life",
+    "WEB": "That which was from the beginning, that which we have heard, that which we have seen with our eyes, that which we saw, and our hands touched, concerning the Word of life",
+    "PorBLivre": "O que era desde o princípio, o que ouvimos, o que vimos com os nossos olhos, o que temos contemplado, e nossas mãos tocaram, quanto à Palavra da vida,",
+    "PorNVA": "O que era desde o princípio, o que nós ouvimos, o que vimos com nossos olhos, o que contemplamos e o que nossas mãos apalparam, trata-se da Palavra da vida."
+  },
+  "2john": {
+    "Wycliffe": "The eldere man, to the chosun ladi, and to her children, whiche Y loue in treuthe; and not Y aloone, but also alle men that knowen treuthe;",
+    "DRC": "The Ancient to the lady Elect and her children, whom I love in the truth: and not I only, but also all they that have known the truth,",
+    "KJV": "The elder unto the elect lady and her children, whom I love in the truth; and not I only, but also all they that have known the truth;",
+    "ASV": "The elder unto the elect lady and her children, whom I love in truth; and not I only, but also all they that know the truth;",
+    "WEB": "The elder, to the chosen lady and her children, whom I love in truth, and not I only, but also all those who know the truth,",
+    "PorBLivre": "O ancião, à senhora eleita, e a seus filhos, aos quais eu amo em verdade; e não somente eu, mas também todos os que têm conhecido a verdade;",
+    "PorNVA": "O presbítero à senhora eleita e a seus filhos, a quem amo na verdade, e não somente eu, mas também todos aqueles que conhecem a verdade,"
+  },
+  "3john": {
+    "Wycliffe": "The eldere man to Gayus, most dere brother, whom Y loue in treuthe.",
+    "DRC": "The Ancient, to the dearly beloved Gaius, whom I love in truth.",
+    "KJV": "The elder unto the wellbeloved Gaius, whom I love in the truth.",
+    "ASV": "The elder unto Gaius the beloved, whom I love in truth.",
+    "WEB": "The elder to Gaius the beloved, whom I love in truth.",
+    "PorBLivre": "O ancião, ao amado Gaio, a quem amo em verdade.",
+    "PorNVA": "O presbítero ao amado Gaio, a quem eu amo em verdade."
+  },
+  "jude": {
+    "Wycliffe": "Judas, the seruaunt of Jhesu Crist, and brother of James, to these that ben louyd, that ben in God the fadir, and to hem that ben clepid and kept of Jhesu Crist,",
+    "DRC": "Jude, the servant of Jesus Christ and brother of James: to them that are beloved in God the Father and preserved in Jesus Christ and called.",
+    "KJV": "Jude, the servant of Jesus Christ, and brother of James, to them that are sanctified by God the Father, and preserved in Jesus Christ, and called:",
+    "ASV": "Jude, a servant of Jesus Christ, and brother of James, to them that are called, beloved in God the Father, and kept for Jesus Christ:",
+    "WEB": "Jude, a servant of Jesus Christ, and brother of James, to those who are called, sanctified by God the Father, and kept for Jesus Christ:",
+    "PorBLivre": "Judas, servo de Jesus Cristo, e irmão de Tiago, para aqueles que foram chamados, amados por Deus Pai, e guardados por Jesus Cristo.",
+    "PorNVA": "Judas, servo de Jesus Cristo e irmão de Tiago, aos que foram chamados, amados em Deus, o Pai, e guardados por Jesus Cristo:"
+  },
+  "rev": {
+    "Wycliffe": "Apocalips of Jhesu Crist, which God yaf to hym to make open to hise seruauntis, whiche thingis it bihoueth to be maad soone. And he signyfiede, sending bi his aungel to his seruaunt Joon,",
+    "DRC": "The Revelation of Jesus Christ, which God gave unto him, to make known to his servants the things which must shortly come to pass: and signified, sending by his angel to his servant John,",
+    "KJV": "The Revelation of Jesus Christ, which God gave unto him, to shew unto his servants things which must shortly come to pass; and he sent and signified it by his angel unto his servant John:",
+    "ASV": "The Revelation of Jesus Christ, which God gave him to show unto his servants, even the things which must shortly come to pass: and he sent and signified it by his angel unto his servant John;",
+    "WEB": "This is the Revelation of Jesus Christ, which God gave him to show to his servants the things which must happen soon, which he sent and made known by his angel to his servant, John,",
+    "PorBLivre": "Revelação de Jesus Cristo, a qual Deus lhe deu, para mostrar a seus servos as coisas que devem acontecer em breve; e as enviou por meio de seu anjo, e as informou ao seu servo João.",
+    "PorNVA": "Esta é a revelação de Jesus Cristo, a qual Deus Lhe deu para mostrar a Seus servos o que deve ocorrer em breve. Ele a fez conhecida ao enviar Seu anjo a Seu servo João."
+  }
+}
