@@ -420,11 +420,13 @@ const Organization = (() => {
           fold([e.person, e.from, e.to].join(" ")).includes(term),
       );
       $("#notice-count").textContent =
-        num(list.length) +
-        T(
-          " selected notices · Dates of announcement",
-          " comunicados selecionados · Datas dos anúncios",
-        );
+        list.length === 1
+          ? T("1 notice · Announcement date", "1 comunicado · Data do anúncio")
+          : num(list.length) +
+            T(
+              " notices · Announcement dates",
+              " comunicados · Datas dos anúncios",
+            );
       const target = $("#notices");
       target.innerHTML = "";
       let start = 0;

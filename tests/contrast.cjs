@@ -93,14 +93,23 @@ function contrast() {
         colorScheme: "dark",
         viewport: { width, height: 900 },
       });
-      await p.goto(home + "?lang=en#church/changes", {
+      const lang = width === 375 ? "pt" : "en";
+      await p.goto(home + "?lang=" + lang + "#church/changes", {
         waitUntil: "domcontentloaded",
       });
       await p.waitForSelector("#notice-type");
       await p.evaluate(() => document.fonts.ready);
       await p.screenshot({ path: "raw/review/darkchanges" + width + ".png" });
       await p.selectOption("#notice-type", "transfer");
+      await p.selectOption("#notice-year", "2026");
       await p.fill("#notice-q", "DesPres");
+      assert.equal(
+        await p.locator("#notice-count").textContent(),
+        lang === "en"
+          ? "1 notice · Announcement date"
+          : "1 comunicado · Data do anúncio",
+      );
+      assert.deepEqual(await p.evaluate(contrast), []);
       await p.screenshot({ path: "raw/review/darkselected" + width + ".png" });
       for (const t of [
         "church/changes",
