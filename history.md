@@ -83,6 +83,17 @@ Tradutores ligados a John Wycliffe verteram a Vulgata latina para o inglês méd
 - [Brigham Young University Library · Early English Bible Translations](https://exhibits.lib.byu.edu/kingjamesbible/early-translations.html)
 - [Lincoln College, Oxford · Lincoln’s Rare Wycliffite Bible Digitised](https://www.lincoln.ox.ac.uk/news/lincolns-rare-wycliffite-bible-digitised/)
 
+## 1497 · Biblical selections printed in Porto
+
+Rodrigo Álvares printed a collection of Gospel and Epistle readings with explanations in Portuguese. The first complete Portuguese New Testament appeared in 1681.
+
+**1497 · Trechos bíblicos impressos no Porto**
+
+Rodrigo Álvares imprimiu uma coletânea de leituras dos Evangelhos e das Epístolas com explicações em português. O primeiro Novo Testamento completo em português saiu em 1681.
+
+- [PhiloBiblon · BITAGAP 1011 · Evangelhos e Epístolas](https://philobiblon.upf.edu/xtf/servlet/org.cdlib.xtf.dynaXML.DynaXML?gobk=&source=%2Funified%2FDisplay%2F1011BITAGAP.AnalyticCopy.xml&style=AnalyticCopy.xsl)
+- [Sociedade Bíblica do Brasil · A Bíblia em Português](https://www.sbb.org.br/nova-traducao-na-linguagem-de-hoje/historia-da-biblia-sagrada/a-biblia-em-portugues)
+
 ## 1516–1633 · Greek in print
 
 Erasmus published a Greek New Testament in 1516. Stephanus and Beza produced further editions. The name Textus Receptus for this family of printed texts comes from an Elzevir preface of 1633.
@@ -143,7 +154,7 @@ João Ferreira de Almeida translated the New Testament in Batavia, now Jakarta. 
 
 João Ferreira de Almeida traduziu o Novo Testamento na Batávia, atual Jacarta. A impressão ocorreu na Holanda em 1681. Jacobus op den Akker concluiu o Antigo Testamento após a morte de Almeida. Em 1753, os dois volumes já estavam publicados.
 
-- [Sociedade Bíblica do Brasil · A Bíblia em Português](https://www.sbb.org.br/a-biblia-sagrada/as-traducoes-da-sbb/almeida-revista-e-atualizada/joao-ferreira-de-almeida/a-biblia-em-portugues)
+- [Sociedade Bíblica do Brasil · A Bíblia em Português](https://www.sbb.org.br/nova-traducao-na-linguagem-de-hoje/historia-da-biblia-sagrada/a-biblia-em-portugues)
 
 ## 1881–1885 · Revised Version
 

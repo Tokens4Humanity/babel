@@ -20,6 +20,16 @@ for key,p in rows.items():
         assert sum(t[1] == p["lemma"] for t in p["tokens"]) == (2 if key == "Ga2.16" else 1)
     assert all(p["verses"][ed] and p["terms"][ed] for ed in portuguese)
     results = db["analysis"][key]
+    assert set(p["prints"]) == {"PorAlmeida", "PorFigueiredo"}
+    assert p["prints"]["PorAlmeida"]["year"] == (1819 if key == "Ps16.10" else 1681)
+    assert p["prints"]["PorFigueiredo"]["year"] == 1828
+    for ed in p["prints"]:
+        assert p["prints"][ed]["url"].startswith("https://archive.org/details/")
+    for matrix in results["verse"].values():
+        assert set(matrix) == portuguese.union(p["prints"])
+        for a,row in matrix.items():
+            assert row[a] < .0001 and set(row)==set(matrix)
+            assert all(0 <= d <= 2 and matrix[b][a] == d for b,d in row.items())
     assert set(results["candidates"]) == {e for e,v in p["verses"].items() if v and e != "source"}
     for kind in ("control","distances"):
         matrix = results[kind]
@@ -43,4 +53,20 @@ for page in db["folios"].values():
         assert 0 <= x < x+w <= page["width"] and 0 <= y < y+h <= page["height"]
         assert all(r[key] for key in ("en","pt","la","grc"))
 
+for p in rows.values():
+    for ed in ("Geneva1599","KJV","WEB","Wycliffe","Tyndale","ASV","DRC","RV"):
+        term = p["terms"][ed]
+        assert not term or db["glosses"][term]
+    for info in p["prints"].values():
+        if info.get("detail"):
+            name = p["id"].lower().replace(".", "-")
+            assert Path(f"public/assets/almeida-1681-{name}.jpg").is_file()
+for topic,group in db["usage"].items():
+    for example in group["examples"]:
+        assert example["term"] in example["quote"]
+        if "passage" in example:
+            p = rows[example["passage"]]
+            assert p["concept"] == topic and example["quote"] in p["verses"]["source"]
+        else:
+            assert example["url"].startswith("https://")
 print("Offline checks passed")

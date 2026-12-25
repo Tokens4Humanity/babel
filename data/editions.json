@@ -10,7 +10,9 @@
 "RV":["Revised Version","1895","en","Revised Version with Apocrypha"],
 "ASV":["ASV","1901","en","American Standard Version"],
 "WEB":["World English","2020","en","World English Bible Classic"],
-"PorAlmeida1911":["Almeida","1911","pt","João Ferreira de Almeida · reimpressão"],
+"PorAlmeida":["Almeida","1681 / 1819","pt","João Ferreira de Almeida · Novo Testamento e Salmo 16"],
+"PorFigueiredo":["Figueiredo","1828","pt","António Pereira de Figueiredo · A Santa Biblia"],
+"PorAlmeida1911":["Almeida 1911","1911","pt","João Ferreira de Almeida · reimpressão"],
 "PorNVA":["Bíblia NVA","2024","pt-BR","Nova Versão de Acesso Livre"],
 "PorBLivre":["Bíblia Livre","2017","pt-BR","Diego Santos, Mario Sérgio & Marco Teles"]
 }

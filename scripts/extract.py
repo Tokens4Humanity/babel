@@ -46,6 +46,7 @@ def get(ed,book,c,v):
         if v==10: return value.split('.')[0]+'.'
         if v==11: return corpus[ed][book,c,10].split('. ',1)[1]
     return value
+historical=json.load(open("data/portuguese.json"))
 rows=[]
 for concept,key,lemma,roman,strong in selection:
     book,pt,_=books[key[:2]]
@@ -56,6 +57,8 @@ for concept,key,lemma,roman,strong in selection:
     for ed in editions[1:]:
         row['verses'][ed]=get(ed,book,c,v)
     row['context']={ed:[get(ed,book,c,v-1),get(ed,book,c,v+1)] for ed in editions[2:] if row['verses'][ed]}
+    for ed, records in historical.items():
+        row['verses'][ed] = records[key]['text']
     if key == 'Ga2.16':
         # The middle "fé em" in NVA renders the Greek verb, outside the two nouns.
         row['occurrences'] = {'PorNVA':[1,3]}

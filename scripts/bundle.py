@@ -4,7 +4,14 @@ from pathlib import Path
 def read(name):return json.loads(Path(name+'.json').read_text())
 def build():
     db={k:read(k) for k in ('history','lexicon','witnesses')}
-    for k in ('passages','analysis','editions','audit','folios'):db[k]=read('data/'+k)
+    for k in ('passages','analysis','editions','audit','folios','glosses','usage'):db[k]=read('data/'+k)
+    historical = read("data/portuguese")
+    for p in db["passages"]:
+        p["prints"] = {}
+        for ed, records in historical.items():
+            record = records[p["id"]]
+            assert p["verses"][ed] == record["text"]
+            p["prints"][ed] = {k:v for k,v in record.items() if k != "text"}
     aligned={x.pop('id'):x for x in csv.DictReader(open('data/alignments.tsv'),delimiter='\t')}
     total=hits=0
     for p in db['passages']:

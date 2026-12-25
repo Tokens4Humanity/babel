@@ -994,3 +994,91 @@ strong {
   font-size: 14px;
   color: var(--blue);
 }
+.series {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 16px;
+  margin-top: 18px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.series .pick {
+  color: var(--blue);
+  font-weight: 550;
+  display: flex;
+  align-items: center;
+}
+.series + .diagram {
+  margin-top: 12px;
+}
+.parallel {
+  margin-top: 12px;
+}
+.parallel .link {
+  flex-wrap: wrap;
+  text-align: left;
+}
+.reference {
+  margin-bottom: 20px;
+}
+.detail {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  height: 44px;
+  width: auto;
+  max-width: 100%;
+  margin: 12px 0;
+}
+.detail img {
+  position: absolute;
+  height: auto;
+  max-width: none;
+}
+@media (min-width: 701px) {
+  .four .heads {
+    grid-template-columns: 17% 22% 22% 22% 17%;
+  }
+  .four .node {
+    font-size: clamp(16px, 1.9vw, 21px);
+    max-width: 19%;
+    padding-inline: 4px;
+  }
+  .four .node.long {
+    font-size: clamp(14px, 1.65vw, 19px);
+  }
+  .four .node.left {
+    padding-left: 0;
+  }
+  .four .node.end {
+    padding-right: 0;
+  }
+}
+@media (max-width: 700px) {
+  .four .heads,
+  .four .chart {
+    height: 410px;
+  }
+}
+
+.usage {
+  font-size: 15px;
+  line-height: 1.55;
+  border-bottom: 1px solid var(--hair);
+}
+.usage summary {
+  color: var(--blue);
+}
+.examples {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 390px), 1fr));
+  gap: 22px 40px;
+  margin-bottom: 20px;
+}
+.examples .verse {
+  margin: 5px 0;
+}
+.examples a {
+  font-size: 13px;
+}

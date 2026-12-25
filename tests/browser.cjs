@@ -48,6 +48,10 @@ fs.mkdirSync(out, { recursive: true });
       await top();
     };
     await shot("front");
+    await act("concept:ekklesia");
+    await p.locator(".usage summary").click();
+    await shot("greek");
+    await act("concept:hell");
     await footer("Created by", "footer");
     await act("node:KJV:0,1,2");
     await p.locator("dialog button").last().click();
@@ -89,11 +93,39 @@ fs.mkdirSync(out, { recursive: true });
       p
         .locator('select[data-act^="' + key + '"]')
         .evaluateAll((els) => els.map((el) => el.value));
-    const ptEditions = ["PorAlmeida1911", "PorBLivre", "PorNVA"];
+    const enEditions = ["Geneva1599", "KJV", "WEB"];
+    assert.deepEqual(await editionValues("column"), enEditions);
+    assert.deepEqual(
+      await p.locator(".chart .node:not(.left) small").allTextContents(),
+      ["hell", "graue", "hell", "Gehenna", "Hades", "Sheol"],
+    );
+    assert.match(await p.locator(".chart").innerText(), /sepultura/);
+    const scores = () =>
+      p
+        .locator("#heat td button")
+        .evaluateAll((els) =>
+          els.map((el) =>
+            el.getAttribute("aria-label").split(" ").slice(2).join(" "),
+          ),
+        );
+    const before = await scores();
+    await act("en");
+    assert.deepEqual(await scores(), before);
+    await act("pt");
+    await act("parallel");
+    assert.deepEqual(await p.locator("dialog mark").allTextContents(), [
+      "ᾅδην",
+      "inferno",
+    ]);
+    await shot("parallel");
+    await act("close");
+    await select("series", "pt");
+    await top();
+    const ptEditions = ["PorAlmeida", "PorFigueiredo", "PorBLivre", "PorNVA"];
     assert.deepEqual(await editionValues("column"), ptEditions);
     assert.deepEqual(await editionValues("version"), [
       ptEditions[0],
-      ptEditions[2],
+      ptEditions[3],
     ]);
     assert.equal(
       await p
@@ -104,32 +136,51 @@ fs.mkdirSync(out, { recursive: true });
     );
     assert.deepEqual(
       await p.locator(".chart .node:not(.left)").allTextContents(),
-      ["inferno", "inferno", "mundo dos mortos", "inferno", "Hades", "Sheol"],
+      [
+        "inferno",
+        "inferno",
+        "inferno",
+        "mundo dos mortos",
+        "inferno",
+        "Hades",
+        "Sheol",
+      ],
     );
     await shot("pt-desktop");
-    await act("node:PorAlmeida1911:0,1,2");
-    await act("node:PorAlmeida1911:1");
+    await act("node:PorAlmeida:0,1,2");
+    await act("node:PorAlmeida:1");
     assert.deepEqual(
       await p.locator("#compare .compare mark").allTextContents(),
       ["inferno", "Hades"],
     );
+    assert.match(
+      await p.locator("#compare .compare").innerText(),
+      /Vida no sepulchro/,
+    );
+    await select("row", "2");
+    assert.match(await p.locator("#compare .compare").innerText(), /1819/);
+    await act("heat:2:0");
+    assert.deepEqual(await editionValues("version"), ptEditions.slice(0, 2));
+    assert.deepEqual(
+      await p.locator("#compare .compare mark").allTextContents(),
+      ["inferno", "Inferno"],
+    );
+    await act("neighbors");
     await act("heat:2:1");
-    assert.deepEqual(await editionValues("version"), ptEditions.slice(1));
+    assert.deepEqual(await editionValues("version"), ["PorBLivre", "PorNVA"]);
     assert.deepEqual(
       await p.locator("#compare .compare mark").allTextContents(),
       ["mundo dos mortos", "Sheol"],
     );
+    await act("neighbors");
     await select("column0", "PorNVA");
-    assert.deepEqual(await editionValues("column"), [...ptEditions].reverse());
+    const swapped = ["PorNVA", "PorFigueiredo", "PorBLivre", "PorAlmeida"];
+    assert.deepEqual(await editionValues("column"), swapped);
     await act("en");
-    assert.deepEqual(await editionValues("column"), [
-      "Geneva1599",
-      "KJV",
-      "WEB",
-    ]);
+    assert.deepEqual(await editionValues("column"), swapped);
     await act("pt");
-    assert.deepEqual(await editionValues("column"), [...ptEditions].reverse());
-    await select("column0", "PorAlmeida1911");
+    assert.deepEqual(await editionValues("column"), swapped);
+    await select("column0", "PorAlmeida");
     await p.locator('a[href="#manuscripts"]').click();
     await shot("mark");
     const divider = p.locator(".folio input");
@@ -198,8 +249,20 @@ fs.mkdirSync(out, { recursive: true });
       await act("concept:" + k);
       await top();
       assert.deepEqual(await editionValues("column"), ptEditions);
-      assert.equal(await p.locator("#heat thead th").count(), 3);
+      assert.equal(await p.locator("#heat thead th").count(), 5);
       await shot("pt-" + k);
+      if (k === "metanoia") {
+        for (const [i, word] of [
+          [0, "emendai-vos"],
+          [1, "conversão"],
+        ]) {
+          await act("node:PorAlmeida:" + i);
+          const scan = p.locator(".detail img");
+          await scan.evaluate((el) => el.decode());
+          assert((await p.locator("#compare").innerText()).includes(word));
+          await shot("spelling-" + i);
+        }
+      }
       if (k === "pistis") {
         await select("row", "1");
         assert.deepEqual(
@@ -208,6 +271,14 @@ fs.mkdirSync(out, { recursive: true });
         );
       }
     }
+    await p.locator(".usage summary").click();
+    assert.equal(await p.locator(".usage mark").count(), 4);
+    await p.locator(".usage").scrollIntoViewIfNeeded();
+    await shot("greek-phone");
+    await select("series", "en");
+    await act("concept:hell");
+    await top();
+    await shot("phone-gloss");
     await act("en");
     await act("concept:hell");
     await shot("phone");
@@ -279,7 +350,7 @@ fs.mkdirSync(out, { recursive: true });
       assert.equal(await language(), isPT ? "pt-BR" : "en", locale);
       assert.equal(
         await first.locator('[data-act="column0"]').inputValue(),
-        isPT ? "PorAlmeida1911" : "Geneva1599",
+        "Geneva1599",
       );
       if (locale === "pt-PT" || locale === "es-MX") {
         await first.evaluate(() => document.fonts.ready);
@@ -303,6 +374,14 @@ fs.mkdirSync(out, { recursive: true });
           await first.reload();
           assert.equal(await language(), "en");
         }
+      }
+      if (locale === "pt-PT") {
+        await first.goto(home + "?lang=pt&editions=pt&topic=metanoia");
+        assert.equal(
+          await first.locator('[data-act="column0"]').inputValue(),
+          "PorAlmeida",
+        );
+        assert.match(await first.locator(".chart").innerText(), /emendai-vos/);
       }
       await first.close();
     }

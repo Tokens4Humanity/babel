@@ -175,6 +175,31 @@
     ]
   },
   {
+    "id": "porto",
+    "date": {
+      "en": "1497",
+      "pt": "1497"
+    },
+    "title": {
+      "en": "Biblical selections printed in Porto",
+      "pt": "Trechos bíblicos impressos no Porto"
+    },
+    "text": {
+      "en": "Rodrigo Álvares printed a collection of Gospel and Epistle readings with explanations in Portuguese. The first complete Portuguese New Testament appeared in 1681.",
+      "pt": "Rodrigo Álvares imprimiu uma coletânea de leituras dos Evangelhos e das Epístolas com explicações em português. O primeiro Novo Testamento completo em português saiu em 1681."
+    },
+    "sources": [
+      {
+        "title": "PhiloBiblon · BITAGAP 1011 · Evangelhos e Epístolas",
+        "url": "https://philobiblon.upf.edu/xtf/servlet/org.cdlib.xtf.dynaXML.DynaXML?gobk=&source=%2Funified%2FDisplay%2F1011BITAGAP.AnalyticCopy.xml&style=AnalyticCopy.xsl"
+      },
+      {
+        "title": "Sociedade Bíblica do Brasil · A Bíblia em Português",
+        "url": "https://www.sbb.org.br/nova-traducao-na-linguagem-de-hoje/historia-da-biblia-sagrada/a-biblia-em-portugues"
+      }
+    ]
+  },
+  {
     "id": "tr",
     "date": {
       "en": "1516–1633",
@@ -304,7 +329,7 @@
     "sources": [
       {
         "title": "Sociedade Bíblica do Brasil · A Bíblia em Português",
-        "url": "https://www.sbb.org.br/a-biblia-sagrada/as-traducoes-da-sbb/almeida-revista-e-atualizada/joao-ferreira-de-almeida/a-biblia-em-portugues"
+        "url": "https://www.sbb.org.br/nova-traducao-na-linguagem-de-hoje/historia-da-biblia-sagrada/a-biblia-em-portugues"
       }
     ]
   },

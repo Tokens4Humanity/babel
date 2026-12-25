@@ -1,12 +1,12 @@
-id	source	VulgClementine	Wycliffe	Tyndale	Geneva1599	DRC	KJV	RV	ASV	WEB	PorBLivre	PorAlmeida1911	PorNVA
-Mt5.22	γέενναν	gehennæ	helle	hell	hell	hell	hell	hell	hell	Gehenna	inferno	inferno	inferno
-Ac2.27	ᾅδην	inferno	helle	hell	graue	hell	hell	Hades	Hades	Hades	mundo dos mortos	inferno	Hades
-Ps16.10	לִשְׁא֑וֹל	inferno	helle		graue	hell	hell	Sheol	Sheol	Sheol	mundo dos mortos	inferno	Sheol
-Mt3.2	Μετανοεῖτε	Pœnitentiam agite	Do ye penaunce	Repet	Repent	Do penance	Repent	Repent	Repent	Repent	Arrependei-vos	Arrependei-vos	Arrependei-vos
-Mt3.8	μετανοίας	pœnitentiæ	penaunce	repentauce	amendment of life	penance	repentance	repentance	repentance	repentance	arrependimento	arrependimento	arrependimento
-Ro3.22	πίστεως	fidem	feith of	fayth of	faith of	faith of	faith of	faith in	faith in	faith in	fé em	fé de	fé em
-Ga2.16	πίστεως	fidem|fide	feith of		faith of	faith of	faith of	faith in	faith in	faith in	fé em	fé de	fé em|fé Nele
-Jn1.29	ἁμαρτίαν	peccatum	synnes	synne	sinne	sin	sin	sin	sin	sin	pecado	peccado	pecado
-Ro6.23	ἁμαρτίας	peccati	synne	synne	sinne	sin	sin	sin	sin	sin	pecado	peccado	pecado
-Mt16.18	ἐκκλησίαν	Ecclesiam	chirche	congregacion	Church	church	church	church	church	assembly	igreja	egreja	igreja
-Ac19.32	ἐκκλησία	ecclesia	chirche	congregacion	assemblie	assembly	assembly	assembly	assembly	assembly	aglomeração	ajuntamento	multidão
+id	source	VulgClementine	Wycliffe	Tyndale	Geneva1599	DRC	KJV	RV	ASV	WEB	PorBLivre	PorAlmeida1911	PorNVA	PorAlmeida	PorFigueiredo
+Mt5.22	γέενναν	gehennæ	helle	hell	hell	hell	hell	hell	hell	Gehenna	inferno	inferno	inferno	inferno	inferno
+Ac2.27	ᾅδην	inferno	helle	hell	graue	hell	hell	Hades	Hades	Hades	mundo dos mortos	inferno	Hades	inferno	Inferno
+Ps16.10	לִשְׁא֑וֹל	inferno	helle		graue	hell	hell	Sheol	Sheol	Sheol	mundo dos mortos	inferno	Sheol	inferno	Inferno
+Mt3.2	Μετανοεῖτε	Pœnitentiam agite	Do ye penaunce	Repet	Repent	Do penance	Repent	Repent	Repent	Repent	Arrependei-vos	Arrependei-vos	Arrependei-vos	emmendaevos	Fazei penitencia
+Mt3.8	μετανοίας	pœnitentiæ	penaunce	repentauce	amendment of life	penance	repentance	repentance	repentance	repentance	arrependimento	arrependimento	arrependimento	conversaõ	penitencia
+Ro3.22	πίστεως	fidem	feith of	fayth of	faith of	faith of	faith of	faith in	faith in	faith in	fé em	fé de	fé em	fé de	fé de
+Ga2.16	πίστεως	fidem|fide	feith of		faith of	faith of	faith of	faith in	faith in	faith in	fé em	fé de	fé em|fé Nele	fé de	fé de
+Jn1.29	ἁμαρτίαν	peccatum	synnes	synne	sinne	sin	sin	sin	sin	sin	pecado	peccado	pecado	peccado	peccado
+Ro6.23	ἁμαρτίας	peccati	synne	synne	sinne	sin	sin	sin	sin	sin	pecado	peccado	pecado	pecado	peccado
+Mt16.18	ἐκκλησίαν	Ecclesiam	chirche	congregacion	Church	church	church	church	church	assembly	igreja	egreja	igreja	igreja	Igreja
+Ac19.32	ἐκκλησία	ecclesia	chirche	congregacion	assemblie	assembly	assembly	assembly	assembly	assembly	aglomeração	ajuntamento	multidão	ajuntamento	concurrencia de povo

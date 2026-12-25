@@ -1,0 +1,42 @@
+{
+  "ekklesia": {
+    "title": {"en":"What has ἐκκλησία meant in Greek?", "pt":"Que sentidos teve ἐκκλησία em grego?"},
+    "examples":[
+      {
+        "ref":{"en":"Thucydides 2.22.1 · Classical Greek","pt":"Tucídides 2.22.1 · Grego clássico"},
+        "quote":"ἐκκλησίαν τε οὐκ ἐποίει",
+        "term":"ἐκκλησίαν",
+        "url":"https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0003.tlg001.perseus-grc2%3A2.22.1/",
+        "en":"Pericles refrains from calling a civic assembly.",
+        "pt":"Péricles evita convocar a assembleia dos cidadãos."
+      },
+      {
+        "ref":{"en":"Acts 19:32 · Koine Greek","pt":"Atos 19:32 · Grego koiné"},
+        "quote":"ἦν γὰρ ἡ ἐκκλησία συγκεχυμένη",
+        "term":"ἐκκλησία",
+        "passage":"Ac19.32",
+        "en":"The gathering is in confusion. Most people do not know why they have come.",
+        "pt":"A reunião está tumultuada. A maioria nem sabe por que se reuniu."
+      },
+      {
+        "ref":{"en":"Matthew 16:18 · Koine Greek","pt":"Mateus 16:18 · Grego koiné"},
+        "quote":"οἰκοδομήσω μου τὴν ἐκκλησίαν",
+        "term":"ἐκκλησίαν",
+        "passage":"Mt16.18",
+        "en":"Jesus speaks of building a community he calls his own.",
+        "pt":"Jesus fala de edificar uma comunidade que chama de sua."
+      },
+      {
+        "ref":{"en":"Greek Constitution · Article 3 · 2019 text","pt":"Constituição grega · Artigo 3º · Texto de 2019"},
+        "quote":"Η Ορθόδοξη Εκκλησία της Ελλάδας",
+        "term":"Εκκλησία",
+        "language":"el",
+        "url":"https://www.hellenicparliament.gr/UserFiles/8c3e9046-78fb-48f4-bd82-bbba28ca1ef5/2019_%CE%A3%CE%A5%CE%9D%CE%A4%CE%91%CE%93%CE%9C%CE%91_12.3_21_2020_%CE%A4%CE%95%CE%9B%CE%99%CE%9A%CE%9F.pdf#page=28",
+        "en":"The constitution names the Orthodox Church of Greece and describes its governance.",
+        "pt":"A Constituição cita a Igreja Ortodoxa da Grécia e descreve como ela é governada."
+      }
+    ],
+    "en":"Two uses already coexist in the New Testament. Genre matters here too. A history, a Gospel and a constitution describe different kinds of groups. These examples cannot date the disappearance of a sense.",
+    "pt":"Dois usos já coexistem no Novo Testamento. O gênero textual também importa. Um relato histórico, um evangelho e uma constituição descrevem grupos diferentes. Esses exemplos não permitem datar o desaparecimento de um sentido."
+  }
+}

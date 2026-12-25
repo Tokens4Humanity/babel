@@ -1,7 +1,7 @@
 {
   "hell": {
     "en": "Two explanations fit the shared English word. A translator could see one destination, or use one familiar label for several destinations. The wording alone cannot distinguish them. Acts quotes the psalm, so these two examples are related.",
-    "pt": "Em Almeida, “inferno” aparece nos três trechos. A Bíblia Livre distingue o fogo do inferno do mundo dos mortos. A NVA conserva os nomes Hades e Sheol. Atos cita o salmo, por isso essas duas passagens estão ligadas.",
+    "pt": "Há duas explicações para a escolha de uma só palavra em inglês. O tradutor poderia imaginar um destino único ou usar o mesmo termo familiar para destinos diferentes. O texto não resolve a questão. Atos cita o salmo, portanto os exemplos estão relacionados.",
     "axis": [
       "Named places preserved",
       "Nomes próprios preservados"
@@ -11,70 +11,111 @@
       "Hades",
       "Sheol"
     ],
-    "positivePt": [
-      "Hades",
-      "Sheol"
-    ]
+    "portuguese": {
+      "en": "In Acts 2:27 Almeida gives “inferno” in the text and “Vida no sepulchro” in the margin. Bíblia Livre uses “mundo dos mortos” in Acts and the quoted Psalm but keeps “inferno” in Matthew. NVA distinguishes Hades and Sheol.",
+      "pt": "Em Atos 2:27, Almeida traz “inferno” no texto e “Vida no sepulchro” na margem. A Bíblia Livre usa “mundo dos mortos” em Atos e no salmo citado, mas mantém “inferno” em Mateus. A NVA distingue “Hades” e “Sheol”.",
+      "axis": [
+        "Named places preserved",
+        "Nomes próprios preservados"
+      ],
+      "positive": [
+        "Hades",
+        "Sheol"
+      ]
+    }
   },
   "metanoia": {
     "en": "Geneva makes changed conduct explicit in Matthew 3:8. Its command in 3:2 still reads “Repent.” A reference to penance alone cannot tell us whether the translator had a sacrament in mind.",
-    "pt": "As três edições usam “Arrependei-vos” e “arrependimento”. O que João espera que mude? A imagem dos frutos em Mateus 3:8 ajuda a interpretar a ordem de 3:2.",
+    "pt": "A Bíblia de Genebra explicita a mudança de conduta em Mateus 3:8 e mantém “Repent” em 3:2. A palavra “penitência” por si só não revela se o tradutor tinha um sacramento em mente.",
     "axis": [
       "Explicit change of life",
-      "Formas de arrepender ou arrependimento"
+      "Mudança de vida explícita"
     ],
     "positive": [
       "amendment of life"
     ],
-    "positivePt": [
-      "Arrependei-vos",
-      "arrependimento"
-    ]
+    "portuguese": {
+      "en": "Compare “conversaõ” (today “conversão”), “penitencia” and “arrependimento” in Matthew 3:8. Figueiredo translated from the Latin Vulgate. How much does that explain?",
+      "pt": "Em Mateus 3:8, compare “conversaõ” (hoje “conversão”), “penitencia” e “arrependimento”. Figueiredo traduziu a Vulgata latina. Quanto da diferença se deve ao texto de partida?",
+      "axis": [
+        "Forms of arrepender or arrependimento",
+        "Formas de arrepender ou arrependimento"
+      ],
+      "positive": [
+        "Arrependei-vos",
+        "arrependimento"
+      ]
+    }
   },
   "pistis": {
     "en": "The English preposition “in” presents Christ as the object of trust. “Of” can leave more than one reading open. Counting prepositions cannot resolve the Greek genitive or establish what readers believed.",
-    "pt": "Em Almeida, “fé de Jesus Christo” deixa a relação aberta. A Bíblia Livre e a NVA usam “fé em”, que destaca em quem se confia. A preposição sozinha não resolve o sentido do grego.",
+    "pt": "A preposição inglesa “in” apresenta Cristo como objeto da confiança. “Of” pode admitir mais de uma leitura. Contar preposições não resolve o genitivo grego nem revela a crença dos leitores.",
     "axis": [
       "Faith with “in”",
-      "Fé com a preposição “em”"
+      "Fé com a preposição “in”"
     ],
     "positive": [
       "faith in"
     ],
-    "positivePt": [
-      "fé em"
-    ]
+    "portuguese": {
+      "en": "Almeida and Figueiredo use “fé de Jesu Christo”. Bíblia Livre and NVA use “fé em”, emphasizing the object of trust. A preposition alone cannot resolve the Greek.",
+      "pt": "Almeida e Figueiredo escrevem “fé de Jesu Christo”. A Bíblia Livre e a NVA usam “fé em”, que destaca em quem se confia. A preposição sozinha não resolve o sentido do grego.",
+      "axis": [
+        "Faith with “em”",
+        "Fé com a preposição “em”"
+      ],
+      "positive": [
+        "fé em"
+      ]
+    }
   },
   "hamartia": {
     "en": "Wycliffe uses a plural in John and a singular in Romans. One possible reading distinguishes individual acts from a power that pays wages. Compare the Latin singular in both verses before generalizing.",
-    "pt": "Almeida escreve “peccado”. A Bíblia Livre e a NVA escrevem “pecado”. A grafia muda, mas o singular permanece nos dois trechos. Que diferença faz a imagem do salário em Romanos?",
+    "pt": "O texto de Wycliffe usa o plural em João e o singular em Romanos. Uma leitura possível distingue atos individuais de um poder que paga salários. Compare o singular em latim nos dois versículos antes de generalizar.",
     "axis": [
       "Plural renderings",
-      "Formas no singular"
+      "Traduções no plural"
     ],
     "positive": [
       "synnes"
     ],
-    "positivePt": [
-      "peccado",
-      "pecado"
-    ]
+    "portuguese": {
+      "en": "The 1681 printing uses “peccado” in John and “pecado” in Romans. Both are singular. Spelling alone cannot establish a change in meaning.",
+      "pt": "A edição de 1681 já usa duas grafias, “peccado” em João e “pecado” em Romanos. Ambas estão no singular. A grafia sozinha não indica uma mudança de sentido.",
+      "axis": [
+        "Singular forms",
+        "Formas no singular"
+      ],
+      "positive": [
+        "peccado",
+        "pecado"
+      ]
+    }
   },
   "ekklesia": {
     "en": "An assembly may also be a community of believers. In Matthew the speaker calls it “my” assembly. Acts describes a confused crowd. The English word “church” alone cannot establish that the translator pictured a building or a hierarchy.",
-    "pt": "Em Mateus, “egreja” e “igreja” se referem à comunidade de Jesus. Em Atos, compare “ajuntamento”, “aglomeração” e “multidão”. Qual dessas palavras sugere uma reunião organizada?",
+    "pt": "Uma assembleia também pode ser uma comunidade de fiéis. Em Mateus, Jesus diz que a assembleia é sua. Atos descreve uma multidão confusa. O termo inglês “church” não prova que o tradutor imaginava um edifício ou uma hierarquia.",
     "axis": [
       "Church vocabulary",
-      "Usos de “egreja” ou “igreja”"
+      "Vocabulário de igreja"
     ],
     "positive": [
       "church",
       "Church",
       "chirche"
     ],
-    "positivePt": [
-      "egreja",
-      "igreja"
-    ]
+    "portuguese": {
+      "en": "Compare “ajuntamento”, “concurrencia de povo”, “aglomeração” and “multidão” in Acts. What does each suggest about the gathering? All five texts use forms of “igreja” in Matthew.",
+      "pt": "Em Atos, compare “ajuntamento”, “concurrencia de povo”, “aglomeração” e “multidão”. Que imagem da reunião cada expressão sugere? Em Mateus, as cinco edições usam formas de “igreja”.",
+      "axis": [
+        "Forms of “egreja” or “igreja”",
+        "Usos de “egreja” ou “igreja”"
+      ],
+      "positive": [
+        "egreja",
+        "igreja",
+        "Igreja"
+      ]
+    }
   }
 }

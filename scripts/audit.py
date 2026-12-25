@@ -28,7 +28,8 @@ questions = {
 }
 cases = []
 for r in json.loads(Path("data/passages.json").read_text()):
-    for ed in r["context"]:
+    for ed in r["verses"]:
+        if ed not in r["context"] and ed not in ("PorAlmeida","PorFigueiredo"): continue
         cases.append((r,ed))
 rng.shuffle(cases)
 key = {}

@@ -34,6 +34,7 @@ for row in json.load(open('data/passages.json')):
     pred={}
     vecs={}
     controls={}
+    verse_vecs, verse_controls = {}, {}
     src=row['verses']['source']
     base=encode(src).centered(*spans(aligned['source'],src)[0])
     for ed,text in row['verses'].items():
@@ -41,26 +42,31 @@ for row in json.load(open('data/passages.json')):
         emb=encode(text)
         ranked=sorted([(float(emb.centered(*m.span())@base),m.group(),m.start()) for m in re.finditer(r'[^\W\d_]+',text)],reverse=True)
         pred[ed]=[dict(word=w,offset=i,cos=round(s,5)) for s,w,i in ranked[:3]]
-        if ed not in row['context']:continue
-        before,after=row['context'][ed]
-        prefix=('query: '+before+' ')
-        context=prefix+text+' '+after
-        pooled=encode(context)
         selected = spans(aligned[ed],text)
         indices = row.get("occurrences", {}).get(ed)
         if indices:
             selected = [selected[i - 1] for i in indices]
-        v=np.mean([pooled(len(prefix)+a,len(prefix)+b) for a,b in selected],axis=0)
-        vecs[ed]=v/np.linalg.norm(v)
+        assert selected, (key, ed)
         # Keep the context fixed, replace the selected expressions with a shared token.
         masked=text
         for a,b in reversed(selected):
             masked=masked[:a]+'X'+masked[b:]
-        start=len(prefix)+masked.index('X')
-        controls[ed]=encode(prefix+masked+' '+after)(start,start+1)
+        def score(prefix, suffix, vectors, hidden):
+            pooled=encode(prefix+text+suffix)
+            v=np.mean([pooled(len(prefix)+a,len(prefix)+b) for a,b in selected],axis=0)
+            vectors[ed]=v/np.linalg.norm(v)
+            start=len(prefix)+masked.index('X')
+            hidden[ed]=encode(prefix+masked+suffix)(start,start+1)
+        if ed in row['context']:
+            before,after=row['context'][ed]
+            score('query: '+before+' ', ' '+after, vecs, controls)
+        if ed.startswith("Por"):
+            # Compare exactly the same window for every Portuguese edition.
+            score("query: ", "", verse_vecs, verse_controls)
     def pairwise(vecs):
         # Distances compare editions within the same target language only.
         return {a:{b:round(max(0.,float(1-va@vb)),5) for b,vb in vecs.items() if a.startswith("Por") == b.startswith("Por")} for a,va in vecs.items()}
-    results[key]=dict(candidates=pred,distances=pairwise(vecs),control=pairwise(controls))
+    results[key]=dict(candidates=pred,distances=pairwise(vecs),control=pairwise(controls),
+                      verse=dict(distances=pairwise(verse_vecs),control=pairwise(verse_controls)))
     print(key,flush=True)
 Path('data/analysis.json').write_text(json.dumps(results,indent=2,ensure_ascii=False,allow_nan=False)+'\n')

@@ -25,7 +25,11 @@ Anyone can [suggest a manuscript, question a translation or share a source](http
 
 ![Babel compares three terms across Geneva, the King James Version and the World English Bible](docs/preview.png)
 
-[Compare Portuguese editions](https://babel.tokens4humanity.com/?lang=pt#translations) to follow *inferno* across Almeida, Bíblia Livre and NVA. In Acts 2:27 the wording changes from *inferno* to *mundo dos mortos* to *Hades*. The lines connect corresponding passages and leave open how the translations are related.
+[Follow one word in Greek](https://babel.tokens4humanity.com/?topic=ekklesia&usage=el) from Thucydides to the Greek Constitution. Acts and Matthew already show two uses of *ekklēsia*. When reading a passage, select the Greek or Hebrew phrase beside the Latin to see both in context.
+
+[Compare Portuguese editions](https://babel.tokens4humanity.com/?lang=pt&editions=pt) across Almeida (1681 for the New Testament, 1819 for the Psalm), Figueiredo (1828), Bíblia Livre and NVA. In Acts 2:27 the two early printings use *inferno*. Bíblia Livre uses *mundo dos mortos* and NVA uses *Hades*. See the [page images and transcription notes](docs/PORTUGUESE.md).
+
+Changing the interface language preserves the selected editions. The [PT-BR view](https://babel.tokens4humanity.com/?lang=pt) gives reading aids above the English words. Select the editions menu to change the texts being compared.
 
 On first visit, Babel uses PT-BR when the browser’s preferred language is Portuguese and English otherwise. A language switch is saved locally when storage is available. Links with `?lang=pt` or `?lang=en` take priority for that visit.
 
