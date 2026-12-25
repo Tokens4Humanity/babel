@@ -17,7 +17,7 @@ const Liturgy = (() => {
     ];
     return `<div class="mass-tools">
     <div class="part-links">${parts.map((n, i) => `<button data-jump="${i}">${n} ↓</button>`).join("")}</div>
- <label><input id="audio-only" type="checkbox"> ${T("Only steps with audio", "Só etapas com áudio")}</label></div>
+</div>
  ${parts
    .map(
      (n, i) =>
@@ -28,7 +28,7 @@ const Liturgy = (() => {
          .map(
            (r) => `
  <article class="exchange">
- <div><h3>${tr(r.title)}</h3>${MassAudio.control(r.scene)}${r.scene ? citations({ sources: [...r.sources, ...db["mass-voices"].sources] }) : citations(r)}</div>
+ <div><h3>${tr(r.title)}</h3>${citations(r)}</div>
  <div><strong>${tr(r.role)}</strong>${r.cue ? `<blockquote>${tr(r.cue)}</blockquote>` : ""}<p>${tr(r.text)}</p></div>
  <div><strong>${T("People", "Assembleia")}</strong>${r.answer ? `<blockquote>${tr(r.answer)}</blockquote>` : ""}<p>${tr(r.reply)}</p></div>
  </article>`,
@@ -78,7 +78,14 @@ const Liturgy = (() => {
       [
         "order",
         T("Mass & responses", "Missa e respostas"),
-        T("Who says what at Mass?", "Quem fala na Missa?"),
+        T("Mass and responses", "Missa e respostas"),
+        "",
+        MassAudio.dialogue,
+      ],
+      [
+        "guide",
+        T("Guide", "Guia"),
+        T("A guide to the Mass", "Guia da Missa"),
         T(
           "Follow a Roman Rite Mass with a congregation. Rubrics tell each person when to speak, sing, move or be silent. Larger type shows sample cues and replies. The rest describes the actions and options in plain language.",
           "Acompanhe a Missa do rito romano com o povo. As rubricas indicam quando falar, cantar, mover-se ou guardar silêncio. Em destaque, exemplos de falas e respostas. O restante explica as ações e opções em linguagem simples.",
@@ -130,38 +137,12 @@ const Liturgy = (() => {
     const [active, , title, lead, body] =
       views.find((x) => x[0] === location.hash.split("/")[1]) || views[0];
     return `<section class="block liturgy"><h1>${title}</h1>
- <p class="lead">${lead}</p>
+ ${lead ? `<p class="lead">${lead}</p>` : ""}
  <div class="reading-tabs">${views.map(([key, n]) => `<a href="#homily${key ? "/" + key : ""}" ${active === key ? 'aria-current="page"' : ""}>${n}</a>`).join("")}</div>
  ${body()}</section>`;
   }
   function bind() {
-    const filter = $("#audio-only");
-    if (filter) {
-      filter.closest("label").hidden = !$(".voice-demo");
-      filter.checked =
-        location.hash === "#homily/order/audio" && !!$(".voice-demo");
-      filter.onchange = () => {
-        history.replaceState(
-          history.state,
-          "",
-          filter.checked ? "#homily/order/audio" : "#homily/order",
-        );
-        MassAudio.stop();
-        document.querySelectorAll(".mass-part").forEach((section, i) => {
-          section
-            .querySelectorAll(".exchange")
-            .forEach(
-              (row) =>
-                (row.hidden =
-                  filter.checked && !row.querySelector(".voice-demo")),
-            );
-          section.hidden = !section.querySelector(".exchange:not([hidden])");
-          document.querySelector('[data-jump="' + i + '"]').hidden =
-            section.hidden;
-        });
-      };
-      if (filter.checked) filter.onchange();
-    }
+    MassAudio.bind();
     document
       .querySelectorAll("[data-jump]")
       .forEach(

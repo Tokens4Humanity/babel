@@ -2649,63 +2649,28 @@ nav a {
     min-width: 0;
   }
 }
-.voice-demo {
-  margin-top: 10px;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px 12px;
-}
-.voice-demo button {
-  font-size: 14px;
-  color: var(--blue);
-  font-weight: 550;
-  padding: 4px 0;
-}
-.voice-demo button[aria-pressed="true"] {
-  color: var(--ink);
-}
-.voice-demo small,
-.voice-demo span {
-  font-size: 13px;
-  color: var(--muted);
-}
-.voice-demo span:empty {
-  display: none;
-}
-.mass-tools {
-  display: flex;
-  align-items: baseline;
-  gap: 6px 24px;
-  flex-wrap: wrap;
-  margin: 18px 0 24px;
-}
-.mass-tools .part-links {
-  margin: 0;
-}
-.mass-tools label {
-  cursor: pointer;
-  font-size: 14px;
-}
-.mass-tools input {
-  accent-color: var(--blue);
-  vertical-align: -1px;
-}
-.exchange[hidden] {
-  display: none;
-}
-.voice-demo .spoken-lines {
-  margin-top: 0;
-  display: block;
-  width: 100%;
-}
-.voice-demo .spoken-lines p {
-  font-size: 14px;
-  margin-top: 8px;
-}
-.voice-demo small {
-  width: 100%;
-}
-.voice-demo + details {
-  display: block !important;
-  margin-top: 6px;
+.player {display:flex;align-items:center;gap:12px 25px;flex-wrap:wrap;background:white;padding:16px 0;border-bottom:1px solid var(--hair);position:sticky;top:0;z-index:2}
+.player #whole,.player a,.cue-title button {color:var(--blue);font-weight:550;font-size:14px;text-decoration:none}
+.player small{font-size:13px;color:var(--muted);display:block}
+.player audio {flex:auto;height:44px;min-width:0}
+.player [role=status]:empty{display:none}
+.spoken-scene {display:grid;grid-template-columns:30% 1fr;gap:16px;border-bottom:1px solid var(--hair);padding:17px 0}
+.cue-title h3 {font-size:23px;margin:6px 0}
+.utterance {display:grid;width:100%;grid-template-columns:124px 1fr 18px;gap:10px;align-items:baseline;text-align:left;padding:7px 10px;border-radius:4px}
+.utterance span:first-child{font-size:14px;font-weight:550}
+.utterance span:last-child{font-size:13px;color:var(--blue)}
+.utterance.answer span:first-child {color:var(--blue)}
+.utterance span[lang] {font:400 22px/1.35 var(--serif)}
+.utterance:hover,.utterance.speaking{background:#edf3ff}
+.spoken [aria-pressed=true]{color:var(--ink)}
+@media(max-width:700px){
+ .player{justify-content:space-between;padding:10px 0;gap:7px}
+ .player audio{flex-basis:100%;width:100%;order:3}
+ .spoken-scene{display:block;padding:14px 0}
+ .cue-title{display:flex;justify-content:space-between;align-items:center;gap:8px}
+ .cue-title button{white-space:nowrap;font-size:13px}
+ .cue-title h3{font-size:21px}
+ .utterance{grid-template-columns:80px minmax(0,1fr) 14px;padding:8px 0;gap:5px}
+ .utterance span:first-child{font-size:12px;overflow-wrap:anywhere}
+ .utterance span[lang]{font-size:19px}
 }

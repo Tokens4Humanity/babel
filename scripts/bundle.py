@@ -4,7 +4,7 @@ from pathlib import Path
 def read(name):return json.loads(Path(name+'.json').read_text())
 def build():
     db={k:read(k) for k in ('history','lexicon','witnesses')}
-    for k in ('passages','analysis','editions','audit','folios','glosses','usage','series','evidence','books-ot','books-nt','collections','openings','psalm','book-dates','book-evidence','authors','interpretations','mass-voices'):db[k]=read('data/'+k)
+    for k in ('passages','analysis','editions','audit','folios','glosses','usage','series','evidence','books-ot','books-nt','collections','openings','psalm','book-dates','book-evidence','authors','interpretations','mass-voices','dialogue-times'):db[k]=read('data/'+k)
     for key in ('homily','mass-order','mass-history','mass-texts','services-modern','services-historical'):
         db[key]=read('data/'+key)
         fields=('title','role','text','reply') if key=='mass-order' else ('date','title','text')

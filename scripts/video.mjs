@@ -18,7 +18,7 @@ function slice(body, start, end) {
     async pull(controller) {
       while (offset <= end) {
         const { done, value } = await reader.read();
-        if (done) throw new Error("Incomplete video");
+        if (done) throw new Error("Incomplete media");
         const from = Math.max(start - offset, 0);
         const to = Math.min(end + 1 - offset, value.byteLength);
         offset += value.byteLength;
@@ -41,9 +41,16 @@ function slice(body, start, end) {
 export default {
   async fetch(request, env) {
     const asset = await env.ASSETS.fetch(request);
-    if (new URL(request.url).pathname !== "/Babel.mp4" || asset.status !== 200)
+    const path = new URL(request.url).pathname;
+    const film = path === "/Babel.mp4";
+    if (
+      (!film && !/^\/voices\/[a-z0-9-]+\.(mp3|wav)$/.test(path)) ||
+      asset.status !== 200
+    )
       return asset;
-    const size = Number(asset.headers.get("content-length") || env.FILM_BYTES);
+    const size = Number(
+      asset.headers.get("content-length") || (film ? env.FILM_BYTES : 0),
+    );
     if (!size) return asset;
     const headers = new Headers(asset.headers);
     headers.set("Accept-Ranges", "bytes");

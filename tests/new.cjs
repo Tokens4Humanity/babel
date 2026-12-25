@@ -37,32 +37,32 @@ const home =
       const tab = async (key) =>
         p.locator('.reading-tabs [href="#homily/' + key + '"]').click();
       await tab("order");
+      await p.waitForSelector(".spoken-scene");
+      assert.equal(await p.locator(".spoken-scene").count(), 14);
+      await shot("voices");
+      const play = async (selector) => {
+        await p.locator(selector).first().click();
+        await p.waitForFunction(() => {
+          const a = document.querySelector(".spoken audio");
+          return a && !a.paused && a.currentTime > 0.15 && !a.error;
+        });
+        assert((await p.locator(".speaking").count()) === 1);
+      };
+      await play("#whole");
+      await shot("listening");
+      await play('[data-scene="greeting"]');
+      await p.waitForFunction(() =>
+        document.querySelector("[data-line=r0].speaking"),
+      );
+      await play('[data-line="r0"]');
+      await p.waitForFunction(
+        () => document.querySelector(".spoken audio").ended,
+      );
+      assert.equal(await p.locator(".spoken [role=status]").innerText(), "");
+      await tab("guide");
       await p.waitForSelector(".exchange");
       assert.equal(await p.locator(".exchange").count(), 52);
       await shot("order");
-      await p.check("#audio-only");
-      assert.equal(await p.locator(".exchange:visible").count(), 14);
-      await p
-        .locator(".exchange:visible")
-        .nth(1)
-        .evaluate((x) => x.scrollIntoView());
-      await shot("voices");
-      if (home.startsWith("http")) {
-        const listen = p.locator('button[data-listen="m0,r0"]').first();
-        await listen.click();
-        await p.waitForSelector("button[aria-pressed=true][data-listen]");
-        await shot("listening");
-        await p.waitForFunction(
-          () => !document.querySelector("[data-listen][aria-pressed=true]"),
-        );
-        assert.equal(
-          await listen.locator("..").locator("[role=status]").textContent(),
-          "",
-        );
-        await p.locator('button[data-listen="r0"]').first().click();
-        await p.locator('button[data-listen="r0"]').first().click();
-      }
-      await p.uncheck("#audio-only");
       await p.locator('[data-jump="1"]').click();
       await p
         .locator(".exchange")

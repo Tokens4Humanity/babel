@@ -8,7 +8,7 @@
     "not_found_handling": "none",
     "binding": "ASSETS",
     "run_worker_first": [
-      "/Babel.mp4"
+      "/Babel.mp4", "/voices/*"
     ]
   },
   "routes": [

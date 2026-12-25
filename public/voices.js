@@ -1,100 +1,112 @@
 "use strict";
+
 const MassAudio = (() => {
-  const buffer = new Map();
-  let ctx, job;
   function stop() {
-    if (!job) return;
-    for (const node of job.nodes) {
-      node.onended = null;
-      node.stop();
-    }
-    job.button.textContent = job.label;
-    job.button.setAttribute("aria-pressed", "false");
-    job = null;
+    document.querySelectorAll(".spoken audio").forEach((a) => a.pause());
   }
-  async function play(button) {
-    const same = job?.button === button;
-    stop();
-    if (same) return;
-    const current = { button, nodes: [], label: button.textContent };
-    job = current;
-    button.textContent = T("■ Stop", "■ Parar");
-    button.setAttribute("aria-pressed", "true");
-    const status = button.closest(".voice-demo").querySelector("[role=status]");
-    status.textContent = "";
-    try {
-      ctx ??= new AudioContext();
-      await ctx.resume();
-      const clips = await Promise.all(
-        button.dataset.listen.split(",").map((key) => {
-          if (!buffer.has(key)) {
-            buffer.set(
-              key,
-              fetch("voices/" + key + ".wav")
-                .then((r) => {
-                  if (!r.ok) throw Error();
-                  return r.arrayBuffer();
-                })
-                .then((b) => ctx.decodeAudioData(b))
-                .catch((e) => {
-                  buffer.delete(key);
-                  throw e;
-                }),
-            );
-          }
-          return buffer.get(key);
-        }),
-      );
-      if (job !== current) return;
-      let when = ctx.currentTime + 0.05;
-      for (const audio of clips) {
-        const node = ctx.createBufferSource();
-        node.buffer = audio;
-        node.connect(ctx.destination);
-        node.start(when);
-        when += Math.max(0.4, audio.duration - 1.1);
-        current.nodes.push(node);
-      }
-      current.nodes.at(-1).onended = () => {
-        if (job === current) stop();
-      };
-    } catch {
-      if (job !== current) return;
-      stop();
+  function dialogue() {
+    const data = db["mass-voices"];
+    let position = 0;
+    const lines = db["mass-order"]
+      .filter((row) => data.ready.includes(row.scene))
+      .map((row) => {
+        const minister =
+          row.scene === "reading"
+            ? T("Reader", "Leitor")
+            : row.scene === "communion"
+              ? T("Minister", "Ministro")
+              : row.scene === "dismissal" || row.scene === "gospel"
+                ? T("Deacon", "Diácono")
+                : T("Priest", "Padre");
+        const parts = data.scenes[row.scene];
+        const words = parts
+          .map((part) => {
+            const lead = part.startsWith("m"),
+              person = lead
+                ? minister
+                : part.startsWith("s")
+                  ? T("Communicant", "Comungante")
+                  : T("People", "Assembleia");
+            const text =
+              data[lead ? "minister" : "response"][Number(part.slice(1))];
+            return `<button class="utterance ${lead ? "celebrant" : "answer"}" data-line="${part}" data-num="${position++}" aria-pressed="false"><span>${person}</span><span lang="en">${text}</span><span aria-hidden="true">▶</span></button>`;
+          })
+          .join("");
+        return `<section class="spoken-scene"><div class="cue-title"><h3>${tr(row.title)}</h3>${parts.length > 1 ? `<button data-scene="${row.scene}" aria-pressed="false">▶ ${T("Exchange", "Diálogo")}</button>` : ""}</div><div>${words}</div></section>`;
+      })
+      .join("");
+    return `<div class="spoken"><div class="player"><div><button id="whole" aria-pressed="false">▶ ${T("Play all", "Ouvir tudo")}</button><small>${T("English excerpts · AI voices", "Trechos em inglês · Vozes de IA")}</small></div>
+  <audio controls playsinline preload="metadata" src="voices/dialogue.mp3"></audio>
+  <a id="open-track" href="voices/dialogue.mp3" target="_blank" rel="noopener">${T("Open audio", "Abrir áudio")} ↗</a>
+  <span role="status"></span></div>
+  ${lines}${citations(data)}</div>`;
+  }
+  function bind() {
+    const player = $(".spoken audio");
+    if (!player) return;
+    const all = $("#whole"),
+      open = $("#open-track"),
+      status = $(".spoken [role=status]");
+    const lines = [...document.querySelectorAll("[data-line]")];
+    const starts = db["dialogue-times"];
+    let button = all,
+      group = lines,
+      offset = 0;
+    function paint() {
+      const playing = !player.paused && !player.ended;
+      button.setAttribute("aria-pressed", playing);
+      all.textContent =
+        button === all && playing
+          ? T("Ⅱ Pause", "Ⅱ Pausar")
+          : T("▶ Play all", "▶ Ouvir tudo");
+      let active = 0;
+      while (
+        active + 1 < group.length &&
+        player.currentTime >= starts[offset + active + 1] - starts[offset]
+      )
+        active++;
+      for (const line of lines)
+        line.classList.toggle("speaking", playing && line === group[active]);
+    }
+    function error() {
       status.textContent = T(
-        "Audio unavailable. Open the hosted page to listen.",
-        "Áudio indisponível. Abra o site para ouvir.",
+        "Couldn’t play here. Try Open audio.",
+        "Não foi possível reproduzir. Tente Abrir áudio.",
       );
+      paint();
     }
+    function play(next) {
+      if (next === button && !player.paused) {
+        player.pause();
+        return;
+      }
+      if (next !== button) {
+        player.pause();
+        button.setAttribute("aria-pressed", "false");
+        button = next;
+        const { scene, line } = button.dataset;
+        const url = line
+          ? "voices/" + line + ".wav"
+          : "voices/" + (scene || "dialogue") + ".mp3";
+        group = line
+          ? [button]
+          : scene
+            ? [...button.closest("section").querySelectorAll("[data-line]")]
+            : lines;
+        offset = Number(group[0].dataset.num);
+        open.href = url;
+        player.src = url;
+      }
+      status.textContent = "";
+      player.play().catch((e) => {
+        if (e.name !== "AbortError") error();
+      });
+    }
+    for (const key of ["playing", "pause", "timeupdate", "ended", "seeked"])
+      player.addEventListener(key, paint);
+    player.onerror = error;
+    for (const b of document.querySelectorAll(".spoken button"))
+      b.onclick = () => play(b);
   }
-  function control(scene) {
-    const info = db["mass-voices"];
-    if (!info.ready.includes(scene)) return "";
-    const parts = info.scenes[scene],
-      whole = parts.length > 1;
-    const text = parts.map(
-      (part) =>
-        info[part[0] === "m" ? "minister" : "response"][Number(part.slice(1))],
-    );
-    const button = (keys, label) =>
-      `<button data-listen="${keys.join(",")}" aria-pressed="false">▶ ${label}</button>`;
-    return `<div class="voice-demo">${button(parts, whole ? T("Listen", "Ouvir em inglês") : parts[0].startsWith("m") ? T("Hear cue", "Ouvir fala em inglês") : T("Hear reply", "Ouvir resposta em inglês"))}
-  ${
-    whole
-      ? button(
-          parts.filter((x) => !x.startsWith("m")),
-          T("Reply only", "Só a resposta"),
-        )
-      : ""
-  }
-  <small>${T("AI voices · simulated acoustics", "Vozes de IA · acústica simulada")}</small>
-  <span role="status"></span>
-  ${pt || !["reading", "greeting", "gospel", "amen"].includes(scene) ? `<details class="spoken-lines"><summary>${T("Spoken words", "Falas em inglês")}</summary>${text.map((line, i) => `<p lang="en" class="${parts[i][0] === "m" ? "" : "response"}">${line}</p>`).join("")}</details>` : ""}</div>`;
-  }
-  document.addEventListener("click", (e) => {
-    const b = e.target.closest("[data-listen]");
-    if (b) play(b);
-  });
-  window.addEventListener("pagehide", stop);
-  return { control, stop };
+  return { dialogue, stop, bind };
 })();

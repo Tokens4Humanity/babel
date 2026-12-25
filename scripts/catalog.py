@@ -26,7 +26,7 @@ def checksum_list():
     for folder in (ARCHIVE, ROOT / "data"):
         files.update(p for p in folder.rglob("*") if p.is_file() and p.name != ".DS_Store")
     files.update((ROOT/"public").glob("gahan*.txt"))
-    files.update((ROOT/"public/voices").glob("*.wav"))
+    files.update((ROOT/"public/voices").glob("*.*"))
     files.discard(CHECKSUMS)
     files.update(ROOT / p for p in ("lexicon.json", "history.json", "witnesses.json", "film/mark.jpg"))
     files.update((ROOT / "public/assets").glob("*.jpg"))

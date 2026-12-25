@@ -27,20 +27,21 @@ const env = {
     },
   },
 };
-for (const [range, status, expected] of [
-  ["0-0", 206, "a"],
-  ["6-", 206, "ghi"],
-  ["2-7", 206, "cdefgh"],
-  ["9-", 416, ""],
-  ["-2", 206, "hi"],
-]) {
-  const req = new Request("https://babel.tokens4humanity.com/Babel.mp4", {
-    headers: { range: "bytes=" + range },
-  });
-  const r = await worker.fetch(req, env);
-  assert.equal(r.status, status);
-  assert.equal(await r.text(), expected);
-}
+for (const media of ["Babel.mp4", "voices/dialogue.mp3", "voices/r0.wav"])
+  for (const [range, status, expected] of [
+    ["0-0", 206, "a"],
+    ["6-", 206, "ghi"],
+    ["2-7", 206, "cdefgh"],
+    ["9-", 416, ""],
+    ["-2", 206, "hi"],
+  ]) {
+    const req = new Request("https://babel.tokens4humanity.com/" + media, {
+      headers: { range: "bytes=" + range },
+    });
+    const r = await worker.fetch(req, env);
+    assert.equal(r.status, status);
+    assert.equal(await r.text(), expected);
+  }
 console.log("Video range checks passed");
 const { readFileSync, statSync } = await import("node:fs");
 const config = JSON.parse(readFileSync("wrangler.jsonc", "utf8"));
