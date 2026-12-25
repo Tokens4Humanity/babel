@@ -118,6 +118,7 @@ const home =
       await shot("romans");
       await p.locator('nav [href="#connections"]').click();
       await p.waitForSelector("#xref-until");
+      await p.selectOption("#xref-level", "2");
       await p.selectOption("#xref-until", "-500");
       assert(
         Number((await p.locator(".arc-count").innerText()).split(/\s/)[0]) < 40,

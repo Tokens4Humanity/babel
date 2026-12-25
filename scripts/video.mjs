@@ -1,3 +1,4 @@
+import sizes from "./media-sizes.mjs";
 // Some static asset responses ignore Range, so browsers cannot seek in an MP4.
 // Support a single byte range without buffering the video in Worker memory.
 export function interval(header, size) {
@@ -49,7 +50,7 @@ export default {
     )
       return asset;
     const size = Number(
-      asset.headers.get("content-length") || (film ? env.FILM_BYTES : 0),
+      asset.headers.get("content-length") || (film ? env.FILM_BYTES : sizes[path]),
     );
     if (!size) return asset;
     const headers = new Headers(asset.headers);

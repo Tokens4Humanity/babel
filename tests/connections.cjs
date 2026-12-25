@@ -37,7 +37,17 @@ const home =
       await p.goto(link + "#books");
       await p.locator('.book-heading [href="#connections"]').click();
       await ready();
-      assert.match(await p.locator(".arc-count").textContent(), /^40\D/);
+      const select = await p.locator("#xref-level").elementHandle();
+      assert.equal(await select.inputValue(), "-1");
+      assert.equal(await p.locator("#xref-level option").count(), 7);
+      await p.selectOption("#xref-level", "1");
+      await ready();
+      assert(
+        await select.evaluate(
+          (el) => el === document.querySelector("#xref-level"),
+        ),
+      );
+      assert.match(await p.locator(".arc-count").textContent(), /^37\D/);
       await shot("review");
       await p.selectOption("#xref-level", "-1");
       await ready();

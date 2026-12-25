@@ -44,7 +44,7 @@ The [rasterizer](../public/arcs.js) powers both the interactive canvas and the 3
 
 ## Evidence filters
 
-The [first review](../data/relations.json) classifies 51 pairs. Each has a reason and a source. The starting view contains 37 explicit quotations (A) and three strong parallels (B). Further filters show three possible allusions (C), four links through a person or event (D), and four thematic links (E). These categories describe the relationship. No numerical probability is implied. Selections favor conspicuous examples and cannot estimate proportions across the entire corpus.
+The [first review](../data/relations.json) classifies 51 pairs. Each has a reason and a source. The starting view shows every link. Individual filters show 37 explicit quotations (A) and three strong parallels (B). Further filters show three possible allusions (C), four links through a person or event (D), and four thematic links (E). These categories describe the relationship. No numerical probability is implied. Selections favor conspicuous examples and cannot estimate proportions across the entire corpus.
 
 Direction and classification have independent evidence. The 76 directed citation checks can overlap the 51 reviewed pairs. They must never be added as independent discoveries. Open [the entire archive](https://babel.tokens4humanity.com/#connections/all) for the broadest view. Legacy links to a specific passage also include unclassified matches. A filtered URL can append a class code and signed year to the five fields described above.
 

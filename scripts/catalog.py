@@ -219,6 +219,7 @@ def catalog():
     add("[Speech cues](data/mass-voices.json) · "+book_citations(read("data/mass-voices.json")))
     add("[Play the exchanges](https://babel.tokens4humanity.com/#homily/order/audio) · [Approved dry voice tracks](research/voices/) · [Request and audio checksums](research/voices/takes.json) · [Public stereo mixes](public/voices/) · [Generation](scripts/voice.py) · [Mix](scripts/mix.py)")
     add("## Bible cross-references")
+    add("[How to review a link](docs/REVIEW.md) · [Citation queue](research/review/citation-queue.csv)")
     add("[Directions](data/citations.json) · [Evidence categories](data/relations.json)")
     for row in read("data/relations.json"):
         add(row["level"]+" · "+row["a"]+" / "+row["b"]+" · "+link(row["title"],row["url"]))

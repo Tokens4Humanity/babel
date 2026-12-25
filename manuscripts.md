@@ -1019,6 +1019,8 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
 ## Bible cross-references
 
+[How to review a link](docs/REVIEW.md) · [Citation queue](research/review/citation-queue.csv)
+
 [Directions](data/citations.json) · [Evidence categories](data/relations.json)
 
 A · matt.1.23 / isa.7.14 · [SBLGNT · Matthew 1:22–23](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/61-Mt.txt#L368-L403)
@@ -1351,6 +1353,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [witnesses.json](witnesses.json)
 - [history.json](history.json)
 
+- [research/review/citation-queue.csv](research/review/citation-queue.csv)
 - [research/review/key.json](research/review/key.json)
 - [research/review/packets.jsonl](research/review/packets.jsonl)
 
@@ -1365,6 +1368,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [scripts/measure.py](scripts/measure.py)
 - [scripts/mix.py](scripts/mix.py)
 - [scripts/openings.py](scripts/openings.py)
+- [scripts/review_queue.py](scripts/review_queue.py)
 - [scripts/voice.py](scripts/voice.py)
 
 - [tests/browser.cjs](tests/browser.cjs)

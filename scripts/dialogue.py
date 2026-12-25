@@ -36,3 +36,4 @@ for scene in dict.fromkeys(used):
     render(scene,scenes[scene])
 timeline = render('dialogue',[line for scene in used for line in scenes[scene]])
 (ROOT/"data/dialogue-times.json").write_text(json.dumps(timeline,indent=2)+'\n')
+(ROOT/"scripts/media-sizes.mjs").write_text("export default "+json.dumps({"/voices/"+p.name:p.stat().st_size for p in sorted(ASSETS.glob("*.*"))},indent=2)+";\n")

@@ -125,7 +125,7 @@ const ConnectionMap = (() => {
   function parseFilters() {
     const [, key, chapter, verse, other, index] = location.hash.split("/");
     const [, , , , , , rating, year] = location.hash.split("/");
-    const level = key === undefined ? 0 : /^[0-6]$/.test(rating) ? +rating : -1;
+    const level = /^[1-6]$/.test(rating) ? +rating : -1;
     const until = cutoffs.includes(+year) ? +year : -1;
     const book = data.order.indexOf(key),
       dest = data.order.indexOf(other);
@@ -173,13 +173,12 @@ const ConnectionMap = (() => {
   }
   const cutoffs = [-500, -300, -100, 50, 70, 100, 120, 150, 200];
   const levels = () => [
-    T("A + B · Strongest evidence", "A + B · Evidência mais forte"),
     T("A · Explicit quotation", "A · Citação explícita"),
     T("B · Strong parallel", "B · Paralelo forte"),
     T("C · Possible allusion", "C · Possível alusão"),
     T("D · Person or event", "D · Pessoa ou evento"),
     T("E · Shared theme", "E · Tema em comum"),
-    T("Awaiting classification", "A classificar"),
+    T("Unclassified", "Sem classificação"),
   ];
   function filterPanel() {
     const books = data.order.map((key, i) => [i, name(i)]);
@@ -199,7 +198,18 @@ const ConnectionMap = (() => {
       ${control(
         T("Evidence", "Evidência"),
         "level",
-        levels().map((n, i) => [i, n]),
+        levels().map((n, i) => [
+          i + 1,
+          n +
+            " · " +
+            number(
+              i === 5
+                ? data.count - Object.keys(data.ratings).length
+                : Object.values(data.ratings).filter(
+                    (r) => r.level === "ABCDE"[i],
+                  ).length,
+            ),
+        ]),
         view.level,
         T("All links", "Todos os vínculos") + " · " + number(data.count),
       )}
@@ -214,7 +224,7 @@ const ConnectionMap = (() => {
         T("Any date", "Qualquer data"),
       )}
       </div>
-      <p class="scope-explain">${view.level >= 0 && view.level < 6 ? T("Only pairs reviewed by Babel appear here. Select All links for the full map.", "Aqui aparecem apenas pares revisados pelo Babel. Selecione Todos os vínculos para ver o mapa inteiro.") : T("Most editorial links still need review.", "A maioria dos vínculos editoriais ainda aguarda revisão.")} ${view.until !== -1 ? T("Both books’ estimated composition ranges must end by this year. The link itself may be later.", "A data final estimada de composição de ambos os livros deve ser anterior ou igual ao ano escolhido. A ligação pode ser posterior.") : ""}</p>
+      <p class="scope-explain">${T("OpenBible supplies links and votes. Babel’s provisional AI-assisted labels cover", "O OpenBible fornece vínculos e votos. O Babel classificou provisoriamente, com auxílio de IA,")} ${number(Object.keys(data.ratings).length)} ${T("of", "de")} ${number(data.count)}. ${out("https://github.com/Tokens4Humanity/babel/blob/main/docs/REVIEW.md", T("Review a pair", "Revisar um par"))} ${view.until !== -1 ? T("Both books’ estimated composition ranges must end by this year. The link itself may be later.", "A data final estimada de composição de ambos os livros deve ser anterior ou igual ao ano escolhido. A ligação pode ser posterior.") : ""}</p>
       <div class="map-filter">
       ${control(T("Book", "Livro"), "book", books, book, T("All books", "Todos os livros"))}
       ${control(T("Chapter", "Capítulo"), "ch", chapters, ch, all)}
@@ -236,7 +246,7 @@ const ConnectionMap = (() => {
       if (view.level >= 0) {
         const level = data.ratings[i]?.level;
         const code = level ? "ABCDE".indexOf(level) + 1 : 6;
-        if (view.level === 0 ? code > 2 : code !== view.level) continue;
+        if (code !== view.level) continue;
       }
       if (
         view.until !== -1 &&
@@ -262,11 +272,32 @@ const ConnectionMap = (() => {
       "Nenhuma referência encontrada. Troque o livro ou limpe os filtros.",
     );
     const body = $("#map-body");
-    body.innerHTML =
-      filterPanel() +
-      (!ids.length
-        ? `<p class="no-map" role="status">${message}</p>`
-        : `
+    if (!body.querySelector("#map-results")) {
+      body.innerHTML = filterPanel() + '<div id="map-results"></div>';
+    } else {
+      // Keep native controls mounted while their picker is closing.
+      const panel = document.createElement("template");
+      panel.innerHTML = filterPanel();
+      for (const next of panel.content.querySelectorAll("select")) {
+        const live = $("#" + next.id);
+        if (next.id === "xref-ch" || next.id === "xref-v") {
+          if (
+            live.options.length !== next.options.length ||
+            live.options[1]?.value !== next.options[1]?.value
+          )
+            live.replaceChildren(...next.children);
+        }
+        live.disabled = next.disabled;
+        live.value = String(view[next.id.slice(5)]);
+      }
+      $("#xref-reset").disabled =
+        panel.content.querySelector("button").disabled;
+      $(".scope-explain").innerHTML =
+        panel.content.querySelector(".scope-explain").innerHTML;
+    }
+    $("#map-results").innerHTML = !ids.length
+      ? `<p class="no-map" role="status">${message}</p>`
+      : `
       <figure class="arc-figure">
       <div class="arc-area">
         <div class="arc-count" aria-live="polite">${number(ids.length)} <span>${ids.length === 1 ? T("reference", "referência") : T("references", "referências")}</span></div>
@@ -279,7 +310,7 @@ const ConnectionMap = (() => {
       </div>
       <figcaption><span>${T("Data", "Dados")} · ${out("https://www.openbible.info/labs/cross-references/", "OpenBible.info")} · CC BY 4.0</span>
       <a href="assets/connections.png" download="Babel.png">${T("Download full chart", "Baixar mapa completo")} ↓</a></figcaption></figure>
-      <div id="map-reader"></div>`);
+      <div id="map-reader"></div>`;
     body.setAttribute("aria-busy", "false");
     body.querySelectorAll(".map-filter select,.scope-filter select").forEach(
       (s) =>
@@ -291,7 +322,6 @@ const ConnectionMap = (() => {
           view.pos = 0;
           saveFilters();
           redraw();
-          $("#" + s.id).focus({ preventScroll: true });
         }),
     );
     $("#xref-reset").onclick = () => {
@@ -454,7 +484,7 @@ const ConnectionMap = (() => {
         edition,
       )}</select></div>
       <p class="link-note">${linkNote(id)}</p>
-      ${data.ratings[id] ? `<p class="link-note"><strong>${levels()["ABCDE".indexOf(data.ratings[id].level) + 1]}</strong> · ${tr(data.ratings[id])} ${out(data.ratings[id].url, data.ratings[id].title)}</p>` : ""}
+      ${data.ratings[id] ? `<p class="link-note"><strong>${levels()["ABCDE".indexOf(data.ratings[id].level)]}</strong> · ${tr(data.ratings[id])} ${out(data.ratings[id].url, data.ratings[id].title)}</p>` : ""}
       <div class="passage-pair" aria-live="polite"></div>
       ${data.citations[id]?.context ? `<p class="link-note">${tr(data.citations[id].context)} ${out(data.citations[id].research, T("Source", "Fonte"))}</p>` : ""}`;
     for (const [k, d] of [
