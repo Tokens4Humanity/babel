@@ -253,6 +253,11 @@ def catalog():
             add("**"+title+"** · "+book_citations(r))
             for e in r.get("events",[]):
                 add(e["date"]["en"]+" · "+e["title"]["en"]+" · "+book_citations(e))
+    local = read("data/church-ordinations.json")
+    add("### "+link("Diocesan ordinations and offices","data/church-ordinations.json"))
+    add(link("Ordination dates",local["url"])+" · "+link("Extraction","scripts/ordinations.py"))
+    for office in local["offices"]:
+        add(link(office["name"]["en"],office["url"]))
     add("### "+link("Photographs","data/church-photos.json"))
     for name,pic in read("data/church-photos.json").items():
         add(link(name,pic["source"])+" · "+link("Image",pic["image"]))

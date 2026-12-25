@@ -252,6 +252,12 @@ const Organization = (() => {
         add(g, p);
       }
     }
+    const diocese = db["church-ordinations"];
+    for (const p of people.values()) {
+      if (!p.groups.some((g) => g.parish?.see === "sj")) continue;
+      p.ordination = diocese.dates[p.name];
+      p.offices = diocese.offices.filter((o) => o.names.includes(p.name));
+    }
     byName.set(fold("Joseph E. Strickland"), people.get("bstric"));
     byName.set(fold("Ignace Youssif III Younan"), people.get("byounan"));
     for (const e of P.changes) {
@@ -296,6 +302,7 @@ const Organization = (() => {
         [
           p.name,
           p.card?.name,
+          ...(p.offices || []).map((o) => tr(o.name)),
           p.role,
           p.country,
           p.place,
@@ -360,6 +367,14 @@ const Organization = (() => {
  <div class="role-paths">${p.groups.map((g) => `<a href="${g.parish ? "#church/parish/" + g.parish.id : chartUrl(g)}">${esc(g.name)} →</a>`).join("")}</div>
  <div class="refs">${p.local ? direct.map((g) => out(g.parish.sources[0].url, esc(g.parish.city))).join("") : out(ch + "bishop/" + p.key + ".html", "Catholic-Hierarchy") + out(ch + "bishop/" + p.page + ".html", T("Roster", "Diretório"))}
  ${p.card ? out(p.card.url, T("Vatican biography & portrait", "Biografia e foto do Vaticano")) : photoSource ? out(photoSource, T("Photo", "Foto")) : ""}</div>
+ ${p.offices?.length ? `<div class="role-paths">${p.offices.map((o) => out(o.url, tr(o.name))).join("")}</div>` : ""}
+ ${
+   p.local
+     ? `<h3>${T("Career records", "Trajetória")}</h3>
+ ${direct.map((g) => `<article class="move-record"><time>2026-12-25</time><div>${T("Directory snapshot", "Registro no diretório")} · ${esc(Church.ministryName(g.parish.staff.find((row) => row[1] === p.name)?.[0] || p.role))}<div>${out(g.parish.sources[0].url, esc(g.parish.name))}</div></div></article>`).join("")}
+ ${p.ordination ? `<article class="move-record"><time>${p.ordination}</time><div>${out(db["church-ordinations"].url, T("Priestly ordination", "Ordenação presbiteral"))}</div></article>` : ""}`
+     : ""
+ }
  ${p.changes.length ? `<h3>${T("Personnel notices", "Comunicados")}</h3>${p.changes.map(movement).join("")}` : ""}
  ${
    history.length
@@ -371,7 +386,7 @@ const Organization = (() => {
              `<article class="move-record"><time>${d}</time><div>${out(ch + "events/" + f + ".html", title(a))}<div>${esc(o)}</div></div></article>`,
          )
          .join("")}`
-     : p.changes.length
+     : p.changes.length || p.local
        ? ""
        : `<p>${T("No dated career records linked yet.", "Ainda não há registros datados vinculados.")}</p>`
  }</div>`;
@@ -474,13 +489,16 @@ const Organization = (() => {
  <select aria-label="${T("People", "Pessoas")}" id="org-filter"><option value="all">${T("All people", "Todas as pessoas")}</option><option value="current">${T("Exclude emeriti", "Excluir eméritos")}</option><option value="old">${T("Emeriti", "Eméritos")}</option></select>
  <div class="org-controls"><button data-zoom="-1" aria-label="Zoom −">−</button><button data-zoom="0" aria-label="${T("Fit width", "Ajustar largura")}">↔</button><button data-zoom="1" aria-label="Zoom +">+</button><button id="enlarge" title="${T("Full screen", "Tela cheia")}" aria-label="${T("Full screen", "Tela cheia")}">⛶</button></div></div>
  <div id="org-trail"></div><div id="org-record"></div><div id="org-window" tabindex="0"><div id="org-sheet"></div></div>
- <div class="org-foot">${T("Select a branch to expand it or a name for career records.", "Abra um ramo ou selecione um nome para ver a trajetória.")} <a href="#church/world">${T("Browse the geographic index", "Explorar o índice geográfico")} →</a></div>`;
+ <div class="org-foot">${T("Select a name to isolate its paths. Select it again for career records.", "Selecione um nome para isolar seus vínculos. Selecione-o de novo para ver a trajetória.")} <a href="#church/world">${T("Browse the geographic index", "Explorar o índice geográfico")} →</a></div>`;
     const view = $("#org-window"),
       sheet = $("#org-sheet"),
       trail = $("#org-trail"),
       field = el.querySelector("input"),
       matches = $("#org-matches");
     let current = m.groups.get(location.hash.split("/")[2]) || m.root,
+      selected = location.hash.startsWith("#church/person/")
+        ? m.people.get(location.hash.split("/")[2])
+        : null,
       mode = "all",
       scale = 1;
     const show = (p) => mode === "all" || Boolean(p.old) === (mode === "old");
@@ -540,7 +558,96 @@ const Organization = (() => {
       const display = g.children.length ? 3 : 6;
       return `<div class="twig">${btn(g, "twig-head")}${prefix}${sample(g, display)}${count(g) > display ? `<button class="org-more" data-branch="${g.id}">+ ${num(count(g) - display)} ${T("more", "mais")} →</button>` : ""}</div>`;
     }
+    function isolate(p) {
+      // Keep every recorded affiliation. Geography labels locate a see and
+      // never imply that the country or continent supervises a bishop.
+      const pope = m.people.get("bprevost");
+      const person = (
+        who,
+        role,
+      ) => `<button data-person="${who.key}" class="path-person ${p === who ? "path-target" : ""}">
+        ${portrait(who)}<span><b>${esc(personName(who))}</b><small>${esc(role)}</small></span>
+        ${p === who ? `<span class="career-link">${T("Career records", "Trajetória")} ›</span>` : ""}</button>`;
+      const label = (g, text, small = "") =>
+        `<button class="path-unit" data-branch="${g.id}">${esc(text)}${small ? `<small>${esc(small)}</small>` : ""}</button>`;
+      const branches = [];
+      const dioceses = new Map();
+      for (const g of p.groups) {
+        if (
+          g.id === "other" &&
+          p.groups.some((x) => x.detail || x.id === "counsel")
+        )
+          continue;
+        if (g.parish) {
+          if (!dioceses.has(g.parent)) dioceses.set(g.parent, []);
+          dioceses
+            .get(g.parent)
+            .push(
+              label(
+                g,
+                g.name,
+                g.parish.city +
+                  " · " +
+                  Church.ministryName(
+                    g.parish.staff.find((x) => x[1] === p.name)?.[0] || p.role,
+                  ),
+              ),
+            );
+        } else if (g.detail)
+          branches.push(label(g, tr(g.detail.name), tr(g.detail.role)));
+        else if (g.parent?.id === "cardinals")
+          branches.push(label(g, g.parent.name, g.name));
+        else if (g.id === "counsel")
+          branches.push(
+            label(
+              g,
+              g.name,
+              tr(
+                db["church-roles"][p.key === "bgrechm" ? "synod" : "cardinals"]
+                  .role,
+              ),
+            ),
+          );
+        else if (g.id === "other") branches.push(label(g, p.role));
+        else
+          branches.push(
+            label(
+              g,
+              g.name,
+              [g.parent?.parent?.name, g.parent?.name]
+                .filter(Boolean)
+                .join(" · "),
+            ),
+          );
+      }
+      const paths = (list) =>
+        `<div class="path-links ${list.length === 1 ? "single" : ""}">${list.join("")}</div>`;
+      for (const [g, units] of dioceses) {
+        const head = g.people.find(
+          (q) => !q.old && /^(Arch)?[Bb]ishop of /.test(q.role),
+        );
+        if (g.id === "dsajb")
+          for (const office of p.offices || [])
+            units.push(out(office.url, tr(office.name)));
+        branches.push(`<div class="path-see">${label(g, g.name, g.parent.parent.name + " · " + g.parent.name)}
+            ${head && head !== p ? person(head, compactRole(head)) : ""}${paths(units)}</div>`);
+      }
+      trail.innerHTML = `<button data-branch="world">← ${T("Full chart", "Organograma completo")}</button>`;
+      $("#org-filter").hidden = true;
+      $("#org-record").innerHTML = "";
+      view.hidden = false;
+      sheet.style.width =
+        Math.max(275, Math.min(view.clientWidth - 4, 740)) + "px";
+      sheet.innerHTML = `<div class="person-path">${person(pope, T("Bishop of Rome", "Bispo de Roma"))}
+        ${p === pope ? "" : paths(branches) + person(p, p.role)}
+      </div>`;
+      scale = 1;
+      sheet.style.zoom = scale;
+      view.scrollTop = 0;
+      view.scrollLeft = 0;
+    }
     function draw() {
+      if (selected) return isolate(selected);
       const root = current === m.root,
         parents = [];
       for (let g = current; g; g = g.parent) parents.unshift(g);
@@ -606,6 +713,7 @@ const Organization = (() => {
       view.scrollLeft = (view.scrollWidth - view.clientWidth) / 2;
     }
     function select(g) {
+      selected = null;
       current = g;
       field.value = "";
       matches.hidden = true;
@@ -664,6 +772,23 @@ const Organization = (() => {
     el.addEventListener("click", (e) => {
       const b = e.target.closest("button");
       if (e.target !== field && !e.target.closest("a")) matches.hidden = true;
+      if (
+        b?.dataset.person &&
+        (b.dataset.person !== selected?.key || matches.contains(b))
+      ) {
+        e.stopImmediatePropagation();
+        selected = m.people.get(b.dataset.person);
+        field.value = "";
+        field.blur();
+        matches.replaceChildren();
+        const next = "#church/person/" + selected.key;
+        if (location.hash !== next) history.pushState(history.state, "", next);
+        draw();
+        const target = sheet.querySelector(".path-target");
+        target.focus({ preventScroll: true });
+        view.scrollIntoView({ block: "nearest" });
+        return;
+      }
       if (b?.dataset.branch) select(m.groups.get(b.dataset.branch));
       if (b?.dataset.zoom) {
         const z = Number(b.dataset.zoom),
@@ -683,7 +808,19 @@ const Organization = (() => {
       }
     });
     el.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && el.classList.contains("org-full")) {
+      if (
+        e.key === "Escape" &&
+        selected &&
+        !el.classList.contains("org-full") &&
+        !el.querySelector("dialog") &&
+        e.target !== field
+      )
+        return select(m.root);
+      if (
+        e.key === "Escape" &&
+        el.classList.contains("org-full") &&
+        !el.querySelector("dialog")
+      ) {
         el.classList.remove("org-full");
         draw();
       }

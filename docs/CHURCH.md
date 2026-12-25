@@ -56,6 +56,14 @@ The main date identifies the announcement or documented act. A separately record
 
 Save the HTML of the linked revision and run `python3 scripts/atlas.py path/to/revision.html` with Beautiful Soup and lxml installed. The extractor records the group number, displayed title, article target and optional parent row number. Check coverage and compare the file before updating a revision.
 
+## Following one person
+
+Select a name on the chart or in search to isolate the paths recorded for that person. Select the highlighted name again for the career record. The chart opens with the pope as its common point of reference. The lines show directory affiliations, including former offices and parallel roles. They do not prove direct supervision. A listing date records when the source was consulted. It does not date a person’s appointment.
+
+For [João Paulo Ferreira Ielo](https://babel.tokens4humanity.com/#church/person/local-joao_paulo_ferreira_ielo) the local records include the parish, the diocesan curia, the presbyteral council and the college of consultors. The [diocesan directory](https://diocesesaojoao.org.br/padres-diocesanos/) supplies ordination dates for 88 matching priests. The [extractor](../scripts/ordinations.py) uses a full name match within the diocese, ignoring punctuation and accents. These matches need review if names coincide. No birth dates or personal contact details enter the data.
+
+For a fresh extraction, save the [priests](https://diocesesaojoao.org.br/padres-diocesanos/) page as `raw/diocesan-priests.html` and the [curia](https://diocesesaojoao.org.br/curia-diocesana/), [council](https://diocesesaojoao.org.br/conselho-presbiteros/) and [consultors](https://diocesesaojoao.org.br/colegio-consultores/) pages as `raw/curia-diocesana.html`, `raw/conselho-presbiteros.html` and `raw/colegio-consultores.html`. Run `python3 scripts/ordinations.py raw/diocesan-priests.html` and review the matches.
+
 ## Local directories
 
 The [local records](../data/church-parishes.json) include source pages for each entry. Atlanta’s [priest directory](https://archatl.com/about/our-priests/) was grouped by assignment and town for pastors, administrators and parochial vicars. São João da Boa Vista entries follow the diocesan town pages, using parish or shrine headings and named staff. Immaculate Heart of Mary and Paróquia Imaculada Conceição include additional deacons. These 188 listings are a selection. They do not enumerate all clergy, deacons, staff or vacancies. A person may have multiple assignments. An empty list means no name was extracted.

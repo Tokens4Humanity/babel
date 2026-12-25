@@ -744,3 +744,146 @@ main:has(.org-page) {
     min-width: 35px;
   }
 }
+.person-path,
+.path-see {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  --path: var(--outline);
+}
+.person-path button,
+.path-links > a {
+  width: min(335px, 100%);
+  border: 1px solid var(--path);
+  border-radius: 6px;
+  padding: 8px 12px;
+  background: var(--paper);
+  line-height: 1.28;
+  font-size: 14px;
+}
+.person-path button:hover,
+.path-links > a:hover {
+  background: var(--selected);
+}
+.person-path .path-person {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+  font-size: 16px;
+}
+.person-path small {
+  display: block;
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 3px;
+}
+.path-person .likeness {
+  width: 42px;
+}
+.path-links {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  width: 100%;
+  gap: 6px;
+  margin: 21px 0;
+}
+.path-links:before,
+.path-links:after,
+.path-see > .path-person:before {
+  content: "";
+  position: absolute;
+  width: 1px;
+  height: 21px;
+  background: var(--path);
+  left: 50%;
+  bottom: 100%;
+}
+.path-links:after {
+  top: 100%;
+}
+.path-see {
+  width: 100%;
+}
+.path-see > .path-person {
+  position: relative;
+  margin-top: 21px;
+}
+.path-see .path-links {
+  margin-bottom: 0;
+}
+.path-see .path-links:after {
+  content: none;
+}
+.path-links:not(.single) {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr));
+  justify-items: center;
+  border-block: 1px solid var(--path);
+  gap: 0 6px;
+}
+.path-links:not(.single) > :is(button, a) {
+  display: grid;
+  place-content: center;
+  position: relative;
+  margin: 12px 0;
+  padding: 8px;
+  font-size: 13px;
+}
+.path-links:not(.single) > :is(button, a):before,
+.path-links:not(.single) > :is(button, a):after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  height: 13px;
+  width: 1px;
+  background: var(--path);
+  bottom: 100%;
+}
+.path-links:not(.single) > :is(button, a):after {
+  top: 100%;
+}
+.person-path .path-target {
+  border-color: var(--blue);
+  background: var(--selected);
+}
+.person-path .path-target:hover {
+  box-shadow: 0 0 0 1px var(--blue);
+}
+.career-link {
+  color: var(--blue);
+  font-size: 12px;
+  margin-left: auto;
+}
+@media (max-width: 600px) {
+  .path-links:not(.single) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+    padding: 8px;
+    border: 1px solid var(--path);
+    border-radius: 8px;
+  }
+  .path-links:not(.single) > :is(button, a):last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+  .path-links:not(.single) > :is(button, a) {
+    margin: 0;
+    font-size: 12px;
+  }
+  .path-links:not(.single) > :is(button, a):before,
+  .path-links:not(.single) > :is(button, a):after {
+    display: none;
+  }
+}
+
+.path-links:not(.single) > a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+.path-links > a svg {
+  flex: none;
+}

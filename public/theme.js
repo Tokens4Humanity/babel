@@ -2,7 +2,12 @@
 // Apply the saved choice before the first paint, even on an offline copy.
 const Theme = (() => {
   const key = "babel-theme";
-  const system = matchMedia("(prefers-color-scheme: dark)");
+  let system;
+  try {
+    system = window.matchMedia?.("(prefers-color-scheme: dark)");
+  } catch {
+    // When the preference is unavailable the site starts in light mode.
+  }
   let choice;
   try {
     choice = localStorage.getItem(key);
@@ -10,13 +15,15 @@ const Theme = (() => {
     // Storage can be disabled. The switch still works for this visit.
   }
   function apply() {
-    const dark = choice === "dark" || (choice !== "light" && system.matches);
+    const dark =
+      choice === "dark" || (choice !== "light" && system?.matches === true);
     document.documentElement.dataset.theme = dark ? "dark" : "light";
     document
       .getElementById("theme-switch")
       ?.setAttribute("aria-checked", String(dark));
   }
-  system.addEventListener("change", apply);
+  if (system?.addEventListener) system.addEventListener("change", apply);
+  else system?.addListener?.(apply);
   window.addEventListener("storage", (e) => {
     if (e.key === key || e.key === null) {
       choice = e.newValue;

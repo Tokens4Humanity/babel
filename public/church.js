@@ -236,6 +236,7 @@ const Church = (() => {
     const content = new Map([
       ["changes", overview],
       ["chart", overview],
+      ["person", overview],
       [
         "pope",
         () =>
@@ -277,8 +278,8 @@ const Church = (() => {
       ],
     ]);
     const active = tabsList.find(([k]) => k === view)?.[0] || "";
-    return `<section class="block liturgy faith church-page ${["", "chart", "changes", undefined].includes(view) ? "org-page" : ""}"><h1>${T("The Catholic Church", "A Igreja Católica")}</h1>${tabs("church", tabsList, active)}
- ${view !== "chart" && active === "" && content.has(view) ? `<p><a href="#church">← ${tabsList[0][1]}</a></p>` : ""}
+    return `<section class="block liturgy faith church-page ${["", "chart", "changes", "person", undefined].includes(view) ? "org-page" : ""}"><h1>${T("The Catholic Church", "A Igreja Católica")}</h1>${tabs("church", tabsList, active)}
+ ${!["chart", "person"].includes(view) && active === "" && content.has(view) ? `<p><a href="#church">← ${tabsList[0][1]}</a></p>` : ""}
  ${(content.get(view) || overview)()}</section>`;
   }
   function bind() {

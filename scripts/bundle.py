@@ -5,7 +5,7 @@ def read(name):return json.loads(Path(name+'.json').read_text())
 def build():
     db={k:read(k) for k in ('history','lexicon','witnesses')}
     for k in ('passages','analysis','editions','audit','folios','glosses','usage','series','evidence','books-ot','books-nt','collections','openings','psalm','book-dates','book-evidence','authors','interpretations','rites','mass-comparisons'):db[k]=read('data/'+k)
-    for key in ('church-history','church-atlas','church-photos','church-parishes','curia','east','prayers-devotion','prayers-liturgy','church-roles'):
+    for key in ('church-history','church-ordinations','church-atlas','church-photos','church-parishes','curia','east','prayers-devotion','prayers-liturgy','church-roles'):
         db[key]=read('data/'+key)
     for key in ('church-history','church-parishes','curia','east','prayers-devotion','prayers-liturgy','church-roles'):
         rows=db[key]
@@ -23,6 +23,10 @@ def build():
     for record in db['church-parishes']:
         assert record['see'] in db['church-roles']
         assert all(person[0] and person[1] for person in record['staff'])
+    local = db['church-ordinations']
+    staff = {row[1] for p in db['church-parishes'] if p['see']=='sj' for row in p['staff']}
+    assert local['dates'].keys() <= staff and all(re.fullmatch(r'\d{4}-\d{2}-\d{2}', d) for d in local['dates'].values())
+    assert all(set(o['names']) <= staff and o['url'].startswith("https://") for o in local['offices'])
     for key in ('homily','mass-order','mass-history','mass-texts','services-modern','services-historical'):
         db[key]=read('data/'+key)
         fields=('title','role','text','reply') if key=='mass-order' else ('date','title','text')

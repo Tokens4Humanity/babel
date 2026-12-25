@@ -750,7 +750,7 @@ function heatmap() {
                 '<td style="background:color-mix(in srgb,var(--blue) ' +
                 (5 + 92 * amount) +
                 "%,var(--paper));color:" +
-                (amount > 0.54 ? "var(--paper)" : "var(--ink)") +
+                (amount > 0.765 ? "var(--heat-high)" : amount > 0.59 ? "#000" : "var(--heat-low)") +
                 '"><button data-act="heat:' +
                 j +
                 ":" +

@@ -2151,6 +2151,18 @@ October 2018 · A month of prayer for the Church · [Holy See Press Office · Co
 
 **Santuário Nossa Senhora Aparecida e Beato Donizetti · Tambaú** · [Diocese de São João da Boa Vista · Tambaú](https://diocesesaojoao.org.br/tambau-sp/)
 
+### [Diocesan ordinations and offices](data/church-ordinations.json)
+
+[Ordination dates](https://diocesesaojoao.org.br/padres-diocesanos/) · [Extraction](scripts/ordinations.py)
+
+[Presbyteral council](https://diocesesaojoao.org.br/conselho-presbiteros/)
+
+[College of consultors](https://diocesesaojoao.org.br/colegio-consultores/)
+
+[Vicar general](https://diocesesaojoao.org.br/curia-diocesana/)
+
+[Finance officer](https://diocesesaojoao.org.br/curia-diocesana/)
+
 ### [Photographs](data/church-photos.json)
 
 [leo](https://archatl.com/about/our-pope/) · [Image](https://archatl.com/wp-content/uploads/2026/02/pope-leo-white.webp)
@@ -2918,6 +2930,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [data/church-changes.json](data/church-changes.json)
 - [data/church-history.json](data/church-history.json)
 - [data/church-identity.json](data/church-identity.json)
+- [data/church-ordinations.json](data/church-ordinations.json)
 - [data/church-parishes.json](data/church-parishes.json)
 - [data/church-photos.json](data/church-photos.json)
 - [data/church-roles.json](data/church-roles.json)
@@ -2974,6 +2987,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [scripts/measure.py](scripts/measure.py)
 - [scripts/mix.py](scripts/mix.py)
 - [scripts/openings.py](scripts/openings.py)
+- [scripts/ordinations.py](scripts/ordinations.py)
 - [scripts/review_queue.py](scripts/review_queue.py)
 - [scripts/roster.py](scripts/roster.py)
 - [scripts/voice.py](scripts/voice.py)
@@ -2982,6 +2996,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [tests/check.py](tests/check.py)
 - [tests/church.cjs](tests/church.cjs)
 - [tests/connections.cjs](tests/connections.cjs)
+- [tests/contrast.cjs](tests/contrast.cjs)
 - [tests/explore.cjs](tests/explore.cjs)
 - [tests/live.py](tests/live.py)
 - [tests/new.cjs](tests/new.cjs)
@@ -3088,6 +3103,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [Saint Mary Major](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2025/07/04/0475/00872.html)
 - [papal preacher](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2024/11/09/241109c.html)
 - [Bombay](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2025/01/25/250125f.pdf#page=2)
+- [João Paulo Ferreira Ielo](https://babel.tokens4humanity.com/#church/person/local-joao_paulo_ferreira_ielo)
 
 [film/README.md](film/README.md)
 

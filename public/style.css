@@ -10,6 +10,9 @@
   box-sizing: border-box;
 }
 :root {
+  color-scheme: light;
+  --heat-low: #000;
+  --heat-high: #fff;
   --ink: #17202e;
   --muted: #626c7a;
   --hair: #dfe3e9;
@@ -29,6 +32,8 @@
 }
 :root[data-theme="dark"] {
   color-scheme: dark;
+  --heat-low: #fff;
+  --heat-high: #000;
   --ink: #edf1fa;
   --muted: #a9b5c8;
   --hair: #303b4e;
@@ -177,7 +182,7 @@ nav a:hover {
   font-weight: 650;
 }
 .right span {
-  color: var(--outline);
+  color: var(--muted);
 }
 main {
   padding-bottom: 50px;
@@ -2776,7 +2781,7 @@ nav a{height:33px;font-size:12px}
 .office[open] summary:after{content:'−'}
 .office[open]{padding-bottom:18px}
 .directory-filters{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 8px}
-.directory-filters :is(input,select){flex:1 1 200px;min-width:0;border:1px solid var(--outline);border-radius:5px;font:inherit;color:var(--ink);padding:10px 12px;background:white}
+.directory-filters :is(input,select){flex:1 1 200px;min-width:0;border:1px solid var(--outline);border-radius:5px;font:inherit;color:var(--ink);padding:10px 12px;background:var(--paper)}
 #church-results button{padding:20px 0}
 @media(max-width:760px){
 .prayer-origin{display:block}
@@ -2869,3 +2874,11 @@ nav a{height:33px;font-size:12px}
 }
 
 input::placeholder { color: var(--muted); opacity: 1; }
+
+select option, input[type="search"], input[type="text"] {
+  color:var(--ink);
+  background-color:var(--paper);
+}
+[data-theme="dark"] :is(select, input):focus-visible {
+  outline-color: var(--blue);
+}

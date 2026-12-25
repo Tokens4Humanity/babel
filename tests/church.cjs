@@ -74,9 +74,34 @@ const home =
       );
       await shot("tree");
       await p.locator(".org-pope").click();
+      assert.equal(await p.locator("dialog.org-modal").count(), 0);
+      await p.locator(".path-target").click();
       await p.locator(".org-modal .move-record").first().waitFor();
       await shot("person");
       await p.locator(".org-close").click();
+      await p.locator(".org-search input").fill("João Paulo Ferreira");
+      await p.locator("#org-matches [data-person]").first().click();
+      await p.locator(".path-target").waitFor();
+      assert.equal(await p.locator("dialog.org-modal").count(), 0);
+      assert.equal(await p.locator("#org-sheet [data-person]").count(), 3);
+      assert.match(
+        await p.locator("#org-sheet").innerText(),
+        /Eugênio Barbosa Martins/,
+      );
+      assert.match(
+        await p.locator("#org-sheet").innerText(),
+        /Paróquia Imaculada Conceição/,
+      );
+      assert.equal(await p.locator("#org-sheet a").count(), 3);
+      await shot("ielo");
+      await p.locator(".path-target").click();
+      await p.locator(".org-modal .move-record").first().waitFor();
+      assert.match(await p.locator(".org-modal").innerText(), /1987-12-11/);
+      await shot("ielobio");
+      await p.locator(".org-close").click();
+      await p.reload({ waitUntil: "domcontentloaded" });
+      await p.locator(".path-target").waitFor();
+      await p.locator("#org-trail [data-branch=world]").click();
       await p.locator("[data-branch=r4]").first().click();
       await shot("region");
       await p.locator(".org-search input").fill("Immaculate Heart of Mary");
