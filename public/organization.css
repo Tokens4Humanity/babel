@@ -492,13 +492,14 @@ main:has(.org-page) {
   border-bottom: 0;
 }
 @media (max-width: 740px) {
-  .org-page.faith .reading-tabs {
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    white-space: nowrap;
-    gap: 15px;
-    scrollbar-width: thin;
-    padding-bottom: 4px;
+  .faith:has(a[href="#church/world"]) .reading-tabs {
+    gap: 2px 13px;
+    flex-wrap:wrap;
+    margin:10px 0;
+  }
+  .faith:has(a[href="#church/world"]) .reading-tabs a {
+    padding:4px 0;
+    font-size:13px;
   }
   .org-facts summary {
     gap: 4px 12px;

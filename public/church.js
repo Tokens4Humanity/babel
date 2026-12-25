@@ -157,8 +157,8 @@ const Church = (() => {
     const tabsList = [
       ["", T("Organization", "Organização")],
       ["changes", T("Personnel changes", "Movimentações")],
-      ["world", T("World directory", "Diretório mundial")],
-      ["curia", T("Roman Curia", "Cúria Romana")],
+      ["world", T("Directory", "Diretório")],
+      ["curia", T("Curia", "Cúria")],
       ["counsel", T("Advisory bodies", "Consulta")],
       ["east", T("Eastern Churches", "Igrejas orientais")],
       ["history", T("History", "História")],
