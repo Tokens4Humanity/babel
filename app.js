@@ -1,0 +1,987 @@
+"use strict";
+const db = window.BABEL,
+  $ = (s) => document.querySelector(s),
+  E = db.editions;
+let pt =
+  location.search.includes("lang=pt") ||
+  localStorage.getItem("babel-language") === "pt";
+const T = (en, br) => (pt ? br : en),
+  tr = (o) => o[pt ? "pt" : "en"];
+const arrow =
+  '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m4 6 4 4 4-4"/></svg>';
+const external =
+  '<svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.45"><path d="M5 3h8v8M13 3 3 13"/></svg>';
+const help =
+  '<svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><circle cx="8" cy="8" r="6.5"/><path d="M8 7v5M8 4v1.5"/></svg>';
+const texts = () => ({
+  hell: [
+    T("Hell", "Inferno"),
+    T(
+      "When do three words become “hell”?",
+      "Quando três palavras viram “hell”?",
+    ),
+    T(
+      "Follow Gehenna, Hades and Sheol through three English translations.",
+      "Acompanhe Geena, Hades e Sheol em três traduções para o inglês.",
+    ),
+  ],
+  metanoia: [
+    T("Repentance", "Arrependimento"),
+    T("What does it mean to repent?", "O que significa se arrepender?"),
+    T(
+      "Compare John’s command with the change he expects to see in people’s lives.",
+      "Compare a ordem de João com a mudança que ele espera ver na vida das pessoas.",
+    ),
+  ],
+  pistis: [
+    T("Faith", "Fé"),
+    T(
+      "Faith in Christ, or Christ’s faithfulness?",
+      "Fé em Cristo ou fidelidade de Cristo?",
+    ),
+    T(
+      "One small preposition changes how we hear Paul’s words.",
+      "Uma pequena preposição muda a forma de entender as palavras de Paulo.",
+    ),
+  ],
+  hamartia: [
+    T("Sin", "Pecado"),
+    T("One sin, or many?", "Um pecado ou muitos?"),
+    T(
+      "Read how John and Paul describe what is taken away and what pays wages.",
+      "Veja como João e Paulo descrevem o que se tira do mundo e o que paga um salário.",
+    ),
+  ],
+  ekklesia: [
+    T("Church", "Igreja"),
+    T("When is an assembly a church?", "Quando uma assembleia é uma igreja?"),
+    T(
+      "The same Greek noun names both a community and a crowd in uproar.",
+      "O mesmo substantivo grego nomeia uma comunidade e uma multidão em tumulto.",
+    ),
+  ],
+});
+const english = [
+  "Wycliffe",
+  "Tyndale",
+  "Geneva1599",
+  "DRC",
+  "KJV",
+  "RV",
+  "ASV",
+  "WEB",
+];
+const all = ["source", "VulgClementine", ...english, "PorBLivre"];
+const short = {
+  Geneva1599: "Geneva",
+  DRC: "Douay",
+  KJV: "KJV",
+  RV: "RV",
+  WEB: "WEB",
+  VulgClementine: "Vulgata",
+  PorBLivre: "BLIVRE",
+};
+const compact = (ed) => short[ed] || ed;
+const palette = ["#244fbd", "#b64d1a", "#087967"];
+let concept = "hell",
+  row = 1,
+  cols = ["Geneva1599", "KJV", "WEB"],
+  pair = ["KJV", "WEB"],
+  metric = "distances",
+  wi = 2,
+  spaced = false,
+  reveal = false;
+const rows = () => db.passages.filter((p) => p.concept === concept);
+const page = () => location.hash.slice(1).split("/")[0] || "translations";
+const refs = (sources) =>
+  '<div class="refs">' +
+  sources.map(({ url, title }) => out(url, title)).join("") +
+  "</div>";
+function out(url, label) {
+  return (
+    '<a target="_blank" rel="noopener noreferrer" href="' +
+    url +
+    '">' +
+    label +
+    " " +
+    external +
+    "</a>"
+  );
+}
+const btn = (a, label, on = false) =>
+  '<button data-act="' +
+  a +
+  '" class="' +
+  (on ? "on" : "") +
+  '" aria-pressed="' +
+  on +
+  '">' +
+  label +
+  "</button>";
+const pick = (act, options, id, label, alt) =>
+  '<label class="pick">' +
+  (alt || options[id]) +
+  arrow +
+  '<select aria-label="' +
+  label +
+  '" data-act="' +
+  act +
+  '">' +
+  Object.entries(options)
+    .map(
+      ([v, n]) =>
+        '<option value="' +
+        v +
+        '" ' +
+        (v === String(id) ? "selected" : "") +
+        ">" +
+        n +
+        "</option>",
+    )
+    .join("") +
+  "</select></label>";
+const link = (a, n) =>
+  '<button class="link" data-act="' + a + '">' + n + "</button>";
+const section = (s) => '<section class="section">' + s + "</section>";
+const sourceURL = (ed) =>
+  ed === "SBLGNT"
+    ? "https://github.com/morphgnt/sblgnt/tree/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d"
+    : ed === "WEB" || ed === "RV"
+      ? "https://ebible.org/Bible/details.php?id=eng-" + ed.toLowerCase()
+      : "https://github.com/scrollmapper/bible_databases/blob/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/" +
+        ed +
+        ".json";
+function editionLink(ed) {
+  return out(sourceURL(ed), E[ed][3] + " · " + E[ed][1]);
+}
+function nav() {
+  const pages = {
+    translations: T("Translations", "Traduções"),
+    manuscripts: T("Manuscripts", "Manuscritos"),
+    origins: T("Origins", "Origens"),
+    sources: T("Sources", "Fontes"),
+  };
+  $("header").innerHTML =
+    '<div class="bar"><a href="#translations" class="brand"><img alt="" src="assets/babel.svg">Babel</a><nav>' +
+    Object.entries(pages)
+      .map(
+        ([k, n]) =>
+          '<a href="#' +
+          k +
+          '" class="' +
+          (page() === k ? "on" : "") +
+          '">' +
+          n +
+          "</a>",
+      )
+      .join("") +
+    '</nav><div class="right">' +
+    btn("en", "EN", !pt) +
+    "<span>/</span>" +
+    btn("pt", "PT-BR", pt) +
+    "</div></div>";
+  document.documentElement.lang = T("en", "pt-BR");
+  document.title = "Babel · " + pages[page()];
+}
+function diagram() {
+  const opts = Object.fromEntries(english.map((e) => [e, E[e][0]]));
+  return (
+    '<div class="diagram"><div class="grid heads"><div><div class="pick">' +
+    T("Source terms", "Termos") +
+    '</div><div class="date">' +
+    (concept === "hell"
+      ? T("Greek & Hebrew", "Grego e hebraico")
+      : T("Greek", "Grego")) +
+    "</div></div>" +
+    cols
+      .map(
+        (ed, i) =>
+          "<div>" +
+          pick(
+            "column" + i,
+            opts,
+            ed,
+            T("Translation ", "Tradução ") + (i + 1),
+            innerWidth < 701 ? compact(ed) : null,
+          ) +
+          '<div class="date">' +
+          E[ed][1] +
+          "</div></div>",
+      )
+      .join("") +
+    '</div><div class="chart"></div><div class="row"><span>' +
+    T(
+      "Each line follows one passage. Select a word to read it in context.",
+      "Cada linha acompanha uma passagem. Selecione uma palavra para ler o trecho.",
+    ) +
+    "</span>" +
+    link("graphHelp", help + T("Reading the chart", "Como ler o gráfico")) +
+    "</div></div>"
+  );
+}
+function draw() {
+  const area = $(".chart");
+  if (!area) return;
+  const mobile = innerWidth <= 700,
+    W = mobile ? area.offsetHeight : area.offsetWidth,
+    H = mobile ? area.offsetWidth : area.offsetHeight,
+    ps = rows(),
+    n = ps.length;
+  let nodes = "",
+    paths = "";
+  const columns = ["source", ...cols].map((ed, c) => {
+    const labels = ps.map((p) =>
+      c === 0 ? p.roman : (p.terms[ed] || "—").toLowerCase(),
+    );
+    const groups = [...new Set(labels)];
+    const ends = [];
+    for (const [j, label] of groups.entries()) {
+      const ids = labels
+        .map((v, i) => (v === label ? i : -1))
+        .filter((i) => i >= 0);
+      const i = ids[0],
+        x = mobile ? W * (0.08 + 0.28 * c) : W * [0, 0.365, 0.645, 1][c],
+        count = groups.length;
+      const y =
+        H *
+        (count === 1 ? 0.5 : count === 3 ? 0.17 + 0.33 * j : 0.28 + 0.44 * j);
+      const value = c === 0 ? label : ps[i].terms[ed] || "—";
+      const color = ids.length === 1 ? palette[i] : "#17202e";
+      const sub = c === 0 ? "<small>" + ps[i].lemma + "</small>" : "";
+      const pos = mobile
+        ? "top:" + x + "px;left:" + y + "px;"
+        : (c === 3 ? "" : "left:" + x + "px;") + "top:" + y + "px;";
+      nodes +=
+        '<button data-indices="' +
+        ids +
+        '" data-act="node:' +
+        ed +
+        ":" +
+        ids +
+        '" class="node ' +
+        (c === 0 ? "left" : c === 3 ? "end" : "") +
+        (value.length > 9 ? " long" : "") +
+        '" style="' +
+        pos +
+        "color:" +
+        color +
+        '">' +
+        value +
+        sub +
+        "</button>";
+      ids.forEach(
+        (id, k) =>
+          (ends[id] = {
+            x,
+            y: y + (k - (ids.length - 1) / 2) * (innerWidth < 701 ? 9 : 13),
+            absent: value === "—",
+          }),
+      );
+    }
+    return ends;
+  });
+  area.innerHTML =
+    '<div class="barline" style="left:36.5%"></div><div class="barline" style="left:64.5%"></div>' +
+    nodes;
+  const elements = [...area.querySelectorAll(".node")];
+  for (let i = 0; i < n; i++) {
+    for (let c = 0; c < 3; c++) {
+      const a = columns[c][i],
+        b = columns[c + 1][i];
+      if (a.absent || b.absent) continue;
+      const hits = elements.filter((el) =>
+        el.dataset.indices.split(",").includes(String(i)),
+      );
+      const x =
+        a.x +
+        (mobile
+          ? hits[c].offsetHeight / 2
+          : hits[c].offsetWidth * (c === 0 ? 1 : 0.5)) +
+        3;
+      const r =
+        b.x -
+        (mobile
+          ? hits[c + 1].offsetHeight / 2
+          : hits[c + 1].offsetWidth * (c === 2 ? 1 : 0.5)) -
+        3;
+      const dx = (r - x) * 0.47;
+      const stroke = palette[i];
+      for (let k = -6; k <= 6; k++) {
+        const u = k * (W < 680 ? 0.42 : 0.85),
+          f = k * (W < 680 ? 0.95 : 1.75);
+        paths +=
+          "<path " +
+          (mobile ? 'transform="matrix(0 1 1 0 0 0)" ' : "") +
+          'data-indices="' +
+          i +
+          '" d="M' +
+          x +
+          " " +
+          (a.y + u) +
+          " C" +
+          (x + dx) +
+          " " +
+          (a.y + f) +
+          " " +
+          (r - dx) +
+          " " +
+          (b.y + f) +
+          " " +
+          r +
+          " " +
+          (b.y + u) +
+          '" stroke="' +
+          stroke +
+          '" stroke-opacity="' +
+          (k === 0 ? 0.95 : 0.48) +
+          '" stroke-width="' +
+          (W < 680 ? 0.64 : 0.91) +
+          '"/>';
+      }
+    }
+  }
+  area.insertAdjacentHTML(
+    "afterbegin",
+    '<svg width="100%" height="100%" fill="none" aria-hidden="true">' +
+      paths +
+      "</svg>",
+  );
+}
+function highlight(text, term) {
+  if (!term) return "—";
+  return text.replace(
+    new RegExp("(?<![\\p{L}\\p{M}])(" + term + ")(?![\\p{L}\\p{M}])", "gu"),
+    "<mark>$1</mark>",
+  );
+}
+function compare() {
+  const ps = rows(),
+    p = ps[row],
+    a = db.analysis[p.id];
+  const editions = Object.fromEntries(
+    all
+      .filter((ed) => p.verses[ed])
+      .map((ed) => [ed, E[ed === "source" ? p.source : ed][0]]),
+  );
+  function version(id, i) {
+    const ed = id === "source" ? p.source : id;
+    const date = E[ed][1],
+      special =
+        p.id === "Ps16.10" && ["DRC", "VulgClementine", "Wycliffe"].includes(ed)
+          ? " · Ps 15:10"
+          : p.id === "Ro6.23" && ed === "Wycliffe"
+            ? " · Rom 6:22b"
+            : "";
+    return (
+      '<article class="version"><div class="row">' +
+      pick("version" + i, editions, id, T("Edition ", "Edição ") + (i + 1)) +
+      '<span class="date">' +
+      date +
+      special +
+      "</span>" +
+      link("edition:" + ed, T("Source", "Fonte") + " " + external) +
+      '</div><p class="verse" lang="' +
+      E[ed][2] +
+      '" dir="auto">' +
+      highlight(p.verses[id], p.terms[id]) +
+      "</p></article>"
+    );
+  }
+  const options = Object.fromEntries(ps.map((v, i) => [i, tr(v.ref)]));
+  const candidates = pair
+    .filter((k) => a.candidates[k])
+    .map(
+      (ed) =>
+        "<p><b>" +
+        E[ed][0] +
+        "</b> · " +
+        a.candidates[ed]
+          .map((v) => v.word + " (" + v.cos.toFixed(2) + ")")
+          .join(", ") +
+        "</p>",
+    )
+    .join("");
+  const links = ["NIV", "NRSVUE"]
+    .map((k) =>
+      out(
+        "https://www.biblegateway.com/passage/?search=" +
+          encodeURIComponent(p.ref.en) +
+          "&version=" +
+          k,
+        k,
+      ),
+    )
+    .join(" &nbsp; ");
+  return (
+    '<div class="row"><h2>' +
+    T("Compare passages", "Comparar passagens") +
+    '</h2><div class="controls">' +
+    pick("row", options, row, T("Passage", "Passagem")) +
+    link("swap", "⇄ " + T("Swap", "Inverter")) +
+    '</div></div><div class="compare">' +
+    pair.map(version).join("") +
+    "</div>" +
+    "<details><summary>" +
+    T("Check the alignment", "Conferir o alinhamento") +
+    '</summary><div class="stack"><div>' +
+    editionLink(p.source) +
+    " · " +
+    out(
+      "https://biblehub.com/" +
+        (p.source === "WLC" ? "hebrew" : "greek") +
+        "/" +
+        Number(p.strong.slice(1)) +
+        ".htm",
+      p.strong + " " + p.lemma,
+    ) +
+    '<p class="verse" dir="auto">' +
+    highlight(p.verses.source, p.terms.source) +
+    "</p></div><div>" +
+    T("Compare modern editions", "Consultar edições modernas") +
+    " &nbsp; " +
+    links +
+    '</div><div class="callout"><h3>' +
+    T("What the model guessed", "Sugestões do modelo") +
+    "</h3><p>" +
+    T(
+      "The highlights follow the editorial alignment. Below are the top three E5 suggestions with cosine similarities. A high score can still pick the wrong word.",
+      "Os destaques seguem o alinhamento editorial. Veja as três sugestões do E5 com a similaridade de cosseno. Mesmo um valor alto pode indicar a palavra errada.",
+    ) +
+    "</p>" +
+    candidates +
+    "</div></div></details>"
+  );
+}
+function heatmap() {
+  const control = metric === "control",
+    ps = rows();
+  const head = english
+    .slice(1)
+    .map(
+      (ed, i) =>
+        "<th>" + compact(english[i]) + " →<br>" + compact(ed) + "</th>",
+    )
+    .join("");
+  return (
+    '<div class="row"><h2>' +
+    T("Contextual drift", "Mudanças de contexto") +
+    '</h2><div class="group">' +
+    btn("target", T("Selected words", "Termos em contexto"), !control) +
+    btn("control", T("Words hidden", "Termos ocultos"), control) +
+    '</div></div><p class="lead">' +
+    T(
+      "Darker cells show a larger change in the model’s representation. Select a cell to compare its verses.",
+      "Células mais escuras indicam maior diferença na representação do modelo. Selecione uma célula para comparar os versículos.",
+    ) +
+    '</p><div class="scroll"><table><thead><tr><th></th>' +
+    head +
+    "</tr></thead><tbody>" +
+    ps
+      .map(
+        (p, j) =>
+          "<tr><th>" +
+          tr(p.ref) +
+          "</th>" +
+          english
+            .slice(1)
+            .map((ed, i) => {
+              const d = db.analysis[p.id][metric][english[i]]?.[ed];
+              if (d == null) return "<td>—</td>";
+              const amount = Math.min(1, d / 0.25);
+              return (
+                '<td style="background:color-mix(in srgb,#2045aa ' +
+                (5 + 92 * amount) +
+                "%,white);color:" +
+                (amount > 0.6 ? "white" : "#14254b") +
+                '"><button data-act="heat:' +
+                j +
+                ":" +
+                i +
+                '" aria-label="' +
+                tr(p.ref) +
+                " " +
+                english[i] +
+                " → " +
+                ed +
+                " " +
+                d +
+                '">' +
+                d.toFixed(3) +
+                "</button></td>"
+              );
+            })
+            .join("") +
+          "</tr>",
+      )
+      .join("") +
+    '</tbody></table></div><p class="small">' +
+    T(
+      "Cosine distance · shading saturates at 0.250 · — means unavailable. Spelling and syntax also affect these scores.",
+      "Distância de cosseno · a cor satura em 0,250 · — indica ausência de dados. Ortografia e sintaxe também afetam os valores.",
+    ) +
+    "</p><br>" +
+    link("modelHelp", help + T("How the model works", "Como funciona o modelo"))
+  );
+}
+function study() {
+  const lex = db.lexicon[concept],
+    audit = db.audit[concept];
+  const counts = english
+    .map((ed) => {
+      const ps = rows().filter((p) => p.terms[ed]);
+      return (
+        "<td>" +
+        ps.filter((p) => audit.positive.includes(p.terms[ed])).length +
+        "/" +
+        ps.length +
+        "</td>"
+      );
+    })
+    .join("");
+  return (
+    "<h2>" +
+    T("Reading the evidence", "Leitura das evidências") +
+    '</h2><p class="lead">' +
+    tr(lex) +
+    "</p><p>" +
+    tr(lex.usage) +
+    '</p><div class="callout"><h3>' +
+    T("An interpretation to test", "Uma interpretação a testar") +
+    "</h3><p>" +
+    tr(audit) +
+    "</p><details><summary>" +
+    audit.axis[pt ? 1 : 0] +
+    '</summary><div class="scroll"><table><thead><tr>' +
+    english.map((ed) => "<th>" + compact(ed) + "</th>").join("") +
+    "</tr></thead><tbody><tr>" +
+    counts +
+    '</tr></tbody></table></div><p class="small">' +
+    T(
+      "AI-assisted coding, pending scholarly review. Passages with these expressions / available passages",
+      "Classificação com auxílio de IA, pendente de revisão acadêmica. Passagens com estas expressões / passagens disponíveis",
+    ) +
+    " · " +
+    audit.positive.join(", ") +
+    "</p></details></div>" +
+    refs(lex.sources)
+  );
+}
+function translations() {
+  const d = texts(),
+    [, title, lead] = d[concept];
+  return (
+    '<div class="tabs concepts">' +
+    Object.keys(d)
+      .map((k) => btn("concept:" + k, d[k][0], k === concept))
+      .join("") +
+    "</div><h1>" +
+    title +
+    '</h1><p class="lead">' +
+    lead +
+    "</p>" +
+    diagram() +
+    '<div id="compare">' +
+    compare() +
+    '</div><div id="heat" class="section">' +
+    heatmap() +
+    "</div>" +
+    section(study())
+  );
+}
+
+const scanURL =
+  "https://commons.wikimedia.org/wiki/File:Shorter_ending_of_Mark_16_from_Codex_Sinaiticus.png";
+const cbgm = "https://www.uni-muenster.de/INTF/Genealogical_method.html";
+function manuscripts() {
+  const w = db.witnesses[wi];
+  const difference = (s, other) =>
+    s
+      .split(" ")
+      .map((word) =>
+        other.split(" ").includes(word) ? word : "<mark>" + word + "</mark>",
+      )
+      .join(" ");
+  const comparison = ["early", "late"]
+    .map(
+      (k) =>
+        '<div class="version"><strong>' +
+        tr(w[k + "Name"]) +
+        "</strong> · " +
+        tr(w[k + "Date"]) +
+        '<p class="verse" lang="grc">' +
+        difference(w[k], w[k === "early" ? "late" : "early"]) +
+        "</p><p>" +
+        tr(w[k + "Gloss"]) +
+        "</p></div>",
+    )
+    .join("");
+  const scan =
+    wi === 2
+      ? '<section class="scan"><a href="assets/mark.png" target="_blank"><img src="assets/mark.png" alt="' +
+        T(
+          "Final lines of Mark in Codex Sinaiticus",
+          "Últimas linhas de Marcos no Códice Sinaítico",
+        ) +
+        '"></a><div><h3>' +
+        T("Look at the second column", "Observe a segunda coluna") +
+        "</h3><p>" +
+        T(
+          "Find ΓΑΡ near the top, just before the ornamental line. The writing below it names the Gospel of Mark. Select the scan to enlarge it.",
+          "Localize ΓΑΡ perto do topo, antes do ornamento. A inscrição logo abaixo identifica o Evangelho de Marcos. Selecione a imagem para ampliá-la.",
+        ) +
+        "</p><br>" +
+        out(
+          scanURL,
+          T(
+            "British Library · public domain",
+            "British Library · domínio público",
+          ),
+        ) +
+        "</div></section>"
+      : "";
+  return (
+    '<div class="tabs">' +
+    db.witnesses.map((x, i) => btn("w:" + i, tr(x.ref), i === wi)).join("") +
+    "</div><h1>" +
+    tr(w.ref) +
+    '</h1><p class="lead">' +
+    T(
+      "Try reading a fourth-century copy before seeing a translation. No autograph of this passage survives.",
+      "Experimente ler uma cópia do século IV antes de ver uma tradução. O autógrafo da passagem não sobreviveu.",
+    ) +
+    '</p><div class="reader"><p class="serif" lang="grc">' +
+    (spaced ? w.early.toUpperCase().replaceAll("Σ", "Ϲ") : w.continuous) +
+    '</p><div class="group">' +
+    btn("continuous", T("Continuous script", "Escrita contínua"), !spaced) +
+    btn("spaces", T("Word spacing", "Separar palavras"), spaced) +
+    '</div></div><p class="small">' +
+    T("Reconstruction · ", "Reconstrução · ") +
+    tr(w.normalization) +
+    "</p>" +
+    scan +
+    '<section><button class="primary" data-act="reveal">' +
+    (reveal
+      ? T("Hide comparison", "Ocultar comparação")
+      : T("Reveal readings and glosses", "Revelar leituras e traduções")) +
+    "</button></section>" +
+    (reveal
+      ? '<section id="reveal"><h2>' +
+        tr(w.title) +
+        '</h2><div class="compare">' +
+        comparison +
+        '</div><div class="callout"><p>' +
+        tr(w.note) +
+        '</p></div><p class="small">' +
+        T(
+          "Babel’s modern glosses are interpretive. The highlights mark words absent from the other excerpt. Both Greek readings use normalized spelling.",
+          "As traduções modernas do Babel são interpretativas. Os destaques marcam palavras ausentes do outro trecho. As duas leituras gregas têm grafia normalizada.",
+        ) +
+        "</p>" +
+        refs(w.sources) +
+        "</section>"
+      : "")
+  );
+}
+function origins() {
+  return (
+    '<div class="block"><h1>' +
+    T("How the Bible took shape", "Como a Bíblia tomou forma") +
+    '</h1><p class="lead">' +
+    T(
+      "A manuscript can preserve a reading older than the copy itself. The dates below mark different events, from composition to publication.",
+      "Um manuscrito pode preservar uma leitura mais antiga que a própria cópia. As datas indicam eventos diversos, da composição à publicação.",
+    ) +
+    "</p></div><section>" +
+    db.history
+      .map(
+        (x) =>
+          '<article class="entry"><span>' +
+          tr(x.date) +
+          "</span><div><h3>" +
+          tr(x.title) +
+          "</h3><p>" +
+          tr(x.text) +
+          "</p><details><summary>" +
+          T("Sources", "Fontes") +
+          "</summary>" +
+          refs(x.sources) +
+          "</details></div></article>",
+      )
+      .join("") +
+    "</section>"
+  );
+}
+const methodLinks = [
+  { title: "University of Münster · Genealogical method", url: cbgm },
+  {
+    title: "Multilingual E5 · training and evaluation",
+    url: "https://arxiv.org/abs/2402.05672",
+  },
+  {
+    title: "Xenova · multilingual-e5-small ONNX",
+    url: "https://huggingface.co/Xenova/multilingual-e5-small/tree/761b726dd34fb83930e26aab4e9ac3899aa1fa78",
+  },
+  { title: "SBLGNT · CC BY 4.0", url: "https://sblgnt.com/license/" },
+  {
+    title: "Bíblia Livre · CC BY 3.0 Brasil",
+    url: "https://github.com/blivre/BibliaLivre/blob/master/LICENCA.md",
+  },
+  { title: "Codex Sinaiticus · Mark", url: scanURL },
+];
+function modelHelp() {
+  return (
+    "<p>" +
+    T(
+      "E5 ranks possible translations by comparing word vectors after subtracting the average for each verse. Its first choice matched a word in the editorial phrase in ",
+      "O E5 compara vetores de palavras após subtrair a média de cada versículo. A primeira sugestão fez parte da expressão editorial em ",
+    ) +
+    db.test.hits +
+    T(" of ", " de ") +
+    db.test.total +
+    T(
+      " cases. This small, selected sample has no independent gold standard.",
+      " casos. Esta amostra selecionada é pequena e não tem validação independente.",
+    ) +
+    "</p><p>" +
+    T(
+      "The heatmap uses the editorial phrases. It measures 1 − cosine similarity between E5 vectors for those phrases in context, with adjacent verses where available. In the control, each phrase is replaced with X and the first X is measured. A large control value suggests that other wording matters.",
+      "O mapa usa as expressões editoriais. Calcula 1 − similaridade de cosseno entre os vetores E5 das expressões com os versículos vizinhos disponíveis. No controle, cada expressão é substituída por X e mede-se o primeiro X. Um valor alto sugere influência das demais palavras.",
+    ) +
+    "</p><p>" +
+    T(
+      "These numbers cannot date a shift in belief. Modern training data, spelling, and different source texts can all move the score.",
+      "Os valores não permitem datar mudanças de crença. Dados modernos de treinamento, grafia e textos de base diferentes podem alterar o resultado.",
+    ) +
+    "</p>" +
+    refs(methodLinks.slice(1, 3))
+  );
+}
+function sources() {
+  return (
+    '<div class="block"><h1>' +
+    T("Sources and methods", "Fontes e métodos") +
+    '</h1><p class="lead">' +
+    T(
+      "A later copy can preserve an older reading. Dating a manuscript gives us evidence about that copy, but does not tell us who copied whom.",
+      "Uma cópia posterior pode preservar uma leitura mais antiga. Datar um manuscrito fornece informações sobre aquela cópia, sem dizer quem copiou quem.",
+    ) +
+    "</p>" +
+    refs(methodLinks.slice(0, 1)) +
+    "</div>" +
+    section(
+      "<h2>" +
+        T("Texts and editions", "Textos e edições") +
+        '</h2><p class="lead">' +
+        T(
+          "The explorer uses transcriptions of specific editions. For example, the King James text here follows 1769 spelling. The original translation appeared in 1611.",
+          "O explorador usa transcrições de edições específicas. A Bíblia King James aqui segue a grafia de 1769. A primeira edição saiu em 1611.",
+        ) +
+        '</p><div class="refs">' +
+        Object.keys(E).map(editionLink).join("") +
+        "</div>" +
+        refs(methodLinks.slice(3)),
+    ) +
+    section(
+      "<h2>" +
+        T("Model checks", "Verificação do modelo") +
+        "</h2><br>" +
+        modelHelp(),
+    ) +
+    section(
+      "<h2>" +
+        T("Evidence by topic", "Evidências por tema") +
+        "</h2>" +
+        [
+          ...Object.entries(db.lexicon).map(([k, v]) => [texts()[k][0], v]),
+          ...db.witnesses.map((v) => [tr(v.ref), v]),
+          ...db.history.map((v) => [tr(v.title), v]),
+        ]
+          .map(
+            ([n, v]) =>
+              "<details><summary>" +
+              n +
+              "</summary>" +
+              refs(v.sources) +
+              "</details>",
+          )
+          .join("") +
+        out(
+          "https://github.com/Tokens4Humanity/babel/blob/main/docs/SOURCES.md",
+          T("Full source register", "Registro completo de fontes"),
+        ),
+    )
+  );
+}
+function modal(title, content) {
+  const d = $("dialog");
+  d.innerHTML =
+    '<div class="row"><h3>' +
+    title +
+    '</h3><button data-act="close" aria-label="' +
+    T("Close", "Fechar") +
+    '">×</button></div>' +
+    content;
+  d.showModal();
+}
+function render() {
+  nav();
+  $("main").innerHTML = (
+    { translations, manuscripts, origins, sources }[page()] || translations
+  )();
+  draw();
+}
+function refreshPair(scroll = false) {
+  const el = $("#compare");
+  pair = pair.map((ed) => (rows()[row].verses[ed] ? ed : "KJV"));
+  if (pair[0] === pair[1]) pair[1] = pair[0] === "WEB" ? "KJV" : "WEB";
+  el.innerHTML = compare();
+  if (scroll) el.scrollIntoView({ block: "center" });
+}
+function change(a, value) {
+  const [key, b, c] = a.split(":");
+  if (key === "close") return $("dialog").close();
+  if (key === "graphHelp")
+    return modal(
+      T("Following a passage", "Acompanhar uma passagem"),
+      "<p>" +
+        T(
+          "Each color follows one verse. Lines meet when the selected editions use the same expression, ignoring case. Lines represent comparisons, not descent. Use the menus to change the columns.",
+          "Cada cor acompanha um versículo. Linhas se encontram quando as edições usam a mesma expressão, sem distinguir maiúsculas de minúsculas. As linhas mostram comparações, sem indicar descendência. Use os menus para mudar as colunas.",
+        ) +
+        "</p><p>" +
+        T(
+          "Source labels are transliterations of lemmas. The manuscript dates and the modern source editions belong to different histories. A dash means the file lacks a usable verse.",
+          "Os rótulos iniciais são transliterações dos lemas. As datas dos manuscritos e as edições modernas pertencem a histórias diferentes. O traço indica que o arquivo não traz um versículo utilizável.",
+        ) +
+        "</p>",
+    );
+  if (key === "modelHelp")
+    return modal(T("Reading model scores", "Como ler os valores"), modelHelp());
+  if (key === "edition")
+    return modal(
+      E[b][0],
+      editionLink(b) +
+        "<br><br><p>" +
+        T(
+          "See the edition notes, extraction rules and known gaps in the source register.",
+          "Consulte as notas de edição, as regras de extração e as lacunas no registro de fontes.",
+        ) +
+        "</p><br>" +
+        out(
+          "https://github.com/Tokens4Humanity/babel/blob/main/docs/SOURCES.md",
+          T("Source register", "Registro de fontes"),
+        ),
+    );
+  if (key === "en" || key === "pt") {
+    pt = key === "pt";
+    localStorage.setItem("babel-language", key);
+  }
+  if (key === "concept") {
+    concept = b;
+    row = b === "hell" || b === "metanoia" ? 1 : 0;
+    pair = b === "metanoia" ? ["Geneva1599", "KJV"] : ["KJV", "WEB"];
+  }
+  if (key.startsWith("column")) {
+    const i = +key.slice(-1),
+      other = cols.indexOf(value);
+    if (other >= 0) cols[other] = cols[i];
+    cols[i] = value;
+    $(".diagram").outerHTML = diagram();
+    draw();
+    return;
+  }
+  if (key === "swap") {
+    pair.reverse();
+    return refreshPair();
+  }
+  if (key === "row") {
+    row = +value;
+    return refreshPair();
+  }
+  if (key.startsWith("version")) {
+    const i = +key.slice(-1);
+    if (value === pair[1 - i]) pair.reverse();
+    else pair[i] = value;
+    return refreshPair();
+  }
+  if (key === "node") {
+    const ids = c.split(",").map(Number);
+    if (ids.length > 1)
+      return modal(
+        T("Choose a passage", "Escolha uma passagem"),
+        '<div class="stack">' +
+          ids
+            .map((i) =>
+              link(
+                "node:" + b + ":" + i,
+                tr(rows()[i].ref) + " · " + rows()[i].roman,
+              ),
+            )
+            .join("") +
+          "</div>",
+      );
+    $("dialog").close();
+    row = ids[0];
+    if (!rows()[row].terms[b])
+      return modal(
+        E[b][0],
+        T(
+          "This file has no usable text here. The gap says nothing about the original wording.",
+          "Não há texto utilizável nesta passagem do arquivo. A lacuna não permite inferir o texto original.",
+        ),
+      );
+    pair = [b, b === "WEB" ? "KJV" : "WEB"];
+    return refreshPair(true);
+  }
+  if (key === "heat") {
+    row = +b;
+    pair = english.slice(+c, +c + 2);
+    return refreshPair(true);
+  }
+  if (key === "target" || key === "control") {
+    metric = key === "target" ? "distances" : "control";
+    $("#heat").innerHTML = heatmap();
+    return;
+  }
+  if (key === "w") {
+    wi = +b;
+    reveal = spaced = false;
+  }
+  if (key === "spaces" || key === "continuous") spaced = key === "spaces";
+  if (key === "reveal") reveal = !reveal;
+  render();
+  if (key === "reveal" && reveal)
+    $("#reveal").scrollIntoView({ block: "center" });
+}
+document.addEventListener("click", (e) => {
+  const el = e.target.closest("button[data-act]");
+  if (el) change(el.dataset.act);
+});
+document.addEventListener("change", (e) => {
+  if (e.target.matches("select")) change(e.target.dataset.act, e.target.value);
+});
+document.addEventListener("pointerover", (e) => {
+  const n = e.target.closest(".node");
+  if (!$(".chart")) return;
+  const ids = n?.dataset.indices.split(",");
+  document
+    .querySelectorAll("[data-indices]")
+    .forEach((x) =>
+      x.classList.toggle(
+        "dim",
+        !!ids && !ids.some((i) => x.dataset.indices.split(",").includes(i)),
+      ),
+    );
+});
+window.addEventListener("hashchange", () => {
+  render();
+  window.scrollTo(0, 0);
+});
+window.addEventListener("resize", () => {
+  if ($(".diagram")) {
+    $(".diagram").outerHTML = diagram();
+    draw();
+  }
+});
+render();
+document.fonts.ready.then(draw);

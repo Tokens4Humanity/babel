@@ -1,0 +1,1689 @@
+[
+  {
+    "id": "Mt5.22",
+    "concept": "hell",
+    "ref": {
+      "en": "Matthew 5:22",
+      "pt": "Mateus 5:22"
+    },
+    "lemma": "γέεννα",
+    "roman": "Gehenna",
+    "strong": "G1067",
+    "source": "SBLGNT",
+    "tokens": [
+      [
+        "ἐγὼ",
+        "ἐγώ",
+        "----NS--"
+      ],
+      [
+        "δὲ",
+        "δέ",
+        "--------"
+      ],
+      [
+        "λέγω",
+        "λέγω",
+        "1PAI-S--"
+      ],
+      [
+        "ὑμῖν",
+        "σύ",
+        "----DP--"
+      ],
+      [
+        "ὅτι",
+        "ὅτι",
+        "--------"
+      ],
+      [
+        "πᾶς",
+        "πᾶς",
+        "----NSM-"
+      ],
+      [
+        "ὁ",
+        "ὁ",
+        "----NSM-"
+      ],
+      [
+        "ὀργιζόμενος",
+        "ὀργίζομαι",
+        "-PMPNSM-"
+      ],
+      [
+        "τῷ",
+        "ὁ",
+        "----DSM-"
+      ],
+      [
+        "ἀδελφῷ",
+        "ἀδελφός",
+        "----DSM-"
+      ],
+      [
+        "αὐτοῦ",
+        "αὐτός",
+        "----GSM-"
+      ],
+      [
+        "ἔνοχος",
+        "ἔνοχος",
+        "----NSM-"
+      ],
+      [
+        "ἔσται",
+        "εἰμί",
+        "3FMI-S--"
+      ],
+      [
+        "τῇ",
+        "ὁ",
+        "----DSF-"
+      ],
+      [
+        "κρίσει·",
+        "κρίσις",
+        "----DSF-"
+      ],
+      [
+        "ὃς",
+        "ὅς",
+        "----NSM-"
+      ],
+      [
+        "δ’",
+        "δέ",
+        "--------"
+      ],
+      [
+        "ἂν",
+        "ἄν",
+        "--------"
+      ],
+      [
+        "εἴπῃ",
+        "λέγω",
+        "3AAS-S--"
+      ],
+      [
+        "τῷ",
+        "ὁ",
+        "----DSM-"
+      ],
+      [
+        "ἀδελφῷ",
+        "ἀδελφός",
+        "----DSM-"
+      ],
+      [
+        "αὐτοῦ·",
+        "αὐτός",
+        "----GSM-"
+      ],
+      [
+        "Ῥακά,",
+        "ῥακά",
+        "----VSM-"
+      ],
+      [
+        "ἔνοχος",
+        "ἔνοχος",
+        "----NSM-"
+      ],
+      [
+        "ἔσται",
+        "εἰμί",
+        "3FMI-S--"
+      ],
+      [
+        "τῷ",
+        "ὁ",
+        "----DSN-"
+      ],
+      [
+        "συνεδρίῳ·",
+        "συνέδριον",
+        "----DSN-"
+      ],
+      [
+        "ὃς",
+        "ὅς",
+        "----NSM-"
+      ],
+      [
+        "δ’",
+        "δέ",
+        "--------"
+      ],
+      [
+        "ἂν",
+        "ἄν",
+        "--------"
+      ],
+      [
+        "εἴπῃ·",
+        "λέγω",
+        "3AAS-S--"
+      ],
+      [
+        "Μωρέ,",
+        "μωρός",
+        "----VSM-"
+      ],
+      [
+        "ἔνοχος",
+        "ἔνοχος",
+        "----NSM-"
+      ],
+      [
+        "ἔσται",
+        "εἰμί",
+        "3FMI-S--"
+      ],
+      [
+        "εἰς",
+        "εἰς",
+        "--------"
+      ],
+      [
+        "τὴν",
+        "ὁ",
+        "----ASF-"
+      ],
+      [
+        "γέενναν",
+        "γέεννα",
+        "----ASF-"
+      ],
+      [
+        "τοῦ",
+        "ὁ",
+        "----GSN-"
+      ],
+      [
+        "πυρός.",
+        "πῦρ",
+        "----GSN-"
+      ]
+    ],
+    "verses": {
+      "source": "ἐγὼ δὲ λέγω ὑμῖν ὅτι πᾶς ὁ ὀργιζόμενος τῷ ἀδελφῷ αὐτοῦ ἔνοχος ἔσται τῇ κρίσει· ὃς δ’ ἂν εἴπῃ τῷ ἀδελφῷ αὐτοῦ· Ῥακά, ἔνοχος ἔσται τῷ συνεδρίῳ· ὃς δ’ ἂν εἴπῃ· Μωρέ, ἔνοχος ἔσται εἰς τὴν γέενναν τοῦ πυρός.",
+      "VulgClementine": "Ego autem dico vobis: quia omnis qui irascitur fratri suo, reus erit judicio. Qui autem dixerit fratri suo, raca: reus erit concilio. Qui autem dixerit, fatue: reus erit gehennæ ignis.",
+      "Wycliffe": "But Y seie to you, that ech man that is wrooth to his brothir, schal be gilti to doom; and he that seith to his brother, Fy! schal be gilti to the counseil; but he that seith, Fool, schal be gilti to the fier of helle.",
+      "Tyndale": "But I say vnto you whosoever is angre with hys brother shalbe in daunger of iudgement. Whosoeuer sayeth vnto his brother Racha shalbe in dauger of a cousell. But whosoeuer sayeth thou fole shalbe in dauger of hell fyre.",
+      "Geneva1599": "But I say vnto you, whosoeuer is angry with his brother vnaduisedly, shalbe culpable of iudgment. And whosoeuer sayth vnto his brother, Raca, shalbe worthy to be punished by the Councill. And whosoeuer shall say, Foole, shalbe worthy to be punished with hell fire.",
+      "DRC": "But I say to you, that whosoever is angry with his brother, shall be in danger of the judgment. And whosoever shall say to his brother, Raca, shall be in danger of the council. And whosoever shall say, Thou fool, shall be in danger of hell fire.",
+      "KJV": "But I say unto you, That whosoever is angry with his brother without a cause shall be in danger of the judgment: and whosoever shall say to his brother, Raca, shall be in danger of the council: but whosoever shall say, Thou fool, shall be in danger of hell fire.",
+      "RV": "but I say unto you, that every one who is angry with his brother shall be in danger of the judgment; and whosoever shall say to his brother, Raca, shall be in danger of the council; and whosoever shall say, Thou fool, shall be in danger of the hell of fire.",
+      "ASV": "but I say unto you, that every one who is angry with his brother shall be in danger of the judgment; and whosoever shall say to his brother, Raca, shall be in danger of the council; and whosoever shall say, Thou fool, shall be in danger of the hell of fire.",
+      "WEB": "But I tell you that everyone who is angry with his brother without a cause will be in danger of the judgment. Whoever says to his brother, ‘Raca!’ will be in danger of the council. Whoever says, ‘You fool!’ will be in danger of the fire of Gehenna.",
+      "PorBLivre": "Porém eu vos digo que qualquer um que se irar contra seu irmão será réu do julgamento. E qualquer um que disser a seu irmão: “Idiota!” será réu do tribunal. E qualquer que lhe disser: “Louco!” será réu do fogo do inferno."
+    },
+    "context": {
+      "Wycliffe": [
+        "Ye han herd that it was seid to elde men, Thou schalt not slee; and he that sleeth, schal be gilti to doom.",
+        "Therfor if thou offrist thi yifte `at the auter, and ther thou bithenkist, that thi brothir hath sum what ayens thee,"
+      ],
+      "Tyndale": [
+        "Ye have herde howe it was sayd vnto the of ye olde tyme: Thou shalt not kyll. For whoso ever kylleth shall be in daunger of iudgemet.",
+        "Therfore whe thou offrest thy gifte at the altare and their remembrest that thy brother hath ought agaynst the:"
+      ],
+      "Geneva1599": [
+        "Ye haue heard that it was sayd vnto them of the olde time, Thou shalt not kill: for whosoeuer killeth shalbe culpable of iudgement.",
+        "If then thou bring thy gift to the altar, and there remembrest that thy brother hath ought against thee,"
+      ],
+      "DRC": [
+        "You have heard that it was said to them of old: Thou shalt not kill. And whosoever shall kill, shall be in danger of the judgment.",
+        "If therefore thou offer thy gift at the altar, and there thou remember that thy brother hath anything against thee;"
+      ],
+      "KJV": [
+        "Ye have heard that it was said by them of old time, Thou shalt not kill; and whosoever shall kill shall be in danger of the judgment:",
+        "Therefore if thou bring thy gift to the altar, and there rememberest that thy brother hath ought against thee;"
+      ],
+      "RV": [
+        "Ye have heard that it was said to them of old time, Thou shalt not kill; and whosoever shall kill shall be in danger of the judgment:",
+        "If therefore thou art offering thy gift at the altar, and there rememberest that thy brother hath aught against thee,"
+      ],
+      "ASV": [
+        "Ye have heard that it was said to them of old time, Thou shalt not kill; and whosoever shall kill shall be in danger of the judgment:",
+        "If therefore thou art offering thy gift at the altar, and there rememberest that thy brother hath aught against thee,"
+      ],
+      "WEB": [
+        "“You have heard that it was said to the ancient ones, ‘You shall not murder;’ and ‘Whoever murders will be in danger of the judgment.’",
+        "“If therefore you are offering your gift at the altar, and there remember that your brother has anything against you,"
+      ]
+    }
+  },
+  {
+    "id": "Ac2.27",
+    "concept": "hell",
+    "ref": {
+      "en": "Acts 2:27",
+      "pt": "Atos 2:27"
+    },
+    "lemma": "ᾅδης",
+    "roman": "Hades",
+    "strong": "G86",
+    "source": "SBLGNT",
+    "tokens": [
+      [
+        "ὅτι",
+        "ὅτι",
+        "--------"
+      ],
+      [
+        "οὐκ",
+        "οὐ",
+        "--------"
+      ],
+      [
+        "ἐγκαταλείψεις",
+        "ἐγκαταλείπω",
+        "2FAI-S--"
+      ],
+      [
+        "τὴν",
+        "ὁ",
+        "----ASF-"
+      ],
+      [
+        "ψυχήν",
+        "ψυχή",
+        "----ASF-"
+      ],
+      [
+        "μου",
+        "ἐγώ",
+        "----GS--"
+      ],
+      [
+        "εἰς",
+        "εἰς",
+        "--------"
+      ],
+      [
+        "ᾅδην,",
+        "ᾅδης",
+        "----ASM-"
+      ],
+      [
+        "οὐδὲ",
+        "οὐδέ",
+        "--------"
+      ],
+      [
+        "δώσεις",
+        "δίδωμι",
+        "2FAI-S--"
+      ],
+      [
+        "τὸν",
+        "ὁ",
+        "----ASM-"
+      ],
+      [
+        "ὅσιόν",
+        "ὅσιος",
+        "----ASM-"
+      ],
+      [
+        "σου",
+        "σύ",
+        "----GS--"
+      ],
+      [
+        "ἰδεῖν",
+        "ὁράω",
+        "-AAN----"
+      ],
+      [
+        "διαφθοράν.",
+        "διαφθορά",
+        "----ASF-"
+      ]
+    ],
+    "verses": {
+      "source": "ὅτι οὐκ ἐγκαταλείψεις τὴν ψυχήν μου εἰς ᾅδην, οὐδὲ δώσεις τὸν ὅσιόν σου ἰδεῖν διαφθοράν.",
+      "VulgClementine": "quoniam non derelinques animam meam in inferno, nec dabis sanctum tuum videre corruptionem.",
+      "Wycliffe": "For thou schalt not leeue my soule in helle, nethir thou schalt yiue thin hooli to se corrupcioun.",
+      "Tyndale": "because thou wilt not leve my soul in hell nether wilt suffre thyne holye to se corrupcio.",
+      "Geneva1599": "Because thou wilt not leaue my soule in graue, neither wilt suffer thine Holy one to see corruption.",
+      "DRC": "Because thou wilt not leave my soul in hell: nor suffer thy Holy One to see corruption.",
+      "KJV": "Because thou wilt not leave my soul in hell, neither wilt thou suffer thine Holy One to see corruption.",
+      "RV": "Because thou wilt not leave my soul in Hades, Neither wilt thou give thy Holy One to see corruption.",
+      "ASV": "Because thou wilt not leave my soul unto Hades, Neither wilt thou give thy Holy One to see corruption.",
+      "WEB": "because you will not leave my soul in Hades, neither will you allow your Holy One to see decay.",
+      "PorBLivre": "Pois tu não abandonarás minha alma no mundo dos mortos, nem entregarás a teu santo, para que veja corrupção."
+    },
+    "context": {
+      "Wycliffe": [
+        "For this thing myn herte ioiede, and my tunge made ful out ioye, and more ouere my fleisch schal reste in hope.",
+        "Thou hast maad knowun to me the weies of lijf, thou schalt fille me in myrthe with thi face."
+      ],
+      "Tyndale": [
+        "Therfore dyd my hert reioyce and my tonge was glad. Moreover also my flesshe shall rest in hope",
+        "Thou hast shewed me the wayes of lyfe and shalt make me full of ioye with thy countenaunce."
+      ],
+      "Geneva1599": [
+        "Therefore did mine heart reioyce, and my tongue was glad, and moreouer also my flesh shall rest in hope,",
+        "Thou hast shewed me the waies of life, and shalt make me full of ioy with thy countenance."
+      ],
+      "DRC": [
+        "For this my heart hath been glad, and my tongue hath rejoiced: moreover my flesh also shall rest in hope.",
+        "Thou hast made known to me the ways of life: thou shalt make me full of joy with thy countenance."
+      ],
+      "KJV": [
+        "Therefore did my heart rejoice, and my tongue was glad; moreover also my flesh shall rest in hope:",
+        "Thou hast made known to me the ways of life; thou shalt make me full of joy with thy countenance."
+      ],
+      "RV": [
+        "Therefore my heart was glad, and my tongue rejoiced; Moreover my flesh also shall dwell in hope:",
+        "Thou madest known unto me the ways of life; Thou shalt make me full of gladness with thy countenance."
+      ],
+      "ASV": [
+        "Therefore my heart was glad, and my tongue rejoiced; Moreover my flesh also shall dwell in hope:",
+        "Thou madest known unto me the ways of life; Thou shalt make me full of gladness with thy countenance."
+      ],
+      "WEB": [
+        "Therefore my heart was glad, and my tongue rejoiced. Moreover my flesh also will dwell in hope,",
+        "You made known to me the ways of life. You will make me full of gladness with your presence.’"
+      ]
+    }
+  },
+  {
+    "id": "Ps16.10",
+    "concept": "hell",
+    "ref": {
+      "en": "Psalm 16:10",
+      "pt": "Salmos 16:10"
+    },
+    "lemma": "שְׁאוֹל",
+    "roman": "Sheol",
+    "strong": "H7585",
+    "source": "WLC",
+    "tokens": [],
+    "verses": {
+      "source": "כִּ֤י ׀ לֹא־תַעֲזֹ֣ב נַפְשִׁ֣י לִשְׁא֑וֹל לֹֽא־תִתֵּ֥ן חֲ֝סִידְךָ֗ לִרְא֥וֹת שָֽׁחַת׃",
+      "VulgClementine": "Quoniam non derelinques animam meam in inferno, nec dabis sanctum tuum videre corruptionem.",
+      "Wycliffe": "For thou schalt not forsake my soule in helle; nether thou schalt yyue thin hooli to se corrupcioun.",
+      "Tyndale": "",
+      "Geneva1599": "For thou wilt not leaue my soule in the graue: neither wilt thou suffer thine holy one to see corruption.",
+      "DRC": "Because thou wilt not leave my soul in hell; nor wilt thou give thy holy one to see corruption.",
+      "KJV": "For thou wilt not leave my soul in hell; neither wilt thou suffer thine Holy One to see corruption.",
+      "RV": "For thou wilt not leave my soul to Sheol; neither wilt thou suffer thine holy one to see corruption.",
+      "ASV": "For thou wilt not leave my soul to Sheol; Neither wilt thou suffer thy holy one to see corruption.",
+      "WEB": "For you will not leave my soul in Sheol, neither will you allow your holy one to see corruption.",
+      "PorBLivre": "Porque tu não deixarás a minha alma no mundo dos mortos, nem permitirás que teu Santo veja corrupção."
+    },
+    "context": {
+      "Wycliffe": [
+        "For this thing myn herte was glad, and my tunge ioyede fulli; ferthermore and my fleisch schal reste in hope.",
+        "Thou hast maad knowun to me the weies of lijf; thou schalt fille me of gladnesse with thi cheer; delityngis ben in thi riythalf `til in to the ende."
+      ],
+      "Geneva1599": [
+        "Wherefore mine heart is glad and my tongue reioyceth: my flesh also doeth rest in hope.",
+        "Thou wilt shew me the path of life: in thy presence is the fulnesse of ioy: and at thy right hand there are pleasures for euermore."
+      ],
+      "DRC": [
+        "Therefore my heart hath been glad, and my tongue hath rejoiced: moreover, my flesh also shall rest in hope.",
+        "Thou hast made known to me the ways of life, thou shalt fill me with joy with thy countenance: at thy right hand are delights even to the end."
+      ],
+      "KJV": [
+        "Therefore my heart is glad, and my glory rejoiceth: my flesh also shall rest in hope.",
+        "Thou wilt shew me the path of life: in thy presence is fulness of joy; at thy right hand there are pleasures for evermore."
+      ],
+      "RV": [
+        "Therefore my heart is glad, and my glory rejoiceth: my flesh also shall dwell in safety.",
+        "Thou wilt shew me the path of life: in thy presence is fulness of joy; in thy right hand there are pleasures for evermore."
+      ],
+      "ASV": [
+        "Therefore my heart is glad, and my glory rejoiceth: My flesh also shall dwell in safety.",
+        "Thou wilt show me the path of life: In thy presence is fulness of joy; In thy right hand there are pleasures for evermore."
+      ],
+      "WEB": [
+        "Therefore my heart is glad, and my tongue rejoices. My body shall also dwell in safety.",
+        "You will show me the path of life. In your presence is fullness of joy. In your right hand there are pleasures forever more."
+      ]
+    }
+  },
+  {
+    "id": "Mt3.2",
+    "concept": "metanoia",
+    "ref": {
+      "en": "Matthew 3:2",
+      "pt": "Mateus 3:2"
+    },
+    "lemma": "μετανοέω",
+    "roman": "Metanoeō",
+    "strong": "G3340",
+    "source": "SBLGNT",
+    "tokens": [
+      [
+        "καὶ",
+        "καί",
+        "--------"
+      ],
+      [
+        "λέγων·",
+        "λέγω",
+        "-PAPNSM-"
+      ],
+      [
+        "Μετανοεῖτε,",
+        "μετανοέω",
+        "2PAD-P--"
+      ],
+      [
+        "ἤγγικεν",
+        "ἐγγίζω",
+        "3XAI-S--"
+      ],
+      [
+        "γὰρ",
+        "γάρ",
+        "--------"
+      ],
+      [
+        "ἡ",
+        "ὁ",
+        "----NSF-"
+      ],
+      [
+        "βασιλεία",
+        "βασιλεία",
+        "----NSF-"
+      ],
+      [
+        "τῶν",
+        "ὁ",
+        "----GPM-"
+      ],
+      [
+        "οὐρανῶν.",
+        "οὐρανός",
+        "----GPM-"
+      ]
+    ],
+    "verses": {
+      "source": "καὶ λέγων· Μετανοεῖτε, ἤγγικεν γὰρ ἡ βασιλεία τῶν οὐρανῶν.",
+      "VulgClementine": "et dicens: Pœnitentiam agite: appropinquavit enim regnum cælorum.",
+      "Wycliffe": "and seide, Do ye penaunce, for the kyngdom of heuenes shal neiye.",
+      "Tyndale": "saynge; Repet the kyngdome of heue is at honde.",
+      "Geneva1599": "And said, Repent: for the kingdome of heauen is at hand.",
+      "DRC": "And saying: Do penance: for the kingdom of heaven is at hand.",
+      "KJV": "And saying, Repent ye: for the kingdom of heaven is at hand.",
+      "RV": "saying, Repent ye; for the kingdom of heaven is at hand.",
+      "ASV": "Repent ye; for the kingdom of heaven is at hand.",
+      "WEB": "“Repent, for the Kingdom of Heaven is at hand!”",
+      "PorBLivre": "E dizendo: Arrependei-vos, porque perto está o Reino dos céus."
+    },
+    "context": {
+      "Wycliffe": [
+        "In tho daies Joon Baptist cam, and prechide in the desert of Judee,",
+        "For this is he, of whom it is seid bi Ysaie, the prophete, seyinge, A vois of a crier in desert, Make ye redi the weies of the Lord; make ye riyt the pathis of hym."
+      ],
+      "Tyndale": [
+        "In those dayes Ihon the Baptyst came and preached in the wildernes of Iury",
+        "This is he of whom it is spoken by the Prophet Esay which sayeth: The voyce of a cryer in wyldernes prepare the Lordes waye and make hys pathes strayght."
+      ],
+      "Geneva1599": [
+        "And in those dayes, Iohn the Baptist came and preached in the wildernes of Iudea,",
+        "For this is he of whome it is spoken by the Prophet Esaias, saying, The voyce of him that crieth in the wildernes, Prepare ye the way of the Lord: make his pathes straight."
+      ],
+      "DRC": [
+        "And in those days cometh John the Baptist preaching in the desert of Judea.",
+        "For this is he that was spoken of by Isaias the prophet, saying: A voice of one crying in the desert, Prepare ye the way of the Lord, make straight his paths."
+      ],
+      "KJV": [
+        "In those days came John the Baptist, preaching in the wilderness of Judea,",
+        "For this is he that was spoken of by the prophet Esaias, saying, The voice of one crying in the wilderness, Prepare ye the way of the Lord, make his paths straight."
+      ],
+      "RV": [
+        "And in those days cometh John the Baptist, preaching in the wilderness of Judaea,",
+        "For this is he that was spoken of by Isaiah the prophet, saying, The voice of one crying in the wilderness, Make ye ready the way of the Lord, Make his paths straight."
+      ],
+      "ASV": [
+        "And in those days cometh John the Baptist, preaching in the wilderness of Judæa, saying,",
+        "For this is he that was spoken of through Isaiah the prophet, saying, The voice of one crying in the wilderness, Make ye ready the way of the Lord, Make his paths straight."
+      ],
+      "WEB": [
+        "In those days, John the Baptizer came, preaching in the wilderness of Judea, saying,",
+        "For this is he who was spoken of by Isaiah the prophet, saying, “The voice of one crying in the wilderness, make the way of the Lord ready! Make his paths straight!”"
+      ]
+    }
+  },
+  {
+    "id": "Mt3.8",
+    "concept": "metanoia",
+    "ref": {
+      "en": "Matthew 3:8",
+      "pt": "Mateus 3:8"
+    },
+    "lemma": "μετάνοια",
+    "roman": "Metanoia",
+    "strong": "G3341",
+    "source": "SBLGNT",
+    "tokens": [
+      [
+        "ποιήσατε",
+        "ποιέω",
+        "2AAD-P--"
+      ],
+      [
+        "οὖν",
+        "οὖν",
+        "--------"
+      ],
+      [
+        "καρπὸν",
+        "καρπός",
+        "----ASM-"
+      ],
+      [
+        "ἄξιον",
+        "ἄξιος",
+        "----ASM-"
+      ],
+      [
+        "τῆς",
+        "ὁ",
+        "----GSF-"
+      ],
+      [
+        "μετανοίας",
+        "μετάνοια",
+        "----GSF-"
+      ]
+    ],
+    "verses": {
+      "source": "ποιήσατε οὖν καρπὸν ἄξιον τῆς μετανοίας",
+      "VulgClementine": "Facite ergo fructum dignum pœnitentiæ.",
+      "Wycliffe": "Therfor do ye worthi fruyte of penaunce,",
+      "Tyndale": "Brynge forth therfore the frutes belongynge to repentauce.",
+      "Geneva1599": "Bring foorth therefore fruite worthy amendment of life.",
+      "DRC": "Bring forth therefore fruit worthy of penance.",
+      "KJV": "Bring forth therefore fruits meet for repentance:",
+      "RV": "Bring forth therefore fruit worthy of repentance:",
+      "ASV": "Bring forth therefore fruit worthy of repentance:",
+      "WEB": "Therefore produce fruit worthy of repentance!",
+      "PorBLivre": "Dai, pois, fruto condizente com o arrependimento."
+    },
+    "context": {
+      "Wycliffe": [
+        "But he siy manye of the Farysees and of Saduceis comynge to his baptym, and seide to hem, Generaciouns of eddris, who shewide to you to fle fro the wraththe that is to come?",
+        "and nyle ye seie with ynne you, We han Abraham to fadir; for Y seie to you, that God is myyti to reise vp of these stoones the sones of Abraham."
+      ],
+      "Tyndale": [
+        "When he sawe many of ye Pharises and of ye Saduces come to hys baptim he sayde vnto the: O generacio of vipers who hath taught you to fle fro the vengeauce to come?",
+        "And se that ye ons thynke not to saye in your selues we haue Abraham to oure father. For I saye vnto you that God is able of these stones to rayse vp chyldern vnto Abraha."
+      ],
+      "Geneva1599": [
+        "Now when he sawe many of the Pharises, and of the Sadduces come to his baptisme, he said vnto them, O generations of vipers, who hath forewarned you to flee from the anger to come?",
+        "And thinke not to say with your selues, We haue Abraham to our father: for I say vnto you, that God is able euen of these stones to raise vp children vnto Abraham."
+      ],
+      "DRC": [
+        "And seeing many of the Pharisees and Sadducees coming to his baptism, he said to them: Ye brood of vipers, who hath shewed you to flee from the wrath to come?",
+        "And think not to say within yourselves, We have Abraham for our father. For I tell you that God is able of these stones to raise up children to Abraham."
+      ],
+      "KJV": [
+        "But when he saw many of the Pharisees and Sadducees come to his baptism, he said unto them, O generation of vipers, who hath warned you to flee from the wrath to come?",
+        "And think not to say within yourselves, We have Abraham to our father: for I say unto you, that God is able of these stones to raise up children unto Abraham."
+      ],
+      "RV": [
+        "But when he saw many of the Pharisees and Sadducees coming to his baptism, he said unto them, Ye offspring of vipers, who warned you to flee from the wrath to come?",
+        "and think not to say within yourselves, We have Abraham to our father: for I say unto you, that God is able of these stones to raise up children unto Abraham."
+      ],
+      "ASV": [
+        "But when he saw many of the Pharisees and Sadducees coming to his baptism, he said unto them, Ye offspring of vipers, who warned you to flee from the wrath to come?",
+        "and think not to say within yourselves, We have Abraham to our father: for I say unto you, that God is able of these stones to raise up children unto Abraham."
+      ],
+      "WEB": [
+        "But when he saw many of the Pharisees and Sadducees coming for his baptism, he said to them, “You offspring of vipers, who warned you to flee from the wrath to come?",
+        "Don’t think to yourselves, ‘We have Abraham for our father,’ for I tell you that God is able to raise up children to Abraham from these stones."
+      ]
+    }
+  },
+  {
+    "id": "Ro3.22",
+    "concept": "pistis",
+    "ref": {
+      "en": "Romans 3:22",
+      "pt": "Romanos 3:22"
+    },
+    "lemma": "πίστις",
+    "roman": "Pistis",
+    "strong": "G4102",
+    "source": "SBLGNT",
+    "tokens": [
+      [
+        "δικαιοσύνη",
+        "δικαιοσύνη",
+        "----NSF-"
+      ],
+      [
+        "δὲ",
+        "δέ",
+        "--------"
+      ],
+      [
+        "θεοῦ",
+        "θεός",
+        "----GSM-"
+      ],
+      [
+        "διὰ",
+        "διά",
+        "--------"
+      ],
+      [
+        "πίστεως",
+        "πίστις",
+        "----GSF-"
+      ],
+      [
+        "Ἰησοῦ",
+        "Ἰησοῦς",
+        "----GSM-"
+      ],
+      [
+        "Χριστοῦ,",
+        "Χριστός",
+        "----GSM-"
+      ],
+      [
+        "εἰς",
+        "εἰς",
+        "--------"
+      ],
+      [
+        "πάντας",
+        "πᾶς",
+        "----APM-"
+      ],
+      [
+        "τοὺς",
+        "ὁ",
+        "----APM-"
+      ],
+      [
+        "πιστεύοντας,",
+        "πιστεύω",
+        "-PAPAPM-"
+      ],
+      [
+        "οὐ",
+        "οὐ",
+        "--------"
+      ],
+      [
+        "γάρ",
+        "γάρ",
+        "--------"
+      ],
+      [
+        "ἐστιν",
+        "εἰμί",
+        "3PAI-S--"
+      ],
+      [
+        "διαστολή.",
+        "διαστολή",
+        "----NSF-"
+      ]
+    ],
+    "verses": {
+      "source": "δικαιοσύνη δὲ θεοῦ διὰ πίστεως Ἰησοῦ Χριστοῦ, εἰς πάντας τοὺς πιστεύοντας, οὐ γάρ ἐστιν διαστολή.",
+      "VulgClementine": "Justitia autem Dei per fidem Jesu Christi in omnes et super omnes qui credunt in eum: non enim est distinctio:",
+      "Wycliffe": "And the riytwisnesse of God is bi the feith of Jhesu Crist in to alle men and on alle men that bileuen in hym; for ther is no departyng.",
+      "Tyndale": "The rightewesnes no dout which is good before God cometh by ye fayth of Iesus Christ vnto all and vpon all that beleve.Ther is no differece:",
+      "Geneva1599": "To wit, the righteousnesse of God by the faith of Iesus Christ, vnto all, and vpon all that beleeue.",
+      "DRC": "Even the justice of God, by faith of Jesus Christ, unto all, and upon all them that believe in him: for there is no distinction.",
+      "KJV": "Even the righteousness of God which is by faith of Jesus Christ unto all and upon all them that believe: for there is no difference:",
+      "RV": "even the righteousness of God through faith in Jesus Christ unto all them that believe; for there is no distinction;",
+      "ASV": "even the righteousness of God through faith in Jesus Christ unto all them that believe; for there is no distinction;",
+      "WEB": "even the righteousness of God through faith in Jesus Christ to all and on all those who believe. For there is no distinction,",
+      "PorBLivre": "isto é, a justiça de Deus por meio da fé em Jesus Cristo, para todos os que creem; pois não há diferença;"
+    },
+    "context": {
+      "Wycliffe": [
+        "But now with outen the lawe the riytwisnesse of God is schewid, that is witnessid of the lawe and the profetis.",
+        "For alle men synneden, and han nede to the glorie of God;"
+      ],
+      "Tyndale": [
+        "Now verely is ye rigtewesnes that cometh of God declared without the fulfillinge of ye lawe havinge witnes yet of ye lawe and of the Prophetes.",
+        "for all have synned and lacke the prayse yt is of valoure before God:"
+      ],
+      "Geneva1599": [
+        "But nowe is the righteousnesse, of God made manifest without the Lawe, hauing witnes of the Lawe and of the Prophets,",
+        "For there is no difference: for all haue sinned, and are depriued of the glorie of God,"
+      ],
+      "DRC": [
+        "But now, without the law, the justice of God is made manifest, being witnessed by the law and the prophets.",
+        "For all have sinned and do need the glory of God."
+      ],
+      "KJV": [
+        "But now the righteousness of God without the law is manifested, being witnessed by the law and the prophets;",
+        "For all have sinned, and come short of the glory of God;"
+      ],
+      "RV": [
+        "But now apart from the law a righteousness of God hath been manifested, being witnessed by the law and the prophets;",
+        "for all have sinned, and fall short of the glory of God;"
+      ],
+      "ASV": [
+        "But now apart from the law a righteousness of God hath been manifested, being witnessed by the law and the prophets;",
+        "for all have sinned, and fall short of the glory of God;"
+      ],
+      "WEB": [
+        "But now apart from the law, a righteousness of God has been revealed, being testified by the law and the prophets;",
+        "for all have sinned, and fall short of the glory of God;"
+      ]
+    }
+  },
+  {
+    "id": "Ga2.16",
+    "concept": "pistis",
+    "ref": {
+      "en": "Galatians 2:16",
+      "pt": "Gálatas 2:16"
+    },
+    "lemma": "πίστις",
+    "roman": "Pistis",
+    "strong": "G4102",
+    "source": "SBLGNT",
+    "tokens": [
+      [
+        "εἰδότες",
+        "οἶδα",
+        "-XAPNPM-"
+      ],
+      [
+        "δὲ",
+        "δέ",
+        "--------"
+      ],
+      [
+        "ὅτι",
+        "ὅτι",
+        "--------"
+      ],
+      [
+        "οὐ",
+        "οὐ",
+        "--------"
+      ],
+      [
+        "δικαιοῦται",
+        "δικαιόω",
+        "3PPI-S--"
+      ],
+      [
+        "ἄνθρωπος",
+        "ἄνθρωπος",
+        "----NSM-"
+      ],
+      [
+        "ἐξ",
+        "ἐκ",
+        "--------"
+      ],
+      [
+        "ἔργων",
+        "ἔργον",
+        "----GPN-"
+      ],
+      [
+        "νόμου",
+        "νόμος",
+        "----GSM-"
+      ],
+      [
+        "ἐὰν",
+        "ἐάν",
+        "--------"
+      ],
+      [
+        "μὴ",
+        "μή",
+        "--------"
+      ],
+      [
+        "διὰ",
+        "διά",
+        "--------"
+      ],
+      [
+        "πίστεως",
+        "πίστις",
+        "----GSF-"
+      ],
+      [
+        "Ἰησοῦ",
+        "Ἰησοῦς",
+        "----GSM-"
+      ],
+      [
+        "Χριστοῦ,",
+        "Χριστός",
+        "----GSM-"
+      ],
+      [
+        "καὶ",
+        "καί",
+        "--------"
+      ],
+      [
+        "ἡμεῖς",
+        "ἐγώ",
+        "----NP--"
+      ],
+      [
+        "εἰς",
+        "εἰς",
+        "--------"
+      ],
+      [
+        "Χριστὸν",
+        "Χριστός",
+        "----ASM-"
+      ],
+      [
+        "Ἰησοῦν",
+        "Ἰησοῦς",
+        "----ASM-"
+      ],
+      [
+        "ἐπιστεύσαμεν,",
+        "πιστεύω",
+        "1AAI-P--"
+      ],
+      [
+        "ἵνα",
+        "ἵνα",
+        "--------"
+      ],
+      [
+        "δικαιωθῶμεν",
+        "δικαιόω",
+        "1APS-P--"
+      ],
+      [
+        "ἐκ",
+        "ἐκ",
+        "--------"
+      ],
+      [
+        "πίστεως",
+        "πίστις",
+        "----GSF-"
+      ],
+      [
+        "Χριστοῦ",
+        "Χριστός",
+        "----GSM-"
+      ],
+      [
+        "καὶ",
+        "καί",
+        "--------"
+      ],
+      [
+        "οὐκ",
+        "οὐ",
+        "--------"
+      ],
+      [
+        "ἐξ",
+        "ἐκ",
+        "--------"
+      ],
+      [
+        "ἔργων",
+        "ἔργον",
+        "----GPN-"
+      ],
+      [
+        "νόμου,",
+        "νόμος",
+        "----GSM-"
+      ],
+      [
+        "ὅτι",
+        "ὅτι",
+        "--------"
+      ],
+      [
+        "ἐξ",
+        "ἐκ",
+        "--------"
+      ],
+      [
+        "ἔργων",
+        "ἔργον",
+        "----GPN-"
+      ],
+      [
+        "νόμου",
+        "νόμος",
+        "----GSM-"
+      ],
+      [
+        "οὐ",
+        "οὐ",
+        "--------"
+      ],
+      [
+        "δικαιωθήσεται",
+        "δικαιόω",
+        "3FPI-S--"
+      ],
+      [
+        "πᾶσα",
+        "πᾶς",
+        "----NSF-"
+      ],
+      [
+        "σάρξ.",
+        "σάρξ",
+        "----NSF-"
+      ]
+    ],
+    "verses": {
+      "source": "εἰδότες δὲ ὅτι οὐ δικαιοῦται ἄνθρωπος ἐξ ἔργων νόμου ἐὰν μὴ διὰ πίστεως Ἰησοῦ Χριστοῦ, καὶ ἡμεῖς εἰς Χριστὸν Ἰησοῦν ἐπιστεύσαμεν, ἵνα δικαιωθῶμεν ἐκ πίστεως Χριστοῦ καὶ οὐκ ἐξ ἔργων νόμου, ὅτι ἐξ ἔργων νόμου οὐ δικαιωθήσεται πᾶσα σάρξ.",
+      "VulgClementine": "Scientes autem quod non justificatur homo ex operibus legis, nisi per fidem Jesu Christi: et nos in Christo Jesu credimus, ut justificemur ex fide Christi, et non ex operibus legis: propter quod ex operibus legis non justificabitur omnis caro.",
+      "Wycliffe": "knowen that a man is not iustified of the werkis of lawe, but bi the feith of Jhesu Crist; and we bileuen in Jhesu Crist, that we ben iustified of the feith of Crist, and not of the werkis of lawe. Wherfor of the werkis of lawe ech fleisch schal not be iustified.",
+      "Tyndale": "",
+      "Geneva1599": "Knowe that a man is not iustified by the works of the Law, but by ye faith of Iesus Christ, euen we, I say, haue beleeued in Iesus Christ, that we might be iustified by the faith of Christ, and not by the workes of the Lawe, because that by the workes of the Lawe, no flesh shalbe iustified.",
+      "DRC": "But knowing that man is not justified by the works of the law, but by the faith of Jesus Christ, we also believe in Christ Jesus, that we may be justified by the faith of Christ and not by the works of the law: because by the works of the law no flesh shall be justified.",
+      "KJV": "Knowing that a man is not justified by the works of the law, but by the faith of Jesus Christ, even we have believed in Jesus Christ, that we might be justified by the faith of Christ, and not by the works of the law: for by the works of the law shall no flesh be justified.",
+      "RV": "yet knowing that a man is not justified by the works of the law, save through faith in Jesus Christ, even we believed on Christ Jesus, that we might be justified by faith in Christ, and not by the works of the law: because by the works of the law shall no flesh be justified.",
+      "ASV": "yet knowing that a man is not justified by the works of the law but through faith in Jesus Christ, even we believed on Christ Jesus, that we might be justified by faith in Christ, and not by the works of the law: because by the works of the law shall no flesh be justified.",
+      "WEB": "yet knowing that a man is not justified by the works of the law but through faith in Jesus Christ, even we believed in Christ Jesus, that we might be justified by faith in Christ and not by the works of the law, because no flesh will be justified by the works of the law.",
+      "PorBLivre": "sabemos que o ser humano não é justificado pelas obras da Lei, mas sim pela fé em Cristo Jesus. Também nós temos crido em Cristo Jesus, para que fôssemos justificados pela fé em Cristo, e não pelas obras da Lei; pois ninguém se justificará pelas obras da Lei."
+    },
+    "context": {
+      "Wycliffe": [
+        "We Jewis of kynde, and not synful men of the hethene,",
+        "And if we sechen to be iustified in Crist, we oure silf ben foundun synful men, whether Crist be mynystre of synne?"
+      ],
+      "Geneva1599": [
+        "We which are Iewes by nature, and not sinners of the Gentiles,",
+        "If then while we seeke to be made righteous by Christ, we our selues are found sinners, is Christ therefore the minister of sinne? God forbid."
+      ],
+      "DRC": [
+        "We by nature are Jews: and not of the Gentiles, sinners.",
+        "But if, while we seek to be justified in Christ, we ourselves also are found sinners, is Christ then the minister of sin? God forbid!"
+      ],
+      "KJV": [
+        "We who are Jews by nature, and not sinners of the Gentiles,",
+        "But if, while we seek to be justified by Christ, we ourselves also are found sinners, is therefore Christ the minister of sin? God forbid."
+      ],
+      "RV": [
+        "We being Jews by nature, and not sinners of the Gentiles,",
+        "But if, while we sought to be justified in Christ, we ourselves also were found sinners, is Christ a minister of sin? God forbid."
+      ],
+      "ASV": [
+        "We being Jews by nature, and not sinners of the Gentiles,",
+        "But if, while we sought to be justified in Christ, we ourselves also were found sinners, is Christ a minister of sin? God forbid."
+      ],
+      "WEB": [
+        "“We, being Jews by nature and not Gentile sinners,",
+        "But if while we sought to be justified in Christ, we ourselves also were found sinners, is Christ a servant of sin? Certainly not!"
+      ]
+    }
+  },
+  {
+    "id": "Jn1.29",
+    "concept": "hamartia",
+    "ref": {
+      "en": "John 1:29",
+      "pt": "João 1:29"
+    },
+    "lemma": "ἁμαρτία",
+    "roman": "Hamartia",
+    "strong": "G266",
+    "source": "SBLGNT",
+    "tokens": [
+      [
+        "Τῇ",
+        "ὁ",
+        "----DSF-"
+      ],
+      [
+        "ἐπαύριον",
+        "ἐπαύριον",
+        "--------"
+      ],
+      [
+        "βλέπει",
+        "βλέπω",
+        "3PAI-S--"
+      ],
+      [
+        "τὸν",
+        "ὁ",
+        "----ASM-"
+      ],
+      [
+        "Ἰησοῦν",
+        "Ἰησοῦς",
+        "----ASM-"
+      ],
+      [
+        "ἐρχόμενον",
+        "ἔρχομαι",
+        "-PMPASM-"
+      ],
+      [
+        "πρὸς",
+        "πρός",
+        "--------"
+      ],
+      [
+        "αὐτόν,",
+        "αὐτός",
+        "----ASM-"
+      ],
+      [
+        "καὶ",
+        "καί",
+        "--------"
+      ],
+      [
+        "λέγει·",
+        "λέγω",
+        "3PAI-S--"
+      ],
+      [
+        "Ἴδε",
+        "ἴδε",
+        "--------"
+      ],
+      [
+        "ὁ",
+        "ὁ",
+        "----NSM-"
+      ],
+      [
+        "ἀμνὸς",
+        "ἀμνός",
+        "----NSM-"
+      ],
+      [
+        "τοῦ",
+        "ὁ",
+        "----GSM-"
+      ],
+      [
+        "θεοῦ",
+        "θεός",
+        "----GSM-"
+      ],
+      [
+        "ὁ",
+        "ὁ",
+        "----NSM-"
+      ],
+      [
+        "αἴρων",
+        "αἴρω",
+        "-PAPNSM-"
+      ],
+      [
+        "τὴν",
+        "ὁ",
+        "----ASF-"
+      ],
+      [
+        "ἁμαρτίαν",
+        "ἁμαρτία",
+        "----ASF-"
+      ],
+      [
+        "τοῦ",
+        "ὁ",
+        "----GSM-"
+      ],
+      [
+        "κόσμου.",
+        "κόσμος",
+        "----GSM-"
+      ]
+    ],
+    "verses": {
+      "source": "Τῇ ἐπαύριον βλέπει τὸν Ἰησοῦν ἐρχόμενον πρὸς αὐτόν, καὶ λέγει· Ἴδε ὁ ἀμνὸς τοῦ θεοῦ ὁ αἴρων τὴν ἁμαρτίαν τοῦ κόσμου.",
+      "VulgClementine": "Altera die vidit Joannes Jesum venientem ad se, et ait: Ecce agnus Dei, ecce qui tollit peccatum mundi.",
+      "Wycliffe": "Anothir day Joon say Jhesu comynge to hym, and he seide, Lo! the lomb of God; lo! he that doith awei the synnes of the world.",
+      "Tyndale": "The nexte daye Iohn sawe Iesus commyge vnto him and sayde: beholde the lambe of God which taketh awaye the synne of the worlde.",
+      "Geneva1599": "The next day Iohn, seeth Iesus comming vnto him, and saith, Beholde that Lambe of God, which taketh away the sinne of the world.",
+      "DRC": "The next day, John saw Jesus coming to him; and he saith: Behold the Lamb of God. Behold him who taketh away the sin of the world.",
+      "KJV": "The next day John seeth Jesus coming unto him, and saith, Behold the Lamb of God, which taketh away the sin of the world.",
+      "RV": "On the morrow he seeth Jesus coming unto him, and saith, Behold, the Lamb of God, which taketh away the sin of the world!",
+      "ASV": "On the morrow he seeth Jesus coming unto him, and saith, Behold, the Lamb of God, that taketh away the sin of the world!",
+      "WEB": "The next day, he saw Jesus coming to him, and said, “Behold, the Lamb of God, who takes away the sin of the world!",
+      "PorBLivre": "O dia seguinte viu João a Jesus vir a ele, e disse: Eis o Cordeiro de Deus, que tira o pecado do mundo."
+    },
+    "context": {
+      "Wycliffe": [
+        "These thingis weren don in Bethanye biyende Jordan, where Joon was baptisyng.",
+        "This is he, that Y seide of, Aftir me is comun a man, which was maad bifor me; for he was rather than Y."
+      ],
+      "Tyndale": [
+        "These thinges were done in Bethabara beyonde Iordan where Iohn dyd baptyse.",
+        "This is he of whom I sayde. After me cometh a man which was before me for he was yer then I"
+      ],
+      "Geneva1599": [
+        "These things were done in Bethabara beyond Iordan, where Iohn did baptize.",
+        "This is he of whom I saide, After me commeth a man, which was before me: for he was better then I."
+      ],
+      "DRC": [
+        "These things were done in Bethania, beyond the Jordan, where John was baptizing.",
+        "This is he of whom I said: After me there cometh a man, who is preferred before me: because he was before me."
+      ],
+      "KJV": [
+        "These things were done in Bethabara beyond Jordan, where John was baptizing.",
+        "This is he of whom I said, After me cometh a man which is preferred before me: for he was before me."
+      ],
+      "RV": [
+        "These things were done in Bethany beyond Jordan, where John was baptizing.",
+        "This is he of whom I said, After me cometh a man which is become before me: for he was before me."
+      ],
+      "ASV": [
+        "These things were done in Bethany beyond the Jordan, where John was baptizing.",
+        "This is he of whom I said, After me cometh a man who is become before me: for he was before me."
+      ],
+      "WEB": [
+        "These things were done in Bethany beyond the Jordan, where John was baptizing.",
+        "This is he of whom I said, ‘After me comes a man who is preferred before me, for he was before me.’"
+      ]
+    }
+  },
+  {
+    "id": "Ro6.23",
+    "concept": "hamartia",
+    "ref": {
+      "en": "Romans 6:23",
+      "pt": "Romanos 6:23"
+    },
+    "lemma": "ἁμαρτία",
+    "roman": "Hamartia",
+    "strong": "G266",
+    "source": "SBLGNT",
+    "tokens": [
+      [
+        "τὰ",
+        "ὁ",
+        "----NPN-"
+      ],
+      [
+        "γὰρ",
+        "γάρ",
+        "--------"
+      ],
+      [
+        "ὀψώνια",
+        "ὀψώνιον",
+        "----NPN-"
+      ],
+      [
+        "τῆς",
+        "ὁ",
+        "----GSF-"
+      ],
+      [
+        "ἁμαρτίας",
+        "ἁμαρτία",
+        "----GSF-"
+      ],
+      [
+        "θάνατος,",
+        "θάνατος",
+        "----NSM-"
+      ],
+      [
+        "τὸ",
+        "ὁ",
+        "----NSN-"
+      ],
+      [
+        "δὲ",
+        "δέ",
+        "--------"
+      ],
+      [
+        "χάρισμα",
+        "χάρισμα",
+        "----NSN-"
+      ],
+      [
+        "τοῦ",
+        "ὁ",
+        "----GSM-"
+      ],
+      [
+        "θεοῦ",
+        "θεός",
+        "----GSM-"
+      ],
+      [
+        "ζωὴ",
+        "ζωή",
+        "----NSF-"
+      ],
+      [
+        "αἰώνιος",
+        "αἰώνιος",
+        "----NSF-"
+      ],
+      [
+        "ἐν",
+        "ἐν",
+        "--------"
+      ],
+      [
+        "Χριστῷ",
+        "Χριστός",
+        "----DSM-"
+      ],
+      [
+        "Ἰησοῦ",
+        "Ἰησοῦς",
+        "----DSM-"
+      ],
+      [
+        "τῷ",
+        "ὁ",
+        "----DSM-"
+      ],
+      [
+        "κυρίῳ",
+        "κύριος",
+        "----DSM-"
+      ],
+      [
+        "ἡμῶν.",
+        "ἐγώ",
+        "----GP--"
+      ]
+    ],
+    "verses": {
+      "source": "τὰ γὰρ ὀψώνια τῆς ἁμαρτίας θάνατος, τὸ δὲ χάρισμα τοῦ θεοῦ ζωὴ αἰώνιος ἐν Χριστῷ Ἰησοῦ τῷ κυρίῳ ἡμῶν.",
+      "VulgClementine": "Stipendia enim peccati, mors. Gratia autem Dei, vita æterna, in Christo Jesu Domino nostro.",
+      "Wycliffe": "For the wagis of synne is deth; the grace of God is euerlastynge lijf in Crist Jhesu our Lord.",
+      "Tyndale": "For the rewarde of synne is deeth: but eternall lyfe is the gyfte of God thorow Iesus Christ oure Lorde.",
+      "Geneva1599": "For the wages of sinne is death: but the gift of God is eternall life, through Iesus Christ our Lord.",
+      "DRC": "For the wages of sin is death. But the grace of God, life everlasting in Christ Jesus our Lord.",
+      "KJV": "For the wages of sin is death; but the gift of God is eternal life through Jesus Christ our Lord.",
+      "RV": "For the wages of sin is death; but the free gift of God is eternal life in Christ Jesus our Lord.",
+      "ASV": "For the wages of sin is death; but the free gift of God is eternal life in Christ Jesus our Lord.",
+      "WEB": "For the wages of sin is death, but the free gift of God is eternal life in Christ Jesus our Lord.",
+      "PorBLivre": "porque o salário do pecado é a morte, mas o dom gratuito de Deus é a vida eterna em Cristo Jesus nosso Senhor."
+    },
+    "context": {
+      "Wycliffe": [
+        "But now ye delyuered fro synne, and maad seruauntis to God, han your fruyt in to holinesse, and the ende euerlastinge lijf.",
+        ""
+      ],
+      "Tyndale": [
+        "But now are ye delivered from synne and made the servauntes of God and have youre frute that ye shuld be sanctifyed and the ende everlastinge lyfe.",
+        ""
+      ],
+      "Geneva1599": [
+        "But now being freed from sinne, and made seruants vnto God, ye haue your fruit in holines, and the end, euerlasting life.",
+        ""
+      ],
+      "DRC": [
+        "But now being made free from sin and become servants to God, you have your fruit unto sanctification, and the end life everlasting.",
+        ""
+      ],
+      "KJV": [
+        "But now being made free from sin, and become servants to God, ye have your fruit unto holiness, and the end everlasting life.",
+        ""
+      ],
+      "RV": [
+        "But now being made free from sin, and become servants to God, ye have your fruit unto sanctification, and the end eternal life.",
+        ""
+      ],
+      "ASV": [
+        "But now being made free from sin and become servants to God, ye have your fruit unto sanctification, and the end eternal life.",
+        ""
+      ],
+      "WEB": [
+        "But now, being made free from sin and having become servants of God, you have your fruit of sanctification and the result of eternal life.",
+        ""
+      ]
+    }
+  },
+  {
+    "id": "Mt16.18",
+    "concept": "ekklesia",
+    "ref": {
+      "en": "Matthew 16:18",
+      "pt": "Mateus 16:18"
+    },
+    "lemma": "ἐκκλησία",
+    "roman": "Ekklēsia",
+    "strong": "G1577",
+    "source": "SBLGNT",
+    "tokens": [
+      [
+        "κἀγὼ",
+        "κἀγώ",
+        "----NS--"
+      ],
+      [
+        "δέ",
+        "δέ",
+        "--------"
+      ],
+      [
+        "σοι",
+        "σύ",
+        "----DS--"
+      ],
+      [
+        "λέγω",
+        "λέγω",
+        "1PAI-S--"
+      ],
+      [
+        "ὅτι",
+        "ὅτι",
+        "--------"
+      ],
+      [
+        "σὺ",
+        "σύ",
+        "----NS--"
+      ],
+      [
+        "εἶ",
+        "εἰμί",
+        "2PAI-S--"
+      ],
+      [
+        "Πέτρος,",
+        "Πέτρος",
+        "----NSM-"
+      ],
+      [
+        "καὶ",
+        "καί",
+        "--------"
+      ],
+      [
+        "ἐπὶ",
+        "ἐπί",
+        "--------"
+      ],
+      [
+        "ταύτῃ",
+        "οὗτος",
+        "----DSF-"
+      ],
+      [
+        "τῇ",
+        "ὁ",
+        "----DSF-"
+      ],
+      [
+        "πέτρᾳ",
+        "πέτρα",
+        "----DSF-"
+      ],
+      [
+        "οἰκοδομήσω",
+        "οἰκοδομέω",
+        "1FAI-S--"
+      ],
+      [
+        "μου",
+        "ἐγώ",
+        "----GS--"
+      ],
+      [
+        "τὴν",
+        "ὁ",
+        "----ASF-"
+      ],
+      [
+        "ἐκκλησίαν,",
+        "ἐκκλησία",
+        "----ASF-"
+      ],
+      [
+        "καὶ",
+        "καί",
+        "--------"
+      ],
+      [
+        "πύλαι",
+        "πύλη",
+        "----NPF-"
+      ],
+      [
+        "ᾅδου",
+        "ᾅδης",
+        "----GSM-"
+      ],
+      [
+        "οὐ",
+        "οὐ",
+        "--------"
+      ],
+      [
+        "κατισχύσουσιν",
+        "κατισχύω",
+        "3FAI-P--"
+      ],
+      [
+        "αὐτῆς·",
+        "αὐτός",
+        "----GSF-"
+      ]
+    ],
+    "verses": {
+      "source": "κἀγὼ δέ σοι λέγω ὅτι σὺ εἶ Πέτρος, καὶ ἐπὶ ταύτῃ τῇ πέτρᾳ οἰκοδομήσω μου τὴν ἐκκλησίαν, καὶ πύλαι ᾅδου οὐ κατισχύσουσιν αὐτῆς·",
+      "VulgClementine": "Et ego dico tibi, quia tu es Petrus, et super hanc petram ædificabo Ecclesiam meam, et portæ inferi non prævalebunt adversus eam.",
+      "Wycliffe": "And Y seie to thee, that thou art Petre, and on this stoon Y schal bilde my chirche, and the yatis of helle schulen not haue miyt ayens it.",
+      "Tyndale": "And I saye also vnto the yt thou arte Peter: and apon this rocke I wyll bylde my congregacion. And the gates of hell shall not prevayle ageynst it.",
+      "Geneva1599": "And I say also vnto thee, that thou art Peter, and vpon this rocke I will builde my Church: and ye gates of hell shall not ouercome it.",
+      "DRC": "And I say to thee: That thou art Peter; and upon this rock I will build my church, and the gates of hell shall not prevail against it.",
+      "KJV": "And I say also unto thee, That thou art Peter, and upon this rock I will build my church; and the gates of hell shall not prevail against it.",
+      "RV": "And I also say unto thee, that thou art Peter, and upon this rock I will build my church; and the gates of Hades shall not prevail against it.",
+      "ASV": "And I also say unto thee, that thou art Peter, and upon this rock I will build my church; and the gates of Hades shall not prevail against it.",
+      "WEB": "I also tell you that you are Peter, and on this rock I will build my assembly, and the gates of Hades will not prevail against it.",
+      "PorBLivre": "E eu também te digo que tu és Pedro, e sobre esta pedra edificarei a minha igreja; e as portas do mundo dos mortos não prevalecerão contra ela."
+    },
+    "context": {
+      "Wycliffe": [
+        "Jhesus answeride, and seide to him, Blessid art thou, Symount Bariona; for fleisch and blood schewide not to thee, but my fadir that is in heuenes.",
+        "And to thee Y shal yyue the keies of the kingdom of heuenes; and what euer thou shalt bynde on erthe, schal be boundun also in heuenes; and what euer thou schalt vnbynde on erthe, schal be vnbounden also in heuenes."
+      ],
+      "Tyndale": [
+        "And Iesus answered and sayde to him: happy arte thou Simon the sonne of Ionas for fleshe and bloud hath not opened vnto the yt but my father which is in heve.",
+        "And I wyll geve vnto the the keyes of the kyngdom of heven: and whatsoever thou byndest vpon erth shall be bounde in heven: and whatsoever thou lowsest on erthe shalbe lowsed in heven."
+      ],
+      "Geneva1599": [
+        "And Iesus answered, and saide to him, Blessed art thou, Simon, the sonne of Ionas: for flesh and blood hath not reueiled it vnto thee, but my Father which is in heauen.",
+        "And I will giue vnto thee the keyes of the kingdome of heauen, and whatsoeuer thou shalt binde vpon earth, shalbe bound in heauen: and whatsoeuer thou shalt loose on earth, shall be loosed in heauen."
+      ],
+      "DRC": [
+        "And Jesus answering said to him: Blessed art thou, Simon Bar-Jona: because flesh and blood hath not revealed it to thee, but my Father who is in heaven.",
+        "And I will give to thee the keys of the kingdom of heaven. And whatsoever thou shalt bind upon earth, it shall be bound also in heaven: and whatsoever thou shalt loose on earth, it shall be loosed also in heaven."
+      ],
+      "KJV": [
+        "And Jesus answered and said unto him, Blessed art thou, Simon Bar–jona: for flesh and blood hath not revealed it unto thee, but my Father which is in heaven.",
+        "And I will give unto thee the keys of the kingdom of heaven: and whatsoever thou shalt bind on earth shall be bound in heaven: and whatsoever thou shalt loose on earth shall be loosed in heaven."
+      ],
+      "RV": [
+        "And Jesus answered and said unto him, Blessed art thou, Simon Bar-Jonah: for flesh and blood hath not revealed it unto thee, but my Father which is in heaven.",
+        "I will give unto thee the keys of the kingdom of heaven: and whatsoever thou shalt bind on earth shall be bound in heaven: and whatsoever thou shalt loose on earth shall be loosed in heaven."
+      ],
+      "ASV": [
+        "And Jesus answered and said unto him, Blessed art thou, Simon Bar-Jonah: for flesh and blood hath not revealed it unto thee, but my Father who is in heaven.",
+        "I will give unto thee the keys of the kingdom of heaven: and whatsoever thou shalt bind on earth shall be bound in heaven; and whatsoever thou shalt loose on earth shall be loosed in heaven."
+      ],
+      "WEB": [
+        "Jesus answered him, “Blessed are you, Simon Bar Jonah, for flesh and blood has not revealed this to you, but my Father who is in heaven.",
+        "I will give to you the keys of the Kingdom of Heaven, and whatever you bind on earth will have been bound in heaven; and whatever you release on earth will have been released in heaven.”"
+      ]
+    }
+  },
+  {
+    "id": "Ac19.32",
+    "concept": "ekklesia",
+    "ref": {
+      "en": "Acts 19:32",
+      "pt": "Atos 19:32"
+    },
+    "lemma": "ἐκκλησία",
+    "roman": "Ekklēsia",
+    "strong": "G1577",
+    "source": "SBLGNT",
+    "tokens": [
+      [
+        "ἄλλοι",
+        "ἄλλος",
+        "----NPM-"
+      ],
+      [
+        "μὲν",
+        "μέν",
+        "--------"
+      ],
+      [
+        "οὖν",
+        "οὖν",
+        "--------"
+      ],
+      [
+        "ἄλλο",
+        "ἄλλος",
+        "----ASN-"
+      ],
+      [
+        "τι",
+        "τις",
+        "----ASN-"
+      ],
+      [
+        "ἔκραζον,",
+        "κράζω",
+        "3IAI-P--"
+      ],
+      [
+        "ἦν",
+        "εἰμί",
+        "3IAI-S--"
+      ],
+      [
+        "γὰρ",
+        "γάρ",
+        "--------"
+      ],
+      [
+        "ἡ",
+        "ὁ",
+        "----NSF-"
+      ],
+      [
+        "ἐκκλησία",
+        "ἐκκλησία",
+        "----NSF-"
+      ],
+      [
+        "συγκεχυμένη,",
+        "συγχέω",
+        "-XPPNSF-"
+      ],
+      [
+        "καὶ",
+        "καί",
+        "--------"
+      ],
+      [
+        "οἱ",
+        "ὁ",
+        "----NPM-"
+      ],
+      [
+        "πλείους",
+        "πολύς",
+        "----NPMC"
+      ],
+      [
+        "οὐκ",
+        "οὐ",
+        "--------"
+      ],
+      [
+        "ᾔδεισαν",
+        "οἶδα",
+        "3YAI-P--"
+      ],
+      [
+        "τίνος",
+        "τίς",
+        "----GSN-"
+      ],
+      [
+        "ἕνεκα",
+        "ἕνεκα",
+        "--------"
+      ],
+      [
+        "συνεληλύθεισαν.",
+        "συνέρχομαι",
+        "3YAI-P--"
+      ]
+    ],
+    "verses": {
+      "source": "ἄλλοι μὲν οὖν ἄλλο τι ἔκραζον, ἦν γὰρ ἡ ἐκκλησία συγκεχυμένη, καὶ οἱ πλείους οὐκ ᾔδεισαν τίνος ἕνεκα συνεληλύθεισαν.",
+      "VulgClementine": "alii autem aliud clamabant. Erat enim ecclesia confusa: et plures nesciebant qua ex causa convenissent.",
+      "Wycliffe": "And othere men crieden othir thing; for the chirche was confusid, and many wisten not for what cause thei weren come togidere.",
+      "Tyndale": "Some cryed one thinge and some another and the congregacion was all out of quiet and ye moare parte knewe not wherfore they were come togeder.",
+      "Geneva1599": "Some therefore cried one thing, and some another: for the assemblie was out of order, and the more part knewe not wherefore they were come together.",
+      "DRC": "Now some cried one thing, some another. For the assembly was confused: and the greater part knew not for what cause they were come together.",
+      "KJV": "Some therefore cried one thing, and some another: for the assembly was confused; and the more part knew not wherefore they were come together.",
+      "RV": "Some therefore cried one thing, and some another: for the assembly was in confusion; and the more part knew not wherefore they were come together.",
+      "ASV": "Some therefore cried one thing, and some another: for the assembly was in confusion; and the more part knew not wherefore they were come together.",
+      "WEB": "Some therefore cried one thing, and some another, for the assembly was in confusion. Most of them didn’t know why they had come together.",
+      "PorBLivre": "Então gritavam, alguns de uma maneira, outros de outra; porque a aglomeração estava confusa; e a maioria não sabia por que causa estavam aglomerados."
+    },
+    "context": {
+      "Wycliffe": [
+        "And also summe of the princis of Asie, that weren hise freendis, senten to him. and preieden, that he schulde not yyue hym silf in to the teatre.",
+        "But of the puple thei drowen awei oon Alisaundre, while Jewis puttiden hym forth. And Alisaundre axide with his hoond silence, and wolde yelde a resoun to the puple."
+      ],
+      "Tyndale": [
+        "Certayne also of ye chefe of Asia which were his frendes sent vnto him desyrynge him that he wolde not preace into the comen hall.",
+        "Some of the company drue forth Alexander the Iewes thrustynge him forwardes. Alexander beckened with the honde and wolde have geven ye people an answer."
+      ],
+      "Geneva1599": [
+        "Certaine also of the chiefe of Asia which were his friendes, sent vnto him, desiring him that hee woulde not present him selfe in the Common place.",
+        "And some of the company drew foorth Alexander, the Iewes thrusting him forwards. Alexander then beckened with the hande, and woulde haue excused the matter to the people."
+      ],
+      "DRC": [
+        "And some also of the rulers of Asia, who were his friends, sent unto him, desiring that he would not venture himself into the theatre.",
+        "And they drew forth Alexander out of the multitude, the Jews thrusting him forward. And Alexander, beckoning with his hand for silence, would have given the people satisfaction,"
+      ],
+      "KJV": [
+        "And certain of the chief of Asia, which were his friends, sent unto him, desiring him that he would not adventure himself into the theatre.",
+        "And they drew Alexander out of the multitude, the Jews putting him forward. And Alexander beckoned with the hand, and would have made his defence unto the people."
+      ],
+      "RV": [
+        "And certain also of the chief officers of Asia, being his friends, sent unto him, and besought him not to adventure himself into the theatre.",
+        "And they brought Alexander out of the multitude, the Jews putting him forward. And Alexander beckoned with the hand, and would have made a defence unto the people."
+      ],
+      "ASV": [
+        "And certain also of the Asiarchs, being his friends, sent unto him and besought him not to adventure himself into the theatre.",
+        "And they brought Alexander out of the multitude, the Jews putting him forward. And Alexander beckoned with the hand, and would have made a defence unto the people."
+      ],
+      "WEB": [
+        "Certain also of the Asiarchs, being his friends, sent to him and begged him not to venture into the theater.",
+        "They brought Alexander out of the multitude, the Jews putting him forward. Alexander beckoned with his hand, and would have made a defense to the people."
+      ]
+    }
+  }
+]

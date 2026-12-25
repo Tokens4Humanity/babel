@@ -1,0 +1,14 @@
+{
+"SBLGNT":["SBL Greek New Testament","2010","grc","MorphGNT · Michael W. Holmes (ed.)"],
+"WLC":["Westminster Leningrad Codex","WLC","he","Westminster Hebrew Institute"],
+"VulgClementine":["Clementine Vulgate","1946","la","Vulgata Clementina"],
+"Wycliffe":["Wycliffe","c. 1395","enm","Wycliffite Bible"],
+"Tyndale":["Tyndale","1525–30","en","William Tyndale Bible"],
+"Geneva1599":["Geneva","1599","en","Geneva Bible"],
+"DRC":["Douay–Rheims","1749–50","en","Challoner revision"],
+"KJV":["King James","1769","en","King James Version"],
+"RV":["Revised Version","1895","en","Revised Version with Apocrypha"],
+"ASV":["ASV","1901","en","American Standard Version"],
+"WEB":["World English","2020","en","World English Bible Classic"],
+"PorBLivre":["Bíblia Livre","2017","pt-BR","Diego Santos, Mario Sérgio & Marco Teles"]
+}

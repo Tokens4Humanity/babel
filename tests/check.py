@@ -1,0 +1,31 @@
+"""Offline regression checks for the shipped sample and known failure cases."""
+from pathlib import Path
+import json
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+from bundle import build
+
+assert Path("library.js").read_text() == build(), "Rebuild library.js with scripts/bundle.py"
+db = json.loads(build()[len("window.BABEL="):-2])
+rows = {p["id"]: p for p in db["passages"]}
+assert len(rows) == 11 and len(db["witnesses"]) == 3
+assert {r["concept"] for r in rows.values()} == set(db["audit"]) == set(db["lexicon"])
+assert "animam meam" in rows["Ps16.10"]["verses"]["VulgClementine"]
+assert "Notas mihi" in rows["Ps16.10"]["context"]["Wycliffe"][1] or "Thou hast" in rows["Ps16.10"]["context"]["Wycliffe"][1]
+assert rows["Ro6.23"]["verses"]["Wycliffe"].startswith("For the wagis")
+assert all(not rows[k]["verses"]["Tyndale"] for k in ("Ps16.10","Ga2.16"))
+for key,p in rows.items():
+    if p["source"] == "SBLGNT":
+        assert sum(t[1] == p["lemma"] for t in p["tokens"]) == (2 if key == "Ga2.16" else 1)
+    results = db["analysis"][key]
+    assert set(results["candidates"]) == {e for e,v in p["verses"].items() if v and e != "source"}
+    for kind in ("control","distances"):
+        matrix = results[kind]
+        assert set(matrix) == set(p["context"])
+        for a,row in matrix.items():
+            assert row[a] < .0001
+            assert all(0 <= d <= 2 and matrix[b][a] == d for b,d in row.items())
+    assert all(v in Path("data/inputs.json").read_text() for v in ("tokenizer.json","e5.onnx"))
+for item in db["witnesses"]:
+    assert item["early"].replace(" ","").upper().replace("Σ","Ϲ") == item["continuous"]
+print("Offline checks passed")

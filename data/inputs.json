@@ -1,0 +1,74 @@
+{
+  "61-Mt.txt": {
+    "url": "https://raw.githubusercontent.com/morphgnt/sblgnt/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/61-Mt-morphgnt.txt",
+    "sha256": "95b360228bedd1c2d06655469111d3f028a4ce1d46939d440ed549feee8b73ec"
+  },
+  "64-Jn.txt": {
+    "url": "https://raw.githubusercontent.com/morphgnt/sblgnt/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/64-Jn-morphgnt.txt",
+    "sha256": "1b1de3e48e3f3d212ba19c76e5b2f1749833f888f5b52513099ec13cc01b619c"
+  },
+  "65-Ac.txt": {
+    "url": "https://raw.githubusercontent.com/morphgnt/sblgnt/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/65-Ac-morphgnt.txt",
+    "sha256": "04349afeba263d667698b37d39465d746530434b455fb6ac2941ec5c59fb85ca"
+  },
+  "66-Ro.txt": {
+    "url": "https://raw.githubusercontent.com/morphgnt/sblgnt/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/66-Ro-morphgnt.txt",
+    "sha256": "364b3b57c70e731920c7fa8a61f09ecd53eed858f7f3590596066484d0638cc6"
+  },
+  "69-Ga.txt": {
+    "url": "https://raw.githubusercontent.com/morphgnt/sblgnt/aaed91e57c8e4a8dc9a2383e129ca5e75fe6393d/69-Ga-morphgnt.txt",
+    "sha256": "ec249897464e8e8992e4869645471d6f3372e7373ba3a5d429516946d8cffada"
+  },
+  "ASV.json": {
+    "url": "https://raw.githubusercontent.com/scrollmapper/bible_databases/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/ASV.json",
+    "sha256": "602445e22c280a682ac4c489117ead179271f5ee50a78ee4531b249c71e7ce99"
+  },
+  "DRC.json": {
+    "url": "https://raw.githubusercontent.com/scrollmapper/bible_databases/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/DRC.json",
+    "sha256": "7575ae63082a69d22e6781e036dd829e3779c169e203c3c38b69e2444ac59d42"
+  },
+  "Geneva1599.json": {
+    "url": "https://raw.githubusercontent.com/scrollmapper/bible_databases/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/Geneva1599.json",
+    "sha256": "7a9bb411247d382e6737a95fcdca3087c29da396e55e126d3e36d18c53ab1e6d"
+  },
+  "KJV.json": {
+    "url": "https://raw.githubusercontent.com/scrollmapper/bible_databases/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/KJV.json",
+    "sha256": "f0b09dc49dfb97bb84f03aae1fbf026485048c3cab31a7a41017e2d86ac1d11c"
+  },
+  "PorBLivre.json": {
+    "url": "https://raw.githubusercontent.com/scrollmapper/bible_databases/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/PorBLivre.json",
+    "sha256": "21b726be1a30abf1bb41dbf06c4bfceda258d5d5f667778713c1803d2dd16f7a"
+  },
+  "Tyndale.json": {
+    "url": "https://raw.githubusercontent.com/scrollmapper/bible_databases/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/Tyndale.json",
+    "sha256": "5c63aa4ff1634d24fc26d6037957ec2a066975aaa55485f5b834a85c9c7e7a63"
+  },
+  "VulgClementine.json": {
+    "url": "https://raw.githubusercontent.com/scrollmapper/bible_databases/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/VulgClementine.json",
+    "sha256": "3138786288b72205f5944d629319dbadb3f49881317539789675162c44e0c766"
+  },
+  "WLC.json": {
+    "url": "https://raw.githubusercontent.com/scrollmapper/bible_databases/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/WLC.json",
+    "sha256": "9e126b91beee6feb87378b7bb84092093c2f76752cf0f043f3c81b611a3473fa"
+  },
+  "Wycliffe.json": {
+    "url": "https://raw.githubusercontent.com/scrollmapper/bible_databases/59b18c5af5845728c275d5b7178ad0d024172b1f/formats/json/Wycliffe.json",
+    "sha256": "61a5d8486068d3b9d66fa2bb3664ecd9db3d3d81a3dbe5267300663336854edf"
+  },
+  "e5.onnx": {
+    "url": "https://huggingface.co/Xenova/multilingual-e5-small/resolve/761b726dd34fb83930e26aab4e9ac3899aa1fa78/onnx/model_quantized.onnx",
+    "sha256": "f80102d3f2a1229f387d3c81909990d8945513e347b0eab049f7de3c6f98c193"
+  },
+  "rv.zip": {
+    "url": "https://ebible.org/Scriptures/eng-rv_usfm.zip",
+    "sha256": "718f8f05b56f50a91c9356df1473612daae4d8ff84a2e930c934d4bb9ef7fddf"
+  },
+  "tokenizer.json": {
+    "url": "https://huggingface.co/Xenova/multilingual-e5-small/resolve/761b726dd34fb83930e26aab4e9ac3899aa1fa78/tokenizer.json",
+    "sha256": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39"
+  },
+  "web.zip": {
+    "url": "https://ebible.org/Scriptures/eng-web_usfm.zip",
+    "sha256": "a12508411d99565f17597fc7bc48758db0a28e9370c08bbe24cd7c888939487f"
+  }
+}
