@@ -15,12 +15,12 @@ const Interpret = (() => {
   };
   function html() {
     const hint = T(
-      "Matthew 2:15 or a phrase from the King James Bible",
-      "Mateus 2,15 ou uma frase da Bíblia Livre",
+      "Matthew 2:15 or a phrase",
+      "Mateus 2,15 ou uma frase",
     );
     return `<section class="block interpret"><h1>${T("Bible cross-references", "Referências cruzadas")}</h1>
 ${subviews(false)}
-<p class="lead">${T("Search 66 books by verse or phrase. Five discussions have selected answers from Biblical Hermeneutics Stack Exchange.", "Busque versículos ou frases em 66 livros. Cinco debates têm respostas selecionadas do Biblical Hermeneutics Stack Exchange.")}</p>
+<p class="lead">${T("Search the 66 books of the King James Bible by verse or phrase. Five discussions have selected answers from Biblical Hermeneutics Stack Exchange.", "Busque versículos ou frases nos 66 livros da Bíblia Livre. Cinco debates têm respostas selecionadas do Biblical Hermeneutics Stack Exchange.")}</p>
 <input type="search" placeholder="${hint}" aria-label="${hint}" id="quote-search" disabled>
 <div id="found" aria-live="polite"></div>
 <div class="part-links">${db.interpretations.cases.map((x) => `<a href="${link(x.refs[0])}">${label(x.refs[0])}</a>`).join("")}</div>
