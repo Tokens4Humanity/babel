@@ -6,6 +6,8 @@ The [manuscript catalogue](../manuscripts.md) links the scans, edition files, re
 
 ## Claim-level references
 
+- [Cross-reference map](CONNECTIONS.md) · [OpenBible.info](https://www.openbible.info/labs/cross-references/) reference pairs, 21 December 2026 [snapshot](../research/connections/openbible.zip), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Babel reindexed and visualized the supplied records. [Chris Harrison and Christoph Römhild](https://www.chrisharrison.net/index.php/Visualizations/BibleViz) describe the original visualization and its distinct dataset.
+
 - [History of the texts](../history.md) · Dates, first publications, source languages and revisions. Each event has its own citations in [history.json](../history.json).
 - [Greek readings and translations](READINGS.md) · The individual references, glosses and links to transcriptions for John 1:34, Matthew 6:13 and Mark 16:8–9. See [witnesses.json](../witnesses.json) for the corresponding records. The Codex Sinaiticus Project viewer can time out or lose its place across sessions. Use the British Library folio numbers and linked apparatus to relocate the text.
 - [Lexicon and historical usage](../lexicon.md) · Sources for each lemma and English dictionary comparison. [lexicon.json](../lexicon.json) contains the bilingual reading notes. Historical dictionaries document attested or recognized senses within their own editorial traditions.

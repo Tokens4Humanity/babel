@@ -126,4 +126,11 @@ for k in records:
     assert not any(y==0 for y in db["book-dates"][k]["range"])
 assert db['book-dates']['dan']['range']==[-167,-164]
 assert any(ev['range']==[-230,-160] and ev['kind']=='carbon' and ev['books']==['dan'] for ev in evidence['events'])
+from connections import pack, compact
+references, readings = pack()
+assert Path("public/reference-data.js").read_text()=="window.referenceData="+compact(references)+";\n"
+for ed, verses in readings.items():
+    assert Path("public/reader-"+ed+".js").read_text()=="window.reader"+ed+"="+compact(verses)+";\n"
+assert max(references["lengths"]) == 176
+assert references["lengths"][references["bookStart"][references["order"].index("ps")]+118] == 176
 print("Offline checks passed")

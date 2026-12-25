@@ -2,6 +2,7 @@
 
 Open [manuscripts.md](../manuscripts.md) for a passage index, page links and provenance. Research files are public on GitHub. Cloudflare serves only the separate [public directory](../public/).
 
+- [Cross-references](connections/openbible.zip) preserves the 21 December 2026 OpenBible.info data. [Method, attribution and reproduction](../docs/CONNECTIONS.md).
 - [Editions](editions/) contains the 18 text inputs as received, including five MorphGNT books, ten Scrollmapper files, two eBible archives and the CrossWire Almeida 1911 module. The [download manifest](../data/inputs.json) pins their sources and checksums. The remaining two entries are external model files. Run `python3 scripts/fetch.py` to prepare a working copy.
 - [Scans](scans/) contains research pages from printed books and a photographic facsimile. Pages already present in [the viewer](../public/assets/) and [the film](../film/) have a single copy. The n-numbers are Internet Archive reader positions. Use the catalogue to match them to particular passages.
 - [Full scans of the 1681, 1819 and 1828 printings](https://github.com/Tokens4Humanity/babel/releases/tag/research-volumes-2026-12-25) are available as GitHub release downloads.

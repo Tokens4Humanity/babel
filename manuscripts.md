@@ -729,6 +729,14 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
 [Westminster Confession · I.2–3](https://www.westminsterconfession.org/resources/confessional-standards/the-confession-of-faith-of-the-westminster-assembly-of-divines/) · [Westminster College · 1646](https://www.westminster.cam.ac.uk/library-archives-history/archives-collections/westminster-confession-of-faith)
 
+## Bible cross-references
+
+[Interactive map](https://babel.tokens4humanity.com/#connections) · [Method and credits](docs/CONNECTIONS.md) · [Full-resolution chart](public/assets/connections.png)
+
+[OpenBible.info](https://www.openbible.info/labs/cross-references/) · [Original download](https://a.openbible.info/data/cross-references.zip) · [Archived ZIP](research/connections/openbible.zip) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Babel reindexed all 344,799 directed records in the 21 December 2026 snapshot. The [Harrison and Römhild graphic](https://www.chrisharrison.net/index.php/Visualizations/BibleViz) uses a separate list of 63,779 references.
+
+[King James](research/editions/KJV.json) · [Bíblia Livre](research/editions/PorBLivre.json) · [Packer](scripts/connections.py) · [Renderer](public/arcs.js) · [Interaction](public/connections.js) · [Packed data](public/reference-data.js)
+
 ## Historical references
 
 [Bilingual chronology](history.md) · [Event records](history.json)
@@ -863,6 +871,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [scripts/audit.py](scripts/audit.py)
 - [scripts/bundle.py](scripts/bundle.py)
 - [scripts/catalog.py](scripts/catalog.py)
+- [scripts/connections.py](scripts/connections.py)
 - [scripts/extract.py](scripts/extract.py)
 - [scripts/fetch.py](scripts/fetch.py)
 - [scripts/measure.py](scripts/measure.py)
@@ -870,6 +879,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 
 - [tests/browser.cjs](tests/browser.cjs)
 - [tests/check.py](tests/check.py)
+- [tests/connections.cjs](tests/connections.cjs)
 - [tests/explore.cjs](tests/explore.cjs)
 - [tests/live.py](tests/live.py)
 - [tests/video.mjs](tests/video.mjs)

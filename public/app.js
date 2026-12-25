@@ -230,7 +230,9 @@ function nav() {
           '<a href="#' +
           k +
           '" class="' +
-          (page() === k ? "on" : "") +
+          (page() === k || (k === "books" && page() === "connections")
+            ? "on"
+            : "") +
           '">' +
           n +
           "</a>",
@@ -242,7 +244,11 @@ function nav() {
     btn("pt", "PT-BR", pt) +
     "</div></div>";
   document.documentElement.lang = T("en", "pt-BR");
-  document.title = "Babel · " + pages[page()];
+  document.title =
+    "Babel · " +
+    (page() === "connections"
+      ? T("Cross-references", "Referências cruzadas")
+      : pages[page()]);
 }
 const displayTerm = (p) => (pt && p.roman === "Gehenna" ? "Geena" : p.roman);
 function diagram() {
@@ -1343,11 +1349,19 @@ function render() {
   nav();
   $("#created").textContent = T("Created by", "Criado por");
   $("main").innerHTML = (
-    { translations, manuscripts, books, evidence, origins, sources }[page()] ||
-    translations
+    {
+      translations,
+      manuscripts,
+      books,
+      connections: ConnectionMap.pageHTML,
+      evidence,
+      origins,
+      sources,
+    }[page()] || translations
   )();
   draw();
   bindViewer();
+  ConnectionMap.init();
   if (page() === "books") {
     const next = $(".book-scroll");
     if (
@@ -1599,7 +1613,8 @@ document.addEventListener("click", (e) => {
   if (el) change(el.dataset.act);
 });
 document.addEventListener("change", (e) => {
-  if (e.target.matches("select")) change(e.target.dataset.act, e.target.value);
+  if (e.target.matches("select[data-act]"))
+    change(e.target.dataset.act, e.target.value);
 });
 document.addEventListener("pointerover", (e) => {
   const n = e.target.closest(".node");

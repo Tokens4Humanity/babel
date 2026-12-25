@@ -1,0 +1,106 @@
+const { chromium } = require("playwright");
+const { pathToFileURL } = require("node:url");
+const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const home =
+  process.env.BABEL_URL ||
+  pathToFileURL(process.cwd() + "/public/index.html").href;
+(async () => {
+  const browser = await chromium.launch({ channel: "chrome" });
+  fs.mkdirSync("raw/review", { recursive: true });
+  try {
+    for (const [width, lang] of [
+      [1280, "en"],
+      [375, "pt"],
+      [320, "en"],
+      [800, "pt"],
+    ]) {
+      const p = await browser.newPage({
+        viewport: { width, height: width > 900 ? 960 : 840 },
+        hasTouch: width < 600,
+      });
+      p.setDefaultTimeout(12000);
+      const errors = [];
+      p.on("pageerror", (e) => errors.push(e.message));
+      const link = home + "?lang=" + lang;
+      const shot = async (n) => {
+        await p.evaluate(() => document.fonts.ready);
+        assert(
+          await p.evaluate(
+            () => document.documentElement.scrollWidth <= innerWidth,
+          ),
+          n,
+        );
+        await p.screenshot({ path: "raw/review/" + n + width + ".png" });
+      };
+      const ready = () => p.waitForSelector(".passage-pair p");
+      await p.goto(link + "#books");
+      await p.locator('.book-heading [href="#connections"]').click();
+      await ready();
+      assert.match(await p.locator(".arc-count").textContent(), /344[.,]799/);
+      assert.equal(await p.locator("#xref-book option").count(), 67);
+      await shot("xref");
+      await p.locator("#xref-book").selectOption("0");
+      await p.locator("#xref-ch").selectOption("0");
+      await p.locator("#xref-v").selectOption("0");
+      await ready();
+      assert.match(await p.locator(".arc-count").textContent(), /^62/);
+      const first = await p.locator(".passage-pair").innerText();
+      assert.match(first, /1:1–3/);
+      await p.locator(".map-filter").evaluate((x) => x.scrollIntoView());
+      await shot("genesis");
+      await p.locator("#next-arc").click();
+      assert.notEqual(await p.locator(".passage-pair").innerText(), first);
+      await p.locator("#prev-arc").click();
+      assert.equal(await p.locator(".passage-pair").innerText(), first);
+      await p.locator("#xref-dest").selectOption("42");
+      assert(await p.locator("#next-arc").isDisabled());
+      assert(p.url().endsWith("#connections/gen/1/1/john"));
+      await p.reload();
+      await ready();
+      assert.equal(await p.locator(".passage-pair").innerText(), first);
+      await p
+        .locator("#read-edition")
+        .selectOption(lang === "pt" ? "KJV" : "PorBLivre");
+      await ready();
+      assert.notEqual(await p.locator(".passage-pair").innerText(), first);
+      await p.locator("#xref-dest").selectOption("7");
+      await p.waitForSelector(".no-map");
+      await p.locator("#xref-reset").click();
+      await ready();
+      const canvas = p.locator("#arc-canvas");
+      const box = await canvas.boundingBox();
+      const tap = (x, y) =>
+        canvas[width < 600 ? "tap" : "click"]({
+          position: { x: box.width * x, y: box.width * y },
+        });
+      await tap(0.51, 0.21);
+      await p.waitForSelector("#arc-highlight path");
+      assert(!p.url().endsWith("#connections"));
+      await shot("chosen");
+      await tap(0.5, 0.49);
+      assert.equal(await p.locator("#xref-book").inputValue(), "18");
+      await p.goto(link + "#connections/3john/1/15");
+      await ready();
+      assert.match(
+        await p.locator(".passage-pair").innerText(),
+        /no separate|sem versículo/,
+      );
+      await p.locator(".map-notes summary").click();
+      await shot("references");
+      await p.locator(".book-heading a").click();
+      await p.waitForSelector(".book-group");
+      await p.locator('#book-detail a[href="#connections/gen"]').click();
+      await ready();
+      assert.equal(await p.locator("#xref-book").inputValue(), "0");
+      assert.deepEqual(errors, []);
+      console.log(width, lang, "passed");
+      await p.close();
+    }
+  } finally {
+    await browser.close();
+  }
+})().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});

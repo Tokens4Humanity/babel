@@ -283,7 +283,7 @@ function books() {
     "1thess": "#evidence",
     mark: "#manuscripts",
   }[key];
-  return `<div class="block books-top"><h1>${T("When were the books written?", "Quando os livros foram escritos?")}</h1>
+  return `<div class="block books-top"><div class="book-heading"><h1>${T("When were the books written?", "Quando os livros foram escritos?")}</h1><a href="#connections">${T("Cross-references", "Referências cruzadas")} →</a></div>
 <p class="lead">${T("Bars show when a book or passage may have taken shape. Select a book to see surviving copies and when communities listed it as Scripture.", "As barras mostram datas estimadas para livros ou trechos. Selecione um livro para ver cópias preservadas e quando diferentes comunidades o incluíram nas Escrituras.")}</p>
 <div class="shelf">${links.join("")}</div></div>
 <section class="library"><div class="index">${bookChart(set, code, active, title, parts)}
@@ -291,6 +291,7 @@ function books() {
 <details class="reading-key"><summary>${T("About this collection", "Sobre esta coleção")}</summary><p>${tr(set.about)}</p>${refs(set.sources)}</details></div>
 <article id="book-detail"><button class="back-index" data-act="backIndex">↑ ${T("All books", "Todos os livros")}</button><h2>${tr(record)}</h2>
 <p>${tr(record.about)}</p>
+${Object.hasOwn(db.openings[key], "KJV") ? `<a class="explore-link" href="#connections/${key}">${T("Map cross-references", "Mapear referências cruzadas")} →</a>` : ""}
 ${split}
 ${bookTrail(key)}
 <h3>${T("Where this book appears", "Onde o livro aparece")}</h3>

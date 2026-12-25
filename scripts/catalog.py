@@ -198,6 +198,10 @@ def catalog():
     for e in sorted(evidence["events"],key=lambda e:e["range"][0]):
         names = ", ".join(books[k]["en"] for k in e["books"])
         add("**"+e.get("date",{}).get("en",span(e["range"]))+" · "+e.get("label",{}).get("en",e["kind"])+"** · "+names+"\n\n"+e["en"]+"\n\n"+book_citations(e))
+    add("## Bible cross-references")
+    add("[Interactive map](https://babel.tokens4humanity.com/#connections) · [Method and credits](docs/CONNECTIONS.md) · [Full-resolution chart](public/assets/connections.png)")
+    add("[OpenBible.info](https://www.openbible.info/labs/cross-references/) · [Original download](https://a.openbible.info/data/cross-references.zip) · [Archived ZIP](research/connections/openbible.zip) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Babel reindexed all 344,799 directed records in the 21 December 2026 snapshot. The [Harrison and Römhild graphic](https://www.chrisharrison.net/index.php/Visualizations/BibleViz) uses a separate list of 63,779 references.")
+    add("[King James](research/editions/KJV.json) · [Bíblia Livre](research/editions/PorBLivre.json) · [Packer](scripts/connections.py) · [Renderer](public/arcs.js) · [Interaction](public/connections.js) · [Packed data](public/reference-data.js)")
     add("## Historical references")
     add("[Bilingual chronology](history.md) · [Event records](history.json)")
     for e in history:

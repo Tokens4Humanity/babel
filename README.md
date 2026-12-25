@@ -14,6 +14,8 @@ Our translation research follows seven concepts across 20 passages. The manuscri
 
 [Books](https://babel.tokens4humanity.com/#books) charts proposed dates for 73 books across four collections. Select [Daniel](https://babel.tokens4humanity.com/#books/tanakh/dan) to compare a historical argument with radiocarbon measurements, or [Esther](https://babel.tokens4humanity.com/#books/catholic/esth) to see how communities differed over its status. Each entry links to dating research, manuscript folios and historical lists. [How to read the dates](docs/CHRONOLOGY.md) · [Sources by book](manuscripts.md#dating-the-books)
 
+[Cross-references](https://babel.tokens4humanity.com/#connections) maps 344,799 links from OpenBible.info across 1,189 chapters. Select a chapter or an arc to read the passages together. Try [Genesis 1:1 and John 1:1–3](https://babel.tokens4humanity.com/#connections/gen/1/1/john). [How the map works](docs/CONNECTIONS.md) · [Full-resolution chart](public/assets/connections.png)
+
 [Evidence](https://babel.tokens4humanity.com/#evidence) asks what historians can establish about Jesus. Compare the dates of Paul’s letters with a surviving copy of Galatians, expand the scribe’s abbreviations and read the arguments about Josephus and Tacitus.
 
 [Compare Psalm 110 in Hebrew and Greek](https://babel.tokens4humanity.com/#manuscripts/psalm-110). The Greek scribe uses the same abbreviation for two different Hebrew expressions. Which marks distinguish the speaker from the person addressed?
@@ -77,7 +79,7 @@ python3 -m venv .venv
 .venv/bin/python tests/check.py
 ~~~
 
-The fetch script checks all 20 digests and prefers the [archived editions](research/editions/) to network downloads. Run `python3 scripts/catalog.py --check` to verify the research catalogue and its file checksums. The checked-in passage files are sufficient to rerun measurements with just the model and tokenizer in raw/. Regenerate public/library.js after changing data. To exercise the UI with Google Chrome installed, run `npm install --no-save --package-lock=false playwright`, then `node tests/browser.cjs` and `node tests/explore.cjs`. Screenshots go to raw/review/.
+The fetch script checks all 20 digests and prefers the [archived editions](research/editions/) to network downloads. Run `python3 scripts/catalog.py --check` to verify the research catalogue and its file checksums. The checked-in passage files are sufficient to rerun measurements with just the model and tokenizer in raw/. Regenerate public/library.js after changing data. To exercise the UI with Google Chrome installed, run `npm install --no-save --package-lock=false playwright`, then `node tests/browser.cjs`, `node tests/explore.cjs` and `node tests/connections.cjs`. Screenshots go to raw/review/.
 
 ## Extending Babel
 
