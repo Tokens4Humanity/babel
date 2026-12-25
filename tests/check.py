@@ -29,3 +29,12 @@ for key,p in rows.items():
 for item in db["witnesses"]:
     assert item["early"].replace(" ","").upper().replace("Σ","Ϲ") == item["continuous"]
 print("Offline checks passed")
+
+assert set(db["folios"]) == {w["id"] for w in db["witnesses"]}
+for page in db["folios"].values():
+    assert (Path("public") / page["image"]).is_file()
+    assert page["focus"] in {r["verse"] for r in page["regions"]}
+    for r in page["regions"]:
+        x,y,w,h = r["box"]
+        assert 0 <= x < x+w <= page["width"] and 0 <= y < y+h <= page["height"]
+        assert all(r[key] for key in ("en","pt","la","grc"))

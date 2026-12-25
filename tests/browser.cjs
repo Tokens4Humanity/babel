@@ -11,7 +11,10 @@ fs.mkdirSync(out, { recursive: true });
     p.setDefaultTimeout(4500);
     const errors = [];
     p.on("pageerror", (e) => errors.push(String(e)));
-    await p.goto(process.env.BABEL_URL || pathToFileURL(process.cwd() + "/public/index.html").href);
+    await p.goto(
+      process.env.BABEL_URL ||
+        pathToFileURL(process.cwd() + "/public/index.html").href,
+    );
     await p.evaluate(() => document.fonts.ready);
     const shot = async (n) => {
       await p.waitForTimeout(100);
@@ -32,8 +35,11 @@ fs.mkdirSync(out, { recursive: true });
       p.locator('select[data-act="' + a + '"]').selectOption(v);
     const top = () => p.evaluate(() => window.scrollTo(0, 0));
     const footer = async (label, name) => {
-      const link = p.getByRole("link", {name: label + " Tokens4Humanity"});
-      assert.equal(await link.getAttribute("href"), "https://tokens4humanity.com/");
+      const link = p.getByRole("link", { name: label + " Tokens4Humanity" });
+      assert.equal(
+        await link.getAttribute("href"),
+        "https://tokens4humanity.com/",
+      );
       await link.scrollIntoViewIfNeeded();
       await shot(name);
       await top();
@@ -77,6 +83,40 @@ fs.mkdirSync(out, { recursive: true });
     await act("pt");
     await p.locator('a[href="#manuscripts"]').click();
     await shot("mark");
+    const divider = p.locator(".folio input");
+    const bounds = await divider.boundingBox();
+    const drag = async (start, end) => {
+      const y = bounds.y + bounds.height * 0.5;
+      await p.mouse.move(bounds.x + bounds.width * start, y);
+      await p.mouse.down();
+      await p.mouse.move(bounds.x + bounds.width * end, y, { steps: 12 });
+      await p.mouse.up();
+      assert.equal(Number(await divider.inputValue()), Math.round(100 * end));
+    };
+    await drag(0.52, 0.91);
+    await drag(0.91, 0.18);
+    await divider.press("Home");
+    assert.equal(await divider.inputValue(), "0");
+    await divider.press("ArrowRight");
+    assert.equal(await divider.inputValue(), "1");
+    await divider.press("End");
+    assert.equal(await divider.inputValue(), "100");
+    await act("original");
+    assert.equal(await divider.inputValue(), "0");
+    await act("half");
+    await act("reading");
+    for (const id of ["grc", "la", "gloss"]) {
+      await act("layer:" + id);
+      assert.equal(await p.locator(".scan-text").count(), 6);
+      await select("focusVerse", "3");
+      assert.equal(
+        await p.locator(".reading-focus .verse").getAttribute("lang"),
+        id === "gloss" ? "pt" : id,
+      );
+      await select("focusVerse", "8");
+      await shot("overlay-" + id);
+    }
+    await act("half");
     await footer("Criado por", "footer-pt");
     for (const i of [2, 0, 1]) {
       await act("w:" + i);
@@ -103,6 +143,34 @@ fs.mkdirSync(out, { recursive: true });
     await act("concept:hell");
     await shot("phone");
     await footer("Created by", "footer-phone");
+    const phone = await browser.newPage({
+      viewport: { width: 375, height: 812 },
+      isMobile: true,
+      hasTouch: true,
+    });
+    await phone.goto(
+      (process.env.BABEL_URL ||
+        pathToFileURL(process.cwd() + "/public/index.html").href) +
+        "#manuscripts",
+    );
+    await phone.evaluate(() => document.fonts.ready);
+    const slider = phone.locator(".folio input");
+    const box = await slider.boundingBox();
+    const touch = await phone.context().newCDPSession(phone);
+    for (const [type, percent] of [
+      ["touchStart", 0.52],
+      ["touchMove", 0.76],
+      ["touchMove", 0.96],
+      ["touchEnd", 0],
+    ]) {
+      const touchPoints = percent
+        ? [{ x: box.x + box.width * percent, y: box.y + 0.5 * box.height }]
+        : [];
+      await touch.send("Input.dispatchTouchEvent", { type, touchPoints });
+    }
+    assert(Math.abs(Number(await slider.inputValue()) - 96) <= 1);
+    await phone.screenshot({ path: out + "/overlay-phone.png" });
+    await phone.close();
     assert.deepEqual(errors, []);
     console.log("Browser checks passed");
   } finally {

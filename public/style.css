@@ -508,17 +508,202 @@ td button:hover {
   justify-content: center;
   margin-top: 26px;
 }
-.scan {
+.facsimile {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 32px;
+  grid-template-columns: minmax(0, 659px) minmax(300px, 1fr);
+  gap: clamp(28px, 5vw, 68px);
+  margin: 24px 0;
   align-items: center;
 }
-.scan img {
-  width: 100%;
+.folio-column {
+  min-width: 0;
 }
-.scan h3 {
-  margin-bottom: 16px;
+.folio {
+  container-type: inline-size;
+  isolation: isolate;
+  position: relative;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.folio img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.overlay,
+.folio input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.overlay {
+  clip-path: inset(0 calc(100% - var(--split)) 0 0);
+  pointer-events: none;
+}
+.overlay:before,
+.overlay:after {
+  content: "";
+  position: absolute;
+  background: rgba(245, 236, 206, 0.92);
+  box-shadow: 0 0 1.4cqw 1cqw rgba(245, 236, 206, 0.92);
+  z-index: -1;
+}
+.overlay:before {
+  left: 8.4%;
+  width: 40.7%;
+  top: 3.2%;
+  height: 94%;
+}
+.overlay:after {
+  left: 55.5%;
+  width: 39%;
+  top: 3.6%;
+  height: 15.4%;
+}
+.scan-text {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  text-wrap: pretty;
+  font: 450 2.92cqw/1.12 var(--serif);
+  color: #342617;
+  letter-spacing: -0.02em;
+}
+.scan-text sup {
+  font: 600 1.8cqw Inter;
+  color: #86441b;
+  margin-right: 0.8cqw;
+  vertical-align: super;
+}
+.scan-text:nth-child(2) {
+  font-size: 2.7cqw;
+}
+.scan-text:nth-child(4) {
+  font-size: 3.04cqw;
+}
+.scan-text:nth-child(6) {
+  font-size: 3.12cqw;
+}
+.overlay[lang="grc"] .scan-text {
+  font:
+    400 2.85cqw/1.15 "Times New Roman",
+    serif;
+}
+.folio input {
+  z-index: 2;
+  cursor: ew-resize;
+  margin: 0;
+  opacity: 0;
+  touch-action: pan-y;
+  -webkit-tap-highlight-color: transparent;
+}
+.split-rule {
+  position: absolute;
+  left: var(--split);
+  top: 1.55%;
+  bottom: 1.55%;
+  width: 3px;
+  transform: translateX(-50%);
+  background: #fff;
+  box-shadow: 0 0 4px #27201466;
+  pointer-events: none;
+}
+.split-rule span {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  color: var(--blue);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 1px 9px #3024084d;
+  display: grid;
+  place-items: center;
+}
+.folio input:focus-visible + .split-rule span {
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
+}
+.folio input:hover + .split-rule span,
+.folio input:active + .split-rule span {
+  color: white;
+  background: var(--blue);
+}
+.folio-actions,
+.folio-links {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  font-size: 14px;
+}
+.folio-actions {
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+.folio-actions button {
+  line-height: 2.3;
+}
+.folio-info .small {
+  margin-top: 8px;
+  line-height: 1.55;
+}
+.folio-info .group {
+  margin: 20px 0 12px;
+}
+.folio-info .group button {
+  font-size: 14px;
+  padding: 7px 15px;
+}
+.folio-links {
+  margin-top: 18px;
+}
+.reading-focus {
+  border-block: 1px solid var(--hair);
+  margin: 22px 0 16px;
+  padding: 16px 0 20px;
+}
+.reading-focus .pick {
+  color: var(--blue);
+}
+.reading-focus .verse {
+  font-size: 24px;
+  line-height: 1.35;
+  margin-top: 8px;
+}
+.folio-sources {
+  margin-bottom: 28px;
+}
+@media (max-width: 900px) {
+  .facsimile {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .folio-column {
+    width: min(100%, 659px);
+    margin: auto;
+  }
+}
+@media (max-width: 700px) {
+  .folio-actions {
+    gap: 14px;
+  }
+  .folio-actions button {
+    font-size: 13px;
+  }
+  .split-rule span {
+    width: 34px;
+    height: 34px;
+  }
+  .split-rule span svg {
+    width: 21px;
+  }
+  .folio-column {
+    padding: 0 3px;
+  }
 }
 dialog {
   border: none;
@@ -652,8 +837,7 @@ strong {
     font-size: 11px;
   }
   .compare,
-  .entry,
-  .scan {
+  .entry {
     grid-template-columns: 1fr;
     gap: 20px;
   }
@@ -783,4 +967,30 @@ strong {
   height: 13px;
   background: url(assets/tokens.webp) center / 114% no-repeat;
   filter: contrast(2.2) brightness(1.45);
+}
+.page-base {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.detail-folio .overlay:before,
+.detail-folio .overlay:after {
+  display: none;
+}
+.detail-folio .scan-text {
+  font-size: 4.65cqw;
+  line-height: 1.13;
+  padding: 0 2cqw;
+  background: rgba(251, 249, 241, 0.96);
+  box-shadow: 0 0 1.2cqw 0.6cqw rgba(251, 249, 241, 0.96);
+}
+.detail-folio .scan-text sup {
+  font-size: 2.4cqw;
+}
+.detail-folio .overlay[lang="grc"] .scan-text {
+  font-size: 4.55cqw;
+}
+.reading-focus strong {
+  font-size: 14px;
+  color: var(--blue);
 }

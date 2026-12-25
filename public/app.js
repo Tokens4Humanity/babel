@@ -523,7 +523,7 @@ function heatmap() {
     link("modelHelp", help + T("How the model works", "Como funciona o modelo"))
   );
 }
-function study() {
+function researchNotes() {
   const lex = db.lexicon[concept],
     audit = db.audit[concept];
   const counts = english
@@ -585,13 +585,236 @@ function translations() {
     '</div><div id="heat" class="section">' +
     heatmap() +
     "</div>" +
-    section(study())
+    section(researchNotes())
   );
 }
 
 const scanURL =
   "https://commons.wikimedia.org/wiki/File:Shorter_ending_of_Mark_16_from_Codex_Sinaiticus.png";
 const cbgm = "https://www.uni-muenster.de/INTF/Genealogical_method.html";
+let layer = "gloss";
+let position = 52;
+let focusVerse = "8";
+const readingOptions = () => ({
+  gloss: T("English", "Português"),
+  grc: T("Greek", "Grego"),
+  la: T("Latin", "Latim"),
+});
+const readingLanguage = () => (layer === "gloss" ? T("en", "pt") : layer);
+
+function pageViewer() {
+  const scan = db.folios[db.witnesses[wi].id];
+  const { image, width, height, regions, crop, book, chapter } = scan;
+  const placement = crop
+    ? "position:absolute;left:" +
+      (-100 * crop[0]) / width +
+      "%;top:" +
+      (-100 * crop[1]) / height +
+      "%;width:" +
+      (100 * crop[4]) / width +
+      "%;"
+    : "";
+  const labels = readingOptions();
+  const lang = readingLanguage();
+  const focus = regions.find((r) => r.verse === focusVerse);
+  const verseNames = Object.fromEntries(
+    regions.map(({ verse }) => [verse, tr(book) + " " + chapter + ":" + verse]),
+  );
+  const overlays = regions
+    .map(({ box: [x, y, w, h], verse, ...text }) => {
+      const rect =
+        "left:" +
+        (100 * x) / width +
+        "%;top:" +
+        (100 * y) / height +
+        "%;width:" +
+        (100 * w) / width +
+        "%;height:" +
+        (100 * h) / height +
+        "%";
+      return (
+        '<div class="scan-text" style="' +
+        rect +
+        '"><span><sup>' +
+        verse +
+        "</sup>" +
+        text[lang] +
+        "</span></div>"
+      );
+    })
+    .join("");
+  const note = {
+    gloss: T(
+      "A modern translation by Babel. The wording is an interpretation of the Greek.",
+      "Tradução moderna do Babel. O texto apresenta uma interpretação do grego.",
+    ),
+    grc: T(
+      "Greek with editorial word spacing and punctuation. The scribe’s line breaks are not reproduced.",
+      "Grego com espaços e pontuação editoriais. As quebras de linha do copista não foram reproduzidas.",
+    ),
+    la: T(
+      "Clementine Vulgate, 1946 edition. A separate Latin tradition, with no established direct link to this copy.",
+      "Vulgata Clementina, edição de 1946. Uma tradição latina independente, sem vínculo direto comprovado com esta cópia.",
+    ),
+  };
+  return (
+    '<div class="facsimile">' +
+    '<div class="folio-column">' +
+    '<div class="folio ' +
+    (crop ? "detail-folio" : "") +
+    '" style="aspect-ratio:' +
+    width +
+    "/" +
+    height +
+    ";--split:" +
+    position +
+    '%">' +
+    '<div class="page-base"><img draggable="false" style="' +
+    placement +
+    '" src="' +
+    image +
+    '" alt="' +
+    T("Codex Sinaiticus", "Códice Sinaítico") +
+    ", " +
+    verseNames[focusVerse] +
+    '"></div>' +
+    '<div class="overlay" aria-hidden="true" lang="' +
+    lang +
+    '">' +
+    overlays +
+    "</div>" +
+    '<input type="range" min="0" max="100" step="1" value="' +
+    position +
+    '" aria-label="' +
+    T(
+      "Reveal the reading over the manuscript",
+      "Revelar a leitura sobre o manuscrito",
+    ) +
+    '" aria-describedby="scan-tip">' +
+    '<div class="split-rule" aria-hidden="true"><span><svg width="26" height="22" viewBox="0 0 26 22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l-6 6 6 6m8-12 6 6-6 6"/></svg></span></div>' +
+    "</div>" +
+    '<div class="folio-actions">' +
+    link("original", T("Manuscript", "Manuscrito")) +
+    link("half", T("Split view", "Comparar")) +
+    link("reading", T("Full layer", "Camada inteira")) +
+    "</div>" +
+    "</div>" +
+    '<div class="folio-info">' +
+    "<h2>" +
+    T("Codex Sinaiticus", "Códice Sinaítico") +
+    "</h2>" +
+    '<p class="small">' +
+    T(
+      "4th century · British Library, folio ",
+      "Século IV · British Library, fólio ",
+    ) +
+    scan.folio +
+    "</p>" +
+    '<p id="scan-tip">' +
+    T(
+      "Drag the divider left to see the manuscript or right to reveal the reading.",
+      "Arraste a linha para a esquerda para ver o manuscrito ou para a direita para revelar a leitura.",
+    ) +
+    "</p>" +
+    '<div class="group">' +
+    Object.entries(labels)
+      .map(([id, name]) => btn("layer:" + id, name, layer === id))
+      .join("") +
+    "</div>" +
+    '<p class="small">' +
+    note[layer] +
+    "</p>" +
+    '<div class="reading-focus">' +
+    (crop
+      ? "<strong>" + verseNames[focusVerse] + "</strong>"
+      : pick(
+          "focusVerse",
+          verseNames,
+          focusVerse,
+          T("Read a passage", "Ler uma passagem"),
+        )) +
+    '<p class="verse" lang="' +
+    lang +
+    '">' +
+    focus[lang] +
+    "</p></div>" +
+    '<p class="small">' +
+    tr(scan.caption) +
+    "</p>" +
+    '<div class="folio-links">' +
+    out(image, T("Open scan", "Abrir imagem")) +
+    out(scan.source, T("Image source", "Fonte da imagem")) +
+    "</div>" +
+    "</div>" +
+    "</div>" +
+    '<details class="folio-sources"><summary>' +
+    T(
+      "Transcription and translation sources",
+      "Fontes da transcrição e da tradução",
+    ) +
+    "</summary>" +
+    "<p>" +
+    T(
+      "The layers follow verse regions, not individual letters. Verse numbers and ellipses are editorial.",
+      "As camadas seguem a área de cada versículo. Os números e as reticências são editoriais.",
+    ) +
+    "</p>" +
+    refs(scan.sources) +
+    "<br>" +
+    editionLink("VulgClementine") +
+    "</details>"
+  );
+}
+
+function setSplit(value) {
+  const viewer = $(".folio");
+  if (!viewer) return;
+  position = Math.max(0, Math.min(100, Math.round(value)));
+  const input = viewer.querySelector("input");
+  input.value = position;
+  input.setAttribute(
+    "aria-valuetext",
+    position +
+      "% " +
+      readingOptions()[layer] +
+      ", " +
+      (100 - position) +
+      "% " +
+      T("manuscript", "manuscrito"),
+  );
+  viewer.style.setProperty("--split", position + "%");
+}
+
+function bindViewer() {
+  const viewer = $(".folio");
+  if (!viewer) return;
+  const input = viewer.querySelector("input");
+  setSplit(position);
+  input.oninput = () => setSplit(input.valueAsNumber);
+  // A native range gives keyboard and screen-reader access. Map the pointer
+  // to the full image width so a drag can reveal either edge completely.
+  function move(e) {
+    const rect = viewer.getBoundingClientRect();
+    setSplit((100 * (e.clientX - rect.left)) / rect.width);
+  }
+  input.onpointerdown = (e) => {
+    if (!e.isPrimary || e.button !== 0) return;
+    e.preventDefault();
+    input.focus({ preventScroll: true });
+    input.setPointerCapture(e.pointerId);
+    move(e);
+  };
+  input.onpointermove = (e) => {
+    if (input.hasPointerCapture(e.pointerId)) move(e);
+  };
+  input.onpointerup = (e) => {
+    if (input.hasPointerCapture(e.pointerId)) {
+      move(e);
+      input.releasePointerCapture(e.pointerId);
+    }
+  };
+}
+
 function manuscripts() {
   const w = db.witnesses[wi];
   const difference = (s, other) =>
@@ -615,40 +838,26 @@ function manuscripts() {
         "</p></div>",
     )
     .join("");
-  const scan =
-    wi === 2
-      ? '<section class="scan"><a href="assets/mark.png" target="_blank"><img src="assets/mark.png" alt="' +
-        T(
-          "Final lines of Mark in Codex Sinaiticus",
-          "Últimas linhas de Marcos no Códice Sinaítico",
-        ) +
-        '"></a><div><h3>' +
-        T("Look at the second column", "Observe a segunda coluna") +
-        "</h3><p>" +
-        T(
-          "Find ΓΑΡ near the top, just before the ornamental line. The writing below it names the Gospel of Mark. Select the scan to enlarge it.",
-          "Localize ΓΑΡ perto do topo, antes do ornamento. A inscrição logo abaixo identifica o Evangelho de Marcos. Selecione a imagem para ampliá-la.",
-        ) +
-        "</p><br>" +
-        out(
-          scanURL,
-          T(
-            "British Library · public domain",
-            "British Library · domínio público",
-          ),
-        ) +
-        "</div></section>"
-      : "";
+  const hasScan = !!db.folios[w.id];
   return (
     '<div class="tabs">' +
     db.witnesses.map((x, i) => btn("w:" + i, tr(x.ref), i === wi)).join("") +
     "</div><h1>" +
     tr(w.ref) +
-    '</h1><p class="lead">' +
-    T(
-      "Try reading a fourth-century copy before seeing a translation. No autograph of this passage survives.",
-      "Experimente ler uma cópia do século IV antes de ver uma tradução. O autógrafo da passagem não sobreviveu.",
-    ) +
+    "</h1>" +
+    (hasScan
+      ? pageViewer() + "<h2>" + T("Read the Greek", "Leia o grego") + "</h2>"
+      : "") +
+    '<p class="lead">' +
+    (hasScan
+      ? T(
+          "Try reading this excerpt without word breaks, then compare it with the 1550 printed text.",
+          "Leia o trecho sem espaços entre as palavras e compare com o texto impresso de 1550.",
+        )
+      : T(
+          "Try reading a fourth-century copy before seeing a translation. No autograph of this passage survives.",
+          "Experimente ler uma cópia do século IV antes de ver uma tradução. O autógrafo da passagem não sobreviveu.",
+        )) +
     '</p><div class="reader"><p class="serif" lang="grc">' +
     (spaced ? w.early.toUpperCase().replaceAll("Σ", "Ϲ") : w.continuous) +
     '</p><div class="group">' +
@@ -658,7 +867,6 @@ function manuscripts() {
     T("Reconstruction · ", "Reconstrução · ") +
     tr(w.normalization) +
     "</p>" +
-    scan +
     '<section><button class="primary" data-act="reveal">' +
     (reveal
       ? T("Hide comparison", "Ocultar comparação")
@@ -841,6 +1049,7 @@ function render() {
     { translations, manuscripts, origins, sources }[page()] || translations
   )();
   draw();
+  bindViewer();
 }
 function refreshPair(scroll = false) {
   const el = $("#compare");
@@ -955,13 +1164,27 @@ function change(a, value) {
     $("#heat").innerHTML = heatmap();
     return;
   }
+  if (key === "original") return setSplit(0);
+  if (key === "half") return setSplit(52);
+  if (key === "reading") return setSplit(100);
+  if (key === "layer") {
+    layer = b;
+    if (position === 0) position = 52;
+  }
+  if (key === "focusVerse") focusVerse = value;
   if (key === "w") {
     wi = +b;
+    focusVerse = db.folios[db.witnesses[wi].id]?.focus;
+    position = 52;
     reveal = spaced = false;
   }
   if (key === "spaces" || key === "continuous") spaced = key === "spaces";
   if (key === "reveal") reveal = !reveal;
   render();
+  if (key === "layer" || key === "focusVerse")
+    document
+      .querySelector('[data-act="' + a + '"]')
+      .focus({ preventScroll: true });
   if (key === "reveal" && reveal)
     $("#reveal").scrollIntoView({ block: "center" });
 }

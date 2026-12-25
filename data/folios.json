@@ -1,0 +1,228 @@
+{
+  "john-1-34": {
+    "witness": "john-1-34",
+    "book": {
+      "en": "John",
+      "pt": "João"
+    },
+    "chapter": 1,
+    "focus": "34",
+    "image": "assets/john.jpg",
+    "source": "https://archive.org/details/per_the-ancient-biblical-manuscripts_codex-sinaiticus-new-te_helen-and-kirsopp-lake/page/n130/mode/1up",
+    "folio": "247r",
+    "width": 540,
+    "height": 470,
+    "crop": [
+      1605,
+      1420,
+      540,
+      470,
+      2892,
+      3055
+    ],
+    "caption": {
+      "en": "The Greek and modern readings follow the first hand. Look to the right for the correction ΥϹ, short for “Son.” The Latin also reads “Son.”",
+      "pt": "O grego e a tradução moderna seguem a primeira mão. À direita está a correção ΥϹ, abreviação de “Filho”. O latim também traz “Filho”."
+    },
+    "regions": [
+      {
+        "verse": "34",
+        "box": [
+          36,
+          149,
+          458,
+          144
+        ],
+        "grc": "Καγω εωρακα και μεμαρτυρηκα οτι ουτος εστιν ο εκλεκτος του θεου.",
+        "en": "I have seen and testified that this is God’s Chosen One.",
+        "pt": "Eu vi e dei testemunho de que este é o Escolhido de Deus.",
+        "la": "Et ego vidi: et testimonium perhibui quia hic est Filius Dei."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Greek New Testament · Jn 1:34 · א*, א¹, B",
+        "url": "https://greeknewtestament.net/jn1-34"
+      },
+      {
+        "title": "Helen & Kirsopp Lake · 1911 · 247r",
+        "url": "https://archive.org/details/per_the-ancient-biblical-manuscripts_codex-sinaiticus-new-te_helen-and-kirsopp-lake/page/n130/mode/1up"
+      }
+    ]
+  },
+  "matthew-6-13": {
+    "witness": "matthew-6-13",
+    "book": {
+      "en": "Matthew",
+      "pt": "Mateus"
+    },
+    "chapter": 6,
+    "focus": "13",
+    "image": "assets/matthew.jpg",
+    "source": "https://archive.org/details/per_the-ancient-biblical-manuscripts_codex-sinaiticus-new-te_helen-and-kirsopp-lake/page/n39/mode/1up",
+    "folio": "202v",
+    "width": 520,
+    "height": 453,
+    "crop": [
+      1220,
+      730,
+      520,
+      453,
+      2864,
+      3127
+    ],
+    "caption": {
+      "en": "The prayer ends here with a plea for deliverance. The Latin edition adds “Amen.” The next Greek line begins a teaching about forgiveness.",
+      "pt": "A oração termina aqui com um pedido de livramento. A edição latina acrescenta “Amém”. A linha grega seguinte começa um ensinamento sobre o perdão."
+    },
+    "regions": [
+      {
+        "verse": "13",
+        "box": [
+          62,
+          168,
+          395,
+          136
+        ],
+        "grc": "Και μη εισενεγκης ημας εις πειρασμον, αλλα ρυσαι ημας απο του πονηρου.",
+        "en": "And do not lead us into temptation, but deliver us from evil.",
+        "pt": "E não nos conduzas à tentação, mas livra-nos do mal.",
+        "la": "Et ne nos inducas in tentationem, sed libera nos a malo. Amen."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Greek New Testament · Mt 6:13 · א, B, D, E",
+        "url": "https://greeknewtestament.net/mt6-13"
+      },
+      {
+        "title": "Helen & Kirsopp Lake · 1911 · 202v",
+        "url": "https://archive.org/details/per_the-ancient-biblical-manuscripts_codex-sinaiticus-new-te_helen-and-kirsopp-lake/page/n39/mode/1up"
+      }
+    ]
+  },
+  "mark-16-8": {
+    "witness": "mark-16-8",
+    "image": "assets/mark.png",
+    "width": 659,
+    "height": 574,
+    "regions": [
+      {
+        "verse": "2",
+        "box": [
+          58,
+          18,
+          260,
+          110
+        ],
+        "grc": "Και λιαν πρωϊ τη μια των σαββατων ερχονται επι το μνημιον ανατιλαντος του ηλιου.",
+        "en": "Very early on the first day of the week, they come to the tomb just after sunrise.",
+        "pt": "Bem cedo, no primeiro dia da semana, elas chegam ao túmulo logo após o nascer do sol.",
+        "la": "Et valde mane una sabbatorum, veniunt ad monumentum, orto jam sole."
+      },
+      {
+        "verse": "3",
+        "box": [
+          58,
+          129,
+          260,
+          105
+        ],
+        "grc": "Και ελεγον προς εαυτας· Τις αποκυλισει ημιν τον λιθον εκ της θυρας του μνημειου;",
+        "en": "They were asking each other, “Who will roll the stone away from the entrance of the tomb for us?”",
+        "pt": "Elas perguntavam umas às outras: “Quem vai tirar para nós a pedra da entrada do túmulo?”",
+        "la": "Et dicebant ad invicem: Quis revolvet nobis lapidem ab ostio monumenti?"
+      },
+      {
+        "verse": "4",
+        "box": [
+          58,
+          235,
+          260,
+          111
+        ],
+        "grc": "Και αναβλεψασαι θεωρουσιν ανακεκυλισμενον τον λιθον· ην γαρ μεγας σφοδρα.",
+        "en": "When they look up, they see that the stone has been rolled away. It was very large.",
+        "pt": "Ao erguer os olhos, elas veem que a pedra foi removida. Era uma pedra enorme.",
+        "la": "Et respicientes viderunt revolutum lapidem. Erat quippe magnus valde."
+      },
+      {
+        "verse": "5",
+        "box": [
+          58,
+          347,
+          260,
+          187
+        ],
+        "grc": "Και εισελθουσαι εις το μνημειον ειδον νεανισκον καθημενον εν τοις δεξιοις περιβεβλημενον στολην λευκην· και εξεθαμβηθησαν.",
+        "en": "As they entered the tomb, they saw a young man sitting on the right, dressed in a white robe. They were alarmed.",
+        "pt": "Ao entrar no túmulo, viram um jovem sentado à direita, vestido com uma túnica branca. Elas se assustaram.",
+        "la": "Et introëuntes in monumentum viderunt juvenem sedentem in dextris, coopertum stola candida, et obstupuerunt."
+      },
+      {
+        "verse": "6",
+        "box": [
+          58,
+          535,
+          260,
+          30
+        ],
+        "grc": "Ο δε λεγει αυταις…",
+        "en": "He says to them…",
+        "pt": "Ele lhes diz…",
+        "la": "Qui dicit illis…"
+      },
+      {
+        "verse": "8",
+        "box": [
+          362,
+          18,
+          264,
+          94
+        ],
+        "grc": "…και ουδενι ουδεν ειπον εφοβουντο γαρ.",
+        "en": "…and they told no one anything, for they were afraid.",
+        "pt": "…e elas não disseram nada a ninguém, pois estavam com medo.",
+        "la": "…et nemini quidquam dixerunt: timebant enim."
+      }
+    ],
+    "sources": [
+      {
+        "title": "Codex Sinaiticus · Mk 16:2 · 77.5r",
+        "url": "https://greeknewtestament.net/mk16-2"
+      },
+      {
+        "title": "Codex Sinaiticus · Mk 16:3 · 77.5r",
+        "url": "https://greeknewtestament.net/mk16-3"
+      },
+      {
+        "title": "Codex Sinaiticus · Mk 16:4 · 77.5r",
+        "url": "https://greeknewtestament.net/mk16-4"
+      },
+      {
+        "title": "Codex Sinaiticus · Mk 16:5 · 77.5r",
+        "url": "https://greeknewtestament.net/mk16-5"
+      },
+      {
+        "title": "Codex Sinaiticus · Mk 16:6 · 77.5r",
+        "url": "https://greeknewtestament.net/mk16-6"
+      },
+      {
+        "title": "Codex Sinaiticus · Mk 16:8 · 77.5r",
+        "url": "https://greeknewtestament.net/mk16-8"
+      }
+    ],
+    "folio": "228r",
+    "book": {
+      "en": "Mark",
+      "pt": "Marcos"
+    },
+    "chapter": 16,
+    "focus": "8",
+    "source": "https://commons.wikimedia.org/wiki/File:Shorter_ending_of_Mark_16_from_Codex_Sinaiticus.png",
+    "caption": {
+      "en": "The left column shows 16:2–5 and the start of 16:6. The top right shows the end of 16:8. The intervening lines fall outside this crop.",
+      "pt": "A coluna esquerda mostra 16:2–5 e o início de 16:6. No alto à direita está o fim de 16:8. As linhas intermediárias estão fora do recorte."
+    }
+  }
+}
