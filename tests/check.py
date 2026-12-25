@@ -117,4 +117,13 @@ for lang, page in db["psalm"]["pages"].items():
         l,t,a,b = line[lang]["box"]
         assert 0<=x<=l<l+a<=x+w<=page["size"][0]
         assert 0<=y<=t<t+b<=y+h<=page["size"][1]
+evidence = db['book-evidence']
+for k in records:
+    events = [ev for ev in evidence['events'] if k in ev['books']]
+    assert any(ev['kind'] in ('decree','list') for ev in events)
+    assert (k in mapped['protestant']) == any(ev['range']==[1646] and ev['label']['en']=='Reformed confession' for ev in events)
+    assert (k in db['books-nt']) == any(ev['range']==[350] for ev in events)
+    assert not any(y==0 for y in db["book-dates"][k]["range"])
+assert db['book-dates']['dan']['range']==[-167,-164]
+assert any(ev['range']==[-230,-160] and ev['kind']=='carbon' and ev['books']==['dan'] for ev in evidence['events'])
 print("Offline checks passed")

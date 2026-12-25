@@ -1338,6 +1338,8 @@ function modal(title, content) {
   d.showModal();
 }
 function render() {
+  const prior = $(".book-scroll");
+  const scroll = prior?.scrollTop;
   nav();
   $("#created").textContent = T("Created by", "Criado por");
   $("main").innerHTML = (
@@ -1346,6 +1348,15 @@ function render() {
   )();
   draw();
   bindViewer();
+  if (page() === "books") {
+    const next = $(".book-scroll");
+    if (
+      prior?.dataset.collection === next.dataset.collection &&
+      !prior.querySelector("a[hidden]")
+    )
+      next.scrollTop = scroll;
+    locateBook();
+  }
 }
 function refreshPair(scroll = false) {
   const el = $("#compare");
@@ -1357,6 +1368,19 @@ function refreshPair(scroll = false) {
 }
 function change(a, value) {
   const [key, b, c] = a.split(":");
+  if (key === "sortBooks") {
+    const query = $("#find-book").value;
+    byDate = b === "date";
+    render();
+    if (query) {
+      $("#find-book").value = query;
+      filterBooks(query);
+    }
+    document
+      .querySelector('[data-act="' + a + '"]')
+      .focus({ preventScroll: true });
+    return;
+  }
   if (key === "backIndex")
     return $(".shelf").scrollIntoView({ block: "start" });
   if (key === "openingSeries") {
@@ -1564,7 +1588,13 @@ function change(a, value) {
   if (key === "reveal" && reveal)
     $("#reveal").scrollIntoView({ block: "center" });
 }
+document.addEventListener("input", (e) => {
+  if (e.target.id === "find-book") filterBooks(e.target.value);
+});
 document.addEventListener("click", (e) => {
+  const book = e.target.closest(".book-group a");
+  if (book && book.hash === location.hash && innerWidth <= 700)
+    $("#book-detail").scrollIntoView();
   const el = e.target.closest("button[data-act]");
   if (el) change(el.dataset.act);
 });
@@ -1584,10 +1614,17 @@ document.addEventListener("pointerover", (e) => {
       ),
     );
 });
-window.addEventListener("hashchange", () => {
+window.addEventListener("hashchange", (event) => {
+  const previous = new URL(event.oldURL).hash.split("/");
   render();
   if (page() === "books" && location.hash.split("/")[2]) {
-    if (innerWidth <= 700) $("#book-detail").scrollIntoView({ block: "start" });
+    const switched =
+      previous[0] === "#books" &&
+      (previous[1] || "tanakh") !== $(".book-scroll").dataset.collection;
+    if (innerWidth <= 700)
+      $(switched ? ".shelf" : "#book-detail").scrollIntoView({
+        block: "start",
+      });
     else $(".shelf").scrollIntoView({ block: "nearest" });
   } else window.scrollTo(0, 0);
 });
@@ -1598,4 +1635,13 @@ window.addEventListener("resize", () => {
   }
 });
 render();
-document.fonts.ready.then(draw);
+document.fonts.ready.then(() => {
+  draw();
+  if (
+    innerWidth <= 700 &&
+    page() === "books" &&
+    location.hash.split("/")[2] &&
+    !window.scrollY
+  )
+    $("#book-detail").scrollIntoView();
+});

@@ -181,6 +181,23 @@ def catalog():
         more = " · ".join(link(r["title"],r["url"]) for r in note.get("sources",[]))
         table.append("| "+link(b["en"],b["url"])+" | "+b["about"]["en"]+" | "+more+" |")
     add("\n".join(table))
+    add("### Dating the books")
+    add("[How to interpret the ranges](docs/CHRONOLOGY.md) · [Estimates](data/book-dates.json) · [Manuscripts and lists](data/book-evidence.json)")
+    evidence = read("data/book-evidence.json")
+    def span(years):
+        return "–".join(str(abs(y))+(" BCE" if y<0 else " CE") for y in years)
+    def book_citations(record):
+        return " · ".join(link(s["title"],s["url"]) for s in record["sources"])
+    table = ["| Book | Proposed period | Dating argument | References | Greek copy in Codex Alexandrinus (5th century CE) |","| --- | --- | --- | --- | --- |"]
+    for k,item in read("data/book-dates.json").items():
+        v = next(v for v in evidence["volumes"].values() if k in v["folios"])
+        folio = link(v["title"]+", "+v["folios"][k],v["url"])
+        table.append("| "+" | ".join([books[k]["en"],span(item["range"]),item["en"],book_citations(item),folio+" "+evidence["notes"].get(k,{}).get("en","")])+" |")
+    add("\n".join(table))
+    add("### Selected witnesses and community lists")
+    for e in sorted(evidence["events"],key=lambda e:e["range"][0]):
+        names = ", ".join(books[k]["en"] for k in e["books"])
+        add("**"+e.get("date",{}).get("en",span(e["range"]))+" · "+e.get("label",{}).get("en",e["kind"])+"** · "+names+"\n\n"+e["en"]+"\n\n"+book_citations(e))
     add("## Historical references")
     add("[Bilingual chronology](history.md) · [Event records](history.json)")
     for e in history:

@@ -1,0 +1,1174 @@
+{
+  "volumes": {
+    "V": {
+      "title": "Royal MS 1 D V",
+      "url": "https://searcharchives.bl.uk/catalog/040-001614686",
+      "folios": {
+        "gen": "5r–38r",
+        "exod": "38r–63r",
+        "lev": "63v–81v",
+        "num": "82r–106v",
+        "deut": "107r–128r",
+        "josh": "129r–145r",
+        "judg": "145v–162r",
+        "ruth": "162v–164v",
+        "1sam": "165r–185r",
+        "2sam": "185r–201v",
+        "1kgs": "202r–224v",
+        "2kgs": "225r–243v",
+        "1chr": "244r–259r",
+        "2chr": "259r–279v"
+      }
+    },
+    "VI": {
+      "title": "Royal MS 1 D VI",
+      "url": "https://searcharchives.bl.uk/catalog/040-002353435",
+      "folios": {
+        "hos": "2r–6r",
+        "amos": "6v–9v",
+        "mic": "10r–12r",
+        "joel": "12v–14r",
+        "obad": "14r–14v",
+        "jonah": "14v–15v",
+        "nah": "15v–16v",
+        "hab": "17r–18r",
+        "zeph": "18r–19r",
+        "hag": "19v–20r",
+        "zech": "20v–25v",
+        "mal": "25v–27r",
+        "isa": "27r–65r",
+        "jer": "66r–86v",
+        "bar": "86v–89v",
+        "lam": "89v–93r",
+        "ezek": "95r–127v",
+        "dan": "129r–141r",
+        "esth": "143r–148v",
+        "tob": "149r–154r",
+        "jdt": "154r–162v",
+        "ezra": "172v–185v",
+        "neh": "172v–185v",
+        "1macc": "186r–207v",
+        "2macc": "207v–222v"
+      }
+    },
+    "VII": {
+      "title": "Royal MS 1 D VII",
+      "url": "https://searcharchives.bl.uk/catalog/040-002353448",
+      "folios": {
+        "ps": "12r–43v",
+        "job": "49r–64v",
+        "prov": "64v–78r",
+        "eccl": "78r–83r",
+        "song": "83r–85v",
+        "wis": "86r–95r",
+        "sir": "95v–118v"
+      }
+    },
+    "VIII": {
+      "title": "Royal MS 1 D VIII",
+      "url": "https://searcharchives.bl.uk/catalog/040-002353500",
+      "folios": {
+        "matt": "2r–5v",
+        "mark": "6r–18v",
+        "luke": "20r–41v",
+        "john": "42r–55v",
+        "acts": "56r–76r",
+        "jas": "76r–78r",
+        "1pet": "78r–80r",
+        "2pet": "80r–81v",
+        "1john": "81v–83v",
+        "2john": "83v",
+        "3john": "84r",
+        "jude": "84r–84v",
+        "rom": "85r–92r",
+        "1cor": "92v–99v",
+        "2cor": "99v–101v",
+        "gal": "101v–104r",
+        "eph": "104r–106v",
+        "phil": "107r–108v",
+        "col": "108v–110r",
+        "1thess": "110v–112r",
+        "2thess": "112r–113r",
+        "heb": "113r–119r",
+        "1tim": "119r–121r",
+        "2tim": "121r–122v",
+        "titus": "123r–123v",
+        "phlm": "124r",
+        "rev": "125r–133v"
+      }
+    }
+  },
+  "notes": {
+    "dan": {
+      "en": "Chapters 1–12. Susanna is on f. 128 and Bel on ff. 141r–142r.",
+      "pt": "Capítulos 1–12. Susana está no f. 128 e Bel nos ff. 141r–142r."
+    },
+    "bar": {
+      "en": "The Letter of Jeremiah appears separately on ff. 93r–94v.",
+      "pt": "A Carta de Jeremias aparece à parte nos ff. 93r–94v."
+    },
+    "matt": {
+      "en": "The first 25 leaves are lost.",
+      "pt": "Faltam as primeiras 25 folhas."
+    },
+    "ps": {
+      "en": "Nine leaves are lost.",
+      "pt": "Faltam nove folhas."
+    },
+    "ezra": {
+      "en": "The catalogue groups Ezra and Nehemiah as 2 Esdras.",
+      "pt": "O catálogo reúne Esdras e Neemias em 2 Esdras."
+    },
+    "neh": {
+      "en": "The catalogue groups Ezra and Nehemiah as 2 Esdras.",
+      "pt": "O catálogo reúne Esdras e Neemias em 2 Esdras."
+    }
+  },
+  "events": [
+    {
+      "books": [
+        "jer"
+      ],
+      "range": [
+        -320,
+        -200
+      ],
+      "kind": "carbon",
+      "en": "4Q70 · Calibrated range for the fragment, estimated from figure 1. The test dates the animal skin. A scribe could have written on it later.",
+      "pt": "4Q70 · Intervalo calibrado do fragmento, estimado a partir da figura 1. O teste data a pele do animal. Um copista pode ter escrito nela mais tarde.",
+      "sources": [
+        {
+          "title": "Popović et al. · PLOS ONE (2025), fig. 1, §2.1",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0323185"
+        },
+        {
+          "title": "Israel Antiquities Authority · 4Q70",
+          "url": "https://www.deadseascrolls.org.il/explore-the-archive/manuscript/4Q70-1?locale=en_US"
+        }
+      ]
+    },
+    {
+      "books": [
+        "gen",
+        "exod",
+        "lev",
+        "num",
+        "deut"
+      ],
+      "range": [
+        -300,
+        -201
+      ],
+      "kind": "translation",
+      "en": "Jewish translators began translating the five books of the Torah into Greek in the third century BCE. Individual dates are uncertain.",
+      "pt": "Tradutores judeus começaram a traduzir os cinco livros da Torá para o grego no século III a.C. A data de cada livro é incerta.",
+      "sources": [
+        {
+          "title": "University of Michigan · The Greek Bible",
+          "url": "https://apps.lib.umich.edu/online-exhibits/exhibits/show/sacred-hands/greek-papyri"
+        }
+      ],
+      "date": {
+        "en": "3rd century BCE",
+        "pt": "Século III a.C."
+      }
+    },
+    {
+      "books": [
+        "dan"
+      ],
+      "range": [
+        -230,
+        -160
+      ],
+      "kind": "carbon",
+      "en": "4Q114 preserves Daniel 8–11. The calibrated dates for the animal skin overlap the proposed date of the visions. The test cannot date the ink.",
+      "pt": "4Q114 preserva Daniel 8–11. A datação calibrada da pele do animal se sobrepõe à data proposta para as visões. O teste não data a tinta.",
+      "sources": [
+        {
+          "title": "Popović et al. · PLOS ONE (2025), fig. 1, §2.1",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0323185"
+        }
+      ]
+    },
+    {
+      "books": [
+        "gen"
+      ],
+      "range": [
+        -200,
+        -50
+      ],
+      "kind": "carbon",
+      "en": "4Q3 · Calibrated range for the fragment, estimated from figure 1. The test dates the animal skin. A scribe could have written on it later.",
+      "pt": "4Q3 · Intervalo calibrado do fragmento, estimado a partir da figura 1. O teste data a pele do animal. Um copista pode ter escrito nela mais tarde.",
+      "sources": [
+        {
+          "title": "Popović et al. · PLOS ONE (2025), fig. 1, §2.1",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0323185"
+        },
+        {
+          "title": "Israel Antiquities Authority · 4Q3",
+          "url": "https://www.deadseascrolls.org.il/explore-the-archive/manuscript/4Q3-1?locale=en_US"
+        }
+      ]
+    },
+    {
+      "books": [
+        "num"
+      ],
+      "range": [
+        -200,
+        -50
+      ],
+      "kind": "carbon",
+      "en": "4Q27 · Calibrated range for the fragment, estimated from figure 1. The test dates the animal skin. A scribe could have written on it later.",
+      "pt": "4Q27 · Intervalo calibrado do fragmento, estimado a partir da figura 1. O teste data a pele do animal. Um copista pode ter escrito nela mais tarde.",
+      "sources": [
+        {
+          "title": "Popović et al. · PLOS ONE (2025), fig. 1, §2.1",
+          "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0323185"
+        },
+        {
+          "title": "Israel Antiquities Authority · 4Q27",
+          "url": "https://www.deadseascrolls.org.il/explore-the-archive/manuscript/4Q27-1?locale=en_US"
+        }
+      ]
+    },
+    {
+      "books": [
+        "isa"
+      ],
+      "range": [
+        -120,
+        -100
+      ],
+      "kind": "copy",
+      "en": "The Great Isaiah Scroll (1QIsaᵃ) preserves the book in Hebrew across 54 columns.",
+      "pt": "O Grande Rolo de Isaías (1QIsaᵃ) preserva o livro em hebraico em 54 colunas.",
+      "sources": [
+        {
+          "title": "Israel Museum · The Great Isaiah Scroll, p. 10",
+          "url": "https://museum.imj.org.il/pdf/dss-english.pdf#page=10"
+        }
+      ]
+    },
+    {
+      "books": [
+        "gen"
+      ],
+      "range": [
+        -100,
+        -1
+      ],
+      "kind": "copy",
+      "en": "4Q Genesisᵍ preserves the first three days of creation in Hebrew. This is a different fragment from 4Q3.",
+      "pt": "4Q Gênesisᵍ preserva os três primeiros dias da criação em hebraico. É um fragmento diferente de 4Q3.",
+      "sources": [
+        {
+          "title": "Israel Antiquities Authority · Featured Scrolls",
+          "url": "https://www.deadseascrolls.org.il/featured-scrolls?locale=en_US"
+        }
+      ]
+    },
+    {
+      "books": [
+        "jonah",
+        "mic",
+        "nah",
+        "hab",
+        "zeph",
+        "zech"
+      ],
+      "range": [
+        -50,
+        -1
+      ],
+      "kind": "copy",
+      "en": "8ḤevXIIgr preserves parts of six prophets together in Greek. This date follows the Israel Antiquities Authority catalogue. Other estimates extend into the first century CE.",
+      "pt": "8ḤevXIIgr reúne trechos de seis profetas em grego. A data segue o catálogo da Autoridade de Antiguidades de Israel. Outras estimativas chegam ao século I d.C.",
+      "sources": [
+        {
+          "title": "Israel Antiquities Authority · Featured Scrolls",
+          "url": "https://www.deadseascrolls.org.il/featured-scrolls?locale=en_US"
+        },
+        {
+          "title": "Berry · The Twelve, PDF p. 55",
+          "url": "https://repository.sbts.edu/bitstream/handle/10392/6107/Berry_sbts.pdp_0207A_10509.pdf?isAllowed=y&sequence=1#page=55"
+        },
+        {
+          "title": "The Scarlet Line · 8ḤevXIIgr, alternative dates",
+          "url": "https://scarletline.org/manuscripts/w-hev"
+        }
+      ]
+    },
+    {
+      "books": [
+        "deut"
+      ],
+      "range": [
+        -30,
+        -1
+      ],
+      "kind": "copy",
+      "en": "The Hebrew scroll 4Q Deuteronomyⁿ preserves the Ten Commandments and the account of revelation at Sinai.",
+      "pt": "O rolo hebraico 4Q Deuteronômioⁿ preserva os Dez Mandamentos e o relato da revelação no Sinai.",
+      "sources": [
+        {
+          "title": "Israel Antiquities Authority · Featured Scrolls",
+          "url": "https://www.deadseascrolls.org.il/featured-scrolls?locale=en_US"
+        }
+      ]
+    },
+    {
+      "books": [
+        "lev"
+      ],
+      "range": [
+        1,
+        50
+      ],
+      "kind": "copy",
+      "en": "A scribe used an older Hebrew script to write the scroll 11Q paleoLeviticusᵃ. The script predates this copy.",
+      "pt": "Um copista usou uma escrita hebraica antiga no rolo 11Q paleoLeviticusᵃ. Esse tipo de escrita é anterior à cópia.",
+      "sources": [
+        {
+          "title": "Israel Antiquities Authority · Featured Scrolls",
+          "url": "https://www.deadseascrolls.org.il/featured-scrolls?locale=en_US"
+        }
+      ]
+    },
+    {
+      "books": [
+        "ps"
+      ],
+      "range": [
+        1,
+        68
+      ],
+      "kind": "copy",
+      "en": "The Hebrew scroll 11Q Psalmsᵃ contains 48 psalms. Seven are absent from the standard Masoretic Psalter.",
+      "pt": "O rolo hebraico 11Q Salmosᵃ contém 48 salmos. Sete deles não aparecem no Saltério massorético tradicional.",
+      "sources": [
+        {
+          "title": "Israel Antiquities Authority · Featured Scrolls",
+          "url": "https://www.deadseascrolls.org.il/featured-scrolls?locale=en_US"
+        }
+      ]
+    },
+    {
+      "books": [
+        "john"
+      ],
+      "range": [
+        101,
+        300
+      ],
+      "date": {
+        "en": "2nd–3rd century CE",
+        "pt": "Séculos II–III d.C."
+      },
+      "kind": "copy",
+      "en": "The Rylands fragment P52 preserves parts of John 18. Comparisons of handwriting favor the second century for many scholars. Nongbri argues that a third-century copy is also possible.",
+      "pt": "O fragmento P52 da coleção Rylands preserva trechos de João 18. Pela comparação da escrita, muitos pesquisadores propõem o século II. Nongbri considera o século III também possível.",
+      "sources": [
+        {
+          "title": "University of Manchester Library · John Rylands papyrus collection",
+          "url": "https://library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876726801631"
+        },
+        {
+          "title": "P52 · Method and probability",
+          "url": "https://doi.org/10.53751/001c.30221"
+        },
+        {
+          "title": "B. Nongbri · The date of P52",
+          "url": "https://www.cambridge.org/core/journals/new-testament-studies/article/abs/palaeography-precision-and-publicity-further-thoughts-on-pryliii457-p52/1D4E56BF0E9D4DDDA313D0C2754E2F28"
+        }
+      ]
+    },
+    {
+      "books": [
+        "rom"
+      ],
+      "range": [
+        200
+      ],
+      "kind": "copy",
+      "en": "Papyrus 46 · pp. 1–41. Michigan reconstructs the page sequence of this damaged Greek codex. Some leaves are missing.",
+      "pt": "Papiro 46 · pp. 1–41. A Universidade de Michigan reconstruiu a ordem das páginas deste códice grego. Faltam algumas folhas.",
+      "sources": [
+        {
+          "title": "University of Michigan · P46",
+          "url": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/contents.html"
+        },
+        {
+          "title": "CSNTM · P46, late second or early third century",
+          "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46"
+        }
+      ],
+      "date": {
+        "en": "c. 200 CE",
+        "pt": "c. 200 d.C."
+      }
+    },
+    {
+      "books": [
+        "heb"
+      ],
+      "range": [
+        200
+      ],
+      "kind": "copy",
+      "en": "Papyrus 46 · pp. 41–64. Michigan reconstructs the page sequence of this damaged Greek codex. Some leaves are missing.",
+      "pt": "Papiro 46 · pp. 41–64. A Universidade de Michigan reconstruiu a ordem das páginas deste códice grego. Faltam algumas folhas.",
+      "sources": [
+        {
+          "title": "University of Michigan · P46",
+          "url": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/contents.html"
+        },
+        {
+          "title": "CSNTM · P46, late second or early third century",
+          "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46"
+        }
+      ],
+      "date": {
+        "en": "c. 200 CE",
+        "pt": "c. 200 d.C."
+      }
+    },
+    {
+      "books": [
+        "1cor"
+      ],
+      "range": [
+        200
+      ],
+      "kind": "copy",
+      "en": "Papyrus 46 · pp. 64–117. Michigan reconstructs the page sequence of this damaged Greek codex. Some leaves are missing.",
+      "pt": "Papiro 46 · pp. 64–117. A Universidade de Michigan reconstruiu a ordem das páginas deste códice grego. Faltam algumas folhas.",
+      "sources": [
+        {
+          "title": "University of Michigan · P46",
+          "url": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/contents.html"
+        },
+        {
+          "title": "CSNTM · P46, late second or early third century",
+          "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46"
+        }
+      ],
+      "date": {
+        "en": "c. 200 CE",
+        "pt": "c. 200 d.C."
+      }
+    },
+    {
+      "books": [
+        "2cor"
+      ],
+      "range": [
+        200
+      ],
+      "kind": "copy",
+      "en": "Papyrus 46 · pp. 118–145. Michigan reconstructs the page sequence of this damaged Greek codex. Some leaves are missing.",
+      "pt": "Papiro 46 · pp. 118–145. A Universidade de Michigan reconstruiu a ordem das páginas deste códice grego. Faltam algumas folhas.",
+      "sources": [
+        {
+          "title": "University of Michigan · P46",
+          "url": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/contents.html"
+        },
+        {
+          "title": "CSNTM · P46, late second or early third century",
+          "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46"
+        }
+      ],
+      "date": {
+        "en": "c. 200 CE",
+        "pt": "c. 200 d.C."
+      }
+    },
+    {
+      "books": [
+        "eph"
+      ],
+      "range": [
+        200
+      ],
+      "kind": "copy",
+      "en": "Papyrus 46 · pp. 146–158. Michigan reconstructs the page sequence of this damaged Greek codex. Some leaves are missing.",
+      "pt": "Papiro 46 · pp. 146–158. A Universidade de Michigan reconstruiu a ordem das páginas deste códice grego. Faltam algumas folhas.",
+      "sources": [
+        {
+          "title": "University of Michigan · P46",
+          "url": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/contents.html"
+        },
+        {
+          "title": "CSNTM · P46, late second or early third century",
+          "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46"
+        }
+      ],
+      "date": {
+        "en": "c. 200 CE",
+        "pt": "c. 200 d.C."
+      }
+    },
+    {
+      "books": [
+        "gal"
+      ],
+      "range": [
+        200
+      ],
+      "kind": "copy",
+      "en": "Papyrus 46 · pp. 158–168. Michigan reconstructs the page sequence of this damaged Greek codex. Some leaves are missing.",
+      "pt": "Papiro 46 · pp. 158–168. A Universidade de Michigan reconstruiu a ordem das páginas deste códice grego. Faltam algumas folhas.",
+      "sources": [
+        {
+          "title": "University of Michigan · P46",
+          "url": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/contents.html"
+        },
+        {
+          "title": "CSNTM · P46, late second or early third century",
+          "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46"
+        }
+      ],
+      "date": {
+        "en": "c. 200 CE",
+        "pt": "c. 200 d.C."
+      }
+    },
+    {
+      "books": [
+        "phil"
+      ],
+      "range": [
+        200
+      ],
+      "kind": "copy",
+      "en": "Papyrus 46 · pp. 168–176. Michigan reconstructs the page sequence of this damaged Greek codex. Some leaves are missing.",
+      "pt": "Papiro 46 · pp. 168–176. A Universidade de Michigan reconstruiu a ordem das páginas deste códice grego. Faltam algumas folhas.",
+      "sources": [
+        {
+          "title": "University of Michigan · P46",
+          "url": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/contents.html"
+        },
+        {
+          "title": "CSNTM · P46, late second or early third century",
+          "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46"
+        }
+      ],
+      "date": {
+        "en": "c. 200 CE",
+        "pt": "c. 200 d.C."
+      }
+    },
+    {
+      "books": [
+        "col"
+      ],
+      "range": [
+        200
+      ],
+      "kind": "copy",
+      "en": "Papyrus 46 · pp. 176–184. Michigan reconstructs the page sequence of this damaged Greek codex. Some leaves are missing.",
+      "pt": "Papiro 46 · pp. 176–184. A Universidade de Michigan reconstruiu a ordem das páginas deste códice grego. Faltam algumas folhas.",
+      "sources": [
+        {
+          "title": "University of Michigan · P46",
+          "url": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/contents.html"
+        },
+        {
+          "title": "CSNTM · P46, late second or early third century",
+          "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46"
+        }
+      ],
+      "date": {
+        "en": "c. 200 CE",
+        "pt": "c. 200 d.C."
+      }
+    },
+    {
+      "books": [
+        "1thess"
+      ],
+      "range": [
+        200
+      ],
+      "kind": "copy",
+      "en": "Papyrus 46 · pp. 184–191. Michigan reconstructs the page sequence of this damaged Greek codex. Some leaves are missing.",
+      "pt": "Papiro 46 · pp. 184–191. A Universidade de Michigan reconstruiu a ordem das páginas deste códice grego. Faltam algumas folhas.",
+      "sources": [
+        {
+          "title": "University of Michigan · P46",
+          "url": "https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/contents.html"
+        },
+        {
+          "title": "CSNTM · P46, late second or early third century",
+          "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P46"
+        }
+      ],
+      "date": {
+        "en": "c. 200 CE",
+        "pt": "c. 200 d.C."
+      }
+    },
+    {
+      "books": [
+        "matt",
+        "mark",
+        "luke",
+        "john",
+        "acts"
+      ],
+      "range": [
+        201,
+        300
+      ],
+      "kind": "copy",
+      "en": "Papyrus 45 once held all four Gospels and Acts in one Greek codex. Only parts survive. The third-century date is approximate.",
+      "pt": "O Papiro 45 reunia os quatro Evangelhos e Atos em um códice grego. Restam apenas trechos. A datação no século III é aproximada.",
+      "sources": [
+        {
+          "title": "CSNTM · P45",
+          "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P45"
+        },
+        {
+          "title": "Chester Beatty · Papyrus I, introduction",
+          "url": "https://chesterbeatty.ie/assets/uploads/2018/11/Biblical-Papyri-Descriptions-and-Texts-of-Twelve-Manuscripts-on-Papyrus-of-The-Greek-Bible-II-text-Opt.pdf#page=6"
+        }
+      ],
+      "date": {
+        "en": "3rd century CE",
+        "pt": "Século III d.C."
+      }
+    },
+    {
+      "books": [
+        "rev"
+      ],
+      "range": [
+        275,
+        300
+      ],
+      "kind": "copy",
+      "en": "Papyrus 47 preserves ten leaves of Revelation in Greek. The catalogue places it late in the third century.",
+      "pt": "O Papiro 47 preserva dez folhas do Apocalipse em grego. O catálogo situa a cópia no fim do século III.",
+      "sources": [
+        {
+          "title": "CSNTM · P47",
+          "url": "https://manuscripts.csntm.org/manuscript/Group/GA_P47"
+        }
+      ],
+      "date": {
+        "en": "Late 3rd century CE",
+        "pt": "Fim do século III d.C."
+      }
+    },
+    {
+      "books": [
+        "matt",
+        "mark",
+        "luke",
+        "john",
+        "acts",
+        "rom",
+        "1cor",
+        "2cor",
+        "gal",
+        "eph",
+        "phil",
+        "col",
+        "1thess",
+        "2thess",
+        "1tim",
+        "2tim",
+        "titus",
+        "phlm",
+        "heb",
+        "jas",
+        "1pet",
+        "2pet",
+        "1john",
+        "2john",
+        "3john",
+        "jude",
+        "rev"
+      ],
+      "range": [
+        350
+      ],
+      "kind": "copy",
+      "en": "Codex Sinaiticus preserves all 27 New Testament books in Greek, followed by Barnabas and the Shepherd of Hermas.",
+      "pt": "O Códice Sinaítico preserva os 27 livros do Novo Testamento em grego, seguidos pela Epístola de Barnabé e pelo Pastor de Hermas.",
+      "sources": [
+        {
+          "title": "Codex Sinaiticus Project",
+          "url": "https://codexsinaiticus.org/en/codex/"
+        }
+      ],
+      "date": {
+        "en": "c. 350 CE",
+        "pt": "c. 350 d.C."
+      }
+    },
+    {
+      "books": [
+        "gen",
+        "exod",
+        "lev",
+        "num",
+        "deut",
+        "josh",
+        "judg",
+        "ruth",
+        "1sam",
+        "2sam",
+        "1kgs",
+        "2kgs",
+        "1chr",
+        "2chr",
+        "job",
+        "ps",
+        "prov",
+        "eccl",
+        "song",
+        "isa",
+        "ezek",
+        "dan",
+        "hos",
+        "joel",
+        "amos",
+        "obad",
+        "jonah",
+        "mic",
+        "nah",
+        "hab",
+        "zeph",
+        "hag",
+        "zech",
+        "mal",
+        "matt",
+        "mark",
+        "luke",
+        "john",
+        "acts",
+        "rom",
+        "1cor",
+        "2cor",
+        "gal",
+        "eph",
+        "phil",
+        "col",
+        "1thess",
+        "2thess",
+        "1tim",
+        "2tim",
+        "titus",
+        "phlm",
+        "heb",
+        "jas",
+        "1pet",
+        "2pet",
+        "1john",
+        "2john",
+        "3john",
+        "jude",
+        "rev"
+      ],
+      "range": [
+        367
+      ],
+      "kind": "list",
+      "en": "Athanasius of Alexandria includes this work in his list of canonical books. His groupings differ from many modern editions.",
+      "pt": "Atanásio de Alexandria inclui esta obra em sua lista de livros canônicos. Ele agrupa os livros de forma diferente de muitas edições atuais.",
+      "sources": [
+        {
+          "title": "Athanasius · Letter 39, §§4–7",
+          "url": "https://www.newadvent.org/fathers/2806039.htm"
+        }
+      ],
+      "label": {
+        "en": "Athanasius’s list",
+        "pt": "Lista de Atanásio"
+      }
+    },
+    {
+      "books": [
+        "bar",
+        "jer",
+        "lam"
+      ],
+      "range": [
+        367
+      ],
+      "kind": "list",
+      "en": "Athanasius counts Jeremiah, Baruch, Lamentations and the Letter of Jeremiah as one canonical book.",
+      "pt": "Atanásio conta Jeremias, Baruc, Lamentações e a Carta de Jeremias como um só livro canônico.",
+      "sources": [
+        {
+          "title": "Athanasius · Letter 39, §§4–7",
+          "url": "https://www.newadvent.org/fathers/2806039.htm"
+        }
+      ],
+      "label": {
+        "en": "Athanasius’s list",
+        "pt": "Lista de Atanásio"
+      }
+    },
+    {
+      "books": [
+        "esth",
+        "wis",
+        "sir",
+        "jdt",
+        "tob"
+      ],
+      "range": [
+        367
+      ],
+      "kind": "list",
+      "en": "Athanasius recommends this book for instruction and places it outside his canon.",
+      "pt": "Atanásio recomenda a leitura deste livro para a instrução de novos fiéis e o coloca fora do seu cânon.",
+      "sources": [
+        {
+          "title": "Athanasius · Letter 39, §§4–7",
+          "url": "https://www.newadvent.org/fathers/2806039.htm"
+        }
+      ],
+      "label": {
+        "en": "Recommended reading",
+        "pt": "Leitura recomendada"
+      }
+    },
+    {
+      "books": [
+        "josh",
+        "judg",
+        "ruth",
+        "1sam",
+        "2sam",
+        "1kgs",
+        "2kgs",
+        "1chr",
+        "2chr",
+        "ezra",
+        "esth",
+        "job",
+        "ps",
+        "prov",
+        "eccl",
+        "song",
+        "isa",
+        "jer",
+        "lam",
+        "ezek",
+        "dan",
+        "hos",
+        "joel",
+        "amos",
+        "obad",
+        "jonah",
+        "mic",
+        "nah",
+        "hab",
+        "zeph",
+        "hag",
+        "zech",
+        "mal"
+      ],
+      "range": [
+        450,
+        550
+      ],
+      "kind": "list",
+      "en": "Bava Batra 14b records an earlier rabbinic tradition ordering the Prophets and Writings. The range dates the compilation of the Babylonian Talmud.",
+      "pt": "Bava Batra 14b registra uma tradição rabínica anterior sobre a ordem dos Profetas e dos Escritos. O intervalo data a compilação do Talmude Babilônico.",
+      "sources": [
+        {
+          "title": "Sefaria · Bava Batra 14b",
+          "url": "https://www.sefaria.org/Bava_Batra.14b?no_applink=1"
+        },
+        {
+          "title": "Sefaria · Bava Batra, dating",
+          "url": "https://www.sefaria.org/Bava_Batra.96b.1?lang=bi&with=About"
+        }
+      ],
+      "label": {
+        "en": "Rabbinic tradition",
+        "pt": "Tradição rabínica"
+      }
+    },
+    {
+      "books": [
+        "gen",
+        "exod",
+        "lev",
+        "num",
+        "deut",
+        "josh",
+        "judg",
+        "ruth",
+        "1sam",
+        "2sam",
+        "1kgs",
+        "2kgs",
+        "1chr",
+        "2chr",
+        "ezra",
+        "neh",
+        "esth",
+        "job",
+        "ps",
+        "prov",
+        "eccl",
+        "song",
+        "isa",
+        "jer",
+        "lam",
+        "ezek",
+        "dan",
+        "hos",
+        "joel",
+        "amos",
+        "obad",
+        "jonah",
+        "mic",
+        "nah",
+        "hab",
+        "zeph",
+        "hag",
+        "zech",
+        "mal"
+      ],
+      "range": [
+        1010
+      ],
+      "kind": "copy",
+      "en": "The Leningrad Codex preserves the entire Hebrew Bible. Masoretic signs record vowels and accents alongside the consonants.",
+      "pt": "O Códice de Leningrado preserva a Bíblia hebraica inteira. Sinais massoréticos registram vogais e acentos junto às consoantes.",
+      "sources": [
+        {
+          "title": "USC · West Semitic Research Project",
+          "url": "https://dornsife.usc.edu/wsrp/cylinder-seals-and-the-west-semitic-research-project/"
+        }
+      ],
+      "date": {
+        "en": "c. 1010 CE",
+        "pt": "c. 1010 d.C."
+      }
+    },
+    {
+      "books": [
+        "gen",
+        "exod",
+        "lev",
+        "num",
+        "deut",
+        "josh",
+        "judg",
+        "ruth",
+        "1sam",
+        "2sam",
+        "1kgs",
+        "2kgs",
+        "1chr",
+        "2chr",
+        "ezra",
+        "neh",
+        "esth",
+        "job",
+        "ps",
+        "prov",
+        "eccl",
+        "song",
+        "isa",
+        "jer",
+        "lam",
+        "ezek",
+        "dan",
+        "hos",
+        "joel",
+        "amos",
+        "obad",
+        "jonah",
+        "mic",
+        "nah",
+        "hab",
+        "zeph",
+        "hag",
+        "zech",
+        "mal",
+        "tob",
+        "jdt",
+        "1macc",
+        "2macc",
+        "wis",
+        "sir",
+        "bar",
+        "matt",
+        "mark",
+        "luke",
+        "john",
+        "acts",
+        "rom",
+        "1cor",
+        "2cor",
+        "gal",
+        "eph",
+        "phil",
+        "col",
+        "1thess",
+        "2thess",
+        "1tim",
+        "2tim",
+        "titus",
+        "phlm",
+        "heb",
+        "jas",
+        "1pet",
+        "2pet",
+        "1john",
+        "2john",
+        "3john",
+        "jude",
+        "rev"
+      ],
+      "range": [
+        1546
+      ],
+      "kind": "decree",
+      "en": "The Council of Trent lists this book in its decree on the Catholic canon on 8 April.",
+      "pt": "Em 8 de abril, o Concílio de Trento inclui o livro em seu decreto sobre o cânon católico.",
+      "sources": [
+        {
+          "title": "Council of Trent · Session IV",
+          "url": "https://www.ewtn.com/catholicism/library/twentyfirst-session-of-the-council-of-trent-1494"
+        }
+      ],
+      "label": {
+        "en": "Catholic decree",
+        "pt": "Decreto católico"
+      }
+    },
+    {
+      "books": [
+        "gen",
+        "exod",
+        "lev",
+        "num",
+        "deut",
+        "josh",
+        "judg",
+        "ruth",
+        "1sam",
+        "2sam",
+        "1kgs",
+        "2kgs",
+        "1chr",
+        "2chr",
+        "ezra",
+        "neh",
+        "esth",
+        "job",
+        "ps",
+        "prov",
+        "eccl",
+        "song",
+        "isa",
+        "jer",
+        "lam",
+        "ezek",
+        "dan",
+        "hos",
+        "joel",
+        "amos",
+        "obad",
+        "jonah",
+        "mic",
+        "nah",
+        "hab",
+        "zeph",
+        "hag",
+        "zech",
+        "mal",
+        "matt",
+        "mark",
+        "luke",
+        "john",
+        "acts",
+        "rom",
+        "1cor",
+        "2cor",
+        "gal",
+        "eph",
+        "phil",
+        "col",
+        "1thess",
+        "2thess",
+        "1tim",
+        "2tim",
+        "titus",
+        "phlm",
+        "heb",
+        "jas",
+        "1pet",
+        "2pet",
+        "1john",
+        "2john",
+        "3john",
+        "jude",
+        "rev"
+      ],
+      "range": [
+        1646
+      ],
+      "kind": "list",
+      "en": "The Westminster Assembly includes this book in its Reformed confession of faith.",
+      "pt": "A Assembleia de Westminster inclui o livro em sua confissão de fé reformada.",
+      "sources": [
+        {
+          "title": "Westminster Confession · I.2–3",
+          "url": "https://www.westminsterconfession.org/resources/confessional-standards/the-confession-of-faith-of-the-westminster-assembly-of-divines/"
+        },
+        {
+          "title": "Westminster College · 1646",
+          "url": "https://www.westminster.cam.ac.uk/library-archives-history/archives-collections/westminster-confession-of-faith"
+        }
+      ],
+      "label": {
+        "en": "Reformed confession",
+        "pt": "Confissão reformada"
+      }
+    },
+    {
+      "books": [
+        "tob",
+        "jdt",
+        "wis",
+        "sir",
+        "bar",
+        "1macc",
+        "2macc"
+      ],
+      "range": [
+        1646
+      ],
+      "label": {
+        "en": "Outside this list",
+        "pt": "Fora desta lista"
+      },
+      "kind": "list",
+      "en": "This work is absent from the Westminster Confession’s list. The next paragraph excludes the Apocrypha as a group without naming each title.",
+      "pt": "A lista da Confissão de Westminster não inclui esta obra. O parágrafo seguinte exclui os apócrifos em conjunto, sem citar cada título.",
+      "sources": [
+        {
+          "title": "Westminster Confession · I.2–3",
+          "url": "https://www.westminsterconfession.org/resources/confessional-standards/the-confession-of-faith-of-the-westminster-assembly-of-divines/"
+        },
+        {
+          "title": "Westminster College · 1646",
+          "url": "https://www.westminster.cam.ac.uk/library-archives-history/archives-collections/westminster-confession-of-faith"
+        }
+      ]
+    }
+  ]
+}

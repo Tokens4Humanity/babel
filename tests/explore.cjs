@@ -51,6 +51,32 @@ const home =
       await p.locator("nav a[href='#books']").click();
       await p.waitForSelector(".book-group");
       await shot("books");
+      assert.equal(await p.locator(".book-group a").count(), 24);
+      await p.locator('[data-act="sortBooks:order"]').click();
+      assert.equal(await p.locator(".book-group").count(), 3);
+      await p.locator("#find-book").fill("mal");
+      const match = p.locator('.book-group a[href$="/twelve/mal"]');
+      await match.click();
+      await p.waitForSelector('.book-parts [aria-current][href$="/mal"]');
+      await p.locator('[data-act="sortBooks:date"]').click();
+      await p.locator("#find-book").fill("xyz");
+      assert(await p.locator(".book-scroll p").isVisible());
+      await p.locator("#find-book").fill("");
+      await p.locator('a[href="#books/tanakh/dan"]').click();
+      await p.waitForSelector(".book-trail .carbon");
+      assert.match(await p.locator(".book-trail .carbon").innerText(), /4Q114/);
+      assert.match(
+        await p.locator(".book-trail .composition").innerText(),
+        /167–164/,
+      );
+      assert.match(
+        await p.locator(".book-trail .copy").first().innerText(),
+        /129r–141r/,
+      );
+      await p.locator("#book-detail").evaluate((x) => x.scrollIntoView());
+      await p.locator(".composition summary").click();
+      assert(await p.locator(".composition .refs a").first().isVisible());
+      await shot("chronology");
 
       for (const [code, n] of [
         ["torah", 5],
@@ -79,6 +105,41 @@ const home =
               .href.endsWith("/mal"),
           );
         }
+      }
+      assert.match(
+        await p.locator('.book-group [href$="/wis"]').innerText(),
+        /30 (BCE|a.c.)–40 (CE|d.c.)/i,
+      );
+      if (width === 375 || width === 1280) {
+        const failed = await p.evaluate(async () => {
+          const failures = [];
+          for (const id of Object.keys(window.BABEL["book-dates"])) {
+            const path = "#books/catholic/" + id;
+            if (location.hash !== path) {
+              await new Promise((resolve) => {
+                window.addEventListener("hashchange", resolve, { once: true });
+                location.hash = path;
+              });
+            }
+            const current = document.querySelector(
+              ".book-group [aria-current]",
+            );
+            if (
+              current.hash !== path ||
+              current.firstElementChild.textContent !==
+                document.querySelector("#book-detail h2").textContent ||
+              !document.querySelector(
+                '.book-trail .copy a[href*="searcharchives.bl.uk"]',
+              ) ||
+              !document.querySelector(".book-trail .composition a") ||
+              !document.querySelector(".book-trail .decree") ||
+              document.documentElement.scrollWidth > innerWidth
+            )
+              failures.push(id);
+          }
+          return failures;
+        });
+        assert.deepEqual(failed, []);
       }
       await p.locator('a[href="#books/catholic/tob"]').click();
       await p.waitForFunction(

@@ -4,7 +4,23 @@ from pathlib import Path
 def read(name):return json.loads(Path(name+'.json').read_text())
 def build():
     db={k:read(k) for k in ('history','lexicon','witnesses')}
-    for k in ('passages','analysis','editions','audit','folios','glosses','usage','series','evidence','books-ot','books-nt','collections','openings','psalm'):db[k]=read('data/'+k)
+    for k in ('passages','analysis','editions','audit','folios','glosses','usage','series','evidence','books-ot','books-nt','collections','openings','psalm','book-dates','book-evidence'):db[k]=read('data/'+k)
+    books = set(db['books-ot']) | set(db['books-nt'])
+    evidence = db['book-evidence']
+    mapped = [k for volume in evidence['volumes'].values() for k in volume['folios']]
+    assert len(mapped)==len(books) and set(mapped)==books==db['book-dates'].keys()
+    for volume in evidence['volumes'].values():
+        assert volume['url'].startswith('https://searcharchives.bl.uk/') and volume['title']
+        assert all(re.fullmatch(r'\d+[rv](–\d+[rv])?',leaf) for leaf in volume['folios'].values())
+    for k,item in db['book-dates'].items():
+        a,b = item['range']
+        assert (40 <= a < b <= 120 if k in db['books-nt'] else -800 <= a < b <= 100), k
+    for event in evidence['events']:
+        assert event['books'] and set(event['books'])<=books
+        assert 1<=len(event['range'])<=2 and sorted(event['range'])==event['range']
+    for entry in [*db['book-dates'].values(), *evidence['events']]:
+        assert all(entry[lang] for lang in ['en','pt'])
+        assert entry['sources'] and all(s['url'].startswith('https://') and s['title'] for s in entry['sources'])
     registered=set()
     for lang, group in db["series"].items():
         ids=set(group["editions"])

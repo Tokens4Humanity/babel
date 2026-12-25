@@ -79,6 +79,8 @@ Babel uses three pages of the same fourth-century codex. The comparative reading
 
 ## Book collections and historical evidence
 
+[Dating methods](CHRONOLOGY.md) · [Book-by-book evidence and folios](../manuscripts.md#dating-the-books) · [Historical lists and early copies](../manuscripts.md#selected-witnesses-and-community-lists)
+
 [Books](https://babel.tokens4humanity.com/#books) uses [four selected arrangements](../data/collections.json). The grouped units follow a conventional Jewish count and one modern reading order. Comparing the units does not assume identical texts or a single historical order. The [Hebrew Bible and deuterocanonical summaries](../data/books-ot.json) and [New Testament summaries](../data/books-nt.json) use USCCB introductions or chapters as reading guides. These are editorial summaries. Citations for Jewish arrangements, Christian lists and textual differences are attached separately. Further summaries from other traditions are welcome.
 
 [Opening samples](../data/openings.json) are retrieved by [book identifier](../data/book-keys.json) from [the archived editions](../research/editions/). The [extractor](../scripts/openings.py) reads the record marked chapter 1, verse 1 in each included edition. It removes USFM word annotations, speaker labels, notes and layout markup in WEB. Wycliffe’s transcription marks remain visible. The sample follows the source files’ numbering even where the words span different boundaries. Song of Songs is an example. No model scores or inference about manuscript descent use these samples.

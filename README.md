@@ -12,7 +12,7 @@ Our translation research follows seven concepts across 20 passages. The manuscri
 
 [God](https://babel.tokens4humanity.com/?topic=god) follows YHWH, Adonai, Kyrios, Elohim and Theos. Compare the written name in Psalm 110:1 with the title in verse 5. [Christ](https://babel.tokens4humanity.com/?topic=christ) compares a king’s anointing in Psalm 2 with the quotation in Acts and the use of Christ alongside Jesus in Romans. Both topics distinguish religious teaching from evidence for how people understood the words.
 
-[Books](https://babel.tokens4humanity.com/#books) connects the written Torah, the Tanakh and two Christian collections. Select Samuel to see how readers count its parts, or Daniel to compare the forms of the text. Each book includes a summary and opening verses from the available editions.
+[Books](https://babel.tokens4humanity.com/#books) charts proposed dates for 73 books across four collections. Select [Daniel](https://babel.tokens4humanity.com/#books/tanakh/dan) to compare a historical argument with radiocarbon measurements, or [Esther](https://babel.tokens4humanity.com/#books/catholic/esth) to see how communities differed over its status. Each entry links to dating research, manuscript folios and historical lists. [How to read the dates](docs/CHRONOLOGY.md) · [Sources by book](manuscripts.md#dating-the-books)
 
 [Evidence](https://babel.tokens4humanity.com/#evidence) asks what historians can establish about Jesus. Compare the dates of Paul’s letters with a surviving copy of Galatians, expand the scribe’s abbreviations and read the arguments about Josephus and Tacitus.
 

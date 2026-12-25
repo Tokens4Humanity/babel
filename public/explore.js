@@ -56,6 +56,155 @@ function evidence() {
     <a class="explore-link" href="?lang=${pt ? "pt" : "en"}&amp;editions=${seriesId}&amp;topic=christ&amp;usage=el#translations">${T("Compare Messiah and Christ", "Comparar Messias e Cristo")} →</a></section>`;
 }
 
+let byDate = true;
+function years([start, end]) {
+  if (start < 0 && end > 0) return years([start]) + "–" + years([end]);
+  const era = start < 0 ? T("BCE", "a.C.") : T("CE", "d.C.");
+  return Math.abs(start) + (end ? "–" + Math.abs(end) : "") + " " + era;
+}
+
+function bookScale(year, nt) {
+  // BCE and CE meet without a year zero.
+  return nt ? (100 * (year - 40)) / 80 : (year + 800 - (year > 0 ? 1 : 0)) / 10;
+}
+function barStyle([a, b], nt) {
+  const start = bookScale(a, nt);
+  return "left:" + start + "%;width:" + (bookScale(b, nt) - start) + "%";
+}
+
+function bookChart(set, code, active, title, parts) {
+  const dates = db["book-dates"];
+  // A grouped row covers the outer limits of its constituent windows.
+  function span(k) {
+    const ranges = parts(k).map((p) => dates[p].range);
+    return [
+      Math.min(...ranges.map((r) => r[0])),
+      Math.max(...ranges.map((r) => r[1])),
+    ];
+  }
+  const groups =
+    code === "tanakh" && byDate
+      ? [{ ...set, books: set.groups.flatMap((g) => g.books) }]
+      : set.groups;
+  const rows = groups
+    .map((group) => {
+      const nt = Object.hasOwn(db["books-nt"], group.books[0]);
+      const ticks = nt ? [40, 60, 80, 100, 120] : [-800, -600, -400, -200, 1];
+      const items = [...group.books];
+      if (byDate)
+        items.sort(
+          (a, b) => span(a)[0] - span(b)[0] || span(a)[1] - span(b)[1],
+        );
+      return `<div class="book-group" style="--step:${nt ? 25 : 20}%">
+      <div class="time-row axis"><strong>${tr(group)}</strong>
+      <div>${ticks.map((y) => `<span style="left:${bookScale(y, nt)}%">${y === 1 ? T("1 CE", "1 d.C.") : Math.abs(y)}</span>`).join("")}</div>
+      <span>${nt ? T("Years CE", "Anos d.C.") : T("Years BCE", "Anos a.C.")}</span></div>
+      ${items
+        .map((k) => {
+          const r = span(k);
+          const label = title(k);
+          const names = parts(k).map(title);
+          return `<a class="time-row" data-range="${r}" href="#books/${code}/${k}" data-names="${[label, ...names].join("|")}" ${k === active ? 'aria-current="true"' : ""}>
+          <span>${label}</span>
+          <div class="track" aria-hidden="true"><i style="${barStyle(r, nt)}"></i></div>
+          <span>${years(r)}</span></a>`;
+        })
+        .join("")}</div>`;
+    })
+    .join("");
+  return `<div class="chart-tools"><div>${btn("sortBooks:date", T("By date", "Por data"), byDate)}${btn("sortBooks:order", T("Book order", "Na coleção"), !byDate)}</div>
+    <input id="find-book" type="search" autocomplete="off" placeholder="${T("Find a book", "Buscar livro")}" aria-label="${T("Find a book", "Buscar livro")}"></div>
+    <div class="book-scroll" data-collection="${code}" tabindex="0" role="region" aria-label="${T("Estimated dates of composition", "Datas estimadas de composição")}">${rows}
+    <p hidden role="status">${T("No match in this collection.", "Nenhum resultado nesta coleção.")}</p></div>`;
+}
+function filterBooks(query) {
+  const fold = (s) =>
+    s
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .trim();
+  const q = fold(query);
+  let matches = 0;
+  document.querySelectorAll(".book-group").forEach((g) => {
+    for (const a of g.querySelectorAll("a")) {
+      const [unit, ...parts] = a.dataset.names.split("|");
+      const i = parts.findIndex((p) => fold(p).includes(q));
+      a.hidden = !fold(unit).includes(q) && i < 0;
+      if (!a.hidden) matches++;
+      const part = parts.length > 1 && i >= 0 && !fold(unit).includes(q);
+      const path = a.hash.split("/").slice(0, 3).join("/");
+      const key = db.collections.joined[path.split("/")[2]]?.parts[i];
+      a.href = part ? path + "/" + key : path;
+      a.firstElementChild.textContent = part ? parts[i] + " · " + unit : unit;
+      if (parts.length > 1) {
+        const r = part
+          ? db["book-dates"][key].range
+          : a.dataset.range.split(",").map(Number);
+        a.lastElementChild.textContent = years(r);
+        a.querySelector("i").style.cssText = barStyle(r, false);
+      }
+    }
+    g.hidden = !g.querySelector("a:not([hidden])");
+  });
+  $(".book-scroll p").hidden = !!matches;
+  $(".book-scroll").scrollTop = 0;
+}
+function locateBook() {
+  const scroller = $(".book-scroll"),
+    item = $(".book-group [aria-current]");
+  if (!item) return;
+  const y =
+    item.getBoundingClientRect().top - scroller.getBoundingClientRect().top;
+  if (y < 45 || y + item.offsetHeight > scroller.clientHeight)
+    scroller.scrollTop += y - scroller.clientHeight / 2;
+}
+
+function bookTrail(key) {
+  const { volumes, notes, events } = db["book-evidence"];
+  const v = Object.values(volumes).find((v) => v.folios[key]);
+  const leaf = v.folios[key];
+  const codex = {
+    range: [401, 500],
+    date: { en: "5th century CE", pt: "Século V d.C." },
+    kind: "copy",
+    en:
+      "A Greek copy survives in Codex Alexandrinus. " + (notes[key]?.en || ""),
+    pt:
+      "O Códice Alexandrino preserva uma cópia em grego. " +
+      (notes[key]?.pt || ""),
+    sources: [
+      {
+        url: v.url,
+        title:
+          "British Library · " +
+          v.title +
+          ", " +
+          (leaf.includes("–") ? "ff. " : "f. ") +
+          leaf,
+      },
+    ],
+  };
+  const labels = {
+    composition: T("Estimated composition", "Composição estimada"),
+    copy: T("Surviving copy", "Cópia preservada"),
+    carbon: T("Radiocarbon", "Carbono-14"),
+    list: T("Book list", "Lista de livros"),
+    translation: T("Translation", "Tradução"),
+    decree: T("Council decree", "Decreto conciliar"),
+  };
+  const history = events
+    .filter((e) => e.books.includes(key))
+    .concat(codex)
+    .sort((a, b) => a.range[0] - b.range[0]);
+  const entry = (e) => {
+    const when = e.date ? tr(e.date) : years(e.range);
+    return `<li class="${e.kind}"><div><strong>${when}</strong><span>${e.label ? tr(e.label) : labels[e.kind]}</span></div>
+      <p>${tr(e)}</p>${e.sources.length === 1 ? refs(e.sources) : citations(e)}</li>`;
+  };
+  return `<ol class="book-trail">${entry({ ...db["book-dates"][key], kind: "composition" })}${history.map(entry).join("")}</ol>`;
+}
+
 function books() {
   const { sets, joined, notes } = db.collections;
   const records = { ...db["books-ot"], ...db["books-nt"] };
@@ -64,7 +213,7 @@ function books() {
   const set = sets[code];
   const units = (s) => s.groups.flatMap((g) => g.books);
   const names = units(set);
-  const active = names.includes(id) ? id : code === "tanakh" ? "sam" : names[0];
+  const active = names.includes(id) ? id : names[0];
   const parts = (key) => joined[key]?.parts || [key];
   const key = parts(active).includes(sub) ? sub : parts(active)[0];
   const record = records[key];
@@ -85,14 +234,6 @@ function books() {
       code === k,
     );
   });
-  const groupButtons = set.groups
-    .map(
-      (
-        g,
-      ) => `<div class="book-group"><h3>${tr(g)} <span>· ${g.books.length}</span></h3>
-    <div>${g.books.map((k) => chip(code + "/" + k, title(k), active === k)).join("")}</div></div>`,
-    )
-    .join("");
   const joins = Object.keys(joined).find((k) => parts(k).includes(key));
   const split = joins
     ? `<p class="relation">${T("One book in the Tanakh", "Um livro no Tanakh")} · ${title(joins)}. ${T("Both Christian lists count ", "As duas listas cristãs contam ")}${parts(joins).length}${T(" books here.", " livros aqui.")}</p>
@@ -136,19 +277,24 @@ function books() {
   const more = {
     ps: "#manuscripts/psalm-110",
     gal: "#evidence",
+    john: "#evidence",
     jude: "#evidence",
     acts: "#evidence",
     "1thess": "#evidence",
     mark: "#manuscripts",
   }[key];
-  return `<div class="block"><h1>${T("Which books belong together?", "Quais livros formam cada coleção?")}</h1>
-    <div class="shelf">${links.join("")}</div><p class="lead">${tr(set.about)}</p></div>
-    <section class="library"><div class="index">${groupButtons}
-    <p class="small">${T("These are four ways of grouping books. Other traditions and manuscripts differ in order and contents.", "Estas são quatro formas de reunir os livros. A ordem e o conteúdo variam em outras tradições e manuscritos.")}</p>${citations(set)}</div>
-    <article id="book-detail"><button class="back-index" data-act="backIndex">↑ ${T("All books", "Todos os livros")}</button><h2>${tr(record)}</h2>
-      <p>${tr(record.about)}</p>
-      <div class="positions">${positions.join("")}</div>
-      ${split}
+  return `<div class="block books-top"><h1>${T("When were the books written?", "Quando os livros foram escritos?")}</h1>
+<p class="lead">${T("Bars show when a book or passage may have taken shape. Select a book to see surviving copies and when communities listed it as Scripture.", "As barras mostram datas estimadas para livros ou trechos. Selecione um livro para ver cópias preservadas e quando diferentes comunidades o incluíram nas Escrituras.")}</p>
+<div class="shelf">${links.join("")}</div></div>
+<section class="library"><div class="index">${bookChart(set, code, active, title, parts)}
+<details class="reading-key"><summary>${T("How to read the dates", "Como interpretar as datas")}</summary><p>${T("Each bar shows one scholarly estimate for a book or a layer of it. Overlapping ranges leave the order open. A short bar can appear as a dot. The New Testament uses a closer scale.", "Cada barra mostra uma estimativa de pesquisadores para um livro ou uma de suas camadas. Intervalos sobrepostos deixam a ordem em aberto. Uma barra curta pode aparecer como um ponto. A escala muda no Novo Testamento.")}</p><p>${T("A grouped book spans the estimates for its parts. Select a part to check its own dates. Copies and lists are selected examples. A list shows what one community recognized at that time. Earlier acceptance is possible.", "Um livro agrupado abrange as estimativas das partes. Selecione uma delas para ver suas datas. As cópias e listas são exemplos. Cada lista mostra o que uma comunidade reconhecia na época. A aceitação pode ser anterior.")}</p></details>
+<details class="reading-key"><summary>${T("About this collection", "Sobre esta coleção")}</summary><p>${tr(set.about)}</p>${refs(set.sources)}</details></div>
+<article id="book-detail"><button class="back-index" data-act="backIndex">↑ ${T("All books", "Todos os livros")}</button><h2>${tr(record)}</h2>
+<p>${tr(record.about)}</p>
+${split}
+${bookTrail(key)}
+<h3>${T("Where this book appears", "Onde o livro aparece")}</h3>
+<div class="positions">${positions.join("")}</div>
       ${notes[key] ? '<p class="relation">' + tr(notes[key]) + "</p>" : ""}
       ${more ? '<a class="explore-link" href="' + more + '">' + (key === "mark" ? T("Inspect the ending", "Ver o final") : key === "ps" ? T("Compare Psalm 110", "Comparar o Salmo 110") : T("Explore the evidence", "Examinar as evidências")) + " →</a>" : ""}
       ${citations({ sources: [{ url: record.url, title: "USCCB · " + tr(record) }, ...(notes[key]?.sources || [])] })}

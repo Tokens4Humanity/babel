@@ -1,0 +1,1336 @@
+{
+  "gen": {
+    "range": [
+      -600,
+      -400
+    ],
+    "en": "Repeated genealogical headings connect older stories. The emphasis on land promised but still out of reach fits readers displaced by the Babylonian exile.",
+    "pt": "Fórmulas repetidas sobre as famílias unem relatos antigos. A ênfase na terra prometida, ainda distante, faz sentido para leitores deslocados pelo exílio na Babilônia.",
+    "sources": [
+      {
+        "title": "NABRE · Genesis introduction",
+        "url": "https://bible.usccb.org/bible/genesis/0"
+      }
+    ]
+  },
+  "exod": {
+    "range": [
+      -540,
+      -520
+    ],
+    "en": "Albertz dates an early version of chapters 1–34 by echoes of Jeremiah and Isaiah in the golden calf and covenant stories. Priestly additions came later in this reconstruction.",
+    "pt": "Albertz data uma versão inicial dos capítulos 1–34 pelos ecos de Jeremias e Isaías nos relatos do bezerro de ouro e da aliança. Nessa hipótese, os acréscimos sacerdotais vieram depois.",
+    "sources": [
+      {
+        "title": "Rainer Albertz · The Late Exilic Book of Exodus, p. 251, nn. 33–34",
+        "url": "https://publikationen.uni-tuebingen.de/xmlui/bitstream/handle/10900/129405/Albertz_099.pdf?sequence=1#page=9"
+      }
+    ]
+  },
+  "lev": {
+    "range": [
+      -600,
+      -400
+    ],
+    "en": "One reading links the call for all Israel to uphold priestly standards in chapters 17–26 to the loss and rebuilding of the Temple.",
+    "pt": "Uma hipótese liga o apelo dos capítulos 17–26 para que todo Israel siga normas sacerdotais à perda e à reconstrução do Templo.",
+    "sources": [
+      {
+        "title": "TheTorah · Israel, Be Holy!, “A Strategy of Weakness”",
+        "url": "https://www.thetorah.com/article/israel-be-holy-a-command-for-religious-conformity"
+      }
+    ]
+  },
+  "num": {
+    "range": [
+      -540,
+      -330
+    ],
+    "en": "The camp layout in chapters 1–4 resembles Persian military formations. This comparison suggests a Persian date for the opening section, which may preserve older customs.",
+    "pt": "A organização do acampamento nos capítulos 1–4 lembra formações militares persas. A semelhança sugere que a abertura tomou forma no período persa, possivelmente preservando costumes anteriores.",
+    "sources": [
+      {
+        "title": "TheTorah · Israel’s Wilderness Camp, Num 1–4, n. 8",
+        "url": "https://www.thetorah.com/article/israels-wilderness-camp-modeled-on-the-persian-military-formation"
+      }
+    ]
+  },
+  "deut": {
+    "range": [
+      -650,
+      -500
+    ],
+    "en": "Rules for worship at one sanctuary recall Josiah’s reform around 622 BCE. Later editors expanded the text to address the experience of exile.",
+    "pt": "As regras de culto em um só santuário lembram a reforma de Josias por volta de 622 a.C. Editores posteriores ampliaram o texto à luz da experiência do exílio.",
+    "sources": [
+      {
+        "title": "Christine Hayes · Yale RLST 145, lecture 11, stages of composition",
+        "url": "https://oyc.yale.edu/religious-studies/rlst-145/lecture-11"
+      },
+      {
+        "title": "NABRE · Deuteronomy introduction",
+        "url": "https://bible.usccb.org/bible/deuteronomy/0"
+      }
+    ]
+  },
+  "josh": {
+    "range": [
+      -620,
+      -540
+    ],
+    "en": "Warnings about losing the land echo Deuteronomy and the fall of the northern kingdom. Some scholars trace revisions from the late monarchy through the exile.",
+    "pt": "As advertências sobre perder a terra evocam o Deuteronômio e a queda do reino do Norte. Alguns estudiosos situam as revisões entre o fim da monarquia e o exílio.",
+    "sources": [
+      {
+        "title": "NABRE · Joshua introduction",
+        "url": "https://bible.usccb.org/bible/joshua/0"
+      },
+      {
+        "title": "Christine Hayes · Yale RLST 145, lecture 12, editorial history",
+        "url": "https://oyc.yale.edu/religious-studies/rlst-145/lecture-12"
+      }
+    ]
+  },
+  "judg": {
+    "range": [
+      -620,
+      -540
+    ],
+    "en": "Judges 2 frames older tales as a cycle of disobedience, oppression and rescue. Its language links that framework to the history revised during the exile.",
+    "pt": "Juízes 2 organiza relatos antigos num ciclo de desobediência, opressão e libertação. A linguagem aproxima essa estrutura da obra histórica revista durante o exílio.",
+    "sources": [
+      {
+        "title": "NABRE · Judges introduction",
+        "url": "https://bible.usccb.org/bible/judges/0"
+      },
+      {
+        "title": "Christine Hayes · Yale RLST 145, lecture 12, editorial history",
+        "url": "https://oyc.yale.edu/religious-studies/rlst-145/lecture-12"
+      }
+    ]
+  },
+  "ruth": {
+    "range": [
+      -540,
+      -450
+    ],
+    "en": "Ruth’s welcome as a Moabite may answer debates about marriage with foreigners in early Persian Judah. An earlier date remains possible.",
+    "pt": "A acolhida da moabita Rute pode responder aos debates sobre casamentos com estrangeiros em Judá no início do domínio persa. Uma data anterior continua possível.",
+    "sources": [
+      {
+        "title": "Elsie R. Stern · Kinship over Covenant, n. 3",
+        "url": "https://thetorah.com/article/kinship-over-covenant-the-book-of-ruths-traditional-challenge-to-deuteronomy"
+      },
+      {
+        "title": "NABRE · Ruth introduction",
+        "url": "https://bible.usccb.org/bible/ruth/0"
+      }
+    ]
+  },
+  "1sam": {
+    "range": [
+      -620,
+      -540
+    ],
+    "en": "Samuel’s speeches judge kings by their obedience, echoing Deuteronomy. This editorial perspective connects older stories of Saul to the history revised in exile.",
+    "pt": "Os discursos de Samuel avaliam os reis pela obediência, como no Deuteronômio. Essa perspectiva editorial liga histórias antigas de Saul à obra histórica revista no exílio.",
+    "sources": [
+      {
+        "title": "NABRE · 1–2 Samuel introduction",
+        "url": "https://bible.usccb.org/bible/1samuel/0"
+      },
+      {
+        "title": "Christine Hayes · Yale RLST 145, lecture 12, editorial history",
+        "url": "https://oyc.yale.edu/religious-studies/rlst-145/lecture-12"
+      }
+    ]
+  },
+  "2sam": {
+    "range": [
+      -620,
+      -540
+    ],
+    "en": "Nathan’s rebuke of David in chapter 12 echoes Deuteronomy’s limits on kingship. It helps connect older court stories to the history revised in exile.",
+    "pt": "A censura de Natã a Davi no capítulo 12 ecoa os limites impostos aos reis no Deuteronômio. Ela liga relatos antigos da corte à obra histórica revista no exílio.",
+    "sources": [
+      {
+        "title": "NABRE · 1–2 Samuel introduction",
+        "url": "https://bible.usccb.org/bible/1samuel/0"
+      },
+      {
+        "title": "Christine Hayes · Yale RLST 145, lecture 12, editorial history",
+        "url": "https://oyc.yale.edu/religious-studies/rlst-145/lecture-12"
+      }
+    ]
+  },
+  "1kgs": {
+    "range": [
+      -620,
+      -540
+    ],
+    "en": "Editors judged the kings by their loyalty to Jerusalem’s Temple. One model places an early edition under Josiah and a revision during the exile.",
+    "pt": "Os editores julgaram os reis pela fidelidade ao Templo de Jerusalém. Uma hipótese situa uma primeira edição no reinado de Josias e uma revisão no exílio.",
+    "sources": [
+      {
+        "title": "NABRE · 1–2 Kings introduction",
+        "url": "https://bible.usccb.org/bible/1kings/0"
+      },
+      {
+        "title": "Christine Hayes · Yale RLST 145, lecture 12, editorial history",
+        "url": "https://oyc.yale.edu/religious-studies/rlst-145/lecture-12"
+      }
+    ]
+  },
+  "2kgs": {
+    "range": [
+      -562,
+      -540
+    ],
+    "en": "The closing verses report Jehoiachin’s release from prison in Babylon around 562 BCE. The history likely reached this form soon afterward.",
+    "pt": "Os versículos finais relatam a libertação de Jeconias na Babilônia por volta de 562 a.C. A obra provavelmente ganhou essa forma pouco depois.",
+    "sources": [
+      {
+        "title": "NABRE · 1–2 Kings introduction",
+        "url": "https://bible.usccb.org/bible/1kings/0"
+      },
+      {
+        "title": "Christine Hayes · Yale RLST 145, lecture 12, editorial history",
+        "url": "https://oyc.yale.edu/religious-studies/rlst-145/lecture-12"
+      }
+    ]
+  },
+  "1chr": {
+    "range": [
+      -400,
+      -300
+    ],
+    "en": "David’s family tree in chapter 3 extends several generations beyond the exile. It points to a fourth-century BCE edition unless those names were added later.",
+    "pt": "A genealogia de Davi no capítulo 3 avança várias gerações além do exílio. Ela sugere uma edição do século IV a.C., salvo se esses nomes foram acrescentados depois.",
+    "sources": [
+      {
+        "title": "John J. Collins · A Short Introduction to the Hebrew Bible, ch. 22, p. 301",
+        "url": "https://palimpsest.stmarytx.edu/thanneken/th3310/Collins-2018-ShortIntroHebrewBible/Collins-Chronicles.pdf#page=2"
+      },
+      {
+        "title": "Blaire French · Reading a Bible in the Canon, discussion of dating, nn. 25–27",
+        "url": "https://libraetd.lib.virginia.edu/downloads/rj430487c?filename=Blaire_French_UVA_Dissertation.pdf#page=17"
+      }
+    ]
+  },
+  "2chr": {
+    "range": [
+      -400,
+      -300
+    ],
+    "en": "The ending quotes Cyrus’s decree, placing the account after the exile. The extended genealogy in 1 Chronicles helps date the two books as a single work.",
+    "pt": "O decreto de Ciro que encerra o relato indica uma redação posterior ao exílio. A longa genealogia de 1 Crônicas ajuda a datar os dois livros como uma só obra.",
+    "sources": [
+      {
+        "title": "John J. Collins · A Short Introduction to the Hebrew Bible, ch. 22, p. 301",
+        "url": "https://palimpsest.stmarytx.edu/thanneken/th3310/Collins-2018-ShortIntroHebrewBible/Collins-Chronicles.pdf#page=2"
+      },
+      {
+        "title": "Blaire French · Reading a Bible in the Canon, discussion of dating, nn. 25–27",
+        "url": "https://libraetd.lib.virginia.edu/downloads/rj430487c?filename=Blaire_French_UVA_Dissertation.pdf#page=17"
+      }
+    ]
+  },
+  "ezra": {
+    "range": [
+      -430,
+      -400
+    ],
+    "en": "An editor combined lists of returning exiles with Ezra’s account. Hayes proposes the late fifth century BCE, though some date the combined Ezra–Nehemiah later.",
+    "pt": "O livro reúne listas de repatriados e o relato de Esdras. Hayes situa a edição no fim do século V a.C., mas há quem proponha uma data posterior para a obra conjunta de Esdras e Neemias.",
+    "sources": [
+      {
+        "title": "Christine Hayes · Yale RLST 145, lecture 22, dating Ezra–Nehemiah",
+        "url": "https://oyc.yale.edu/religious-studies/rlst-145/lecture-22"
+      },
+      {
+        "title": "NABRE · Ezra introduction",
+        "url": "https://bible.usccb.org/bible/ezra/0"
+      },
+      {
+        "title": "TheTorah · Sukkot in Ezra-Nehemiah, Neh 12:22, n. 5",
+        "url": "https://thetorah.com/article/sukkot-in-ezra-nehemiah-and-the-date-of-the-torah"
+      }
+    ]
+  },
+  "neh": {
+    "range": [
+      -430,
+      -400
+    ],
+    "en": "The editor used memoirs from Nehemiah’s term as governor in the fifth century BCE. Identifying the Darius in 12:22 as Darius III would imply a later addition or edition.",
+    "pt": "O editor usou memórias de Neemias como governador no século V a.C. Se o Dario de 12,22 for Dario III, o trecho ou a edição deve ser posterior.",
+    "sources": [
+      {
+        "title": "Christine Hayes · Yale RLST 145, lecture 22, dating Ezra–Nehemiah",
+        "url": "https://oyc.yale.edu/religious-studies/rlst-145/lecture-22"
+      },
+      {
+        "title": "NABRE · Nehemiah introduction",
+        "url": "https://bible.usccb.org/bible/nehemiah/0"
+      },
+      {
+        "title": "TheTorah · Sukkot in Ezra-Nehemiah, Neh 12:22, n. 5",
+        "url": "https://thetorah.com/article/sukkot-in-ezra-nehemiah-and-the-date-of-the-torah"
+      }
+    ]
+  },
+  "esth": {
+    "range": [
+      -400,
+      -200
+    ],
+    "en": "Persian official titles and late Hebrew prose suggest a late Persian or early Hellenistic composition. The Greek version expands the Hebrew story.",
+    "pt": "Títulos administrativos persas e traços do hebraico tardio sugerem uma composição no fim do período persa ou início do helenístico. A versão grega amplia a narrativa hebraica.",
+    "sources": [
+      {
+        "title": "Marc Zvi Brettler · Reversing the Legacy of King Saul, Esth 8–9, n. 2",
+        "url": "https://thetorah.com/article/megillat-esther-reversing-the-legacy-of-king-saul"
+      },
+      {
+        "title": "S. R. Horn · Drew University, ch. 4, Date and Location of Composition",
+        "url": "https://digitalcollections.drew.edu/UniversityArchives/ThesesAndDissertations/THEO/PhD/2015/Horn/openaccess/SRHorn.pdf#page=121"
+      },
+      {
+        "title": "NABRE · Esther introduction",
+        "url": "https://bible.usccb.org/bible/esther/0"
+      }
+    ]
+  },
+  "job": {
+    "range": [
+      -540,
+      -330
+    ],
+    "en": "Greenstein dates the poetic dialogues to the Persian period because their Hebrew shows extensive Aramaic influence. Other scholars allow earlier dates.",
+    "pt": "Greenstein situa os diálogos poéticos no período persa pela forte influência do aramaico sobre o hebraico do texto. Outros estudiosos admitem datas anteriores.",
+    "sources": [
+      {
+        "title": "Edward L. Greenstein · The Historical Context of the Book of Job, opening paragraphs",
+        "url": "https://yalebooks.yale.edu/2020/08/05/the-historical-context-of-the-book-of-job/"
+      },
+      {
+        "title": "NABRE · Job introduction",
+        "url": "https://bible.usccb.org/bible/job/0"
+      }
+    ]
+  },
+  "ps": {
+    "range": [
+      -500,
+      -330
+    ],
+    "en": "The hymn in 1 Chronicles 16 combines Psalms 105, 96 and 106. One disputed reading takes this as evidence that the five-book arrangement already existed in late Persian times.",
+    "pt": "O hino de 1 Crônicas 16 combina os salmos 105, 96 e 106. Uma interpretação debatida vê nisso um indício de que a divisão do Saltério em cinco livros já existia no fim do período persa.",
+    "sources": [
+      {
+        "title": "The Bible and Interpretation · When Was the Psalter Compiled?, 1 Chr 16",
+        "url": "https://bibleinterp.arizona.edu/articles/when-was-psalter-compiled"
+      }
+    ]
+  },
+  "prov": {
+    "range": [
+      -540,
+      -400
+    ],
+    "en": "The extended lessons of chapters 1–9 introduce older collections of short sayings. Many scholars place this editorial step soon after the exile.",
+    "pt": "As longas lições dos capítulos 1–9 introduzem coleções mais antigas de ditados breves. Muitos estudiosos situam essa etapa de edição logo após o exílio.",
+    "sources": [
+      {
+        "title": "NABRE · Proverbs introduction",
+        "url": "https://bible.usccb.org/bible/proverbs/0"
+      }
+    ]
+  },
+  "eccl": {
+    "range": [
+      -300,
+      -200
+    ],
+    "en": "The language and descriptions of oppression in 4:1 and 5:7 fit a common proposal that the work took shape under the Ptolemies.",
+    "pt": "A linguagem e os relatos de opressão em 4,1 e 5,7 combinam com a hipótese de que a obra tomou forma sob os Ptolomeus.",
+    "sources": [
+      {
+        "title": "TheTorah · Kohelet, discussion of authorship",
+        "url": "https://www.thetorah.com/article/kohelet-an-israelite-form-of-meditation"
+      },
+      {
+        "title": "NABRE · Ecclesiastes introduction",
+        "url": "https://bible.usccb.org/bible/ecclesiastes/0"
+      }
+    ]
+  },
+  "song": {
+    "range": [
+      -500,
+      -100
+    ],
+    "en": "The Persian loanword pardes, “orchard,” in 4:13 suggests a date after the exile. The poems may differ in age, and one word cannot date the collection precisely.",
+    "pt": "O termo persa pardes, “pomar”, em 4,13 sugere uma data após o exílio. Os poemas podem ser de épocas diferentes, e uma palavra isolada não permite datar a coletânea com precisão.",
+    "sources": [
+      {
+        "title": "Gary A. Rendsburg · Israelian Hebrew in the Song of Songs, p. 318",
+        "url": "https://jewishstudies.rutgers.edu/images/documents/faculty/Rendsburg/IH%20in%20Song.BH%20NWS.pdf#page=4"
+      },
+      {
+        "title": "University of the South · Song of Songs study, pp. 7–8, nn. 23–26",
+        "url": "https://dspace.sewanee.edu/bitstreams/e94fd5f2-9007-4ca2-841e-a739983491e3/download#page=13"
+      },
+      {
+        "title": "NABRE · Song of Songs introduction",
+        "url": "https://bible.usccb.org/bible/songofsongs/0"
+      }
+    ]
+  },
+  "isa": {
+    "range": [
+      -550,
+      -539
+    ],
+    "en": "Isaiah 44–45 names Cyrus, linking the core of chapters 40–55 to his rise before Babylon fell. Earlier and later voices frame this section.",
+    "pt": "Isaías 44–45 cita Ciro pelo nome, o que liga o núcleo dos capítulos 40–55 à ascensão do rei antes da queda da Babilônia. Outras partes do livro vêm de épocas anteriores e posteriores.",
+    "sources": [
+      {
+        "title": "Richard D. Nelson · Historical Roots of the Old Testament, “Second Isaiah”",
+        "url": "https://www.sbl-site.org/wp-content/uploads/2024/12/Historical-Roots_SBL_Nelson.pdf#page=190"
+      },
+      {
+        "title": "Anuschka Lottering · The Reception of Isaiah 6:9–10, discussion of Isaiah 40–55",
+        "url": "https://repository.up.ac.za/server/api/core/bitstreams/681da15c-9d51-4c9f-85cd-787b46a857ae/content#page=39"
+      },
+      {
+        "title": "Enter the Bible · Isaiah, “When Was It Written?”",
+        "url": "https://enterthebible.org/courses/isaiah/lessons/summary-of-isaiah/"
+      }
+    ]
+  },
+  "jer": {
+    "range": [
+      -561,
+      -538
+    ],
+    "en": "The closing account of Jehoiachin’s release around 561 BCE points to an edition late in the exile. Some scholars place further revisions after the return.",
+    "pt": "O relato final da libertação de Jeconias por volta de 561 a.C. sugere uma edição no fim do exílio. Alguns estudiosos admitem revisões após o retorno.",
+    "sources": [
+      {
+        "title": "Enter the Bible · Jeremiah, “When Was It Written?”",
+        "url": "https://enterthebible.org/courses/jeremiah/lessons/summary-of-jeremiah/"
+      },
+      {
+        "title": "NABRE · Jeremiah 52:31–34, historical note",
+        "url": "https://bible.usccb.org/bible/jeremiah/52"
+      }
+    ]
+  },
+  "lam": {
+    "range": [
+      -587,
+      -538
+    ],
+    "en": "The poems mourn Jerusalem’s destruction with an urgency many readers associate with the years before the exiles returned. Individual laments may differ in age.",
+    "pt": "Os poemas lamentam a destruição de Jerusalém com uma urgência que sugere os anos anteriores à volta dos exilados. Os lamentos podem ser de épocas diferentes.",
+    "sources": [
+      {
+        "title": "Enter the Bible · Lamentations, “When Was It Written?”",
+        "url": "https://enterthebible.org/courses/lamentations/lessons/summary-of-lamentations/"
+      },
+      {
+        "title": "Cindy G. Enger · Hebrew Union College, Date of Composition, nn. 12–15",
+        "url": "https://library.huc.edu/pdf/theses/Enger_Cindy_G-CN-Rab-2001%20rdf.pdf#page=13"
+      }
+    ]
+  },
+  "ezek": {
+    "range": [
+      -593,
+      -571
+    ],
+    "en": "Dated visions and oracles anchor the core in the Babylonian exile, including the message about Tyre in 29:17–19. Followers may have edited the collection later.",
+    "pt": "As datas das visões e profecias situam o núcleo no exílio babilônico, incluindo a mensagem sobre Tiro em 29,17–19. Seguidores podem ter editado a coletânea mais tarde.",
+    "sources": [
+      {
+        "title": "Enter the Bible · Ezekiel, “When Was It Written?”",
+        "url": "https://enterthebible.org/courses/ezekiel/lessons/summary-of-ezekiel/"
+      },
+      {
+        "title": "NABRE · Ezekiel 29:17 and note",
+        "url": "https://bible.usccb.org/bible/ezekiel/29"
+      },
+      {
+        "title": "NABRE · Ezekiel introduction",
+        "url": "https://bible.usccb.org/bible/ezekiel/0"
+      }
+    ]
+  },
+  "dan": {
+    "range": [
+      -167,
+      -164
+    ],
+    "en": "Daniel 11 describes Antiochus IV’s persecution in detail but shows no knowledge of the Temple’s rededication. This helps date the visions more closely than the older court tales.",
+    "pt": "Daniel 11 descreve em detalhe a perseguição de Antíoco IV e não menciona a rededicação do Templo. Isso permite datar as visões com mais precisão que os antigos relatos da corte.",
+    "sources": [
+      {
+        "title": "Lawrence M. Wills · The Lead up to Chanukah, Daniel 11, n. 4",
+        "url": "https://thetorah.com/article/the-lead-up-to-chanukah-in-the-book-of-daniel"
+      },
+      {
+        "title": "NABRE · Daniel introduction",
+        "url": "https://bible.usccb.org/bible/daniel/0"
+      }
+    ]
+  },
+  "hos": {
+    "range": [
+      -722,
+      -586
+    ],
+    "en": "Hosea’s warnings reflect Assyria’s advance. One reconstruction places the collection of these earlier speeches after Samaria fell but before Jerusalem’s destruction.",
+    "pt": "Os alertas de Oseias refletem o avanço assírio. Segundo uma hipótese, os discursos foram reunidos após a queda de Samaria e antes da destruição de Jerusalém.",
+    "sources": [
+      {
+        "title": "Enter the Bible · Hosea, “When Was It Written?”",
+        "url": "https://enterthebible.org/courses/hosea/lessons/summary-of-hosea/"
+      },
+      {
+        "title": "NABRE · Hosea introduction",
+        "url": "https://bible.usccb.org/bible/hosea/0"
+      }
+    ]
+  },
+  "joel": {
+    "range": [
+      -450,
+      -350
+    ],
+    "en": "Temple rites, prominent priests and the absence of a king suggest a community after the exile. Scholars propose both fifth- and fourth-century dates.",
+    "pt": "O culto no Templo, o destaque dos sacerdotes e a ausência de um rei sugerem uma comunidade após o exílio. As propostas variam entre os séculos V e IV a.C.",
+    "sources": [
+      {
+        "title": "NABRE · Joel introduction",
+        "url": "https://bible.usccb.org/bible/joel/0"
+      },
+      {
+        "title": "Enter the Bible · Joel, “When Was It Written?”",
+        "url": "https://enterthebible.org/courses/joel/lessons/summary-of-joel/"
+      }
+    ]
+  },
+  "amos": {
+    "range": [
+      -760,
+      -586
+    ],
+    "en": "An editor wove hymns into speeches associated with Jeroboam II’s reign. This estimate covers the early collection, with the restoration poem in 9:11–15 likely added later.",
+    "pt": "Um editor intercalou hinos nos discursos ligados ao reinado de Jeroboão II. A estimativa abrange a coletânea inicial, à qual o poema de restauração em 9,11–15 provavelmente foi acrescentado depois.",
+    "sources": [
+      {
+        "title": "Enter the Bible · Amos, “When Was It Written?”",
+        "url": "https://enterthebible.org/courses/amos/lessons/summary-of-amos/"
+      },
+      {
+        "title": "NABRE · Amos introduction",
+        "url": "https://bible.usccb.org/bible/amos/0"
+      },
+      {
+        "title": "TheTorah · The Book of Amos, discussion of Amos 9:11–15",
+        "url": "https://thetorah.com/article/the-book-of-amos-a-retrospect-on-the-fall-of-israel"
+      }
+    ]
+  },
+  "obad": {
+    "range": [
+      -587,
+      -538
+    ],
+    "en": "The charge that Edom looted Jerusalem and intercepted fugitives in verses 11–14 suggests a response to the Babylonian conquest while memories were fresh.",
+    "pt": "Os versículos 11–14 acusam Edom de saquear Jerusalém e interceptar fugitivos. Os detalhes sugerem que a memória da conquista babilônica ainda estava viva.",
+    "sources": [
+      {
+        "title": "Enter the Bible · Obadiah, “When Was It Written?”",
+        "url": "https://enterthebible.org/courses/obadiah/lessons/summary-of-obadiah/"
+      },
+      {
+        "title": "NABRE · Obadiah introduction",
+        "url": "https://bible.usccb.org/bible/obadiah/0"
+      }
+    ]
+  },
+  "jonah": {
+    "range": [
+      -500,
+      -400
+    ],
+    "en": "The story’s language and its concern for foreigners fit debates after the exile. Its main character bears the name of a much earlier prophet.",
+    "pt": "A linguagem da narrativa e a preocupação com os estrangeiros combinam com debates posteriores ao exílio. O protagonista leva o nome de um profeta muito anterior.",
+    "sources": [
+      {
+        "title": "Enter the Bible · Jonah, “When Was It Written?”",
+        "url": "https://enterthebible.org/courses/jonah/lessons/summary-of-jonah/"
+      },
+      {
+        "title": "NABRE · Jonah introduction",
+        "url": "https://bible.usccb.org/bible/jonah/0"
+      }
+    ]
+  },
+  "mic": {
+    "range": [
+      -586,
+      -500
+    ],
+    "en": "Early warnings concern Assyria, but chapter 7 speaks to people who have already suffered defeat. This estimate covers the exilic and early postexilic layers.",
+    "pt": "Os primeiros alertas tratam da Assíria, mas o capítulo 7 se dirige a quem já sofreu uma derrota. A estimativa abrange as camadas do exílio e do início do período seguinte.",
+    "sources": [
+      {
+        "title": "Enter the Bible · Micah, “When Was It Written?”",
+        "url": "https://enterthebible.org/courses/micah/lessons/summary-of-micah/"
+      },
+      {
+        "title": "NABRE · Micah introduction",
+        "url": "https://bible.usccb.org/bible/micah/0"
+      }
+    ]
+  },
+  "nah": {
+    "range": [
+      -663,
+      -612
+    ],
+    "en": "Nahum 3:8–10 recalls the sack of Thebes while Nineveh’s fall still seems imminent. Many scholars favor the end of this interval.",
+    "pt": "Naum 3,8–10 recorda o saque de Tebas quando a queda de Nínive ainda parece iminente. Muitos estudiosos preferem o fim desse intervalo.",
+    "sources": [
+      {
+        "title": "Enter the Bible · Nahum, “When Was It Written?”",
+        "url": "https://enterthebible.org/courses/nahum/lessons/summary-of-nahum/"
+      },
+      {
+        "title": "NABRE · Nahum introduction",
+        "url": "https://bible.usccb.org/bible/nahum/0"
+      }
+    ]
+  },
+  "hab": {
+    "range": [
+      -605,
+      -587
+    ],
+    "en": "The Chaldeans appear as a rising threat, suggesting a date between their victory at Carchemish and Jerusalem’s fall. Editors likely revisited the work later.",
+    "pt": "Os caldeus aparecem como ameaça crescente, o que sugere uma data entre a vitória em Carquemis e a queda de Jerusalém. A obra provavelmente passou por revisões posteriores.",
+    "sources": [
+      {
+        "title": "Enter the Bible · Habakkuk, “When Was It Written?”",
+        "url": "https://enterthebible.org/courses/habakkuk/lessons/summary-of-habakkuk/"
+      },
+      {
+        "title": "NABRE · Habakkuk introduction",
+        "url": "https://bible.usccb.org/bible/habakkuk/0"
+      }
+    ]
+  },
+  "zeph": {
+    "range": [
+      -640,
+      -622
+    ],
+    "en": "The heading names Josiah, and the attacks on foreign customs may predate his reform. The early years of his reign are a plausible setting for the first oracles.",
+    "pt": "O título menciona Josias, e as críticas aos costumes estrangeiros podem anteceder sua reforma. É plausível que as primeiras profecias datem do início de seu reinado.",
+    "sources": [
+      {
+        "title": "Enter the Bible · Zephaniah, “When Was It Written?”",
+        "url": "https://enterthebible.org/courses/zephaniah/lessons/summary-of-zephaniah/"
+      },
+      {
+        "title": "NABRE · Zephaniah introduction",
+        "url": "https://bible.usccb.org/bible/zephaniah/0"
+      },
+      {
+        "title": "NABRE · Deuteronomy introduction",
+        "url": "https://bible.usccb.org/bible/deuteronomy/0"
+      }
+    ]
+  },
+  "hag": {
+    "range": [
+      -520,
+      -515
+    ],
+    "en": "Several headings date Haggai’s appeals to rebuild the Temple to 520 BCE. They may have been recorded while construction was still underway.",
+    "pt": "Vários cabeçalhos datam de 520 a.C. os apelos de Ageu pela reconstrução do Templo. O registro escrito pode ter ocorrido enquanto as obras ainda estavam em andamento.",
+    "sources": [
+      {
+        "title": "Enter the Bible · Haggai, “When Was It Written?”",
+        "url": "https://enterthebible.org/courses/haggai/lessons/summary-of-haggai/"
+      },
+      {
+        "title": "NABRE · Haggai 1:1, 12–15 and notes",
+        "url": "https://bible.usccb.org/bible/haggai/1"
+      },
+      {
+        "title": "NABRE · Ezra 4:24, note on the Temple rebuilding",
+        "url": "https://bible.usccb.org/bible/ezra/4"
+      }
+    ]
+  },
+  "zech": {
+    "range": [
+      -520,
+      -518
+    ],
+    "en": "Dates in Darius’s second and fourth years anchor the messages in chapters 1–8. The reference to Greeks in 9:13 suggests a later hand.",
+    "pt": "As datas do segundo e do quarto ano de Dario situam as mensagens dos capítulos 1–8. A referência aos gregos em 9,13 sugere um autor posterior.",
+    "sources": [
+      {
+        "title": "Enter the Bible · Zechariah, “When Was It Written?”",
+        "url": "https://enterthebible.org/courses/zechariah/lessons/summary-of-zechariah/"
+      },
+      {
+        "title": "NABRE · Zechariah 1:1 and note",
+        "url": "https://bible.usccb.org/bible/zechariah/1"
+      },
+      {
+        "title": "NABRE · Zechariah 7:1 and note",
+        "url": "https://bible.usccb.org/bible/zechariah/7"
+      }
+    ]
+  },
+  "mal": {
+    "range": [
+      -500,
+      -400
+    ],
+    "en": "The governor in 1:8 and disputes over tithes recall Persian rule and Nehemiah’s reforms. Their precise sequence remains uncertain.",
+    "pt": "O governador citado em 1,8 e as disputas sobre dízimos lembram o domínio persa e as reformas de Neemias. A ordem exata dos acontecimentos permanece incerta.",
+    "sources": [
+      {
+        "title": "Enter the Bible · Malachi, “When Was It Written?”",
+        "url": "https://enterthebible.org/courses/malachi/lessons/summary-of-malachi/"
+      },
+      {
+        "title": "NABRE · Malachi introduction",
+        "url": "https://bible.usccb.org/bible/malachi/0"
+      }
+    ]
+  },
+  "tob": {
+    "range": [
+      -225,
+      -175
+    ],
+    "en": "Tobit 14 treats the return from exile as a future event. Parallels with Ben Sira and Judith suggest composition centuries after the story’s Assyrian setting, perhaps before the Maccabean revolt.",
+    "pt": "Tobias 14 apresenta a volta do exílio como um acontecimento futuro. Os paralelos com Eclesiástico e Judite sugerem uma composição séculos depois da época assíria do relato, talvez antes da revolta dos Macabeus.",
+    "sources": [
+      {
+        "title": "USCCB · Tobit, introduction",
+        "url": "https://bible.usccb.org/bible/tobit/0?bk=Tobit&ch="
+      },
+      {
+        "title": "USCCB · Tobit 14, notes on 14:4–5",
+        "url": "https://bible.usccb.org/bible/tobit/14"
+      },
+      {
+        "title": "Joanna Vitale · Oxford DPhil thesis, PDF p. 66, n. 118",
+        "url": "https://ora.ox.ac.uk/objects/uuid%3A280a0b47-b119-4d5b-ba73-a62acea650c7/files/md61f667d45951582c652e5ae1cf3df71#page=66"
+      }
+    ]
+  },
+  "jdt": {
+    "range": [
+      -110,
+      -90
+    ],
+    "en": "The restored sanctuary in Judith 4 recalls the Maccabean rededication of the Temple. That echo and the Greek vocabulary support a date around 100 BCE, though the story mixes periods.",
+    "pt": "O santuário restaurado em Judite 4 lembra a nova consagração do Templo pelos Macabeus. Esse paralelo e o vocabulário grego sugerem uma data em torno de 100 a.C., embora o relato misture épocas.",
+    "sources": [
+      {
+        "title": "USCCB · Judith, introduction",
+        "url": "https://bible.usccb.org/bible/judith/0"
+      },
+      {
+        "title": "Deborah Levine Gera · Judith (2013), introduction",
+        "url": "https://doi.org/10.1515/9783110323962"
+      },
+      {
+        "title": "H. L. Elkin · Hebrew Union College thesis, PDF p. 12",
+        "url": "https://library.huc.edu/pdf/theses/Elkin_Hannah%20Lauren-LA-Rab-2021_rdf.pdf#page=12"
+      }
+    ]
+  },
+  "1macc": {
+    "range": [
+      -105,
+      -95
+    ],
+    "en": "The closing verses look back on John Hyrcanus’s achievements. His death in 104 BCE helps place the Hebrew work around 100 BCE, before its Greek translation.",
+    "pt": "Os versículos finais recordam os feitos de João Hircano. Sua morte em 104 a.C. ajuda a situar o texto hebraico em torno de 100 a.C., antes da tradução grega.",
+    "sources": [
+      {
+        "title": "USCCB · 1 Maccabees, introduction",
+        "url": "https://bible.usccb.org/bible/1maccabees/0"
+      },
+      {
+        "title": "USCCB · 1 Maccabees 16:23–24, note",
+        "url": "https://bible.usccb.org/bible/1maccabees/16"
+      },
+      {
+        "title": "Oxford Research Archive · 1 Maccabees, PDF p. 8",
+        "url": "https://ora.ox.ac.uk/objects/uuid%3Ac0b7f299-a235-4af7-8540-5f9a64e0d29f/files/r8910jv51d#page=8"
+      }
+    ]
+  },
+  "2macc": {
+    "range": [
+      -124,
+      -63
+    ],
+    "en": "The opening letter bears a date usually read as 124 BCE, and the ending suggests Jewish control of Jerusalem before Rome’s conquest in 63 BCE. The abridgment of Jason’s history may predate the attached letters.",
+    "pt": "A primeira carta traz uma data geralmente interpretada como 124 a.C., e o final sugere domínio judaico de Jerusalém antes da conquista romana em 63 a.C. O resumo da obra de Jasão pode ser anterior à inclusão das cartas.",
+    "sources": [
+      {
+        "title": "USCCB · 2 Maccabees 1:10, note",
+        "url": "https://bible.usccb.org/bible/2maccabees/1"
+      },
+      {
+        "title": "Encyclopedia of the Bible · Books of Maccabees, date of the epitome",
+        "url": "https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Books-Maccabees"
+      },
+      {
+        "title": "New Oxford Annotated Apocrypha · 2 Maccabees, PDF p. 276",
+        "url": "https://caliaac.org/library/oxford-annotated-apocrypha-5th-edition.pdf#page=276"
+      }
+    ]
+  },
+  "wis": {
+    "range": [
+      -30,
+      40
+    ],
+    "en": "Greek vocabulary and possible references to Roman rule in Egypt support a date around the turn of the era. Some scholars place the work earlier, around 50 BCE.",
+    "pt": "O vocabulário grego e as possíveis alusões ao domínio romano no Egito apontam para a passagem de uma era à outra. Alguns estudiosos propõem uma data anterior, por volta de 50 a.C.",
+    "sources": [
+      {
+        "title": "Oxford Research Archive · Wisdom, PDF p. 10, n. 6 (Koester’s range)",
+        "url": "https://ora.ox.ac.uk/objects/uuid%3A360b006c-b104-49f3-a8c3-5cbbe5206c44/files/r47429b312#page=10"
+      },
+      {
+        "title": "USCCB · Wisdom, introduction",
+        "url": "https://bible.usccb.org/bible/wisdom/0"
+      }
+    ]
+  },
+  "sir": {
+    "range": [
+      -196,
+      -175
+    ],
+    "en": "Ben Sira’s praise of the high priest Simon II in chapter 50 may look back on his death around 196 BCE. The estimate dates the Hebrew work, which the author’s grandson later translated into Greek.",
+    "pt": "O elogio de Ben Sira ao sumo sacerdote Simão II no capítulo 50 pode ser posterior à morte dele, por volta de 196 a.C. A estimativa se refere à obra hebraica, que o neto do autor depois traduziu para o grego.",
+    "sources": [
+      {
+        "title": "USCCB · Sirach, introduction",
+        "url": "https://bible.usccb.org/bible/sirach/0"
+      },
+      {
+        "title": "USCCB · Sirach 50:1–21, note",
+        "url": "https://bible.usccb.org/bible/sirach/50?5="
+      },
+      {
+        "title": "Mohr Siebeck · Forschungen zum Alten Testament, PDF p. 22",
+        "url": "https://cdn.mohrsiebeck.com/37%2Cc22d83469a42ceac15657538041393.pdf#page=22"
+      }
+    ]
+  },
+  "bar": {
+    "range": [
+      -150,
+      -100
+    ],
+    "en": "The Greek style and echoes of Daniel 9 in the confession suggest a second-century BCE editing of Baruch 1–5. The Letter of Jeremiah, now chapter 6 in some Bibles, circulated separately.",
+    "pt": "O estilo grego e os ecos de Daniel 9 na confissão sugerem uma redação de Baruc 1–5 no século II a.C. A Carta de Jeremias, hoje capítulo 6 em algumas Bíblias, circulou separadamente.",
+    "sources": [
+      {
+        "title": "USCCB · Baruch, introduction",
+        "url": "https://bible.usccb.org/bible/baruch/0"
+      },
+      {
+        "title": "In Defense of Israel · §3.2, pp. 65–66, n. 118",
+        "url": "https://escholarship.org/uc/item/1rb5j85d"
+      }
+    ]
+  },
+  "matt": {
+    "range": [
+      80,
+      90
+    ],
+    "en": "Matthew draws extensively on Mark. Allowing time for Mark to circulate after the Jewish revolt puts Matthew plausibly in the 80s.",
+    "pt": "Mateus aproveita grande parte de Marcos. O tempo necessário para a circulação de Marcos depois da revolta judaica torna plausível a década de 80.",
+    "sources": [
+      {
+        "title": "USCCB · Matthew, introduction",
+        "url": "https://bible.usccb.org/bible/matthew/0"
+      },
+      {
+        "title": "Yale Bible Study · Matthew, introduction, p. 1",
+        "url": "https://yalebiblestudy.org/wp-content/uploads/2020/01/Matthew-Introduction-Study-Guide.pdf#page=1"
+      }
+    ]
+  },
+  "mark": {
+    "range": [
+      65,
+      75
+    ],
+    "en": "Mark 13 anticipates a crisis at the Temple. Scholars disagree whether the author wrote just before or shortly after its destruction in 70.",
+    "pt": "Marcos 13 anuncia uma crise no Templo. Há divergências sobre se o autor escreveu pouco antes ou logo depois da destruição do Templo no ano 70.",
+    "sources": [
+      {
+        "title": "USCCB · Mark, introduction",
+        "url": "https://bible.usccb.org/bible/mark/0"
+      },
+      {
+        "title": "Yale Bible Study · Formation of the Biblical Canon, New Testament",
+        "url": "https://yalebiblestudy.org/courses/formation-of-the-biblical-canon/lessons/new-testament-study-guide/"
+      }
+    ]
+  },
+  "luke": {
+    "range": [
+      80,
+      90
+    ],
+    "en": "Luke uses Mark and describes Jerusalem surrounded by armies in 21:20. Many scholars read this as hindsight after the siege of 70.",
+    "pt": "Lucas usa Marcos e descreve Jerusalém cercada por exércitos em 21:20. Para muitos estudiosos, essa descrição pressupõe conhecimento do cerco do ano 70.",
+    "sources": [
+      {
+        "title": "USCCB · Luke, introduction",
+        "url": "https://bible.usccb.org/bible/luke/0"
+      }
+    ]
+  },
+  "john": {
+    "range": [
+      90,
+      100
+    ],
+    "en": "John 20:30–31 reads like an ending, yet another chapter follows. The estimate concerns the final arrangement, which may preserve earlier traditions.",
+    "pt": "João 20:30–31 parece encerrar o relato, mas há outro capítulo. A estimativa se refere à organização final do texto, que pode preservar tradições anteriores.",
+    "sources": [
+      {
+        "title": "USCCB · John, introduction",
+        "url": "https://bible.usccb.org/bible/john/0"
+      },
+      {
+        "title": "USCCB · John 21, note on the epilogue",
+        "url": "https://bible.usccb.org/bible/john/21"
+      },
+      {
+        "title": "Yale Bible Study · John, introduction",
+        "url": "https://yalebiblestudy.org/courses/the-gospel-of-john/lessons/introduction-to-the-course-10/"
+      }
+    ]
+  },
+  "acts": {
+    "range": [
+      80,
+      100
+    ],
+    "en": "Acts continues Luke’s Gospel. Paul’s farewell to the Ephesian elders in Acts 20 suggests an audience facing a change of leadership after the apostles.",
+    "pt": "Atos dá continuidade ao Evangelho de Lucas. A despedida de Paulo dos presbíteros de Éfeso em Atos 20 sugere um público que vivia a transição da liderança apostólica para uma nova geração.",
+    "sources": [
+      {
+        "title": "USCCB · Acts, introduction",
+        "url": "https://bible.usccb.org/bible/acts/0"
+      },
+      {
+        "title": "Yale Bible Study · Acts, introduction, p. 3",
+        "url": "https://yalebiblestudy.org/wp-content/uploads/2019/09/Book-of-Acts-Introduction-Study-Guide.pdf#page=3"
+      }
+    ]
+  },
+  "rom": {
+    "range": [
+      56,
+      58
+    ],
+    "en": "Paul plans to take a collection to Jerusalem in Romans 15. The itinerary places the letter near the end of his stay in Greece, probably in Corinth.",
+    "pt": "Em Romanos 15, Paulo planeja levar uma coleta a Jerusalém. O itinerário situa a carta perto do fim de sua estadia na Grécia, provavelmente em Corinto.",
+    "sources": [
+      {
+        "title": "USCCB · Romans, introduction",
+        "url": "https://bible.usccb.org/bible/romans/0"
+      }
+    ]
+  },
+  "1cor": {
+    "range": [
+      54,
+      56
+    ],
+    "en": "In 16:8–9 Paul plans to stay in Ephesus until Pentecost. His work there after founding the Corinthian community points to the mid-50s.",
+    "pt": "Em 16:8–9, Paulo planeja ficar em Éfeso até Pentecostes. Sua atuação ali depois de fundar a comunidade de Corinto aponta para meados da década de 50.",
+    "sources": [
+      {
+        "title": "USCCB · 1 Corinthians, introduction",
+        "url": "https://bible.usccb.org/bible/1corinthians/0"
+      },
+      {
+        "title": "Enter the Bible · 1 Corinthians, “When Was It Written?”",
+        "url": "https://enterthebible.org/courses/1-corinthians/lessons/summary-of-1-corinthians/"
+      }
+    ]
+  },
+  "2cor": {
+    "range": [
+      56,
+      58
+    ],
+    "en": "Titus brings news from Corinth to Paul in Macedonia in 7:5–7. The main correspondence fits around 57, though some sections may come from separate letters.",
+    "pt": "Em 7:5–7, Tito leva notícias de Corinto a Paulo na Macedônia. A correspondência principal data de cerca de 57, mas alguns trechos podem vir de cartas distintas.",
+    "sources": [
+      {
+        "title": "USCCB · 2 Corinthians, introduction",
+        "url": "https://bible.usccb.org/bible/2corinthians/0"
+      }
+    ]
+  },
+  "gal": {
+    "range": [
+      48,
+      55
+    ],
+    "en": "The date depends on which Galatian communities Paul addressed and how his Jerusalem visit in Galatians 2 relates to Acts 15. Southern destinations favor the earlier years.",
+    "pt": "A data depende das comunidades da Galácia a que Paulo escreveu e da relação entre a visita a Jerusalém em Gálatas 2 e Atos 15. A hipótese do sul favorece os anos iniciais do intervalo.",
+    "sources": [
+      {
+        "title": "USCCB · Galatians, introduction",
+        "url": "https://bible.usccb.org/bible/galatians/0"
+      }
+    ]
+  },
+  "eph": {
+    "range": [
+      80,
+      100
+    ],
+    "en": "Distinctive vocabulary and parallels with Colossians lead many scholars to a follower developing Paul’s ideas. Direct authorship by Paul would favor an earlier imprisonment.",
+    "pt": "O vocabulário característico e os paralelos com Colossenses levam muitos estudiosos a atribuir a carta a um discípulo de Paulo. A autoria direta de Paulo apontaria para uma prisão anterior.",
+    "sources": [
+      {
+        "title": "USCCB · Ephesians, introduction",
+        "url": "https://bible.usccb.org/bible/ephesians/0"
+      }
+    ]
+  },
+  "phil": {
+    "range": [
+      55,
+      63
+    ],
+    "en": "Paul writes from prison, but the city is uncertain. Ephesus suggests about 55, Caesarea the late 50s and Rome the early 60s.",
+    "pt": "Paulo escreve da prisão, mas a cidade é incerta. Éfeso sugere por volta de 55, Cesareia o fim da década de 50 e Roma o início da década de 60.",
+    "sources": [
+      {
+        "title": "USCCB · Philippians, introduction",
+        "url": "https://bible.usccb.org/bible/philippians/0"
+      }
+    ]
+  },
+  "col": {
+    "range": [
+      50,
+      80
+    ],
+    "en": "Names shared with Philemon support a setting during Paul’s imprisonment. The distinctive treatment of Christ and the church also allows a later writer in Paul’s circle.",
+    "pt": "Nomes em comum com Filemom favorecem uma data durante a prisão de Paulo. A maneira peculiar de tratar de Cristo e da igreja também admite um autor posterior do círculo de Paulo.",
+    "sources": [
+      {
+        "title": "USCCB · Colossians, introduction",
+        "url": "https://bible.usccb.org/bible/colossians/0"
+      },
+      {
+        "title": "Early Christian Writings · Colossians, dating and authorship",
+        "url": "https://earlychristianwritings.com/colossians.html"
+      }
+    ]
+  },
+  "1thess": {
+    "range": [
+      50,
+      52
+    ],
+    "en": "Timothy’s report from Thessalonica prompted the letter. His reunion with Paul in Corinth provides an approximate anchor around 51.",
+    "pt": "O relato de Timóteo sobre Tessalônica motivou a carta. Seu reencontro com Paulo em Corinto fornece uma referência por volta de 51.",
+    "sources": [
+      {
+        "title": "USCCB · 1 Thessalonians, introduction",
+        "url": "https://bible.usccb.org/bible/1thessalonians/0"
+      },
+      {
+        "title": "Enter the Bible · 1 Thessalonians, “When Was It Written?”",
+        "url": "https://enterthebible.org/courses/1-thessalonians/lessons/summary-of-1-thessalonians/"
+      }
+    ]
+  },
+  "2thess": {
+    "range": [
+      55,
+      95
+    ],
+    "en": "The letter closely follows 1 Thessalonians. A reply by Paul could date to the mid-50s, while a later writer using Paul’s name could place it as late as 95.",
+    "pt": "A carta segue de perto 1 Tessalonicenses. Uma resposta de Paulo poderia datar de meados da década de 50, mas um autor posterior poderia ter escrito em seu nome até por volta de 95.",
+    "sources": [
+      {
+        "title": "Enter the Bible · 2 Thessalonians, “When Was It Written?”",
+        "url": "https://enterthebible.org/courses/2-thessalonians/lessons/summary-of-2-thessalonians/"
+      }
+    ]
+  },
+  "1tim": {
+    "range": [
+      90,
+      120
+    ],
+    "en": "The vocabulary and instructions for choosing overseers and deacons suggest a later stage of community organization. This estimate follows scholars who place the letter after Paul’s death.",
+    "pt": "O vocabulário e as instruções para escolher bispos e diáconos sugerem uma fase posterior de organização da comunidade. A estimativa segue os estudiosos que situam a carta após a morte de Paulo.",
+    "sources": [
+      {
+        "title": "USCCB · 1 Timothy, introduction",
+        "url": "https://bible.usccb.org/bible/1timothy/0"
+      },
+      {
+        "title": "Enter the Bible · 1 Timothy, “When Was It Written?”",
+        "url": "https://enterthebible.org/courses/1-timothy/lessons/summary-of-1-timothy/"
+      }
+    ]
+  },
+  "2tim": {
+    "range": [
+      90,
+      120
+    ],
+    "en": "The letter presents Paul’s farewell, but its vocabulary resembles later Christian writing. Some scholars allow earlier personal material or direct authorship by Paul.",
+    "pt": "A carta apresenta a despedida de Paulo, mas seu vocabulário se aproxima de escritos cristãos posteriores. Alguns estudiosos admitem trechos pessoais mais antigos ou autoria direta de Paulo.",
+    "sources": [
+      {
+        "title": "USCCB · 2 Timothy, introduction",
+        "url": "https://bible.usccb.org/bible/2timothy/0"
+      },
+      {
+        "title": "Enter the Bible · 2 Timothy, “When Was It Written?”",
+        "url": "https://enterthebible.org/courses/2-timothy/lessons/summary-of-2-timothy/"
+      },
+      {
+        "title": "USCCB · 1 Timothy, introduction",
+        "url": "https://bible.usccb.org/bible/1timothy/0"
+      },
+      {
+        "title": "Yale Bible Study · The Pastoral Epistles, study guide",
+        "url": "https://yalebiblestudy.org/courses/the-minor-epistles/lessons/the-pastoral-epistles-study-guide/"
+      }
+    ]
+  },
+  "titus": {
+    "range": [
+      90,
+      120
+    ],
+    "en": "The instructions for appointing elders in Crete and language shared with the other Pastoral Letters support a date after Paul. Some scholars still favor his authorship.",
+    "pt": "As orientações para nomear presbíteros em Creta e a linguagem em comum com as outras cartas pastorais favorecem uma data posterior à morte de Paulo. Alguns estudiosos ainda defendem sua autoria.",
+    "sources": [
+      {
+        "title": "USCCB · Titus, introduction",
+        "url": "https://bible.usccb.org/bible/titus/0"
+      },
+      {
+        "title": "Enter the Bible · Titus, “When Was It Written?”",
+        "url": "https://enterthebible.org/courses/titus/lessons/summary-of-titus/"
+      },
+      {
+        "title": "Yale Bible Study · The Pastoral Epistles, study guide",
+        "url": "https://yalebiblestudy.org/courses/the-minor-epistles/lessons/the-pastoral-epistles-study-guide/"
+      }
+    ]
+  },
+  "phlm": {
+    "range": [
+      55,
+      63
+    ],
+    "en": "Paul writes from prison about Onesimus. Proximity to Onesimus’s household favors Ephesus in the mid-50s, while a Roman imprisonment points to the early 60s.",
+    "pt": "Paulo escreve da prisão sobre Onésimo. A proximidade da casa de onde veio Onésimo favorece Éfeso em meados da década de 50, enquanto a hipótese romana aponta para o início da década de 60.",
+    "sources": [
+      {
+        "title": "USCCB · Philemon, introduction",
+        "url": "https://bible.usccb.org/bible/philemon/0"
+      },
+      {
+        "title": "Yale Bible Study · Galatians and Philippians, prison letters",
+        "url": "https://yalebiblestudy.org/courses/galatians-philippians/lessons/introduction-to-the-course-7/"
+      }
+    ]
+  },
+  "heb": {
+    "range": [
+      50,
+      95
+    ],
+    "en": "A likely echo in 1 Clement around 96 gives an upper limit. The discussion of sacrifices leaves open whether the Jerusalem Temple still stood.",
+    "pt": "Uma provável referência em 1 Clemente por volta de 96 sugere um limite final. A discussão dos sacrifícios deixa em aberto se o Templo de Jerusalém ainda estava de pé.",
+    "sources": [
+      {
+        "title": "USCCB · Hebrews, introduction",
+        "url": "https://bible.usccb.org/bible/hebrews/0"
+      },
+      {
+        "title": "Early Christian Writings · Hebrews, estimated range",
+        "url": "https://earlychristianwritings.com/hebrews.html"
+      }
+    ]
+  },
+  "jas": {
+    "range": [
+      90,
+      100
+    ],
+    "en": "The polished Greek and the argument over faith and deeds may reflect debates after Paul’s lifetime. Attribution to James himself would require an earlier date.",
+    "pt": "O grego elaborado e a discussão sobre fé e obras podem refletir debates posteriores à morte de Paulo. A autoria do próprio Tiago exigiria uma data anterior.",
+    "sources": [
+      {
+        "title": "USCCB · James, introduction",
+        "url": "https://bible.usccb.org/bible/james/0"
+      }
+    ]
+  },
+  "1pet": {
+    "range": [
+      90,
+      110
+    ],
+    "en": "The hostility described in Asia Minor resembles conditions attested there around the turn of the century. This reading assumes a follower of Peter wrote the letter, a disputed point.",
+    "pt": "A hostilidade descrita na Ásia Menor lembra condições documentadas ali na passagem do primeiro para o segundo século. A hipótese de que um discípulo de Pedro escreveu a carta é controversa.",
+    "sources": [
+      {
+        "title": "USCCB · 1 Peter, introduction",
+        "url": "https://bible.usccb.org/bible/1peter/0"
+      },
+      {
+        "title": "Enter the Bible · 1 Peter, “When Was It Written?”",
+        "url": "https://enterthebible.org/courses/1-peter/lessons/summary-of-1-peter/"
+      }
+    ]
+  },
+  "2pet": {
+    "range": [
+      100,
+      120
+    ],
+    "en": "The letter looks back on the apostles and addresses doubts about Christ’s delayed return. Its rhetoric supports an early second-century date, though some scholars place it earlier.",
+    "pt": "A carta recorda a geração dos apóstolos e trata das dúvidas sobre a demora da volta de Cristo. Sua retórica favorece o início do segundo século, embora alguns estudiosos proponham uma data anterior.",
+    "sources": [
+      {
+        "title": "USCCB · 2 Peter, introduction",
+        "url": "https://bible.usccb.org/bible/2peter/0"
+      },
+      {
+        "title": "Boston University School of Theology · Focus, Spring 2020, PDF p. 21",
+        "url": "https://www.bu.edu/sth/files/2020/06/STH_Focus_SP20_FINAL_spreads.pdf#page=21"
+      },
+      {
+        "title": "Enter the Bible · 2 Peter, “When Was It Written?”",
+        "url": "https://enterthebible.org/courses/2-peter/lessons/summary-of-2-peter/"
+      }
+    ]
+  },
+  "1john": {
+    "range": [
+      90,
+      100
+    ],
+    "en": "Shared language with John’s Gospel and a dispute over Jesus’ humanity suggest the same late first-century setting. Which text came first remains uncertain.",
+    "pt": "O vocabulário em comum com o Evangelho de João e a disputa sobre a humanidade de Jesus sugerem o mesmo contexto do fim do primeiro século. A ordem dos textos é incerta.",
+    "sources": [
+      {
+        "title": "USCCB · 1 John, introduction",
+        "url": "https://bible.usccb.org/bible/1john/0"
+      }
+    ]
+  },
+  "2john": {
+    "range": [
+      90,
+      100
+    ],
+    "en": "Warnings about teachers who deny Jesus came in the flesh echo the dispute in 1 John. This places the letters in a similar setting without fixing their order.",
+    "pt": "O alerta contra mestres que negam a encarnação de Jesus lembra a controvérsia de 1 João. Isso situa as cartas em contextos semelhantes, sem estabelecer a ordem em que foram escritas.",
+    "sources": [
+      {
+        "title": "USCCB · 2 John, introduction",
+        "url": "https://bible.usccb.org/bible/2john/0"
+      },
+      {
+        "title": "USCCB · 1 John, introduction",
+        "url": "https://bible.usccb.org/bible/1john/0"
+      }
+    ]
+  },
+  "3john": {
+    "range": [
+      90,
+      100
+    ],
+    "en": "The sender calls himself the elder, as in 2 John, and uses similar language. The date rests on their probable common authorship and remains approximate.",
+    "pt": "O remetente se apresenta como o ancião, como em 2 João, e usa linguagem semelhante. A data depende da hipótese de autoria comum e permanece aproximada.",
+    "sources": [
+      {
+        "title": "USCCB · 3 John, introduction",
+        "url": "https://bible.usccb.org/bible/3john/0"
+      },
+      {
+        "title": "USCCB · 2 John, introduction",
+        "url": "https://bible.usccb.org/bible/2john/0"
+      }
+    ]
+  },
+  "jude": {
+    "range": [
+      90,
+      110
+    ],
+    "en": "Jude 17 recalls the apostles as voices from an earlier generation. That supports a date around the turn of the century, though an earlier reading remains possible.",
+    "pt": "Judas 17 recorda os apóstolos como vozes de uma geração anterior. Isso favorece a passagem do primeiro para o segundo século, embora uma data anterior seja possível.",
+    "sources": [
+      {
+        "title": "USCCB · Jude, introduction",
+        "url": "https://bible.usccb.org/bible/jude/0"
+      },
+      {
+        "title": "Enter the Bible · Jude, “When Was It Written?”",
+        "url": "https://enterthebible.org/courses/jude/lessons/summary-of-jude/"
+      }
+    ]
+  },
+  "rev": {
+    "range": [
+      90,
+      96
+    ],
+    "en": "Second-century testimony places the visions near the end of Domitian’s reign. The kings in chapter 17 may preserve material from the crisis after Nero’s death.",
+    "pt": "Um testemunho do segundo século situa as visões no fim do reinado de Domiciano. Os reis do capítulo 17 podem refletir a crise após a morte de Nero.",
+    "sources": [
+      {
+        "title": "USCCB · Revelation, introduction",
+        "url": "https://bible.usccb.org/bible/revelation/0"
+      },
+      {
+        "title": "Yale Bible Study · Revelation, introduction",
+        "url": "https://yalebiblestudy.org/courses/revelation/lessons/introduction-to-the-course-3/"
+      }
+    ]
+  }
+}
