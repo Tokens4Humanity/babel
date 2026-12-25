@@ -37,7 +37,7 @@ const home =
       await p.goto(link + "#books");
       await p.locator('.book-heading [href="#connections"]').click();
       await ready();
-      assert.match(await p.locator(".arc-count").textContent(), /344[.,]799/);
+      assert.match(await p.locator(".arc-count").textContent(), /314[.,]921/);
       assert.equal(await p.locator("#xref-book option").count(), 67);
       await shot("xref");
       await p.locator("#xref-book").selectOption("0");
@@ -80,6 +80,37 @@ const home =
       await shot("chosen");
       await tap(0.5, 0.49);
       assert.equal(await p.locator("#xref-book").inputValue(), "18");
+      for (const path of ["matt/4/4/deut", "deut/8/3/matt"]) {
+        await p.goto(link + "#connections/" + path);
+        await p.waitForSelector('.link-note a[href$="MAT04.htm#V4"]');
+        await ready();
+        assert.equal(
+          await p.locator(".arc-count").innerText(),
+          lang === "pt" ? "1\nreferência" : "1\nreference",
+        );
+        assert.deepEqual(
+          await p.locator(".passage-pair h3").allTextContents(),
+          lang === "pt"
+            ? ["Mateus 4:4", "Deuteronômio 8:3"]
+            : ["Matthew 4:4", "Deuteronomy 8:3"],
+        );
+        await p.locator(".map-filter").evaluate((x) => x.scrollIntoView());
+        await shot("citation");
+      }
+      await p.goto(link + "#connections/gen/3/15/luke");
+      await p.waitForFunction(() =>
+        document
+          .querySelector(".passage-pair h3")
+          ?.textContent.endsWith("3:15"),
+      );
+      assert.match(
+        await p.locator(".link-note").innerText(),
+        /Editorial|editorial/,
+      );
+      assert.match(
+        await p.locator(".passage-pair h3").last().innerText(),
+        /10:19/,
+      );
       await p.goto(link + "#connections/3john/1/15");
       await ready();
       assert.match(

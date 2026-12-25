@@ -1972,6 +1972,15 @@ strong {
 .passage-tools button:hover {
   border-color: var(--blue);
 }
+.link-note {
+  margin: 16px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+.link-note strong {
+  font-weight: 550;
+  color: var(--ink);
+}
 .passage-pair {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

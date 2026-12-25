@@ -2,6 +2,7 @@
 import base64
 import hashlib
 import json
+import re
 import struct
 import subprocess
 import zipfile
@@ -16,6 +17,55 @@ DIGEST = "eb555c29fd4e27c1c6bde5c8271a20147e834ba9dcdba93101ae8b36aca49192"
 
 def compact(value):
     return json.dumps(value, ensure_ascii=False, separators=(",", ":"))
+
+
+def citation_sources(keys):
+    """Check each curated direction against a specific note in the archived WEB."""
+    claims = json.loads((ROOT / "data/citations.json").read_text())
+    evidence = {}
+    with zipfile.ZipFile(ROOT / "research/editions/web.zip") as archive:
+        books = {}
+        for claim in claims:
+            a,b = claim["citing"],claim["source"]
+            k,c,v = a.split(".")
+            dest,chapter,verse = b.split(".")
+            code = keys[k]["usfm"]
+            if k not in books:
+                name = next(n for n in archive.namelist() if n.endswith(f"-{code}eng-web.usfm"))
+                books[k] = archive.read(name).decode()
+            target = re.sub(r"^II ", "2 ", re.sub(r"^I ", "1 ", keys[dest]["name"]))
+            note = rf"\xo {c}:{v} \xt {target} {chapter}:{verse}"
+            assert note + r"\x*" in books[k] or note + r" \x*" in books[k], (a,b)
+            assert claim["url"] == f"https://ebible.org/eng-web/{code}{int(c):02}.htm#V{v}"
+            assert (b,a) not in evidence and (a,b) not in evidence
+            evidence[a,b] = claim
+    return evidence
+
+
+def merge_links(lines, index, sources):
+    """Merge matching endpoints only. Preserve both scores for reverse searches."""
+    links = {}
+    for line in lines:
+        source, target, votes = line.lower().split("\t")
+        assert (source,target) not in links
+        links[source,target] = int(votes)
+    assert all((a,b) in links and (b,a) in links for a,b in sources)
+    records, reverse, citations = bytearray(), {}, {}
+    for (a,b), score in links.items():
+        i = len(records)//8
+        if (b,a) in links:
+            # Unknown directions get a stable storage order, with no citation claim.
+            if (b,a) in sources or ((a,b) not in sources and index[a] > index[b]):
+                continue
+            reverse[i] = links[b,a]
+            if (a,b) in sources:
+                citations[i] = sources[a,b]
+        targets = b.split("-")
+        start, end = index[targets[0]],index[targets[-1]]
+        assert start <= end and len(targets) <= 2
+        records.extend(struct.pack("<HHHh",index[a],start,end,score))
+    assert len(records)//8 + len(reverse) == len(links)
+    return dict(packed=base64.b64encode(records).decode(),reverse=reverse,citations=citations)
 
 
 def pack():
@@ -52,16 +102,10 @@ def pack():
     assert hashlib.sha256(ARCHIVE.read_bytes()).hexdigest() == DIGEST
     raw = zipfile.ZipFile(ARCHIVE).read("cross_references.txt").decode().splitlines()
     assert raw[0].endswith("#www.openbible.info CC-BY 2026-12-21")
-    records = bytearray()
-    for line in raw[1:]:
-        source, target, votes = line.lower().split("\t")
-        dest = target.split("-")
-        a,b,c = index[source],index[dest[0]],index[dest[-1]]
-        assert b <= c and len(dest) <= 2
-        records.extend(struct.pack("<HHHh", a,b,c,int(votes)))
+    merged = merge_links(raw[1:],index,citation_sources(keys))
     data = dict(order=order, bookStart=book_start, starts=starts, lengths=lengths,
-                chapters=chapters, packed=base64.b64encode(records).decode())
-    assert len(records) == 344799*8
+                chapters=chapters, **merged)
+    assert len(raw) - 1 == 344799 and len(data["reverse"]) == 29878
     return data,texts
 
 

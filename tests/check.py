@@ -133,4 +133,33 @@ for ed, verses in readings.items():
     assert Path("public/reader-"+ed+".js").read_text()=="window.reader"+ed+"="+compact(verses)+";\n"
 assert max(references["lengths"]) == 176
 assert references["lengths"][references["bookStart"][references["order"].index("ps")]+118] == 176
+# Recompute the directed totals, range-aware one-way count and display invariants.
+import base64,struct,zipfile
+from collections import defaultdict
+records = list(struct.iter_unpack("<HHHh",base64.b64decode(references["packed"])))
+assert len(records)==314921 and len(references["reverse"])==29878
+assert len({tuple(sorted(((a,a),(b,c)))) for a,b,c,_ in records})==len(records)
+assert all(records[i][1]==records[i][2] for i in references["reverse"])
+assert all(i in references["reverse"] for i in references["citations"])
+assert sum(references["reverse"][i]>records[i][3] for i in references["citations"])==20
+def coord(s):
+    k,c,v=s.split(".")
+    return references["starts"][references["bookStart"][references["order"].index(k)]+int(c)-1]+int(v)-1
+for i,entry in references["citations"].items():
+    assert records[i][0]==coord(entry["citing"]) and records[i][1]==coord(entry["source"])
+x=coord("matt.4.4")
+y=coord("deut.8.3")
+assert (x,y,y,399) in records and (y,x,x,73) not in records
+with zipfile.ZipFile("research/connections/openbible.zip") as archive:
+    lines=archive.read("cross_references.txt").decode().splitlines()[1:]
+links=defaultdict(list)
+for line in lines:
+    a,b,_=line.lower().split("\t")
+    endpoints=b.split("-")
+    links[coord(a)].append((coord(endpoints[0]),coord(endpoints[-1])))
+boundary=coord("matt.1.1")
+single=[(x,y) for x,ends in links.items() if x<boundary for y,z in ends if y==z and y>=boundary]
+assert len(single)==31116
+assert sum((x,x) in links[y] for x,y in single)==4021
+assert sum(not any(a<=x<=b for a,b in links[y]) for x,y in single)==25280
 print("Offline checks passed")

@@ -28,8 +28,9 @@ const ConnectionMap = (() => {
       <div id="map-body" aria-busy="true">${T("Loading references…", "Carregando referências…")}</div>
       <details class="map-notes"><summary>${T("How to read this map and check the sources", "Como ler o mapa e conferir as fontes")}</summary>
       <p>${T("Each bar is one of 1,189 chapters in King James order. Its depth gives the verse count. Select a bar to explore that chapter. The deepest bar is Psalm 119. Shading alternates by book, with Genesis and Matthew in white.", "Cada barra representa um dos 1.189 capítulos na ordem da King James. A altura indica o número de versículos. Selecione uma barra para explorar o capítulo. O Salmo 119 tem a barra mais longa. Os tons alternam por livro, com Gênesis e Mateus em branco.")}</p>
-      <p>${T("Color follows distance in chapters. Links to a range land on its first chapter. Arcs with the same endpoints overlap and brighten. Links within one chapter appear as tiny loops. The reader keeps separate references in both directions. Use the arrows to step through the results, in verse order, then by votes.", "A cor indica a distância em capítulos. Para intervalos, o arco chega ao primeiro capítulo. Arcos sobrepostos ficam mais claros. Referências dentro do mesmo capítulo formam pequenos laços. O leitor mantém as duas direções separadas. Use as setas para percorrer os resultados por versículo e depois por votos.")}</p>
-      <p>${T("Editors and readers connect verses for many reasons, including quotations, shared wording and themes. Votes reflect reader judgments. A link alone cannot establish literary dependence, shared authorship or divine inspiration.", "Editores e leitores relacionam versículos por citações, palavras em comum e temas. Os votos refletem opiniões de leitores. Uma ligação por si só não comprova dependência literária, autoria comum ou inspiração divina.")}</p>
+      <p>${T("Color follows distance in chapters. Links to a range land on its first chapter. Arcs with the same endpoints overlap and brighten. Links within one chapter appear as tiny loops. Use the arrows to step through the results, in verse order, then by votes.", "A cor indica a distância em capítulos. Para intervalos, o arco chega ao primeiro capítulo. Arcos sobrepostos ficam mais claros. Referências dentro do mesmo capítulo formam pequenos laços. Use as setas para percorrer os resultados por versículo e depois por votos.")}</p>
+      <p>${T("Babel counts the same two verses once, even when both point to each other. You can find these pairs from either verse. An arrow marks a documented citation and points to the text being cited. All other links show editorial associations. A reference to a longer passage remains distinct.", "O Babel conta cada par de versículos uma só vez, mesmo quando há referências nos dois sentidos. É possível encontrar esses pares a partir de qualquer um dos dois versículos. Uma seta indica uma citação documentada e aponta para o texto citado. Os demais vínculos são associações editoriais. Uma referência a uma passagem mais longa continua separada.")}</p>
+      <p>${T("Editors and readers connect verses for many reasons, including quotations, shared wording and themes. Votes reflect reader judgments. A later writer can retell an event using an earlier text. A cross-reference alone cannot establish that the earlier writer predicted the event.", "Editores e leitores relacionam versículos por citações, palavras em comum e temas. Os votos refletem opiniões de leitores. Um autor pode narrar um acontecimento com palavras de um texto anterior. A referência por si só não comprova que o autor mais antigo previu o acontecimento.")}</p>
       <p>${T("Babel maps OpenBible.info’s 21 December 2026 data, largely drawn from the Treasury of Scripture Knowledge. The original chart by Christoph Römhild and Chris Harrison used a different list of 63,779 references.", "O mapa usa os dados de 21 de dezembro de 2026 do OpenBible.info, em grande parte do Treasury of Scripture Knowledge. O gráfico original de Christoph Römhild e Chris Harrison usou outra lista de 63.779 referências.")}</p>
       <p>${T("Changing the reading edition keeps the same references. Verse boundaries can differ. The reader flags missing verse numbers.", "A troca de edição mantém as referências. A divisão dos versículos pode variar. O leitor indica quando falta um número.")}</p>
       ${refs([
@@ -84,7 +85,23 @@ const ConnectionMap = (() => {
     to = (i) => data.rows[i * 4 + 1],
     end = (i) => data.rows[i * 4 + 2];
   const votes = (i) => (data.rows[i * 4 + 3] << 16) >> 16;
-  const pair = (i) => ref(from(i)) + " → " + ref(to(i), end(i));
+  const pair = (i) =>
+    ref(from(i)) + (data.citations[i] ? " → " : " · ") + ref(to(i), end(i));
+  function linkNote(i) {
+    if (data.citations[i])
+      return `<strong>${ref(from(i))} ${T("cites", "cita")} ${ref(to(i))}</strong> · ${out(data.citations[i].url, T("Check citation", "Conferir citação"))}`;
+    return data.reverse[i] !== undefined
+      ? T(
+          "Listed both ways by editors. Counted once. Citation direction unconfirmed.",
+          "Os editores indicam os dois sentidos. O par conta uma vez. O sentido da citação não foi confirmado.",
+        )
+      : T("Editorial link from ", "Referência editorial de ") +
+          ref(from(i)) +
+          T(
+            ". Citation direction unconfirmed.",
+            ". O sentido da citação não foi confirmado.",
+          );
+  }
   function options(values, selected, all) {
     return (
       (all ? `<option value="-1">${all}</option>` : "") +
@@ -151,27 +168,32 @@ const ConnectionMap = (() => {
             i + 1,
           ]);
     return `<div class="map-filter">
-      ${control(T("From", "De"), "book", books, book, T("All books", "Todos os livros"))}
+      ${control(T("Book", "Livro"), "book", books, book, T("All books", "Todos os livros"))}
       ${control(T("Chapter", "Capítulo"), "ch", chapters, ch, all)}
       ${control(T("Verse", "Versículo"), "v", verses, v, all)}
-      ${control(T("To", "Para"), "dest", books, dest, T("All books", "Todos os livros"))}
+      ${control(T("Linked book", "Livro relacionado"), "dest", books, dest, T("All books", "Todos os livros"))}
       <button id="xref-reset" ${book < 0 && dest < 0 ? "disabled" : ""}>${T("Reset", "Limpar")}</button></div>`;
   }
   function redraw() {
     const { book, ch, v, dest } = view;
     const ids = [];
+    const backwards = new Uint8Array(data.count);
+    const matches = (a, b) =>
+      (book < 0 || bookOf(a) === book) &&
+      (ch < 0 || data.verseChapter[a] === ch) &&
+      (v < 0 || a === v) &&
+      (dest < 0 || bookOf(b) === dest);
     for (let i = 0; i < data.count; i++) {
-      const a = from(i);
-      if (
-        (book >= 0 && bookOf(a) !== book) ||
-        (ch >= 0 && data.verseChapter[a] !== ch) ||
-        (v >= 0 && a !== v) ||
-        (dest >= 0 && bookOf(to(i)) !== dest)
-      )
-        continue;
+      if (!matches(from(i), to(i))) {
+        if (data.reverse[i] === undefined || !matches(to(i), from(i))) continue;
+        backwards[i] = 1;
+      }
       ids.push(i);
     }
-    ids.sort((a, b) => from(a) - from(b) || votes(b) - votes(a));
+    // Search from either archived direction without reversing the citation in the reader.
+    const anchor = (i) => (backwards[i] ? to(i) : from(i));
+    const rank = (i) => (backwards[i] ? data.reverse[i] : votes(i));
+    ids.sort((a, b) => anchor(a) - anchor(b) || rank(b) - rank(a));
     view.ids = ids;
     if (view.pos >= ids.length) view.pos = 0;
     const all = ids.length === data.count;
@@ -372,7 +394,9 @@ const ConnectionMap = (() => {
         ],
         edition,
       )}</select></div>
-      <div class="passage-pair" aria-live="polite"></div>`;
+      <p class="link-note">${linkNote(id)}</p>
+      <div class="passage-pair" aria-live="polite"></div>
+      ${data.citations[id]?.context?`<p class="link-note">${tr(data.citations[id].context)} ${out(data.citations[id].research,T("Source","Fonte"))}</p>`:""}`;
     for (const [k, d] of [
       ["prev-arc", -1],
       ["next-arc", 1],

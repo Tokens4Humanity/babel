@@ -733,9 +733,92 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
 [Interactive map](https://babel.tokens4humanity.com/#connections) · [Method and credits](docs/CONNECTIONS.md) · [Full-resolution chart](public/assets/connections.png)
 
-[OpenBible.info](https://www.openbible.info/labs/cross-references/) · [Original download](https://a.openbible.info/data/cross-references.zip) · [Archived ZIP](research/connections/openbible.zip) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Babel reindexed all 344,799 directed records in the 21 December 2026 snapshot. The [Harrison and Römhild graphic](https://www.chrisharrison.net/index.php/Visualizations/BibleViz) uses a separate list of 63,779 references.
+[OpenBible.info](https://www.openbible.info/labs/cross-references/) · [Original download](https://a.openbible.info/data/cross-references.zip) · [Archived ZIP](research/connections/openbible.zip) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Babel counts 314,921 distinct links from the 344,799 directed records in the 21 December 2026 snapshot. Exact reverse pairs count once. The [Harrison and Römhild graphic](https://www.chrisharrison.net/index.php/Visualizations/BibleViz) uses a separate list of 63,779 references.
 
 [King James](research/editions/KJV.json) · [Bíblia Livre](research/editions/PorBLivre.json) · [Packer](scripts/connections.py) · [Renderer](public/arcs.js) · [Interaction](public/connections.js) · [Packed data](public/reference-data.js)
+
+### Citation direction
+
+[Reviewed citations](data/citations.json) · [Archived World English Bible notes](research/editions/web.zip) · [Counting rules](docs/CONNECTIONS.md)
+
+| Citing verse | Earlier passage | Evidence |
+| --- | --- | --- |
+| matt.1.23 | isa.7.14 | [WEB reference note](https://ebible.org/eng-web/MAT01.htm#V23) |
+| matt.2.6 | mic.5.2 | [WEB reference note](https://ebible.org/eng-web/MAT02.htm#V6) |
+| matt.2.15 | hos.11.1 | [WEB reference note](https://ebible.org/eng-web/MAT02.htm#V15) · [Context](https://hts.org.za/index.php/hts/article/view/10693/28420) |
+| matt.4.4 | deut.8.3 | [WEB reference note](https://ebible.org/eng-web/MAT04.htm#V4) · [Context](https://github.com/Tokens4Humanity/babel/blob/main/research/editions/61-Mt.txt#L1270) |
+| matt.4.7 | deut.6.16 | [WEB reference note](https://ebible.org/eng-web/MAT04.htm#V7) |
+| matt.8.17 | isa.53.4 | [WEB reference note](https://ebible.org/eng-web/MAT08.htm#V17) |
+| matt.9.13 | hos.6.6 | [WEB reference note](https://ebible.org/eng-web/MAT09.htm#V13) |
+| matt.12.7 | hos.6.6 | [WEB reference note](https://ebible.org/eng-web/MAT12.htm#V7) |
+| matt.19.4 | gen.1.27 | [WEB reference note](https://ebible.org/eng-web/MAT19.htm#V4) |
+| matt.19.19 | lev.19.18 | [WEB reference note](https://ebible.org/eng-web/MAT19.htm#V19) |
+| matt.21.13 | isa.56.7 | [WEB reference note](https://ebible.org/eng-web/MAT21.htm#V13) |
+| matt.21.13 | jer.7.11 | [WEB reference note](https://ebible.org/eng-web/MAT21.htm#V13) |
+| matt.21.16 | ps.8.2 | [WEB reference note](https://ebible.org/eng-web/MAT21.htm#V16) |
+| matt.22.32 | exod.3.6 | [WEB reference note](https://ebible.org/eng-web/MAT22.htm#V32) |
+| matt.22.37 | deut.6.5 | [WEB reference note](https://ebible.org/eng-web/MAT22.htm#V37) |
+| matt.26.31 | zech.13.7 | [WEB reference note](https://ebible.org/eng-web/MAT26.htm#V31) |
+| matt.27.46 | ps.22.1 | [WEB reference note](https://ebible.org/eng-web/MAT27.htm#V46) |
+| mark.11.17 | isa.56.7 | [WEB reference note](https://ebible.org/eng-web/MRK11.htm#V17) |
+| mark.11.17 | jer.7.11 | [WEB reference note](https://ebible.org/eng-web/MRK11.htm#V17) |
+| mark.14.27 | zech.13.7 | [WEB reference note](https://ebible.org/eng-web/MRK14.htm#V27) |
+| mark.15.34 | ps.22.1 | [WEB reference note](https://ebible.org/eng-web/MRK15.htm#V34) |
+| luke.4.4 | deut.8.3 | [WEB reference note](https://ebible.org/eng-web/LUK04.htm#V4) |
+| luke.4.8 | deut.6.13 | [WEB reference note](https://ebible.org/eng-web/LUK04.htm#V8) |
+| luke.4.12 | deut.6.16 | [WEB reference note](https://ebible.org/eng-web/LUK04.htm#V12) |
+| luke.10.27 | deut.6.5 | [WEB reference note](https://ebible.org/eng-web/LUK10.htm#V27) |
+| luke.19.46 | isa.56.7 | [WEB reference note](https://ebible.org/eng-web/LUK19.htm#V46) |
+| luke.20.17 | ps.118.22 | [WEB reference note](https://ebible.org/eng-web/LUK20.htm#V17) |
+| luke.22.37 | isa.53.12 | [WEB reference note](https://ebible.org/eng-web/LUK22.htm#V37) |
+| john.6.45 | isa.54.13 | [WEB reference note](https://ebible.org/eng-web/JHN06.htm#V45) |
+| john.12.38 | isa.53.1 | [WEB reference note](https://ebible.org/eng-web/JHN12.htm#V38) |
+| john.13.18 | ps.41.9 | [WEB reference note](https://ebible.org/eng-web/JHN13.htm#V18) |
+| acts.1.20 | ps.69.25 | [WEB reference note](https://ebible.org/eng-web/ACT01.htm#V20) |
+| acts.7.32 | exod.3.6 | [WEB reference note](https://ebible.org/eng-web/ACT07.htm#V32) |
+| acts.7.40 | exod.32.1 | [WEB reference note](https://ebible.org/eng-web/ACT07.htm#V40) |
+| acts.13.33 | ps.2.7 | [WEB reference note](https://ebible.org/eng-web/ACT13.htm#V33) |
+| acts.13.34 | isa.55.3 | [WEB reference note](https://ebible.org/eng-web/ACT13.htm#V34) |
+| acts.13.47 | isa.49.6 | [WEB reference note](https://ebible.org/eng-web/ACT13.htm#V47) |
+| acts.23.5 | exod.22.28 | [WEB reference note](https://ebible.org/eng-web/ACT23.htm#V5) |
+| rom.1.17 | hab.2.4 | [WEB reference note](https://ebible.org/eng-web/ROM01.htm#V17) |
+| rom.3.4 | ps.51.4 | [WEB reference note](https://ebible.org/eng-web/ROM03.htm#V4) |
+| rom.3.13 | ps.5.9 | [WEB reference note](https://ebible.org/eng-web/ROM03.htm#V13) |
+| rom.3.18 | ps.36.1 | [WEB reference note](https://ebible.org/eng-web/ROM03.htm#V18) |
+| rom.8.36 | ps.44.22 | [WEB reference note](https://ebible.org/eng-web/ROM08.htm#V36) |
+| rom.9.17 | exod.9.16 | [WEB reference note](https://ebible.org/eng-web/ROM09.htm#V17) |
+| rom.9.29 | isa.1.9 | [WEB reference note](https://ebible.org/eng-web/ROM09.htm#V29) |
+| rom.10.5 | lev.18.5 | [WEB reference note](https://ebible.org/eng-web/ROM10.htm#V5) |
+| rom.10.11 | isa.28.16 | [WEB reference note](https://ebible.org/eng-web/ROM10.htm#V11) |
+| rom.10.19 | deut.32.21 | [WEB reference note](https://ebible.org/eng-web/ROM10.htm#V19) |
+| rom.12.19 | deut.32.35 | [WEB reference note](https://ebible.org/eng-web/ROM12.htm#V19) |
+| rom.13.9 | lev.19.18 | [WEB reference note](https://ebible.org/eng-web/ROM13.htm#V9) |
+| rom.15.3 | ps.69.9 | [WEB reference note](https://ebible.org/eng-web/ROM15.htm#V3) |
+| rom.15.11 | ps.117.1 | [WEB reference note](https://ebible.org/eng-web/ROM15.htm#V11) |
+| 1cor.3.19 | job.5.13 | [WEB reference note](https://ebible.org/eng-web/1CO03.htm#V19) |
+| 1cor.3.20 | ps.94.11 | [WEB reference note](https://ebible.org/eng-web/1CO03.htm#V20) |
+| 1cor.15.45 | gen.2.7 | [WEB reference note](https://ebible.org/eng-web/1CO15.htm#V45) |
+| 1cor.15.54 | isa.25.8 | [WEB reference note](https://ebible.org/eng-web/1CO15.htm#V54) |
+| 2cor.4.13 | ps.116.10 | [WEB reference note](https://ebible.org/eng-web/2CO04.htm#V13) |
+| 2cor.6.2 | isa.49.8 | [WEB reference note](https://ebible.org/eng-web/2CO06.htm#V2) |
+| gal.3.10 | deut.27.26 | [WEB reference note](https://ebible.org/eng-web/GAL03.htm#V10) |
+| gal.3.12 | lev.18.5 | [WEB reference note](https://ebible.org/eng-web/GAL03.htm#V12) |
+| gal.3.13 | deut.21.23 | [WEB reference note](https://ebible.org/eng-web/GAL03.htm#V13) |
+| gal.5.14 | lev.19.18 | [WEB reference note](https://ebible.org/eng-web/GAL05.htm#V14) |
+| heb.1.7 | ps.104.4 | [WEB reference note](https://ebible.org/eng-web/HEB01.htm#V7) |
+| heb.1.13 | ps.110.1 | [WEB reference note](https://ebible.org/eng-web/HEB01.htm#V13) |
+| heb.4.3 | ps.95.11 | [WEB reference note](https://ebible.org/eng-web/HEB04.htm#V3) |
+| heb.4.5 | ps.95.11 | [WEB reference note](https://ebible.org/eng-web/HEB04.htm#V5) |
+| heb.5.5 | ps.2.7 | [WEB reference note](https://ebible.org/eng-web/HEB05.htm#V5) |
+| heb.5.6 | ps.110.4 | [WEB reference note](https://ebible.org/eng-web/HEB05.htm#V6) |
+| heb.7.17 | ps.110.4 | [WEB reference note](https://ebible.org/eng-web/HEB07.htm#V17) |
+| heb.7.21 | ps.110.4 | [WEB reference note](https://ebible.org/eng-web/HEB07.htm#V21) |
+| heb.8.5 | exod.25.40 | [WEB reference note](https://ebible.org/eng-web/HEB08.htm#V5) |
+| heb.11.18 | gen.21.12 | [WEB reference note](https://ebible.org/eng-web/HEB11.htm#V18) |
+| jas.2.8 | lev.19.18 | [WEB reference note](https://ebible.org/eng-web/JAS02.htm#V8) |
+| jas.2.23 | gen.15.6 | [WEB reference note](https://ebible.org/eng-web/JAS02.htm#V23) |
+| jas.4.6 | prov.3.34 | [WEB reference note](https://ebible.org/eng-web/JAS04.htm#V6) |
+| 2pet.2.22 | prov.26.11 | [WEB reference note](https://ebible.org/eng-web/2PE02.htm#V22) |
 
 ## Historical references
 
@@ -847,6 +930,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [data/book-keys.json](data/book-keys.json)
 - [data/books-nt.json](data/books-nt.json)
 - [data/books-ot.json](data/books-ot.json)
+- [data/citations.json](data/citations.json)
 - [data/collections.json](data/collections.json)
 - [data/editions.json](data/editions.json)
 - [data/evidence.json](data/evidence.json)

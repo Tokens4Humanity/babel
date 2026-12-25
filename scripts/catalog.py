@@ -200,8 +200,17 @@ def catalog():
         add("**"+e.get("date",{}).get("en",span(e["range"]))+" · "+e.get("label",{}).get("en",e["kind"])+"** · "+names+"\n\n"+e["en"]+"\n\n"+book_citations(e))
     add("## Bible cross-references")
     add("[Interactive map](https://babel.tokens4humanity.com/#connections) · [Method and credits](docs/CONNECTIONS.md) · [Full-resolution chart](public/assets/connections.png)")
-    add("[OpenBible.info](https://www.openbible.info/labs/cross-references/) · [Original download](https://a.openbible.info/data/cross-references.zip) · [Archived ZIP](research/connections/openbible.zip) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Babel reindexed all 344,799 directed records in the 21 December 2026 snapshot. The [Harrison and Römhild graphic](https://www.chrisharrison.net/index.php/Visualizations/BibleViz) uses a separate list of 63,779 references.")
+    add("[OpenBible.info](https://www.openbible.info/labs/cross-references/) · [Original download](https://a.openbible.info/data/cross-references.zip) · [Archived ZIP](research/connections/openbible.zip) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Babel counts 314,921 distinct links from the 344,799 directed records in the 21 December 2026 snapshot. Exact reverse pairs count once. The [Harrison and Römhild graphic](https://www.chrisharrison.net/index.php/Visualizations/BibleViz) uses a separate list of 63,779 references.")
     add("[King James](research/editions/KJV.json) · [Bíblia Livre](research/editions/PorBLivre.json) · [Packer](scripts/connections.py) · [Renderer](public/arcs.js) · [Interaction](public/connections.js) · [Packed data](public/reference-data.js)")
+    add("### Citation direction")
+    add("[Reviewed citations](data/citations.json) · [Archived World English Bible notes](research/editions/web.zip) · [Counting rules](docs/CONNECTIONS.md)")
+    citations_table = ["| Citing verse | Earlier passage | Evidence |","| --- | --- | --- |"]
+    for entry in read("data/citations.json"):
+        proof = link("WEB reference note",entry["url"])
+        if "research" in entry:
+            proof += " · " + link("Context",entry["research"])
+        citations_table.append("| "+entry["citing"]+" | "+entry["source"]+" | "+proof+" |")
+    add("\n".join(citations_table))
     add("## Historical references")
     add("[Bilingual chronology](history.md) · [Event records](history.json)")
     for e in history:

@@ -1,0 +1,392 @@
+[
+  {
+    "citing": "matt.1.23",
+    "source": "isa.7.14",
+    "url": "https://ebible.org/eng-web/MAT01.htm#V23"
+  },
+  {
+    "citing": "matt.2.6",
+    "source": "mic.5.2",
+    "url": "https://ebible.org/eng-web/MAT02.htm#V6"
+  },
+  {
+    "citing": "matt.2.15",
+    "source": "hos.11.1",
+    "url": "https://ebible.org/eng-web/MAT02.htm#V15",
+    "context": {
+      "en": "Hosea recalls Israel’s departure from Egypt. Matthew applies those words to Jesus and calls this fulfillment. The quotation shows how Matthew read Hosea. Whether Hosea anticipated Jesus is a separate question.",
+      "pt": "Oseias relembra a saída de Israel do Egito. Mateus aplica essas palavras a Jesus e fala em cumprimento. A citação mostra como Mateus leu Oseias. Se Oseias previa a vinda de Jesus é outra questão."
+    },
+    "research": "https://hts.org.za/index.php/hts/article/view/10693/28420"
+  },
+  {
+    "citing": "matt.4.4",
+    "source": "deut.8.3",
+    "url": "https://ebible.org/eng-web/MAT04.htm#V4",
+    "context": {
+      "en": "Matthew introduces the passage with the Greek word Γέγραπται, “it is written.” Deuteronomy recalls what Israel learned from hunger and manna in the wilderness. Matthew applies it to the temptation of Jesus.",
+      "pt": "Mateus introduz a passagem com a palavra grega Γέγραπται, “está escrito”. Deuteronômio recorda o que Israel aprendeu com a fome e o maná no deserto. Mateus aplica a passagem à tentação de Jesus."
+    },
+    "research": "https://github.com/Tokens4Humanity/babel/blob/main/research/editions/61-Mt.txt#L1270"
+  },
+  {
+    "citing": "matt.4.7",
+    "source": "deut.6.16",
+    "url": "https://ebible.org/eng-web/MAT04.htm#V7"
+  },
+  {
+    "citing": "matt.8.17",
+    "source": "isa.53.4",
+    "url": "https://ebible.org/eng-web/MAT08.htm#V17"
+  },
+  {
+    "citing": "matt.9.13",
+    "source": "hos.6.6",
+    "url": "https://ebible.org/eng-web/MAT09.htm#V13"
+  },
+  {
+    "citing": "matt.12.7",
+    "source": "hos.6.6",
+    "url": "https://ebible.org/eng-web/MAT12.htm#V7"
+  },
+  {
+    "citing": "matt.19.4",
+    "source": "gen.1.27",
+    "url": "https://ebible.org/eng-web/MAT19.htm#V4"
+  },
+  {
+    "citing": "matt.19.19",
+    "source": "lev.19.18",
+    "url": "https://ebible.org/eng-web/MAT19.htm#V19"
+  },
+  {
+    "citing": "matt.21.13",
+    "source": "isa.56.7",
+    "url": "https://ebible.org/eng-web/MAT21.htm#V13"
+  },
+  {
+    "citing": "matt.21.13",
+    "source": "jer.7.11",
+    "url": "https://ebible.org/eng-web/MAT21.htm#V13"
+  },
+  {
+    "citing": "matt.21.16",
+    "source": "ps.8.2",
+    "url": "https://ebible.org/eng-web/MAT21.htm#V16"
+  },
+  {
+    "citing": "matt.22.32",
+    "source": "exod.3.6",
+    "url": "https://ebible.org/eng-web/MAT22.htm#V32"
+  },
+  {
+    "citing": "matt.22.37",
+    "source": "deut.6.5",
+    "url": "https://ebible.org/eng-web/MAT22.htm#V37"
+  },
+  {
+    "citing": "matt.26.31",
+    "source": "zech.13.7",
+    "url": "https://ebible.org/eng-web/MAT26.htm#V31"
+  },
+  {
+    "citing": "matt.27.46",
+    "source": "ps.22.1",
+    "url": "https://ebible.org/eng-web/MAT27.htm#V46"
+  },
+  {
+    "citing": "mark.11.17",
+    "source": "isa.56.7",
+    "url": "https://ebible.org/eng-web/MRK11.htm#V17"
+  },
+  {
+    "citing": "mark.11.17",
+    "source": "jer.7.11",
+    "url": "https://ebible.org/eng-web/MRK11.htm#V17"
+  },
+  {
+    "citing": "mark.14.27",
+    "source": "zech.13.7",
+    "url": "https://ebible.org/eng-web/MRK14.htm#V27"
+  },
+  {
+    "citing": "mark.15.34",
+    "source": "ps.22.1",
+    "url": "https://ebible.org/eng-web/MRK15.htm#V34"
+  },
+  {
+    "citing": "luke.4.4",
+    "source": "deut.8.3",
+    "url": "https://ebible.org/eng-web/LUK04.htm#V4"
+  },
+  {
+    "citing": "luke.4.8",
+    "source": "deut.6.13",
+    "url": "https://ebible.org/eng-web/LUK04.htm#V8"
+  },
+  {
+    "citing": "luke.4.12",
+    "source": "deut.6.16",
+    "url": "https://ebible.org/eng-web/LUK04.htm#V12"
+  },
+  {
+    "citing": "luke.10.27",
+    "source": "deut.6.5",
+    "url": "https://ebible.org/eng-web/LUK10.htm#V27"
+  },
+  {
+    "citing": "luke.19.46",
+    "source": "isa.56.7",
+    "url": "https://ebible.org/eng-web/LUK19.htm#V46"
+  },
+  {
+    "citing": "luke.20.17",
+    "source": "ps.118.22",
+    "url": "https://ebible.org/eng-web/LUK20.htm#V17"
+  },
+  {
+    "citing": "luke.22.37",
+    "source": "isa.53.12",
+    "url": "https://ebible.org/eng-web/LUK22.htm#V37"
+  },
+  {
+    "citing": "john.6.45",
+    "source": "isa.54.13",
+    "url": "https://ebible.org/eng-web/JHN06.htm#V45"
+  },
+  {
+    "citing": "john.12.38",
+    "source": "isa.53.1",
+    "url": "https://ebible.org/eng-web/JHN12.htm#V38"
+  },
+  {
+    "citing": "john.13.18",
+    "source": "ps.41.9",
+    "url": "https://ebible.org/eng-web/JHN13.htm#V18"
+  },
+  {
+    "citing": "acts.1.20",
+    "source": "ps.69.25",
+    "url": "https://ebible.org/eng-web/ACT01.htm#V20"
+  },
+  {
+    "citing": "acts.7.32",
+    "source": "exod.3.6",
+    "url": "https://ebible.org/eng-web/ACT07.htm#V32"
+  },
+  {
+    "citing": "acts.7.40",
+    "source": "exod.32.1",
+    "url": "https://ebible.org/eng-web/ACT07.htm#V40"
+  },
+  {
+    "citing": "acts.13.33",
+    "source": "ps.2.7",
+    "url": "https://ebible.org/eng-web/ACT13.htm#V33"
+  },
+  {
+    "citing": "acts.13.34",
+    "source": "isa.55.3",
+    "url": "https://ebible.org/eng-web/ACT13.htm#V34"
+  },
+  {
+    "citing": "acts.13.47",
+    "source": "isa.49.6",
+    "url": "https://ebible.org/eng-web/ACT13.htm#V47"
+  },
+  {
+    "citing": "acts.23.5",
+    "source": "exod.22.28",
+    "url": "https://ebible.org/eng-web/ACT23.htm#V5"
+  },
+  {
+    "citing": "rom.1.17",
+    "source": "hab.2.4",
+    "url": "https://ebible.org/eng-web/ROM01.htm#V17"
+  },
+  {
+    "citing": "rom.3.4",
+    "source": "ps.51.4",
+    "url": "https://ebible.org/eng-web/ROM03.htm#V4"
+  },
+  {
+    "citing": "rom.3.13",
+    "source": "ps.5.9",
+    "url": "https://ebible.org/eng-web/ROM03.htm#V13"
+  },
+  {
+    "citing": "rom.3.18",
+    "source": "ps.36.1",
+    "url": "https://ebible.org/eng-web/ROM03.htm#V18"
+  },
+  {
+    "citing": "rom.8.36",
+    "source": "ps.44.22",
+    "url": "https://ebible.org/eng-web/ROM08.htm#V36"
+  },
+  {
+    "citing": "rom.9.17",
+    "source": "exod.9.16",
+    "url": "https://ebible.org/eng-web/ROM09.htm#V17"
+  },
+  {
+    "citing": "rom.9.29",
+    "source": "isa.1.9",
+    "url": "https://ebible.org/eng-web/ROM09.htm#V29"
+  },
+  {
+    "citing": "rom.10.5",
+    "source": "lev.18.5",
+    "url": "https://ebible.org/eng-web/ROM10.htm#V5"
+  },
+  {
+    "citing": "rom.10.11",
+    "source": "isa.28.16",
+    "url": "https://ebible.org/eng-web/ROM10.htm#V11"
+  },
+  {
+    "citing": "rom.10.19",
+    "source": "deut.32.21",
+    "url": "https://ebible.org/eng-web/ROM10.htm#V19"
+  },
+  {
+    "citing": "rom.12.19",
+    "source": "deut.32.35",
+    "url": "https://ebible.org/eng-web/ROM12.htm#V19"
+  },
+  {
+    "citing": "rom.13.9",
+    "source": "lev.19.18",
+    "url": "https://ebible.org/eng-web/ROM13.htm#V9"
+  },
+  {
+    "citing": "rom.15.3",
+    "source": "ps.69.9",
+    "url": "https://ebible.org/eng-web/ROM15.htm#V3"
+  },
+  {
+    "citing": "rom.15.11",
+    "source": "ps.117.1",
+    "url": "https://ebible.org/eng-web/ROM15.htm#V11"
+  },
+  {
+    "citing": "1cor.3.19",
+    "source": "job.5.13",
+    "url": "https://ebible.org/eng-web/1CO03.htm#V19"
+  },
+  {
+    "citing": "1cor.3.20",
+    "source": "ps.94.11",
+    "url": "https://ebible.org/eng-web/1CO03.htm#V20"
+  },
+  {
+    "citing": "1cor.15.45",
+    "source": "gen.2.7",
+    "url": "https://ebible.org/eng-web/1CO15.htm#V45"
+  },
+  {
+    "citing": "1cor.15.54",
+    "source": "isa.25.8",
+    "url": "https://ebible.org/eng-web/1CO15.htm#V54"
+  },
+  {
+    "citing": "2cor.4.13",
+    "source": "ps.116.10",
+    "url": "https://ebible.org/eng-web/2CO04.htm#V13"
+  },
+  {
+    "citing": "2cor.6.2",
+    "source": "isa.49.8",
+    "url": "https://ebible.org/eng-web/2CO06.htm#V2"
+  },
+  {
+    "citing": "gal.3.10",
+    "source": "deut.27.26",
+    "url": "https://ebible.org/eng-web/GAL03.htm#V10"
+  },
+  {
+    "citing": "gal.3.12",
+    "source": "lev.18.5",
+    "url": "https://ebible.org/eng-web/GAL03.htm#V12"
+  },
+  {
+    "citing": "gal.3.13",
+    "source": "deut.21.23",
+    "url": "https://ebible.org/eng-web/GAL03.htm#V13"
+  },
+  {
+    "citing": "gal.5.14",
+    "source": "lev.19.18",
+    "url": "https://ebible.org/eng-web/GAL05.htm#V14"
+  },
+  {
+    "citing": "heb.1.7",
+    "source": "ps.104.4",
+    "url": "https://ebible.org/eng-web/HEB01.htm#V7"
+  },
+  {
+    "citing": "heb.1.13",
+    "source": "ps.110.1",
+    "url": "https://ebible.org/eng-web/HEB01.htm#V13"
+  },
+  {
+    "citing": "heb.4.3",
+    "source": "ps.95.11",
+    "url": "https://ebible.org/eng-web/HEB04.htm#V3"
+  },
+  {
+    "citing": "heb.4.5",
+    "source": "ps.95.11",
+    "url": "https://ebible.org/eng-web/HEB04.htm#V5"
+  },
+  {
+    "citing": "heb.5.5",
+    "source": "ps.2.7",
+    "url": "https://ebible.org/eng-web/HEB05.htm#V5"
+  },
+  {
+    "citing": "heb.5.6",
+    "source": "ps.110.4",
+    "url": "https://ebible.org/eng-web/HEB05.htm#V6"
+  },
+  {
+    "citing": "heb.7.17",
+    "source": "ps.110.4",
+    "url": "https://ebible.org/eng-web/HEB07.htm#V17"
+  },
+  {
+    "citing": "heb.7.21",
+    "source": "ps.110.4",
+    "url": "https://ebible.org/eng-web/HEB07.htm#V21"
+  },
+  {
+    "citing": "heb.8.5",
+    "source": "exod.25.40",
+    "url": "https://ebible.org/eng-web/HEB08.htm#V5"
+  },
+  {
+    "citing": "heb.11.18",
+    "source": "gen.21.12",
+    "url": "https://ebible.org/eng-web/HEB11.htm#V18"
+  },
+  {
+    "citing": "jas.2.8",
+    "source": "lev.19.18",
+    "url": "https://ebible.org/eng-web/JAS02.htm#V8"
+  },
+  {
+    "citing": "jas.2.23",
+    "source": "gen.15.6",
+    "url": "https://ebible.org/eng-web/JAS02.htm#V23"
+  },
+  {
+    "citing": "jas.4.6",
+    "source": "prov.3.34",
+    "url": "https://ebible.org/eng-web/JAS04.htm#V6"
+  },
+  {
+    "citing": "2pet.2.22",
+    "source": "prov.26.11",
+    "url": "https://ebible.org/eng-web/2PE02.htm#V22"
+  }
+]
