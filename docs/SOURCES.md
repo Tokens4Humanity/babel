@@ -69,7 +69,7 @@ The default locator is the displayed book, chapter and verse. See [extract.py](.
 - [ONNX Runtime](https://onnxruntime.ai/), [Hugging Face Tokenizers](https://github.com/huggingface/tokenizers) and [NumPy](https://numpy.org/) run the local calculation. [Ollama generate API](https://docs.ollama.com/api/generate) is an optional path for another reading. Its output is never silently merged into this edition.
 - [Codex Sinaiticus, British Library, end of Mark](https://commons.wikimedia.org/wiki/File:Shorter_ending_of_Mark_16_from_Codex_Sinaiticus.png), [original file](https://upload.wikimedia.org/wikipedia/commons/2/25/Shorter_ending_of_Mark_16_from_Codex_Sinaiticus.png), marked public domain on Wikimedia Commons. The file title uses “shorter ending.” Here the precise observation is that Mark stops at 16:8. This differs from the separate textual addition often called the Shorter Ending.
 - [Inter](https://github.com/google/fonts/tree/main/ofl/inter) and [Source Serif 4](https://github.com/google/fonts/tree/main/ofl/sourceserif4), SIL Open Font License 1.1. See [Inter license](../public/assets/inter-license.txt) and [Source Serif license](../public/assets/serif-license.txt). The tower symbol and charts were drawn for Babel.
-- [Tokens4Humanity](https://tokens4humanity.com/) wordmark and creator credit follow [Geowatch](https://geowatch.tokens4humanity.com/). The [wordmark](https://geowatch.tokens4humanity.com/tokens.webp) is served locally, unchanged.
+- [Tokens4Humanity](https://tokens4humanity.com/) wordmark and creator credit follow [Geowatch](https://geo.tokens4humanity.com/). The [wordmark](https://geo.tokens4humanity.com/tokens.webp) is served locally, unchanged.
 
 ## Manuscript overlays
 
