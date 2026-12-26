@@ -30,9 +30,13 @@ fs.mkdirSync("raw/review", { recursive: true });
         await p.screenshot({ path: "raw/review/" + n + width + ".png" });
       };
       const go = async (path) => {
-        await p.goto(new URL("church/" + path + "?lang=" + lang, home).href, {
-          waitUntil: "domcontentloaded",
-        });
+        await p.goto(
+          new URL("church" + (path ? "/" + path : "") + "?lang=" + lang, home)
+            .href,
+          {
+            waitUntil: "domcontentloaded",
+          },
+        );
         await p.waitForSelector("#organization[aria-busy=false]");
       };
       const search = async (query, k) => {
@@ -43,6 +47,27 @@ fs.mkdirSync("raw/review", { recursive: true });
       };
       const count = async (selector) =>
         p.locator("#org-sheet " + selector).count();
+      const onePope = async () => {
+        assert.equal(await count('[data-person="bprevost"]'), 1);
+        assert.equal(await count('.org-pope[data-person="bprevost"]'), 1);
+      };
+      await go("");
+      await onePope();
+      assert.match(
+        await p.locator('#org-sheet [data-branch="curia"]').first().innerText(),
+        /24/,
+      );
+      await shot("onepope");
+      await go("chart/curia");
+      await onePope();
+      await shot("curiateam");
+      await p.selectOption("#org-filter", "current");
+      await p.locator('[data-branch="office1"]').first().click();
+      await onePope();
+      assert.match(await p.locator("#org-record").innerText(), /Prevost/);
+      await shot("papaloffice");
+      await go("chart/droma");
+      await onePope();
       await go("chart/dtoro");
       const chain = () =>
         p
@@ -139,6 +164,7 @@ fs.mkdirSync("raw/review", { recursive: true });
       assert.equal(await count("[data-person=bstojanov]"), 1);
       if (width === 1280) {
         await search("Pope Leo XIV", "bprevost");
+        await onePope();
         assert.equal(
           await p
             .locator("#org-sheet [data-person]")

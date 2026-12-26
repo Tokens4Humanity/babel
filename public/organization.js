@@ -127,8 +127,15 @@ const Organization = (() => {
       return groups.get(id);
     };
     function add(g, p) {
-      if (!g.people.includes(p)) g.people.push(p);
       if (!p.groups.includes(g)) p.groups.push(g);
+      // Keep papal appointments in his biography. The pope already heads
+      // the entire chart and must never appear among his own reports.
+      if (p.key === "bprevost") {
+        g.papal = true;
+        root.members.add(p);
+        return;
+      }
+      if (!g.people.includes(p)) g.people.push(p);
       while (g) {
         g.members.add(p);
         g = g.parent;
@@ -583,8 +590,11 @@ const Organization = (() => {
         : mode === "current"
           ? g.live
           : g.members.size - g.live;
+    const visibleBranch = (g) =>
+      count(g) ||
+      (!g.members.size && (mode === "all" || (g.papal && mode === "current")));
     const btn = (g, cl = "") =>
-      `<button class="branch-btn ${cl}" data-branch="${g.id}"><span>${esc(g.name)}</span><small>${!g.members.size && (g.tradition || g.parish) ? "" : num(count(g))} ›</small></button>`;
+      `<button class="branch-btn ${cl}" data-branch="${g.id}"><span>${esc(g.name)}</span><small>${!g.members.size && (g.tradition || g.parish || g.papal) ? "" : num(count(g))} ›</small></button>`;
     function canExpand(p) {
       if (p === selected) return false;
       if (p.key === "bprevost") return true;
@@ -887,9 +897,7 @@ const Organization = (() => {
         view.scrollTop = view.scrollLeft = 0;
         return;
       }
-      const sub = current.children.filter(
-        (g) => count(g) || (!g.members.size && mode === "all"),
-      );
+      const sub = current.children.filter(visibleBranch);
       const direct = current.people.filter(show);
       const items = sub.length ? sub : direct;
       const n = Math.max(1, Math.min(root ? 8 : 7, items.length));
@@ -916,7 +924,7 @@ const Organization = (() => {
                 if (selected)
                   return `<div class="org-column" data-color="${branch.color}">${btn(branch, "org-head")}${branch.children.map((c) => subtree(c, true)).join("")}</div>`;
                 const below = (branch.units || branch.children).filter(
-                  (c) => count(c) || (!c.members.size && mode === "all"),
+                  visibleBranch,
                 );
                 if (!root && (col.length > 1 || branch.church))
                   return `<div class="org-column" data-color="${branch.color}">${col.map(preview).join("")}</div>`;
@@ -929,7 +937,9 @@ const Organization = (() => {
                   )}${below.map(preview).join("")}${branch.parish ? `<a href="/church/parish/${branch.parish.id}">${T("Parish record", "Paróquia")} →</a>` : ""}</div>`;
               })
               .join("")}</div>`
-          : `<p>${T("No names for this selection.", "Nenhum nome nesta seleção.")}</p>`);
+          : current.papal && !current.members.size
+            ? ""
+            : `<p>${T("No names for this selection.", "Nenhum nome nesta seleção.")}</p>`);
       scale = Math.max(
         0.82,
         Math.min(1, view.clientWidth / parseFloat(sheet.style.width)),
