@@ -296,14 +296,14 @@ The [lexicon notes](lexicon.md) explain the proposed senses. [Usage examples](da
 
 **What evidence survives for Jesus?**
 
-Most historians conclude that Jesus of Nazareth lived and was crucified around 30 CE. The strongest evidence comes from texts. No archaeological find conclusively identifies him. Whether he was the Messiah is a separate question.
+Most historians conclude that Jesus of Nazareth lived and was crucified around 30 AD. The strongest evidence comes from texts. No archaeological find conclusively identifies him. Whether he was the Messiah is a separate question.
 
 - [Historical evidence · interviews with Mykytiuk and Ehrman](https://www.history.com/articles/was-jesus-real-historical-evidence)
 - [Boston College · Introduction to the Gospels](https://www.bc.edu/bc-web/schools/stm/sites/crossroads/resources/mini-course/death-of-jesus/introductory-materials.html)
 
 **When does the name appear?**
 
-Paul wrote 1 Thessalonians around 50–51 CE, roughly twenty years after Jesus’ death and about twenty years before the Gospel of Mark. The opening already refers to the Lord Jesus Christ. The Greek below comes from a modern critical edition. None of the authors’ original New Testament manuscripts is known to survive.
+Paul wrote 1 Thessalonians around 50–51 AD, roughly twenty years after Jesus’ death and about twenty years before the Gospel of Mark. The opening already refers to the Lord Jesus Christ. The Greek below comes from a modern critical edition. None of the authors’ original New Testament manuscripts is known to survive.
 
 - [1 Thessalonians · dating](https://bible.usccb.org/bible/1thessalonians/0)
 - [SBLGNT · 1 Thessalonians 1:1](https://www.biblegateway.com/passage/?search=1+Thessalonians+1%3A1&version=SBLGNT)
@@ -312,7 +312,7 @@ Paul wrote 1 Thessalonians around 50–51 CE, roughly twenty years after Jesus�
 
 **What can we see on the page?**
 
-The photograph shows another letter, Galatians. A scribe copied it around 200 CE, roughly 150 years after Paul wrote the letter. On line two of this excerpt the scribe abbreviated Jesus and Christ and drew lines above them. These sacred abbreviations are called nomina sacra. The copy shows how one scribe wrote the words. It cannot date their first use.
+The photograph shows another letter, Galatians. A scribe copied it around 200 AD, roughly 150 years after Paul wrote the letter. On line two of this excerpt the scribe abbreviated Jesus and Christ and drew lines above them. These sacred abbreviations are called nomina sacra. The copy shows how one scribe wrote the words. It cannot date their first use.
 
 - [University of Michigan · P46, Galatians 1:1–5](https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/wholetext.html)
 - [Reading the abbreviations](https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/nominasacra.html)
@@ -469,271 +469,271 @@ The tiny Rylands fragment P52 preserves parts of John 18. Handwriting gives a br
 
 [How to interpret the ranges](docs/CHRONOLOGY.md) · [Estimates](data/book-dates.json) · [Manuscripts and lists](data/book-evidence.json)
 
-| Book | Proposed period | Dating argument | References | Greek copy in Codex Alexandrinus (5th century CE) |
+| Book | Proposed period | Dating argument | References | Greek copy in Codex Alexandrinus (5th century AD) |
 | --- | --- | --- | --- | --- |
-| Genesis | 600 BCE–400 BCE | Repeated genealogical headings connect older stories. The emphasis on land promised but still out of reach fits readers displaced by the Babylonian exile. | [NABRE · Genesis introduction](https://bible.usccb.org/bible/genesis/0) | [Royal MS 1 D V, 5r–38r](https://searcharchives.bl.uk/catalog/040-001614686)  |
-| Exodus | 540 BCE–520 BCE | Albertz dates an early version of chapters 1–34 by echoes of Jeremiah and Isaiah in the golden calf and covenant stories. Priestly additions came later in this reconstruction. | [Rainer Albertz · The Late Exilic Book of Exodus, p. 251, nn. 33–34](https://publikationen.uni-tuebingen.de/xmlui/bitstream/handle/10900/129405/Albertz_099.pdf?sequence=1#page=9) | [Royal MS 1 D V, 38r–63r](https://searcharchives.bl.uk/catalog/040-001614686)  |
-| Leviticus | 600 BCE–400 BCE | One reading links the call for all Israel to uphold priestly standards in chapters 17–26 to the loss and rebuilding of the Temple. | [TheTorah · Israel, Be Holy!, “A Strategy of Weakness”](https://www.thetorah.com/article/israel-be-holy-a-command-for-religious-conformity) | [Royal MS 1 D V, 63v–81v](https://searcharchives.bl.uk/catalog/040-001614686)  |
-| Numbers | 540 BCE–330 BCE | The camp layout in chapters 1–4 resembles Persian military formations. This comparison suggests a Persian date for the opening section, which may preserve older customs. | [TheTorah · Israel’s Wilderness Camp, Num 1–4, n. 8](https://www.thetorah.com/article/israels-wilderness-camp-modeled-on-the-persian-military-formation) | [Royal MS 1 D V, 82r–106v](https://searcharchives.bl.uk/catalog/040-001614686)  |
-| Deuteronomy | 650 BCE–500 BCE | Rules for worship at one sanctuary recall Josiah’s reform around 622 BCE. Later editors expanded the text to address the experience of exile. | [Christine Hayes · Yale RLST 145, lecture 11, stages of composition](https://oyc.yale.edu/religious-studies/rlst-145/lecture-11) · [NABRE · Deuteronomy introduction](https://bible.usccb.org/bible/deuteronomy/0) | [Royal MS 1 D V, 107r–128r](https://searcharchives.bl.uk/catalog/040-001614686)  |
-| Joshua | 620 BCE–540 BCE | Warnings about losing the land echo Deuteronomy and the fall of the northern kingdom. Some scholars trace revisions from the late monarchy through the exile. | [NABRE · Joshua introduction](https://bible.usccb.org/bible/joshua/0) · [Christine Hayes · Yale RLST 145, lecture 12, editorial history](https://oyc.yale.edu/religious-studies/rlst-145/lecture-12) | [Royal MS 1 D V, 129r–145r](https://searcharchives.bl.uk/catalog/040-001614686)  |
-| Judges | 620 BCE–540 BCE | Judges 2 frames older tales as a cycle of disobedience, oppression and rescue. Its language links that framework to the history revised during the exile. | [NABRE · Judges introduction](https://bible.usccb.org/bible/judges/0) · [Christine Hayes · Yale RLST 145, lecture 12, editorial history](https://oyc.yale.edu/religious-studies/rlst-145/lecture-12) | [Royal MS 1 D V, 145v–162r](https://searcharchives.bl.uk/catalog/040-001614686)  |
-| Ruth | 540 BCE–450 BCE | Ruth’s welcome as a Moabite may answer debates about marriage with foreigners in early Persian Judah. An earlier date remains possible. | [Elsie R. Stern · Kinship over Covenant, n. 3](https://thetorah.com/article/kinship-over-covenant-the-book-of-ruths-traditional-challenge-to-deuteronomy) · [NABRE · Ruth introduction](https://bible.usccb.org/bible/ruth/0) | [Royal MS 1 D V, 162v–164v](https://searcharchives.bl.uk/catalog/040-001614686)  |
-| 1 Samuel | 620 BCE–540 BCE | Samuel’s speeches judge kings by their obedience, echoing Deuteronomy. This editorial perspective connects older stories of Saul to the history revised in exile. | [NABRE · 1–2 Samuel introduction](https://bible.usccb.org/bible/1samuel/0) · [Christine Hayes · Yale RLST 145, lecture 12, editorial history](https://oyc.yale.edu/religious-studies/rlst-145/lecture-12) | [Royal MS 1 D V, 165r–185r](https://searcharchives.bl.uk/catalog/040-001614686)  |
-| 2 Samuel | 620 BCE–540 BCE | Nathan’s rebuke of David in chapter 12 echoes Deuteronomy’s limits on kingship. It helps connect older court stories to the history revised in exile. | [NABRE · 1–2 Samuel introduction](https://bible.usccb.org/bible/1samuel/0) · [Christine Hayes · Yale RLST 145, lecture 12, editorial history](https://oyc.yale.edu/religious-studies/rlst-145/lecture-12) | [Royal MS 1 D V, 185r–201v](https://searcharchives.bl.uk/catalog/040-001614686)  |
-| 1 Kings | 620 BCE–540 BCE | Editors judged the kings by their loyalty to Jerusalem’s Temple. One model places an early edition under Josiah and a revision during the exile. | [NABRE · 1–2 Kings introduction](https://bible.usccb.org/bible/1kings/0) · [Christine Hayes · Yale RLST 145, lecture 12, editorial history](https://oyc.yale.edu/religious-studies/rlst-145/lecture-12) | [Royal MS 1 D V, 202r–224v](https://searcharchives.bl.uk/catalog/040-001614686)  |
-| 2 Kings | 562 BCE–540 BCE | The closing verses report Jehoiachin’s release from prison in Babylon around 562 BCE. The history likely reached this form soon afterward. | [NABRE · 1–2 Kings introduction](https://bible.usccb.org/bible/1kings/0) · [Christine Hayes · Yale RLST 145, lecture 12, editorial history](https://oyc.yale.edu/religious-studies/rlst-145/lecture-12) | [Royal MS 1 D V, 225r–243v](https://searcharchives.bl.uk/catalog/040-001614686)  |
-| 1 Chronicles | 400 BCE–300 BCE | David’s family tree in chapter 3 extends several generations beyond the exile. It points to a fourth-century BCE edition unless those names were added later. | [John J. Collins · A Short Introduction to the Hebrew Bible, ch. 22, p. 301](https://palimpsest.stmarytx.edu/thanneken/th3310/Collins-2018-ShortIntroHebrewBible/Collins-Chronicles.pdf#page=2) · [Blaire French · Reading a Bible in the Canon, discussion of dating, nn. 25–27](https://libraetd.lib.virginia.edu/downloads/rj430487c?filename=Blaire_French_UVA_Dissertation.pdf#page=17) | [Royal MS 1 D V, 244r–259r](https://searcharchives.bl.uk/catalog/040-001614686)  |
-| 2 Chronicles | 400 BCE–300 BCE | The ending quotes Cyrus’s decree, placing the account after the exile. The extended genealogy in 1 Chronicles helps date the two books as a single work. | [John J. Collins · A Short Introduction to the Hebrew Bible, ch. 22, p. 301](https://palimpsest.stmarytx.edu/thanneken/th3310/Collins-2018-ShortIntroHebrewBible/Collins-Chronicles.pdf#page=2) · [Blaire French · Reading a Bible in the Canon, discussion of dating, nn. 25–27](https://libraetd.lib.virginia.edu/downloads/rj430487c?filename=Blaire_French_UVA_Dissertation.pdf#page=17) | [Royal MS 1 D V, 259r–279v](https://searcharchives.bl.uk/catalog/040-001614686)  |
-| Ezra | 430 BCE–400 BCE | An editor combined lists of returning exiles with Ezra’s account. Hayes proposes the late fifth century BCE, though some date the combined Ezra–Nehemiah later. | [Christine Hayes · Yale RLST 145, lecture 22, dating Ezra–Nehemiah](https://oyc.yale.edu/religious-studies/rlst-145/lecture-22) · [NABRE · Ezra introduction](https://bible.usccb.org/bible/ezra/0) · [TheTorah · Sukkot in Ezra-Nehemiah, Neh 12:22, n. 5](https://thetorah.com/article/sukkot-in-ezra-nehemiah-and-the-date-of-the-torah) | [Royal MS 1 D VI, 172v–185v](https://searcharchives.bl.uk/catalog/040-002353435) The catalogue groups Ezra and Nehemiah as 2 Esdras. |
-| Nehemiah | 430 BCE–400 BCE | The editor used memoirs from Nehemiah’s term as governor in the fifth century BCE. Identifying the Darius in 12:22 as Darius III would imply a later addition or edition. | [Christine Hayes · Yale RLST 145, lecture 22, dating Ezra–Nehemiah](https://oyc.yale.edu/religious-studies/rlst-145/lecture-22) · [NABRE · Nehemiah introduction](https://bible.usccb.org/bible/nehemiah/0) · [TheTorah · Sukkot in Ezra-Nehemiah, Neh 12:22, n. 5](https://thetorah.com/article/sukkot-in-ezra-nehemiah-and-the-date-of-the-torah) | [Royal MS 1 D VI, 172v–185v](https://searcharchives.bl.uk/catalog/040-002353435) The catalogue groups Ezra and Nehemiah as 2 Esdras. |
-| Esther | 400 BCE–200 BCE | Persian official titles and late Hebrew prose suggest a late Persian or early Hellenistic composition. The Greek version expands the Hebrew story. | [Marc Zvi Brettler · Reversing the Legacy of King Saul, Esth 8–9, n. 2](https://thetorah.com/article/megillat-esther-reversing-the-legacy-of-king-saul) · [S. R. Horn · Drew University, ch. 4, Date and Location of Composition](https://digitalcollections.drew.edu/UniversityArchives/ThesesAndDissertations/THEO/PhD/2015/Horn/openaccess/SRHorn.pdf#page=121) · [NABRE · Esther introduction](https://bible.usccb.org/bible/esther/0) | [Royal MS 1 D VI, 143r–148v](https://searcharchives.bl.uk/catalog/040-002353435)  |
-| Job | 540 BCE–330 BCE | Greenstein dates the poetic dialogues to the Persian period because their Hebrew shows extensive Aramaic influence. Other scholars allow earlier dates. | [Edward L. Greenstein · The Historical Context of the Book of Job, opening paragraphs](https://yalebooks.yale.edu/2020/08/05/the-historical-context-of-the-book-of-job/) · [NABRE · Job introduction](https://bible.usccb.org/bible/job/0) | [Royal MS 1 D VII, 49r–64v](https://searcharchives.bl.uk/catalog/040-002353448)  |
-| Psalms | 500 BCE–330 BCE | The hymn in 1 Chronicles 16 combines Psalms 105, 96 and 106. One disputed reading takes this as evidence that the five-book arrangement already existed in late Persian times. | [The Bible and Interpretation · When Was the Psalter Compiled?, 1 Chr 16](https://bibleinterp.arizona.edu/articles/when-was-psalter-compiled) | [Royal MS 1 D VII, 12r–43v](https://searcharchives.bl.uk/catalog/040-002353448) Nine leaves are lost. |
-| Proverbs | 540 BCE–400 BCE | The extended lessons of chapters 1–9 introduce older collections of short sayings. Many scholars place this editorial step soon after the exile. | [NABRE · Proverbs introduction](https://bible.usccb.org/bible/proverbs/0) | [Royal MS 1 D VII, 64v–78r](https://searcharchives.bl.uk/catalog/040-002353448)  |
-| Ecclesiastes | 300 BCE–200 BCE | The language and descriptions of oppression in 4:1 and 5:7 fit a common proposal that the work took shape under the Ptolemies. | [TheTorah · Kohelet, discussion of authorship](https://www.thetorah.com/article/kohelet-an-israelite-form-of-meditation) · [NABRE · Ecclesiastes introduction](https://bible.usccb.org/bible/ecclesiastes/0) | [Royal MS 1 D VII, 78r–83r](https://searcharchives.bl.uk/catalog/040-002353448)  |
-| Song of Songs | 500 BCE–100 BCE | The Persian loanword pardes, “orchard,” in 4:13 suggests a date after the exile. The poems may differ in age, and one word cannot date the collection precisely. | [Gary A. Rendsburg · Israelian Hebrew in the Song of Songs, p. 318](https://jewishstudies.rutgers.edu/images/documents/faculty/Rendsburg/IH%20in%20Song.BH%20NWS.pdf#page=4) · [University of the South · Song of Songs study, pp. 7–8, nn. 23–26](https://dspace.sewanee.edu/bitstreams/e94fd5f2-9007-4ca2-841e-a739983491e3/download#page=13) · [NABRE · Song of Songs introduction](https://bible.usccb.org/bible/songofsongs/0) | [Royal MS 1 D VII, 83r–85v](https://searcharchives.bl.uk/catalog/040-002353448)  |
-| Isaiah | 550 BCE–539 BCE | Isaiah 44–45 names Cyrus, linking the core of chapters 40–55 to his rise before Babylon fell. Earlier and later voices frame this section. | [Richard D. Nelson · Historical Roots of the Old Testament, “Second Isaiah”](https://www.sbl-site.org/wp-content/uploads/2024/12/Historical-Roots_SBL_Nelson.pdf#page=190) · [Anuschka Lottering · The Reception of Isaiah 6:9–10, discussion of Isaiah 40–55](https://repository.up.ac.za/server/api/core/bitstreams/681da15c-9d51-4c9f-85cd-787b46a857ae/content#page=39) · [Enter the Bible · Isaiah, “When Was It Written?”](https://enterthebible.org/courses/isaiah/lessons/summary-of-isaiah/) | [Royal MS 1 D VI, 27r–65r](https://searcharchives.bl.uk/catalog/040-002353435)  |
-| Jeremiah | 561 BCE–538 BCE | The closing account of Jehoiachin’s release around 561 BCE points to an edition late in the exile. Some scholars place further revisions after the return. | [Enter the Bible · Jeremiah, “When Was It Written?”](https://enterthebible.org/courses/jeremiah/lessons/summary-of-jeremiah/) · [NABRE · Jeremiah 52:31–34, historical note](https://bible.usccb.org/bible/jeremiah/52) | [Royal MS 1 D VI, 66r–86v](https://searcharchives.bl.uk/catalog/040-002353435)  |
-| Lamentations | 587 BCE–538 BCE | The poems mourn Jerusalem’s destruction with an urgency many readers associate with the years before the exiles returned. Individual laments may differ in age. | [Enter the Bible · Lamentations, “When Was It Written?”](https://enterthebible.org/courses/lamentations/lessons/summary-of-lamentations/) · [Cindy G. Enger · Hebrew Union College, Date of Composition, nn. 12–15](https://library.huc.edu/pdf/theses/Enger_Cindy_G-CN-Rab-2001%20rdf.pdf#page=13) | [Royal MS 1 D VI, 89v–93r](https://searcharchives.bl.uk/catalog/040-002353435)  |
-| Ezekiel | 593 BCE–571 BCE | Dated visions and oracles anchor the core in the Babylonian exile, including the message about Tyre in 29:17–19. Followers may have edited the collection later. | [Enter the Bible · Ezekiel, “When Was It Written?”](https://enterthebible.org/courses/ezekiel/lessons/summary-of-ezekiel/) · [NABRE · Ezekiel 29:17 and note](https://bible.usccb.org/bible/ezekiel/29) · [NABRE · Ezekiel introduction](https://bible.usccb.org/bible/ezekiel/0) | [Royal MS 1 D VI, 95r–127v](https://searcharchives.bl.uk/catalog/040-002353435)  |
-| Daniel | 167 BCE–164 BCE | Daniel 11 describes Antiochus IV’s persecution in detail but shows no knowledge of the Temple’s rededication. This helps date the visions more closely than the older court tales. | [Lawrence M. Wills · The Lead up to Chanukah, Daniel 11, n. 4](https://thetorah.com/article/the-lead-up-to-chanukah-in-the-book-of-daniel) · [NABRE · Daniel introduction](https://bible.usccb.org/bible/daniel/0) | [Royal MS 1 D VI, 129r–141r](https://searcharchives.bl.uk/catalog/040-002353435) Chapters 1–12. Susanna is on f. 128 and Bel on ff. 141r–142r. |
-| Hosea | 722 BCE–586 BCE | Hosea’s warnings reflect Assyria’s advance. One reconstruction places the collection of these earlier speeches after Samaria fell but before Jerusalem’s destruction. | [Enter the Bible · Hosea, “When Was It Written?”](https://enterthebible.org/courses/hosea/lessons/summary-of-hosea/) · [NABRE · Hosea introduction](https://bible.usccb.org/bible/hosea/0) | [Royal MS 1 D VI, 2r–6r](https://searcharchives.bl.uk/catalog/040-002353435)  |
-| Joel | 450 BCE–350 BCE | Temple rites, prominent priests and the absence of a king suggest a community after the exile. Scholars propose both fifth- and fourth-century dates. | [NABRE · Joel introduction](https://bible.usccb.org/bible/joel/0) · [Enter the Bible · Joel, “When Was It Written?”](https://enterthebible.org/courses/joel/lessons/summary-of-joel/) | [Royal MS 1 D VI, 12v–14r](https://searcharchives.bl.uk/catalog/040-002353435)  |
-| Amos | 760 BCE–586 BCE | An editor wove hymns into speeches associated with Jeroboam II’s reign. This estimate covers the early collection, with the restoration poem in 9:11–15 likely added later. | [Enter the Bible · Amos, “When Was It Written?”](https://enterthebible.org/courses/amos/lessons/summary-of-amos/) · [NABRE · Amos introduction](https://bible.usccb.org/bible/amos/0) · [TheTorah · The Book of Amos, discussion of Amos 9:11–15](https://thetorah.com/article/the-book-of-amos-a-retrospect-on-the-fall-of-israel) | [Royal MS 1 D VI, 6v–9v](https://searcharchives.bl.uk/catalog/040-002353435)  |
-| Obadiah | 587 BCE–538 BCE | The charge that Edom looted Jerusalem and intercepted fugitives in verses 11–14 suggests a response to the Babylonian conquest while memories were fresh. | [Enter the Bible · Obadiah, “When Was It Written?”](https://enterthebible.org/courses/obadiah/lessons/summary-of-obadiah/) · [NABRE · Obadiah introduction](https://bible.usccb.org/bible/obadiah/0) | [Royal MS 1 D VI, 14r–14v](https://searcharchives.bl.uk/catalog/040-002353435)  |
-| Jonah | 500 BCE–400 BCE | The story’s language and its concern for foreigners fit debates after the exile. Its main character bears the name of a much earlier prophet. | [Enter the Bible · Jonah, “When Was It Written?”](https://enterthebible.org/courses/jonah/lessons/summary-of-jonah/) · [NABRE · Jonah introduction](https://bible.usccb.org/bible/jonah/0) | [Royal MS 1 D VI, 14v–15v](https://searcharchives.bl.uk/catalog/040-002353435)  |
-| Micah | 586 BCE–500 BCE | Early warnings concern Assyria, but chapter 7 speaks to people who have already suffered defeat. This estimate covers the exilic and early postexilic layers. | [Enter the Bible · Micah, “When Was It Written?”](https://enterthebible.org/courses/micah/lessons/summary-of-micah/) · [NABRE · Micah introduction](https://bible.usccb.org/bible/micah/0) | [Royal MS 1 D VI, 10r–12r](https://searcharchives.bl.uk/catalog/040-002353435)  |
-| Nahum | 663 BCE–612 BCE | Nahum 3:8–10 recalls the sack of Thebes while Nineveh’s fall still seems imminent. Many scholars favor the end of this interval. | [Enter the Bible · Nahum, “When Was It Written?”](https://enterthebible.org/courses/nahum/lessons/summary-of-nahum/) · [NABRE · Nahum introduction](https://bible.usccb.org/bible/nahum/0) | [Royal MS 1 D VI, 15v–16v](https://searcharchives.bl.uk/catalog/040-002353435)  |
-| Habakkuk | 605 BCE–587 BCE | The Chaldeans appear as a rising threat, suggesting a date between their victory at Carchemish and Jerusalem’s fall. Editors likely revisited the work later. | [Enter the Bible · Habakkuk, “When Was It Written?”](https://enterthebible.org/courses/habakkuk/lessons/summary-of-habakkuk/) · [NABRE · Habakkuk introduction](https://bible.usccb.org/bible/habakkuk/0) | [Royal MS 1 D VI, 17r–18r](https://searcharchives.bl.uk/catalog/040-002353435)  |
-| Zephaniah | 640 BCE–622 BCE | The heading names Josiah, and the attacks on foreign customs may predate his reform. The early years of his reign are a plausible setting for the first oracles. | [Enter the Bible · Zephaniah, “When Was It Written?”](https://enterthebible.org/courses/zephaniah/lessons/summary-of-zephaniah/) · [NABRE · Zephaniah introduction](https://bible.usccb.org/bible/zephaniah/0) · [NABRE · Deuteronomy introduction](https://bible.usccb.org/bible/deuteronomy/0) | [Royal MS 1 D VI, 18r–19r](https://searcharchives.bl.uk/catalog/040-002353435)  |
-| Haggai | 520 BCE–515 BCE | Several headings date Haggai’s appeals to rebuild the Temple to 520 BCE. They may have been recorded while construction was still underway. | [Enter the Bible · Haggai, “When Was It Written?”](https://enterthebible.org/courses/haggai/lessons/summary-of-haggai/) · [NABRE · Haggai 1:1, 12–15 and notes](https://bible.usccb.org/bible/haggai/1) · [NABRE · Ezra 4:24, note on the Temple rebuilding](https://bible.usccb.org/bible/ezra/4) | [Royal MS 1 D VI, 19v–20r](https://searcharchives.bl.uk/catalog/040-002353435)  |
-| Zechariah | 520 BCE–518 BCE | Dates in Darius’s second and fourth years anchor the messages in chapters 1–8. The reference to Greeks in 9:13 suggests a later hand. | [Enter the Bible · Zechariah, “When Was It Written?”](https://enterthebible.org/courses/zechariah/lessons/summary-of-zechariah/) · [NABRE · Zechariah 1:1 and note](https://bible.usccb.org/bible/zechariah/1) · [NABRE · Zechariah 7:1 and note](https://bible.usccb.org/bible/zechariah/7) | [Royal MS 1 D VI, 20v–25v](https://searcharchives.bl.uk/catalog/040-002353435)  |
-| Malachi | 500 BCE–400 BCE | The governor in 1:8 and disputes over tithes recall Persian rule and Nehemiah’s reforms. Their precise sequence remains uncertain. | [Enter the Bible · Malachi, “When Was It Written?”](https://enterthebible.org/courses/malachi/lessons/summary-of-malachi/) · [NABRE · Malachi introduction](https://bible.usccb.org/bible/malachi/0) | [Royal MS 1 D VI, 25v–27r](https://searcharchives.bl.uk/catalog/040-002353435)  |
-| Tobit | 225 BCE–175 BCE | Tobit 14 treats the return from exile as a future event. Parallels with Ben Sira and Judith suggest composition centuries after the story’s Assyrian setting, perhaps before the Maccabean revolt. | [USCCB · Tobit, introduction](https://bible.usccb.org/bible/tobit/0?bk=Tobit&ch=) · [USCCB · Tobit 14, notes on 14:4–5](https://bible.usccb.org/bible/tobit/14) · [Joanna Vitale · Oxford DPhil thesis, PDF p. 66, n. 118](https://ora.ox.ac.uk/objects/uuid%3A280a0b47-b119-4d5b-ba73-a62acea650c7/files/md61f667d45951582c652e5ae1cf3df71#page=66) | [Royal MS 1 D VI, 149r–154r](https://searcharchives.bl.uk/catalog/040-002353435)  |
-| Judith | 110 BCE–90 BCE | The restored sanctuary in Judith 4 recalls the Maccabean rededication of the Temple. That echo and the Greek vocabulary support a date around 100 BCE, though the story mixes periods. | [USCCB · Judith, introduction](https://bible.usccb.org/bible/judith/0) · [Deborah Levine Gera · Judith (2013), introduction](https://doi.org/10.1515/9783110323962) · [H. L. Elkin · Hebrew Union College thesis, PDF p. 12](https://library.huc.edu/pdf/theses/Elkin_Hannah%20Lauren-LA-Rab-2021_rdf.pdf#page=12) | [Royal MS 1 D VI, 154r–162v](https://searcharchives.bl.uk/catalog/040-002353435)  |
-| 1 Maccabees | 105 BCE–95 BCE | The closing verses look back on John Hyrcanus’s achievements. His death in 104 BCE helps place the Hebrew work around 100 BCE, before its Greek translation. | [USCCB · 1 Maccabees, introduction](https://bible.usccb.org/bible/1maccabees/0) · [USCCB · 1 Maccabees 16:23–24, note](https://bible.usccb.org/bible/1maccabees/16) · [Oxford Research Archive · 1 Maccabees, PDF p. 8](https://ora.ox.ac.uk/objects/uuid%3Ac0b7f299-a235-4af7-8540-5f9a64e0d29f/files/r8910jv51d#page=8) | [Royal MS 1 D VI, 186r–207v](https://searcharchives.bl.uk/catalog/040-002353435)  |
-| 2 Maccabees | 124 BCE–63 BCE | The opening letter bears a date usually read as 124 BCE, and the ending suggests Jewish control of Jerusalem before Rome’s conquest in 63 BCE. The abridgment of Jason’s history may predate the attached letters. | [USCCB · 2 Maccabees 1:10, note](https://bible.usccb.org/bible/2maccabees/1) · [Encyclopedia of the Bible · Books of Maccabees, date of the epitome](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Books-Maccabees) · [New Oxford Annotated Apocrypha · 2 Maccabees, PDF p. 276](https://caliaac.org/library/oxford-annotated-apocrypha-5th-edition.pdf#page=276) | [Royal MS 1 D VI, 207v–222v](https://searcharchives.bl.uk/catalog/040-002353435)  |
-| Wisdom | 30 BCE–40 CE | Greek vocabulary and possible references to Roman rule in Egypt support a date around the turn of the era. Some scholars place the work earlier, around 50 BCE. | [Oxford Research Archive · Wisdom, PDF p. 10, n. 6 (Koester’s range)](https://ora.ox.ac.uk/objects/uuid%3A360b006c-b104-49f3-a8c3-5cbbe5206c44/files/r47429b312#page=10) · [USCCB · Wisdom, introduction](https://bible.usccb.org/bible/wisdom/0) | [Royal MS 1 D VII, 86r–95r](https://searcharchives.bl.uk/catalog/040-002353448)  |
-| Sirach | 196 BCE–175 BCE | Ben Sira’s praise of the high priest Simon II in chapter 50 may look back on his death around 196 BCE. The estimate dates the Hebrew work, which the author’s grandson later translated into Greek. | [USCCB · Sirach, introduction](https://bible.usccb.org/bible/sirach/0) · [USCCB · Sirach 50:1–21, note](https://bible.usccb.org/bible/sirach/50?5=) · [Mohr Siebeck · Forschungen zum Alten Testament, PDF p. 22](https://cdn.mohrsiebeck.com/37%2Cc22d83469a42ceac15657538041393.pdf#page=22) | [Royal MS 1 D VII, 95v–118v](https://searcharchives.bl.uk/catalog/040-002353448)  |
-| Baruch | 150 BCE–100 BCE | The Greek style and echoes of Daniel 9 in the confession suggest a second-century BCE editing of Baruch 1–5. The Letter of Jeremiah, now chapter 6 in some Bibles, circulated separately. | [USCCB · Baruch, introduction](https://bible.usccb.org/bible/baruch/0) · [In Defense of Israel · §3.2, pp. 65–66, n. 118](https://escholarship.org/uc/item/1rb5j85d) | [Royal MS 1 D VI, 86v–89v](https://searcharchives.bl.uk/catalog/040-002353435) The Letter of Jeremiah appears separately on ff. 93r–94v. |
-| Matthew | 80 CE–90 CE | Matthew draws extensively on Mark. Allowing time for Mark to circulate after the Jewish revolt puts Matthew plausibly in the 80s. | [USCCB · Matthew, introduction](https://bible.usccb.org/bible/matthew/0) · [Yale Bible Study · Matthew, introduction, p. 1](https://yalebiblestudy.org/wp-content/uploads/2020/01/Matthew-Introduction-Study-Guide.pdf#page=1) | [Royal MS 1 D VIII, 2r–5v](https://searcharchives.bl.uk/catalog/040-002353500) The first 25 leaves are lost. |
-| Mark | 65 CE–75 CE | Mark 13 anticipates a crisis at the Temple. Scholars disagree whether the author wrote just before or shortly after its destruction in 70. | [USCCB · Mark, introduction](https://bible.usccb.org/bible/mark/0) · [Yale Bible Study · Formation of the Biblical Canon, New Testament](https://yalebiblestudy.org/courses/formation-of-the-biblical-canon/lessons/new-testament-study-guide/) | [Royal MS 1 D VIII, 6r–18v](https://searcharchives.bl.uk/catalog/040-002353500)  |
-| Luke | 80 CE–90 CE | Luke uses Mark and describes Jerusalem surrounded by armies in 21:20. Many scholars read this as hindsight after the siege of 70. | [USCCB · Luke, introduction](https://bible.usccb.org/bible/luke/0) | [Royal MS 1 D VIII, 20r–41v](https://searcharchives.bl.uk/catalog/040-002353500)  |
-| John | 90 CE–100 CE | John 20:30–31 reads like an ending, yet another chapter follows. The estimate concerns the final arrangement, which may preserve earlier traditions. | [USCCB · John, introduction](https://bible.usccb.org/bible/john/0) · [USCCB · John 21, note on the epilogue](https://bible.usccb.org/bible/john/21) · [Yale Bible Study · John, introduction](https://yalebiblestudy.org/courses/the-gospel-of-john/lessons/introduction-to-the-course-10/) | [Royal MS 1 D VIII, 42r–55v](https://searcharchives.bl.uk/catalog/040-002353500)  |
-| Acts | 80 CE–100 CE | Acts continues Luke’s Gospel. Paul’s farewell to the Ephesian elders in Acts 20 suggests an audience facing a change of leadership after the apostles. | [USCCB · Acts, introduction](https://bible.usccb.org/bible/acts/0) · [Yale Bible Study · Acts, introduction, p. 3](https://yalebiblestudy.org/wp-content/uploads/2019/09/Book-of-Acts-Introduction-Study-Guide.pdf#page=3) | [Royal MS 1 D VIII, 56r–76r](https://searcharchives.bl.uk/catalog/040-002353500)  |
-| Romans | 56 CE–58 CE | Paul plans to take a collection to Jerusalem in Romans 15. The itinerary places the letter near the end of his stay in Greece, probably in Corinth. | [USCCB · Romans, introduction](https://bible.usccb.org/bible/romans/0) | [Royal MS 1 D VIII, 85r–92r](https://searcharchives.bl.uk/catalog/040-002353500)  |
-| 1 Corinthians | 54 CE–56 CE | In 16:8–9 Paul plans to stay in Ephesus until Pentecost. His work there after founding the Corinthian community points to the mid-50s. | [USCCB · 1 Corinthians, introduction](https://bible.usccb.org/bible/1corinthians/0) · [Enter the Bible · 1 Corinthians, “When Was It Written?”](https://enterthebible.org/courses/1-corinthians/lessons/summary-of-1-corinthians/) | [Royal MS 1 D VIII, 92v–99v](https://searcharchives.bl.uk/catalog/040-002353500)  |
-| 2 Corinthians | 56 CE–58 CE | Titus brings news from Corinth to Paul in Macedonia in 7:5–7. The main correspondence fits around 57, though some sections may come from separate letters. | [USCCB · 2 Corinthians, introduction](https://bible.usccb.org/bible/2corinthians/0) | [Royal MS 1 D VIII, 99v–101v](https://searcharchives.bl.uk/catalog/040-002353500)  |
-| Galatians | 48 CE–55 CE | The date depends on which Galatian communities Paul addressed and how his Jerusalem visit in Galatians 2 relates to Acts 15. Southern destinations favor the earlier years. | [USCCB · Galatians, introduction](https://bible.usccb.org/bible/galatians/0) | [Royal MS 1 D VIII, 101v–104r](https://searcharchives.bl.uk/catalog/040-002353500)  |
-| Ephesians | 80 CE–100 CE | Distinctive vocabulary and parallels with Colossians lead many scholars to a follower developing Paul’s ideas. Direct authorship by Paul would favor an earlier imprisonment. | [USCCB · Ephesians, introduction](https://bible.usccb.org/bible/ephesians/0) | [Royal MS 1 D VIII, 104r–106v](https://searcharchives.bl.uk/catalog/040-002353500)  |
-| Philippians | 55 CE–63 CE | Paul writes from prison, but the city is uncertain. Ephesus suggests about 55, Caesarea the late 50s and Rome the early 60s. | [USCCB · Philippians, introduction](https://bible.usccb.org/bible/philippians/0) | [Royal MS 1 D VIII, 107r–108v](https://searcharchives.bl.uk/catalog/040-002353500)  |
-| Colossians | 50 CE–80 CE | Names shared with Philemon support a setting during Paul’s imprisonment. The distinctive treatment of Christ and the church also allows a later writer in Paul’s circle. | [USCCB · Colossians, introduction](https://bible.usccb.org/bible/colossians/0) · [Early Christian Writings · Colossians, dating and authorship](https://earlychristianwritings.com/colossians.html) | [Royal MS 1 D VIII, 108v–110r](https://searcharchives.bl.uk/catalog/040-002353500)  |
-| 1 Thessalonians | 50 CE–52 CE | Timothy’s report from Thessalonica prompted the letter. His reunion with Paul in Corinth provides an approximate anchor around 51. | [USCCB · 1 Thessalonians, introduction](https://bible.usccb.org/bible/1thessalonians/0) · [Enter the Bible · 1 Thessalonians, “When Was It Written?”](https://enterthebible.org/courses/1-thessalonians/lessons/summary-of-1-thessalonians/) | [Royal MS 1 D VIII, 110v–112r](https://searcharchives.bl.uk/catalog/040-002353500)  |
-| 2 Thessalonians | 55 CE–95 CE | The letter closely follows 1 Thessalonians. A reply by Paul could date to the mid-50s, while a later writer using Paul’s name could place it as late as 95. | [Enter the Bible · 2 Thessalonians, “When Was It Written?”](https://enterthebible.org/courses/2-thessalonians/lessons/summary-of-2-thessalonians/) | [Royal MS 1 D VIII, 112r–113r](https://searcharchives.bl.uk/catalog/040-002353500)  |
-| 1 Timothy | 90 CE–120 CE | The vocabulary and instructions for choosing overseers and deacons suggest a later stage of community organization. This estimate follows scholars who place the letter after Paul’s death. | [USCCB · 1 Timothy, introduction](https://bible.usccb.org/bible/1timothy/0) · [Enter the Bible · 1 Timothy, “When Was It Written?”](https://enterthebible.org/courses/1-timothy/lessons/summary-of-1-timothy/) | [Royal MS 1 D VIII, 119r–121r](https://searcharchives.bl.uk/catalog/040-002353500)  |
-| 2 Timothy | 90 CE–120 CE | The letter presents Paul’s farewell, but its vocabulary resembles later Christian writing. Some scholars allow earlier personal material or direct authorship by Paul. | [USCCB · 2 Timothy, introduction](https://bible.usccb.org/bible/2timothy/0) · [Enter the Bible · 2 Timothy, “When Was It Written?”](https://enterthebible.org/courses/2-timothy/lessons/summary-of-2-timothy/) · [USCCB · 1 Timothy, introduction](https://bible.usccb.org/bible/1timothy/0) · [Yale Bible Study · The Pastoral Epistles, study guide](https://yalebiblestudy.org/courses/the-minor-epistles/lessons/the-pastoral-epistles-study-guide/) | [Royal MS 1 D VIII, 121r–122v](https://searcharchives.bl.uk/catalog/040-002353500)  |
-| Titus | 90 CE–120 CE | The instructions for appointing elders in Crete and language shared with the other Pastoral Letters support a date after Paul. Some scholars still favor his authorship. | [USCCB · Titus, introduction](https://bible.usccb.org/bible/titus/0) · [Enter the Bible · Titus, “When Was It Written?”](https://enterthebible.org/courses/titus/lessons/summary-of-titus/) · [Yale Bible Study · The Pastoral Epistles, study guide](https://yalebiblestudy.org/courses/the-minor-epistles/lessons/the-pastoral-epistles-study-guide/) | [Royal MS 1 D VIII, 123r–123v](https://searcharchives.bl.uk/catalog/040-002353500)  |
-| Philemon | 55 CE–63 CE | Paul writes from prison about Onesimus. Proximity to Onesimus’s household favors Ephesus in the mid-50s, while a Roman imprisonment points to the early 60s. | [USCCB · Philemon, introduction](https://bible.usccb.org/bible/philemon/0) · [Yale Bible Study · Galatians and Philippians, prison letters](https://yalebiblestudy.org/courses/galatians-philippians/lessons/introduction-to-the-course-7/) | [Royal MS 1 D VIII, 124r](https://searcharchives.bl.uk/catalog/040-002353500)  |
-| Hebrews | 50 CE–95 CE | A likely echo in 1 Clement around 96 gives an upper limit. The discussion of sacrifices leaves open whether the Jerusalem Temple still stood. | [USCCB · Hebrews, introduction](https://bible.usccb.org/bible/hebrews/0) · [Early Christian Writings · Hebrews, estimated range](https://earlychristianwritings.com/hebrews.html) | [Royal MS 1 D VIII, 113r–119r](https://searcharchives.bl.uk/catalog/040-002353500)  |
-| James | 90 CE–100 CE | The polished Greek and the argument over faith and deeds may reflect debates after Paul’s lifetime. Attribution to James himself would require an earlier date. | [USCCB · James, introduction](https://bible.usccb.org/bible/james/0) | [Royal MS 1 D VIII, 76r–78r](https://searcharchives.bl.uk/catalog/040-002353500)  |
-| 1 Peter | 90 CE–110 CE | The hostility described in Asia Minor resembles conditions attested there around the turn of the century. This reading assumes a follower of Peter wrote the letter, a disputed point. | [USCCB · 1 Peter, introduction](https://bible.usccb.org/bible/1peter/0) · [Enter the Bible · 1 Peter, “When Was It Written?”](https://enterthebible.org/courses/1-peter/lessons/summary-of-1-peter/) | [Royal MS 1 D VIII, 78r–80r](https://searcharchives.bl.uk/catalog/040-002353500)  |
-| 2 Peter | 100 CE–120 CE | The letter looks back on the apostles and addresses doubts about Christ’s delayed return. Its rhetoric supports an early second-century date, though some scholars place it earlier. | [USCCB · 2 Peter, introduction](https://bible.usccb.org/bible/2peter/0) · [Boston University School of Theology · Focus, Spring 2020, PDF p. 21](https://www.bu.edu/sth/files/2020/06/STH_Focus_SP20_FINAL_spreads.pdf#page=21) · [Enter the Bible · 2 Peter, “When Was It Written?”](https://enterthebible.org/courses/2-peter/lessons/summary-of-2-peter/) | [Royal MS 1 D VIII, 80r–81v](https://searcharchives.bl.uk/catalog/040-002353500)  |
-| 1 John | 90 CE–100 CE | Shared language with John’s Gospel and a dispute over Jesus’ humanity suggest the same late first-century setting. Which text came first remains uncertain. | [USCCB · 1 John, introduction](https://bible.usccb.org/bible/1john/0) | [Royal MS 1 D VIII, 81v–83v](https://searcharchives.bl.uk/catalog/040-002353500)  |
-| 2 John | 90 CE–100 CE | Warnings about teachers who deny Jesus came in the flesh echo the dispute in 1 John. This places the letters in a similar setting without fixing their order. | [USCCB · 2 John, introduction](https://bible.usccb.org/bible/2john/0) · [USCCB · 1 John, introduction](https://bible.usccb.org/bible/1john/0) | [Royal MS 1 D VIII, 83v](https://searcharchives.bl.uk/catalog/040-002353500)  |
-| 3 John | 90 CE–100 CE | The sender calls himself the elder, as in 2 John, and uses similar language. The date rests on their probable common authorship and remains approximate. | [USCCB · 3 John, introduction](https://bible.usccb.org/bible/3john/0) · [USCCB · 2 John, introduction](https://bible.usccb.org/bible/2john/0) | [Royal MS 1 D VIII, 84r](https://searcharchives.bl.uk/catalog/040-002353500)  |
-| Jude | 90 CE–110 CE | Jude 17 recalls the apostles as voices from an earlier generation. That supports a date around the turn of the century, though an earlier reading remains possible. | [USCCB · Jude, introduction](https://bible.usccb.org/bible/jude/0) · [Enter the Bible · Jude, “When Was It Written?”](https://enterthebible.org/courses/jude/lessons/summary-of-jude/) | [Royal MS 1 D VIII, 84r–84v](https://searcharchives.bl.uk/catalog/040-002353500)  |
-| Revelation | 90 CE–96 CE | Second-century testimony places the visions near the end of Domitian’s reign. The kings in chapter 17 may preserve material from the crisis after Nero’s death. | [USCCB · Revelation, introduction](https://bible.usccb.org/bible/revelation/0) · [Yale Bible Study · Revelation, introduction](https://yalebiblestudy.org/courses/revelation/lessons/introduction-to-the-course-3/) | [Royal MS 1 D VIII, 125r–133v](https://searcharchives.bl.uk/catalog/040-002353500)  |
+| Genesis | 600 BC–400 BC | Repeated genealogical headings connect older stories. The emphasis on land promised but still out of reach fits readers displaced by the Babylonian exile. | [NABRE · Genesis introduction](https://bible.usccb.org/bible/genesis/0) | [Royal MS 1 D V, 5r–38r](https://searcharchives.bl.uk/catalog/040-001614686)  |
+| Exodus | 540 BC–520 BC | Albertz dates an early version of chapters 1–34 by echoes of Jeremiah and Isaiah in the golden calf and covenant stories. Priestly additions came later in this reconstruction. | [Rainer Albertz · The Late Exilic Book of Exodus, p. 251, nn. 33–34](https://publikationen.uni-tuebingen.de/xmlui/bitstream/handle/10900/129405/Albertz_099.pdf?sequence=1#page=9) | [Royal MS 1 D V, 38r–63r](https://searcharchives.bl.uk/catalog/040-001614686)  |
+| Leviticus | 600 BC–400 BC | One reading links the call for all Israel to uphold priestly standards in chapters 17–26 to the loss and rebuilding of the Temple. | [TheTorah · Israel, Be Holy!, “A Strategy of Weakness”](https://www.thetorah.com/article/israel-be-holy-a-command-for-religious-conformity) | [Royal MS 1 D V, 63v–81v](https://searcharchives.bl.uk/catalog/040-001614686)  |
+| Numbers | 540 BC–330 BC | The camp layout in chapters 1–4 resembles Persian military formations. This comparison suggests a Persian date for the opening section, which may preserve older customs. | [TheTorah · Israel’s Wilderness Camp, Num 1–4, n. 8](https://www.thetorah.com/article/israels-wilderness-camp-modeled-on-the-persian-military-formation) | [Royal MS 1 D V, 82r–106v](https://searcharchives.bl.uk/catalog/040-001614686)  |
+| Deuteronomy | 650 BC–500 BC | Rules for worship at one sanctuary recall Josiah’s reform around 622 BC. Later editors expanded the text to address the experience of exile. | [Christine Hayes · Yale RLST 145, lecture 11, stages of composition](https://oyc.yale.edu/religious-studies/rlst-145/lecture-11) · [NABRE · Deuteronomy introduction](https://bible.usccb.org/bible/deuteronomy/0) | [Royal MS 1 D V, 107r–128r](https://searcharchives.bl.uk/catalog/040-001614686)  |
+| Joshua | 620 BC–540 BC | Warnings about losing the land echo Deuteronomy and the fall of the northern kingdom. Some scholars trace revisions from the late monarchy through the exile. | [NABRE · Joshua introduction](https://bible.usccb.org/bible/joshua/0) · [Christine Hayes · Yale RLST 145, lecture 12, editorial history](https://oyc.yale.edu/religious-studies/rlst-145/lecture-12) | [Royal MS 1 D V, 129r–145r](https://searcharchives.bl.uk/catalog/040-001614686)  |
+| Judges | 620 BC–540 BC | Judges 2 frames older tales as a cycle of disobedience, oppression and rescue. Its language links that framework to the history revised during the exile. | [NABRE · Judges introduction](https://bible.usccb.org/bible/judges/0) · [Christine Hayes · Yale RLST 145, lecture 12, editorial history](https://oyc.yale.edu/religious-studies/rlst-145/lecture-12) | [Royal MS 1 D V, 145v–162r](https://searcharchives.bl.uk/catalog/040-001614686)  |
+| Ruth | 540 BC–450 BC | Ruth’s welcome as a Moabite may answer debates about marriage with foreigners in early Persian Judah. An earlier date remains possible. | [Elsie R. Stern · Kinship over Covenant, n. 3](https://thetorah.com/article/kinship-over-covenant-the-book-of-ruths-traditional-challenge-to-deuteronomy) · [NABRE · Ruth introduction](https://bible.usccb.org/bible/ruth/0) | [Royal MS 1 D V, 162v–164v](https://searcharchives.bl.uk/catalog/040-001614686)  |
+| 1 Samuel | 620 BC–540 BC | Samuel’s speeches judge kings by their obedience, echoing Deuteronomy. This editorial perspective connects older stories of Saul to the history revised in exile. | [NABRE · 1–2 Samuel introduction](https://bible.usccb.org/bible/1samuel/0) · [Christine Hayes · Yale RLST 145, lecture 12, editorial history](https://oyc.yale.edu/religious-studies/rlst-145/lecture-12) | [Royal MS 1 D V, 165r–185r](https://searcharchives.bl.uk/catalog/040-001614686)  |
+| 2 Samuel | 620 BC–540 BC | Nathan’s rebuke of David in chapter 12 echoes Deuteronomy’s limits on kingship. It helps connect older court stories to the history revised in exile. | [NABRE · 1–2 Samuel introduction](https://bible.usccb.org/bible/1samuel/0) · [Christine Hayes · Yale RLST 145, lecture 12, editorial history](https://oyc.yale.edu/religious-studies/rlst-145/lecture-12) | [Royal MS 1 D V, 185r–201v](https://searcharchives.bl.uk/catalog/040-001614686)  |
+| 1 Kings | 620 BC–540 BC | Editors judged the kings by their loyalty to Jerusalem’s Temple. One model places an early edition under Josiah and a revision during the exile. | [NABRE · 1–2 Kings introduction](https://bible.usccb.org/bible/1kings/0) · [Christine Hayes · Yale RLST 145, lecture 12, editorial history](https://oyc.yale.edu/religious-studies/rlst-145/lecture-12) | [Royal MS 1 D V, 202r–224v](https://searcharchives.bl.uk/catalog/040-001614686)  |
+| 2 Kings | 562 BC–540 BC | The closing verses report Jehoiachin’s release from prison in Babylon around 562 BC. The history likely reached this form soon afterward. | [NABRE · 1–2 Kings introduction](https://bible.usccb.org/bible/1kings/0) · [Christine Hayes · Yale RLST 145, lecture 12, editorial history](https://oyc.yale.edu/religious-studies/rlst-145/lecture-12) | [Royal MS 1 D V, 225r–243v](https://searcharchives.bl.uk/catalog/040-001614686)  |
+| 1 Chronicles | 400 BC–300 BC | David’s family tree in chapter 3 extends several generations beyond the exile. It points to a fourth-century BC edition unless those names were added later. | [John J. Collins · A Short Introduction to the Hebrew Bible, ch. 22, p. 301](https://palimpsest.stmarytx.edu/thanneken/th3310/Collins-2018-ShortIntroHebrewBible/Collins-Chronicles.pdf#page=2) · [Blaire French · Reading a Bible in the Canon, discussion of dating, nn. 25–27](https://libraetd.lib.virginia.edu/downloads/rj430487c?filename=Blaire_French_UVA_Dissertation.pdf#page=17) | [Royal MS 1 D V, 244r–259r](https://searcharchives.bl.uk/catalog/040-001614686)  |
+| 2 Chronicles | 400 BC–300 BC | The ending quotes Cyrus’s decree, placing the account after the exile. The extended genealogy in 1 Chronicles helps date the two books as a single work. | [John J. Collins · A Short Introduction to the Hebrew Bible, ch. 22, p. 301](https://palimpsest.stmarytx.edu/thanneken/th3310/Collins-2018-ShortIntroHebrewBible/Collins-Chronicles.pdf#page=2) · [Blaire French · Reading a Bible in the Canon, discussion of dating, nn. 25–27](https://libraetd.lib.virginia.edu/downloads/rj430487c?filename=Blaire_French_UVA_Dissertation.pdf#page=17) | [Royal MS 1 D V, 259r–279v](https://searcharchives.bl.uk/catalog/040-001614686)  |
+| Ezra | 430 BC–400 BC | An editor combined lists of returning exiles with Ezra’s account. Hayes proposes the late fifth century BC, though some date the combined Ezra–Nehemiah later. | [Christine Hayes · Yale RLST 145, lecture 22, dating Ezra–Nehemiah](https://oyc.yale.edu/religious-studies/rlst-145/lecture-22) · [NABRE · Ezra introduction](https://bible.usccb.org/bible/ezra/0) · [TheTorah · Sukkot in Ezra-Nehemiah, Neh 12:22, n. 5](https://thetorah.com/article/sukkot-in-ezra-nehemiah-and-the-date-of-the-torah) | [Royal MS 1 D VI, 172v–185v](https://searcharchives.bl.uk/catalog/040-002353435) The catalogue groups Ezra and Nehemiah as 2 Esdras. |
+| Nehemiah | 430 BC–400 BC | The editor used memoirs from Nehemiah’s term as governor in the fifth century BC. Identifying the Darius in 12:22 as Darius III would imply a later addition or edition. | [Christine Hayes · Yale RLST 145, lecture 22, dating Ezra–Nehemiah](https://oyc.yale.edu/religious-studies/rlst-145/lecture-22) · [NABRE · Nehemiah introduction](https://bible.usccb.org/bible/nehemiah/0) · [TheTorah · Sukkot in Ezra-Nehemiah, Neh 12:22, n. 5](https://thetorah.com/article/sukkot-in-ezra-nehemiah-and-the-date-of-the-torah) | [Royal MS 1 D VI, 172v–185v](https://searcharchives.bl.uk/catalog/040-002353435) The catalogue groups Ezra and Nehemiah as 2 Esdras. |
+| Esther | 400 BC–200 BC | Persian official titles and late Hebrew prose suggest a late Persian or early Hellenistic composition. The Greek version expands the Hebrew story. | [Marc Zvi Brettler · Reversing the Legacy of King Saul, Esth 8–9, n. 2](https://thetorah.com/article/megillat-esther-reversing-the-legacy-of-king-saul) · [S. R. Horn · Drew University, ch. 4, Date and Location of Composition](https://digitalcollections.drew.edu/UniversityArchives/ThesesAndDissertations/THEO/PhD/2015/Horn/openaccess/SRHorn.pdf#page=121) · [NABRE · Esther introduction](https://bible.usccb.org/bible/esther/0) | [Royal MS 1 D VI, 143r–148v](https://searcharchives.bl.uk/catalog/040-002353435)  |
+| Job | 540 BC–330 BC | Greenstein dates the poetic dialogues to the Persian period because their Hebrew shows extensive Aramaic influence. Other scholars allow earlier dates. | [Edward L. Greenstein · The Historical Context of the Book of Job, opening paragraphs](https://yalebooks.yale.edu/2020/08/05/the-historical-context-of-the-book-of-job/) · [NABRE · Job introduction](https://bible.usccb.org/bible/job/0) | [Royal MS 1 D VII, 49r–64v](https://searcharchives.bl.uk/catalog/040-002353448)  |
+| Psalms | 500 BC–330 BC | The hymn in 1 Chronicles 16 combines Psalms 105, 96 and 106. One disputed reading takes this as evidence that the five-book arrangement already existed in late Persian times. | [The Bible and Interpretation · When Was the Psalter Compiled?, 1 Chr 16](https://bibleinterp.arizona.edu/articles/when-was-psalter-compiled) | [Royal MS 1 D VII, 12r–43v](https://searcharchives.bl.uk/catalog/040-002353448) Nine leaves are lost. |
+| Proverbs | 540 BC–400 BC | The extended lessons of chapters 1–9 introduce older collections of short sayings. Many scholars place this editorial step soon after the exile. | [NABRE · Proverbs introduction](https://bible.usccb.org/bible/proverbs/0) | [Royal MS 1 D VII, 64v–78r](https://searcharchives.bl.uk/catalog/040-002353448)  |
+| Ecclesiastes | 300 BC–200 BC | The language and descriptions of oppression in 4:1 and 5:7 fit a common proposal that the work took shape under the Ptolemies. | [TheTorah · Kohelet, discussion of authorship](https://www.thetorah.com/article/kohelet-an-israelite-form-of-meditation) · [NABRE · Ecclesiastes introduction](https://bible.usccb.org/bible/ecclesiastes/0) | [Royal MS 1 D VII, 78r–83r](https://searcharchives.bl.uk/catalog/040-002353448)  |
+| Song of Songs | 500 BC–100 BC | The Persian loanword pardes, “orchard,” in 4:13 suggests a date after the exile. The poems may differ in age, and one word cannot date the collection precisely. | [Gary A. Rendsburg · Israelian Hebrew in the Song of Songs, p. 318](https://jewishstudies.rutgers.edu/images/documents/faculty/Rendsburg/IH%20in%20Song.BH%20NWS.pdf#page=4) · [University of the South · Song of Songs study, pp. 7–8, nn. 23–26](https://dspace.sewanee.edu/bitstreams/e94fd5f2-9007-4ca2-841e-a739983491e3/download#page=13) · [NABRE · Song of Songs introduction](https://bible.usccb.org/bible/songofsongs/0) | [Royal MS 1 D VII, 83r–85v](https://searcharchives.bl.uk/catalog/040-002353448)  |
+| Isaiah | 550 BC–539 BC | Isaiah 44–45 names Cyrus, linking the core of chapters 40–55 to his rise before Babylon fell. Earlier and later voices frame this section. | [Richard D. Nelson · Historical Roots of the Old Testament, “Second Isaiah”](https://www.sbl-site.org/wp-content/uploads/2024/12/Historical-Roots_SBL_Nelson.pdf#page=190) · [Anuschka Lottering · The Reception of Isaiah 6:9–10, discussion of Isaiah 40–55](https://repository.up.ac.za/server/api/core/bitstreams/681da15c-9d51-4c9f-85cd-787b46a857ae/content#page=39) · [Enter the Bible · Isaiah, “When Was It Written?”](https://enterthebible.org/courses/isaiah/lessons/summary-of-isaiah/) | [Royal MS 1 D VI, 27r–65r](https://searcharchives.bl.uk/catalog/040-002353435)  |
+| Jeremiah | 561 BC–538 BC | The closing account of Jehoiachin’s release around 561 BC points to an edition late in the exile. Some scholars place further revisions after the return. | [Enter the Bible · Jeremiah, “When Was It Written?”](https://enterthebible.org/courses/jeremiah/lessons/summary-of-jeremiah/) · [NABRE · Jeremiah 52:31–34, historical note](https://bible.usccb.org/bible/jeremiah/52) | [Royal MS 1 D VI, 66r–86v](https://searcharchives.bl.uk/catalog/040-002353435)  |
+| Lamentations | 587 BC–538 BC | The poems mourn Jerusalem’s destruction with an urgency many readers associate with the years before the exiles returned. Individual laments may differ in age. | [Enter the Bible · Lamentations, “When Was It Written?”](https://enterthebible.org/courses/lamentations/lessons/summary-of-lamentations/) · [Cindy G. Enger · Hebrew Union College, Date of Composition, nn. 12–15](https://library.huc.edu/pdf/theses/Enger_Cindy_G-CN-Rab-2001%20rdf.pdf#page=13) | [Royal MS 1 D VI, 89v–93r](https://searcharchives.bl.uk/catalog/040-002353435)  |
+| Ezekiel | 593 BC–571 BC | Dated visions and oracles anchor the core in the Babylonian exile, including the message about Tyre in 29:17–19. Followers may have edited the collection later. | [Enter the Bible · Ezekiel, “When Was It Written?”](https://enterthebible.org/courses/ezekiel/lessons/summary-of-ezekiel/) · [NABRE · Ezekiel 29:17 and note](https://bible.usccb.org/bible/ezekiel/29) · [NABRE · Ezekiel introduction](https://bible.usccb.org/bible/ezekiel/0) | [Royal MS 1 D VI, 95r–127v](https://searcharchives.bl.uk/catalog/040-002353435)  |
+| Daniel | 167 BC–164 BC | Daniel 11 describes Antiochus IV’s persecution in detail but shows no knowledge of the Temple’s rededication. This helps date the visions more closely than the older court tales. | [Lawrence M. Wills · The Lead up to Chanukah, Daniel 11, n. 4](https://thetorah.com/article/the-lead-up-to-chanukah-in-the-book-of-daniel) · [NABRE · Daniel introduction](https://bible.usccb.org/bible/daniel/0) | [Royal MS 1 D VI, 129r–141r](https://searcharchives.bl.uk/catalog/040-002353435) Chapters 1–12. Susanna is on f. 128 and Bel on ff. 141r–142r. |
+| Hosea | 722 BC–586 BC | Hosea’s warnings reflect Assyria’s advance. One reconstruction places the collection of these earlier speeches after Samaria fell but before Jerusalem’s destruction. | [Enter the Bible · Hosea, “When Was It Written?”](https://enterthebible.org/courses/hosea/lessons/summary-of-hosea/) · [NABRE · Hosea introduction](https://bible.usccb.org/bible/hosea/0) | [Royal MS 1 D VI, 2r–6r](https://searcharchives.bl.uk/catalog/040-002353435)  |
+| Joel | 450 BC–350 BC | Temple rites, prominent priests and the absence of a king suggest a community after the exile. Scholars have proposed dates in both the fifth and fourth centuries BC. | [NABRE · Joel introduction](https://bible.usccb.org/bible/joel/0) · [Enter the Bible · Joel, “When Was It Written?”](https://enterthebible.org/courses/joel/lessons/summary-of-joel/) | [Royal MS 1 D VI, 12v–14r](https://searcharchives.bl.uk/catalog/040-002353435)  |
+| Amos | 760 BC–586 BC | An editor wove hymns into speeches associated with Jeroboam II’s reign. This estimate covers the early collection, with the restoration poem in 9:11–15 likely added later. | [Enter the Bible · Amos, “When Was It Written?”](https://enterthebible.org/courses/amos/lessons/summary-of-amos/) · [NABRE · Amos introduction](https://bible.usccb.org/bible/amos/0) · [TheTorah · The Book of Amos, discussion of Amos 9:11–15](https://thetorah.com/article/the-book-of-amos-a-retrospect-on-the-fall-of-israel) | [Royal MS 1 D VI, 6v–9v](https://searcharchives.bl.uk/catalog/040-002353435)  |
+| Obadiah | 587 BC–538 BC | The charge that Edom looted Jerusalem and intercepted fugitives in verses 11–14 suggests a response to the Babylonian conquest while memories were fresh. | [Enter the Bible · Obadiah, “When Was It Written?”](https://enterthebible.org/courses/obadiah/lessons/summary-of-obadiah/) · [NABRE · Obadiah introduction](https://bible.usccb.org/bible/obadiah/0) | [Royal MS 1 D VI, 14r–14v](https://searcharchives.bl.uk/catalog/040-002353435)  |
+| Jonah | 500 BC–400 BC | The story’s language and its concern for foreigners fit debates after the exile. Its main character bears the name of a much earlier prophet. | [Enter the Bible · Jonah, “When Was It Written?”](https://enterthebible.org/courses/jonah/lessons/summary-of-jonah/) · [NABRE · Jonah introduction](https://bible.usccb.org/bible/jonah/0) | [Royal MS 1 D VI, 14v–15v](https://searcharchives.bl.uk/catalog/040-002353435)  |
+| Micah | 586 BC–500 BC | Early warnings concern Assyria, but chapter 7 speaks to people who have already suffered defeat. This estimate covers the exilic and early postexilic layers. | [Enter the Bible · Micah, “When Was It Written?”](https://enterthebible.org/courses/micah/lessons/summary-of-micah/) · [NABRE · Micah introduction](https://bible.usccb.org/bible/micah/0) | [Royal MS 1 D VI, 10r–12r](https://searcharchives.bl.uk/catalog/040-002353435)  |
+| Nahum | 663 BC–612 BC | Nahum 3:8–10 recalls the sack of Thebes while Nineveh’s fall still seems imminent. Many scholars favor the end of this interval. | [Enter the Bible · Nahum, “When Was It Written?”](https://enterthebible.org/courses/nahum/lessons/summary-of-nahum/) · [NABRE · Nahum introduction](https://bible.usccb.org/bible/nahum/0) | [Royal MS 1 D VI, 15v–16v](https://searcharchives.bl.uk/catalog/040-002353435)  |
+| Habakkuk | 605 BC–587 BC | The Chaldeans appear as a rising threat, suggesting a date between their victory at Carchemish and Jerusalem’s fall. Editors likely revisited the work later. | [Enter the Bible · Habakkuk, “When Was It Written?”](https://enterthebible.org/courses/habakkuk/lessons/summary-of-habakkuk/) · [NABRE · Habakkuk introduction](https://bible.usccb.org/bible/habakkuk/0) | [Royal MS 1 D VI, 17r–18r](https://searcharchives.bl.uk/catalog/040-002353435)  |
+| Zephaniah | 640 BC–622 BC | The heading names Josiah, and the attacks on foreign customs may predate his reform. The early years of his reign are a plausible setting for the first oracles. | [Enter the Bible · Zephaniah, “When Was It Written?”](https://enterthebible.org/courses/zephaniah/lessons/summary-of-zephaniah/) · [NABRE · Zephaniah introduction](https://bible.usccb.org/bible/zephaniah/0) · [NABRE · Deuteronomy introduction](https://bible.usccb.org/bible/deuteronomy/0) | [Royal MS 1 D VI, 18r–19r](https://searcharchives.bl.uk/catalog/040-002353435)  |
+| Haggai | 520 BC–515 BC | Several headings date Haggai’s appeals to rebuild the Temple to 520 BC. They may have been recorded while construction was still underway. | [Enter the Bible · Haggai, “When Was It Written?”](https://enterthebible.org/courses/haggai/lessons/summary-of-haggai/) · [NABRE · Haggai 1:1, 12–15 and notes](https://bible.usccb.org/bible/haggai/1) · [NABRE · Ezra 4:24, note on the Temple rebuilding](https://bible.usccb.org/bible/ezra/4) | [Royal MS 1 D VI, 19v–20r](https://searcharchives.bl.uk/catalog/040-002353435)  |
+| Zechariah | 520 BC–518 BC | Dates in Darius’s second and fourth years anchor the messages in chapters 1–8. The reference to Greeks in 9:13 suggests a later hand. | [Enter the Bible · Zechariah, “When Was It Written?”](https://enterthebible.org/courses/zechariah/lessons/summary-of-zechariah/) · [NABRE · Zechariah 1:1 and note](https://bible.usccb.org/bible/zechariah/1) · [NABRE · Zechariah 7:1 and note](https://bible.usccb.org/bible/zechariah/7) | [Royal MS 1 D VI, 20v–25v](https://searcharchives.bl.uk/catalog/040-002353435)  |
+| Malachi | 500 BC–400 BC | The governor in 1:8 and disputes over tithes recall Persian rule and Nehemiah’s reforms. Their precise sequence remains uncertain. | [Enter the Bible · Malachi, “When Was It Written?”](https://enterthebible.org/courses/malachi/lessons/summary-of-malachi/) · [NABRE · Malachi introduction](https://bible.usccb.org/bible/malachi/0) | [Royal MS 1 D VI, 25v–27r](https://searcharchives.bl.uk/catalog/040-002353435)  |
+| Tobit | 225 BC–175 BC | Tobit 14 treats the return from exile as a future event. Parallels with Ben Sira and Judith suggest composition centuries after the story’s Assyrian setting, perhaps before the Maccabean revolt. | [USCCB · Tobit, introduction](https://bible.usccb.org/bible/tobit/0?bk=Tobit&ch=) · [USCCB · Tobit 14, notes on 14:4–5](https://bible.usccb.org/bible/tobit/14) · [Joanna Vitale · Oxford DPhil thesis, PDF p. 66, n. 118](https://ora.ox.ac.uk/objects/uuid%3A280a0b47-b119-4d5b-ba73-a62acea650c7/files/md61f667d45951582c652e5ae1cf3df71#page=66) | [Royal MS 1 D VI, 149r–154r](https://searcharchives.bl.uk/catalog/040-002353435)  |
+| Judith | 110 BC–90 BC | The restored sanctuary in Judith 4 recalls the Maccabean rededication of the Temple. That echo and the Greek vocabulary support a date around 100 BC, though the story mixes periods. | [USCCB · Judith, introduction](https://bible.usccb.org/bible/judith/0) · [Deborah Levine Gera · Judith (2013), introduction](https://doi.org/10.1515/9783110323962) · [H. L. Elkin · Hebrew Union College thesis, PDF p. 12](https://library.huc.edu/pdf/theses/Elkin_Hannah%20Lauren-LA-Rab-2021_rdf.pdf#page=12) | [Royal MS 1 D VI, 154r–162v](https://searcharchives.bl.uk/catalog/040-002353435)  |
+| 1 Maccabees | 105 BC–95 BC | The closing verses look back on John Hyrcanus’s achievements. His death in 104 BC helps place the Hebrew work around 100 BC, before its Greek translation. | [USCCB · 1 Maccabees, introduction](https://bible.usccb.org/bible/1maccabees/0) · [USCCB · 1 Maccabees 16:23–24, note](https://bible.usccb.org/bible/1maccabees/16) · [Oxford Research Archive · 1 Maccabees, PDF p. 8](https://ora.ox.ac.uk/objects/uuid%3Ac0b7f299-a235-4af7-8540-5f9a64e0d29f/files/r8910jv51d#page=8) | [Royal MS 1 D VI, 186r–207v](https://searcharchives.bl.uk/catalog/040-002353435)  |
+| 2 Maccabees | 124 BC–63 BC | The opening letter bears a date usually read as 124 BC, and the ending suggests Jewish control of Jerusalem before Rome’s conquest in 63 BC. The abridgment of Jason’s history may predate the attached letters. | [USCCB · 2 Maccabees 1:10, note](https://bible.usccb.org/bible/2maccabees/1) · [Encyclopedia of the Bible · Books of Maccabees, date of the epitome](https://www.biblegateway.com/resources/encyclopedia-of-the-bible/Books-Maccabees) · [New Oxford Annotated Apocrypha · 2 Maccabees, PDF p. 276](https://caliaac.org/library/oxford-annotated-apocrypha-5th-edition.pdf#page=276) | [Royal MS 1 D VI, 207v–222v](https://searcharchives.bl.uk/catalog/040-002353435)  |
+| Wisdom | 30 BC–40 AD | Greek vocabulary and possible references to Roman rule in Egypt support a date around the turn of the era. Some scholars place the work earlier, around 50 BC. | [Oxford Research Archive · Wisdom, PDF p. 10, n. 6 (Koester’s range)](https://ora.ox.ac.uk/objects/uuid%3A360b006c-b104-49f3-a8c3-5cbbe5206c44/files/r47429b312#page=10) · [USCCB · Wisdom, introduction](https://bible.usccb.org/bible/wisdom/0) | [Royal MS 1 D VII, 86r–95r](https://searcharchives.bl.uk/catalog/040-002353448)  |
+| Sirach | 196 BC–175 BC | Ben Sira’s praise of the high priest Simon II in chapter 50 may look back on his death around 196 BC. The estimate dates the Hebrew work, which the author’s grandson later translated into Greek. | [USCCB · Sirach, introduction](https://bible.usccb.org/bible/sirach/0) · [USCCB · Sirach 50:1–21, note](https://bible.usccb.org/bible/sirach/50?5=) · [Mohr Siebeck · Forschungen zum Alten Testament, PDF p. 22](https://cdn.mohrsiebeck.com/37%2Cc22d83469a42ceac15657538041393.pdf#page=22) | [Royal MS 1 D VII, 95v–118v](https://searcharchives.bl.uk/catalog/040-002353448)  |
+| Baruch | 150 BC–100 BC | The Greek style and echoes of Daniel 9 in the confession suggest a second-century BC editing of Baruch 1–5. The Letter of Jeremiah, now chapter 6 in some Bibles, circulated separately. | [USCCB · Baruch, introduction](https://bible.usccb.org/bible/baruch/0) · [In Defense of Israel · §3.2, pp. 65–66, n. 118](https://escholarship.org/uc/item/1rb5j85d) | [Royal MS 1 D VI, 86v–89v](https://searcharchives.bl.uk/catalog/040-002353435) The Letter of Jeremiah appears separately on ff. 93r–94v. |
+| Matthew | 80 AD–90 AD | Matthew draws extensively on Mark. Allowing time for Mark to circulate after the Jewish revolt puts Matthew plausibly in the 80s. | [USCCB · Matthew, introduction](https://bible.usccb.org/bible/matthew/0) · [Yale Bible Study · Matthew, introduction, p. 1](https://yalebiblestudy.org/wp-content/uploads/2020/01/Matthew-Introduction-Study-Guide.pdf#page=1) | [Royal MS 1 D VIII, 2r–5v](https://searcharchives.bl.uk/catalog/040-002353500) The first 25 leaves are lost. |
+| Mark | 65 AD–75 AD | Mark 13 anticipates a crisis at the Temple. Scholars disagree whether the author wrote just before or shortly after its destruction in 70. | [USCCB · Mark, introduction](https://bible.usccb.org/bible/mark/0) · [Yale Bible Study · Formation of the Biblical Canon, New Testament](https://yalebiblestudy.org/courses/formation-of-the-biblical-canon/lessons/new-testament-study-guide/) | [Royal MS 1 D VIII, 6r–18v](https://searcharchives.bl.uk/catalog/040-002353500)  |
+| Luke | 80 AD–90 AD | Luke uses Mark and describes Jerusalem surrounded by armies in 21:20. Many scholars read this as hindsight after the siege of 70. | [USCCB · Luke, introduction](https://bible.usccb.org/bible/luke/0) | [Royal MS 1 D VIII, 20r–41v](https://searcharchives.bl.uk/catalog/040-002353500)  |
+| John | 90 AD–100 AD | John 20:30–31 reads like an ending, yet another chapter follows. The estimate concerns the final arrangement, which may preserve earlier traditions. | [USCCB · John, introduction](https://bible.usccb.org/bible/john/0) · [USCCB · John 21, note on the epilogue](https://bible.usccb.org/bible/john/21) · [Yale Bible Study · John, introduction](https://yalebiblestudy.org/courses/the-gospel-of-john/lessons/introduction-to-the-course-10/) | [Royal MS 1 D VIII, 42r–55v](https://searcharchives.bl.uk/catalog/040-002353500)  |
+| Acts | 80 AD–100 AD | Acts continues Luke’s Gospel. Paul’s farewell to the Ephesian elders in Acts 20 suggests an audience facing a change of leadership after the apostles. | [USCCB · Acts, introduction](https://bible.usccb.org/bible/acts/0) · [Yale Bible Study · Acts, introduction, p. 3](https://yalebiblestudy.org/wp-content/uploads/2019/09/Book-of-Acts-Introduction-Study-Guide.pdf#page=3) | [Royal MS 1 D VIII, 56r–76r](https://searcharchives.bl.uk/catalog/040-002353500)  |
+| Romans | 56 AD–58 AD | Paul plans to take a collection to Jerusalem in Romans 15. The itinerary places the letter near the end of his stay in Greece, probably in Corinth. | [USCCB · Romans, introduction](https://bible.usccb.org/bible/romans/0) | [Royal MS 1 D VIII, 85r–92r](https://searcharchives.bl.uk/catalog/040-002353500)  |
+| 1 Corinthians | 54 AD–56 AD | In 16:8–9 Paul plans to stay in Ephesus until Pentecost. His work there after founding the Corinthian community points to the mid-50s. | [USCCB · 1 Corinthians, introduction](https://bible.usccb.org/bible/1corinthians/0) · [Enter the Bible · 1 Corinthians, “When Was It Written?”](https://enterthebible.org/courses/1-corinthians/lessons/summary-of-1-corinthians/) | [Royal MS 1 D VIII, 92v–99v](https://searcharchives.bl.uk/catalog/040-002353500)  |
+| 2 Corinthians | 56 AD–58 AD | Titus brings news from Corinth to Paul in Macedonia in 7:5–7. The main correspondence fits around 57, though some sections may come from separate letters. | [USCCB · 2 Corinthians, introduction](https://bible.usccb.org/bible/2corinthians/0) | [Royal MS 1 D VIII, 99v–101v](https://searcharchives.bl.uk/catalog/040-002353500)  |
+| Galatians | 48 AD–55 AD | The date depends on which Galatian communities Paul addressed and how his Jerusalem visit in Galatians 2 relates to Acts 15. Southern destinations favor the earlier years. | [USCCB · Galatians, introduction](https://bible.usccb.org/bible/galatians/0) | [Royal MS 1 D VIII, 101v–104r](https://searcharchives.bl.uk/catalog/040-002353500)  |
+| Ephesians | 80 AD–100 AD | Distinctive vocabulary and parallels with Colossians lead many scholars to a follower developing Paul’s ideas. Direct authorship by Paul would favor an earlier imprisonment. | [USCCB · Ephesians, introduction](https://bible.usccb.org/bible/ephesians/0) | [Royal MS 1 D VIII, 104r–106v](https://searcharchives.bl.uk/catalog/040-002353500)  |
+| Philippians | 55 AD–63 AD | Paul writes from prison, but the city is uncertain. Ephesus suggests about 55, Caesarea the late 50s and Rome the early 60s. | [USCCB · Philippians, introduction](https://bible.usccb.org/bible/philippians/0) | [Royal MS 1 D VIII, 107r–108v](https://searcharchives.bl.uk/catalog/040-002353500)  |
+| Colossians | 50 AD–80 AD | Names shared with Philemon support a setting during Paul’s imprisonment. The distinctive treatment of Christ and the church also allows a later writer in Paul’s circle. | [USCCB · Colossians, introduction](https://bible.usccb.org/bible/colossians/0) · [Early Christian Writings · Colossians, dating and authorship](https://earlychristianwritings.com/colossians.html) | [Royal MS 1 D VIII, 108v–110r](https://searcharchives.bl.uk/catalog/040-002353500)  |
+| 1 Thessalonians | 50 AD–52 AD | Timothy’s report from Thessalonica prompted the letter. His reunion with Paul in Corinth provides an approximate anchor around 51. | [USCCB · 1 Thessalonians, introduction](https://bible.usccb.org/bible/1thessalonians/0) · [Enter the Bible · 1 Thessalonians, “When Was It Written?”](https://enterthebible.org/courses/1-thessalonians/lessons/summary-of-1-thessalonians/) | [Royal MS 1 D VIII, 110v–112r](https://searcharchives.bl.uk/catalog/040-002353500)  |
+| 2 Thessalonians | 55 AD–95 AD | The letter closely follows 1 Thessalonians. A reply by Paul could date to the mid-50s, while a later writer using Paul’s name could place it as late as 95. | [Enter the Bible · 2 Thessalonians, “When Was It Written?”](https://enterthebible.org/courses/2-thessalonians/lessons/summary-of-2-thessalonians/) | [Royal MS 1 D VIII, 112r–113r](https://searcharchives.bl.uk/catalog/040-002353500)  |
+| 1 Timothy | 90 AD–120 AD | The vocabulary and instructions for choosing overseers and deacons suggest a later stage of community organization. This estimate follows scholars who place the letter after Paul’s death. | [USCCB · 1 Timothy, introduction](https://bible.usccb.org/bible/1timothy/0) · [Enter the Bible · 1 Timothy, “When Was It Written?”](https://enterthebible.org/courses/1-timothy/lessons/summary-of-1-timothy/) | [Royal MS 1 D VIII, 119r–121r](https://searcharchives.bl.uk/catalog/040-002353500)  |
+| 2 Timothy | 90 AD–120 AD | The letter presents Paul’s farewell, but its vocabulary resembles later Christian writing. Some scholars allow earlier personal material or direct authorship by Paul. | [USCCB · 2 Timothy, introduction](https://bible.usccb.org/bible/2timothy/0) · [Enter the Bible · 2 Timothy, “When Was It Written?”](https://enterthebible.org/courses/2-timothy/lessons/summary-of-2-timothy/) · [USCCB · 1 Timothy, introduction](https://bible.usccb.org/bible/1timothy/0) · [Yale Bible Study · The Pastoral Epistles, study guide](https://yalebiblestudy.org/courses/the-minor-epistles/lessons/the-pastoral-epistles-study-guide/) | [Royal MS 1 D VIII, 121r–122v](https://searcharchives.bl.uk/catalog/040-002353500)  |
+| Titus | 90 AD–120 AD | The instructions for appointing elders in Crete and language shared with the other Pastoral Letters support a date after Paul. Some scholars still favor his authorship. | [USCCB · Titus, introduction](https://bible.usccb.org/bible/titus/0) · [Enter the Bible · Titus, “When Was It Written?”](https://enterthebible.org/courses/titus/lessons/summary-of-titus/) · [Yale Bible Study · The Pastoral Epistles, study guide](https://yalebiblestudy.org/courses/the-minor-epistles/lessons/the-pastoral-epistles-study-guide/) | [Royal MS 1 D VIII, 123r–123v](https://searcharchives.bl.uk/catalog/040-002353500)  |
+| Philemon | 55 AD–63 AD | Paul writes from prison about Onesimus. Proximity to Onesimus’s household favors Ephesus in the mid-50s, while a Roman imprisonment points to the early 60s. | [USCCB · Philemon, introduction](https://bible.usccb.org/bible/philemon/0) · [Yale Bible Study · Galatians and Philippians, prison letters](https://yalebiblestudy.org/courses/galatians-philippians/lessons/introduction-to-the-course-7/) | [Royal MS 1 D VIII, 124r](https://searcharchives.bl.uk/catalog/040-002353500)  |
+| Hebrews | 50 AD–95 AD | A likely echo in 1 Clement around 96 gives an upper limit. The discussion of sacrifices leaves open whether the Jerusalem Temple still stood. | [USCCB · Hebrews, introduction](https://bible.usccb.org/bible/hebrews/0) · [Early Christian Writings · Hebrews, estimated range](https://earlychristianwritings.com/hebrews.html) | [Royal MS 1 D VIII, 113r–119r](https://searcharchives.bl.uk/catalog/040-002353500)  |
+| James | 90 AD–100 AD | The polished Greek and the argument over faith and deeds may reflect debates after Paul’s lifetime. Attribution to James himself would require an earlier date. | [USCCB · James, introduction](https://bible.usccb.org/bible/james/0) | [Royal MS 1 D VIII, 76r–78r](https://searcharchives.bl.uk/catalog/040-002353500)  |
+| 1 Peter | 90 AD–110 AD | The hostility described in Asia Minor resembles conditions attested there around the turn of the century. This reading assumes a follower of Peter wrote the letter, a disputed point. | [USCCB · 1 Peter, introduction](https://bible.usccb.org/bible/1peter/0) · [Enter the Bible · 1 Peter, “When Was It Written?”](https://enterthebible.org/courses/1-peter/lessons/summary-of-1-peter/) | [Royal MS 1 D VIII, 78r–80r](https://searcharchives.bl.uk/catalog/040-002353500)  |
+| 2 Peter | 100 AD–120 AD | The letter looks back on the apostles and addresses doubts about Christ’s delayed return. Its rhetoric supports an early second-century date, though some scholars place it earlier. | [USCCB · 2 Peter, introduction](https://bible.usccb.org/bible/2peter/0) · [Boston University School of Theology · Focus, Spring 2020, PDF p. 21](https://www.bu.edu/sth/files/2020/06/STH_Focus_SP20_FINAL_spreads.pdf#page=21) · [Enter the Bible · 2 Peter, “When Was It Written?”](https://enterthebible.org/courses/2-peter/lessons/summary-of-2-peter/) | [Royal MS 1 D VIII, 80r–81v](https://searcharchives.bl.uk/catalog/040-002353500)  |
+| 1 John | 90 AD–100 AD | Shared language with John’s Gospel and a dispute over Jesus’ humanity suggest the same late first-century setting. Which text came first remains uncertain. | [USCCB · 1 John, introduction](https://bible.usccb.org/bible/1john/0) | [Royal MS 1 D VIII, 81v–83v](https://searcharchives.bl.uk/catalog/040-002353500)  |
+| 2 John | 90 AD–100 AD | Warnings about teachers who deny Jesus came in the flesh echo the dispute in 1 John. This places the letters in a similar setting without fixing their order. | [USCCB · 2 John, introduction](https://bible.usccb.org/bible/2john/0) · [USCCB · 1 John, introduction](https://bible.usccb.org/bible/1john/0) | [Royal MS 1 D VIII, 83v](https://searcharchives.bl.uk/catalog/040-002353500)  |
+| 3 John | 90 AD–100 AD | The sender calls himself the elder, as in 2 John, and uses similar language. The date rests on their probable common authorship and remains approximate. | [USCCB · 3 John, introduction](https://bible.usccb.org/bible/3john/0) · [USCCB · 2 John, introduction](https://bible.usccb.org/bible/2john/0) | [Royal MS 1 D VIII, 84r](https://searcharchives.bl.uk/catalog/040-002353500)  |
+| Jude | 90 AD–110 AD | Jude 17 recalls the apostles as voices from an earlier generation. That supports a date around the turn of the century, though an earlier reading remains possible. | [USCCB · Jude, introduction](https://bible.usccb.org/bible/jude/0) · [Enter the Bible · Jude, “When Was It Written?”](https://enterthebible.org/courses/jude/lessons/summary-of-jude/) | [Royal MS 1 D VIII, 84r–84v](https://searcharchives.bl.uk/catalog/040-002353500)  |
+| Revelation | 90 AD–96 AD | Second-century testimony places the visions near the end of Domitian’s reign. The kings in chapter 17 may preserve material from the crisis after Nero’s death. | [USCCB · Revelation, introduction](https://bible.usccb.org/bible/revelation/0) · [Yale Bible Study · Revelation, introduction](https://yalebiblestudy.org/courses/revelation/lessons/introduction-to-the-course-3/) | [Royal MS 1 D VIII, 125r–133v](https://searcharchives.bl.uk/catalog/040-002353500)  |
 
 ### Selected witnesses and community lists
 
-**320 BCE–200 BCE · carbon** · Jeremiah
+**320 BC–200 BC · carbon** · Jeremiah
 
 4Q70 · Calibrated range for the fragment, estimated from figure 1. The test dates the animal skin. A scribe could have written on it later.
 
 [Popović et al. · PLOS ONE (2025), fig. 1, §2.1](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0323185) · [Israel Antiquities Authority · 4Q70](https://www.deadseascrolls.org.il/explore-the-archive/manuscript/4Q70-1?locale=en_US)
 
-**3rd century BCE · translation** · Genesis, Exodus, Leviticus, Numbers, Deuteronomy
+**3rd century BC · translation** · Genesis, Exodus, Leviticus, Numbers, Deuteronomy
 
-Jewish translators began translating the five books of the Torah into Greek in the third century BCE. Individual dates are uncertain.
+Jewish translators began translating the five books of the Torah into Greek in the third century BC. Individual dates are uncertain.
 
 [University of Michigan · The Greek Bible](https://apps.lib.umich.edu/online-exhibits/exhibits/show/sacred-hands/greek-papyri)
 
-**230 BCE–160 BCE · carbon** · Daniel
+**230 BC–160 BC · carbon** · Daniel
 
 4Q114 preserves Daniel 8–11. The calibrated dates for the animal skin overlap the proposed date of the visions. The test cannot date the ink.
 
 [Popović et al. · PLOS ONE (2025), fig. 1, §2.1](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0323185)
 
-**200 BCE–50 BCE · carbon** · Genesis
+**200 BC–50 BC · carbon** · Genesis
 
 4Q3 · Calibrated range for the fragment, estimated from figure 1. The test dates the animal skin. A scribe could have written on it later.
 
 [Popović et al. · PLOS ONE (2025), fig. 1, §2.1](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0323185) · [Israel Antiquities Authority · 4Q3](https://www.deadseascrolls.org.il/explore-the-archive/manuscript/4Q3-1?locale=en_US)
 
-**200 BCE–50 BCE · carbon** · Numbers
+**200 BC–50 BC · carbon** · Numbers
 
 4Q27 · Calibrated range for the fragment, estimated from figure 1. The test dates the animal skin. A scribe could have written on it later.
 
 [Popović et al. · PLOS ONE (2025), fig. 1, §2.1](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0323185) · [Israel Antiquities Authority · 4Q27](https://www.deadseascrolls.org.il/explore-the-archive/manuscript/4Q27-1?locale=en_US)
 
-**120 BCE–100 BCE · copy** · Isaiah
+**120 BC–100 BC · copy** · Isaiah
 
 The Great Isaiah Scroll (1QIsaᵃ) preserves the book in Hebrew across 54 columns.
 
 [Israel Museum · The Great Isaiah Scroll, p. 10](https://museum.imj.org.il/pdf/dss-english.pdf#page=10)
 
-**100 BCE–1 BCE · copy** · Genesis
+**100 BC–1 BC · copy** · Genesis
 
 4Q Genesisᵍ preserves the first three days of creation in Hebrew. This is a different fragment from 4Q3.
 
 [Israel Antiquities Authority · Featured Scrolls](https://www.deadseascrolls.org.il/featured-scrolls?locale=en_US)
 
-**50 BCE–1 BCE · copy** · Jonah, Micah, Nahum, Habakkuk, Zephaniah, Zechariah
+**50 BC–1 BC · copy** · Jonah, Micah, Nahum, Habakkuk, Zephaniah, Zechariah
 
-8ḤevXIIgr preserves parts of six prophets together in Greek. This date follows the Israel Antiquities Authority catalogue. Other estimates extend into the first century CE.
+8ḤevXIIgr preserves parts of six prophets together in Greek. This date follows the Israel Antiquities Authority catalogue. Other estimates extend into the first century AD.
 
 [Israel Antiquities Authority · Featured Scrolls](https://www.deadseascrolls.org.il/featured-scrolls?locale=en_US) · [Berry · The Twelve, PDF p. 55](https://repository.sbts.edu/bitstream/handle/10392/6107/Berry_sbts.pdp_0207A_10509.pdf?isAllowed=y&sequence=1#page=55) · [The Scarlet Line · 8ḤevXIIgr, alternative dates](https://scarletline.org/manuscripts/w-hev)
 
-**30 BCE–1 BCE · copy** · Deuteronomy
+**30 BC–1 BC · copy** · Deuteronomy
 
 The Hebrew scroll 4Q Deuteronomyⁿ preserves the Ten Commandments and the account of revelation at Sinai.
 
 [Israel Antiquities Authority · Featured Scrolls](https://www.deadseascrolls.org.il/featured-scrolls?locale=en_US)
 
-**1 CE–50 CE · copy** · Leviticus
+**1 AD–50 AD · copy** · Leviticus
 
 A scribe used an older Hebrew script to write the scroll 11Q paleoLeviticusᵃ. The script predates this copy.
 
 [Israel Antiquities Authority · Featured Scrolls](https://www.deadseascrolls.org.il/featured-scrolls?locale=en_US)
 
-**1 CE–68 CE · copy** · Psalms
+**1 AD–68 AD · copy** · Psalms
 
 The Hebrew scroll 11Q Psalmsᵃ contains 48 psalms. Seven are absent from the standard Masoretic Psalter.
 
 [Israel Antiquities Authority · Featured Scrolls](https://www.deadseascrolls.org.il/featured-scrolls?locale=en_US)
 
-**2nd–3rd century CE · copy** · John
+**2nd–3rd century AD · copy** · John
 
 The Rylands fragment P52 preserves parts of John 18. Comparisons of handwriting favor the second century for many scholars. Nongbri argues that a third-century copy is also possible.
 
 [University of Manchester Library · John Rylands papyrus collection](https://library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876726801631) · [P52 · Method and probability](https://doi.org/10.53751/001c.30221) · [B. Nongbri · The date of P52](https://www.cambridge.org/core/journals/new-testament-studies/article/abs/palaeography-precision-and-publicity-further-thoughts-on-pryliii457-p52/1D4E56BF0E9D4DDDA313D0C2754E2F28)
 
-**c. 200 CE · copy** · Romans
+**c. 200 AD · copy** · Romans
 
 Papyrus 46 · pp. 1–41. Michigan reconstructs the page sequence of this damaged Greek codex. Some leaves are missing.
 
 [University of Michigan · P46](https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/contents.html) · [CSNTM · P46, late second or early third century](https://manuscripts.csntm.org/manuscript/Group/GA_P46)
 
-**c. 200 CE · copy** · Hebrews
+**c. 200 AD · copy** · Hebrews
 
 Papyrus 46 · pp. 41–64. Michigan reconstructs the page sequence of this damaged Greek codex. Some leaves are missing.
 
 [University of Michigan · P46](https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/contents.html) · [CSNTM · P46, late second or early third century](https://manuscripts.csntm.org/manuscript/Group/GA_P46)
 
-**c. 200 CE · copy** · 1 Corinthians
+**c. 200 AD · copy** · 1 Corinthians
 
 Papyrus 46 · pp. 64–117. Michigan reconstructs the page sequence of this damaged Greek codex. Some leaves are missing.
 
 [University of Michigan · P46](https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/contents.html) · [CSNTM · P46, late second or early third century](https://manuscripts.csntm.org/manuscript/Group/GA_P46)
 
-**c. 200 CE · copy** · 2 Corinthians
+**c. 200 AD · copy** · 2 Corinthians
 
 Papyrus 46 · pp. 118–145. Michigan reconstructs the page sequence of this damaged Greek codex. Some leaves are missing.
 
 [University of Michigan · P46](https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/contents.html) · [CSNTM · P46, late second or early third century](https://manuscripts.csntm.org/manuscript/Group/GA_P46)
 
-**c. 200 CE · copy** · Ephesians
+**c. 200 AD · copy** · Ephesians
 
 Papyrus 46 · pp. 146–158. Michigan reconstructs the page sequence of this damaged Greek codex. Some leaves are missing.
 
 [University of Michigan · P46](https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/contents.html) · [CSNTM · P46, late second or early third century](https://manuscripts.csntm.org/manuscript/Group/GA_P46)
 
-**c. 200 CE · copy** · Galatians
+**c. 200 AD · copy** · Galatians
 
 Papyrus 46 · pp. 158–168. Michigan reconstructs the page sequence of this damaged Greek codex. Some leaves are missing.
 
 [University of Michigan · P46](https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/contents.html) · [CSNTM · P46, late second or early third century](https://manuscripts.csntm.org/manuscript/Group/GA_P46)
 
-**c. 200 CE · copy** · Philippians
+**c. 200 AD · copy** · Philippians
 
 Papyrus 46 · pp. 168–176. Michigan reconstructs the page sequence of this damaged Greek codex. Some leaves are missing.
 
 [University of Michigan · P46](https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/contents.html) · [CSNTM · P46, late second or early third century](https://manuscripts.csntm.org/manuscript/Group/GA_P46)
 
-**c. 200 CE · copy** · Colossians
+**c. 200 AD · copy** · Colossians
 
 Papyrus 46 · pp. 176–184. Michigan reconstructs the page sequence of this damaged Greek codex. Some leaves are missing.
 
 [University of Michigan · P46](https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/contents.html) · [CSNTM · P46, late second or early third century](https://manuscripts.csntm.org/manuscript/Group/GA_P46)
 
-**c. 200 CE · copy** · 1 Thessalonians
+**c. 200 AD · copy** · 1 Thessalonians
 
 Papyrus 46 · pp. 184–191. Michigan reconstructs the page sequence of this damaged Greek codex. Some leaves are missing.
 
 [University of Michigan · P46](https://apps.lib.umich.edu/files/collections/papyrus/k12/reading/Paul/contents.html) · [CSNTM · P46, late second or early third century](https://manuscripts.csntm.org/manuscript/Group/GA_P46)
 
-**3rd century CE · copy** · Matthew, Mark, Luke, John, Acts
+**3rd century AD · copy** · Matthew, Mark, Luke, John, Acts
 
 Papyrus 45 once held all four Gospels and Acts in one Greek codex. Only parts survive. The third-century date is approximate.
 
 [CSNTM · P45](https://manuscripts.csntm.org/manuscript/Group/GA_P45) · [Chester Beatty · Papyrus I, introduction](https://chesterbeatty.ie/assets/uploads/2018/11/Biblical-Papyri-Descriptions-and-Texts-of-Twelve-Manuscripts-on-Papyrus-of-The-Greek-Bible-II-text-Opt.pdf#page=6)
 
-**Late 3rd century CE · copy** · Revelation
+**Late 3rd century AD · copy** · Revelation
 
 Papyrus 47 preserves ten leaves of Revelation in Greek. The catalogue places it late in the third century.
 
 [CSNTM · P47](https://manuscripts.csntm.org/manuscript/Group/GA_P47)
 
-**c. 350 CE · copy** · Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon, Hebrews, James, 1 Peter, 2 Peter, 1 John, 2 John, 3 John, Jude, Revelation
+**c. 350 AD · copy** · Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon, Hebrews, James, 1 Peter, 2 Peter, 1 John, 2 John, 3 John, Jude, Revelation
 
 Codex Sinaiticus preserves all 27 New Testament books in Greek, followed by Barnabas and the Shepherd of Hermas.
 
 [Codex Sinaiticus Project](https://codexsinaiticus.org/en/codex/)
 
-**367 CE · Athanasius’s list** · Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Job, Psalms, Proverbs, Ecclesiastes, Song of Songs, Isaiah, Ezekiel, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, Malachi, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon, Hebrews, James, 1 Peter, 2 Peter, 1 John, 2 John, 3 John, Jude, Revelation
+**367 AD · Athanasius’s list** · Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Job, Psalms, Proverbs, Ecclesiastes, Song of Songs, Isaiah, Ezekiel, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, Malachi, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon, Hebrews, James, 1 Peter, 2 Peter, 1 John, 2 John, 3 John, Jude, Revelation
 
 Athanasius of Alexandria includes this work in his list of canonical books. His groupings differ from many modern editions.
 
 [Athanasius · Letter 39, §§4–7](https://www.newadvent.org/fathers/2806039.htm)
 
-**367 CE · Athanasius’s list** · Baruch, Jeremiah, Lamentations
+**367 AD · Athanasius’s list** · Baruch, Jeremiah, Lamentations
 
 Athanasius counts Jeremiah, Baruch, Lamentations and the Letter of Jeremiah as one canonical book.
 
 [Athanasius · Letter 39, §§4–7](https://www.newadvent.org/fathers/2806039.htm)
 
-**367 CE · Recommended reading** · Esther, Wisdom, Sirach, Judith, Tobit
+**367 AD · Recommended reading** · Esther, Wisdom, Sirach, Judith, Tobit
 
 Athanasius recommends this book for instruction and places it outside his canon.
 
 [Athanasius · Letter 39, §§4–7](https://www.newadvent.org/fathers/2806039.htm)
 
-**450 CE–550 CE · Rabbinic tradition** · Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Ezra, Esther, Job, Psalms, Proverbs, Ecclesiastes, Song of Songs, Isaiah, Jeremiah, Lamentations, Ezekiel, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, Malachi
+**450 AD–550 AD · Rabbinic tradition** · Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Ezra, Esther, Job, Psalms, Proverbs, Ecclesiastes, Song of Songs, Isaiah, Jeremiah, Lamentations, Ezekiel, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, Malachi
 
 Bava Batra 14b records an earlier rabbinic tradition ordering the Prophets and Writings. The range dates the compilation of the Babylonian Talmud.
 
 [Sefaria · Bava Batra 14b](https://www.sefaria.org/Bava_Batra.14b?no_applink=1) · [Sefaria · Bava Batra, dating](https://www.sefaria.org/Bava_Batra.96b.1?lang=bi&with=About)
 
-**c. 1010 CE · copy** · Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Ezra, Nehemiah, Esther, Job, Psalms, Proverbs, Ecclesiastes, Song of Songs, Isaiah, Jeremiah, Lamentations, Ezekiel, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, Malachi
+**c. 1010 AD · copy** · Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Ezra, Nehemiah, Esther, Job, Psalms, Proverbs, Ecclesiastes, Song of Songs, Isaiah, Jeremiah, Lamentations, Ezekiel, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, Malachi
 
 The Leningrad Codex preserves the entire Hebrew Bible. Masoretic signs record vowels and accents alongside the consonants.
 
 [USC · West Semitic Research Project](https://dornsife.usc.edu/wsrp/cylinder-seals-and-the-west-semitic-research-project/)
 
-**1546 CE · Catholic decree** · Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Ezra, Nehemiah, Esther, Job, Psalms, Proverbs, Ecclesiastes, Song of Songs, Isaiah, Jeremiah, Lamentations, Ezekiel, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, Malachi, Tobit, Judith, 1 Maccabees, 2 Maccabees, Wisdom, Sirach, Baruch, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon, Hebrews, James, 1 Peter, 2 Peter, 1 John, 2 John, 3 John, Jude, Revelation
+**1546 AD · Catholic decree** · Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Ezra, Nehemiah, Esther, Job, Psalms, Proverbs, Ecclesiastes, Song of Songs, Isaiah, Jeremiah, Lamentations, Ezekiel, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, Malachi, Tobit, Judith, 1 Maccabees, 2 Maccabees, Wisdom, Sirach, Baruch, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon, Hebrews, James, 1 Peter, 2 Peter, 1 John, 2 John, 3 John, Jude, Revelation
 
 The Council of Trent lists this book in its decree on the Catholic canon on 8 April.
 
 [Council of Trent · Session IV](https://www.ewtn.com/catholicism/library/twentyfirst-session-of-the-council-of-trent-1494)
 
-**1646 CE · Reformed confession** · Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Ezra, Nehemiah, Esther, Job, Psalms, Proverbs, Ecclesiastes, Song of Songs, Isaiah, Jeremiah, Lamentations, Ezekiel, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, Malachi, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon, Hebrews, James, 1 Peter, 2 Peter, 1 John, 2 John, 3 John, Jude, Revelation
+**1646 AD · Reformed confession** · Genesis, Exodus, Leviticus, Numbers, Deuteronomy, Joshua, Judges, Ruth, 1 Samuel, 2 Samuel, 1 Kings, 2 Kings, 1 Chronicles, 2 Chronicles, Ezra, Nehemiah, Esther, Job, Psalms, Proverbs, Ecclesiastes, Song of Songs, Isaiah, Jeremiah, Lamentations, Ezekiel, Daniel, Hosea, Joel, Amos, Obadiah, Jonah, Micah, Nahum, Habakkuk, Zephaniah, Haggai, Zechariah, Malachi, Matthew, Mark, Luke, John, Acts, Romans, 1 Corinthians, 2 Corinthians, Galatians, Ephesians, Philippians, Colossians, 1 Thessalonians, 2 Thessalonians, 1 Timothy, 2 Timothy, Titus, Philemon, Hebrews, James, 1 Peter, 2 Peter, 1 John, 2 John, 3 John, Jude, Revelation
 
 The Westminster Assembly includes this book in its Reformed confession of faith.
 
 [Westminster Confession · I.2–3](https://www.westminsterconfession.org/resources/confessional-standards/the-confession-of-faith-of-the-westminster-assembly-of-divines/) · [Westminster College · 1646](https://www.westminster.cam.ac.uk/library-archives-history/archives-collections/westminster-confession-of-faith)
 
-**1646 CE · Outside this list** · Tobit, Judith, Wisdom, Sirach, Baruch, 1 Maccabees, 2 Maccabees
+**1646 AD · Outside this list** · Tobit, Judith, Wisdom, Sirach, Baruch, 1 Maccabees, 2 Maccabees
 
 This work is absent from the Westminster Confession’s list. The next paragraph excludes the Apocrypha as a group without naming each title.
 
@@ -915,23 +915,23 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
 **[Qafzeh burials](https://babel.tokens4humanity.com/bible/religions/qafzeh)** · c. 100,000 years ago · [Smithsonian Human Origins · Qafzeh](https://humanorigins.si.edu/evidence/behavior/burial/qafzeh-oldest-intentional-burial) · [Smithsonian Human Origins · Burial](https://humanorigins.si.edu/evidence/behavior/burial)
 
-**[Göbekli Tepe](https://babel.tokens4humanity.com/bible/religions/gobekli-tepe)** · 9600–8200 BCE · [UNESCO · Göbekli Tepe](https://whc.unesco.org/en/list/1572/) · [UNESCO · Dating the enclosures](https://www.unesco.org/en/articles/four-sites-added-unescos-world-heritage-list-0)
+**[Göbekli Tepe](https://babel.tokens4humanity.com/bible/religions/gobekli-tepe)** · 9600–8200 BC · [UNESCO · Göbekli Tepe](https://whc.unesco.org/en/list/1572/) · [UNESCO · Dating the enclosures](https://www.unesco.org/en/articles/four-sites-added-unescos-world-heritage-list-0)
 
 **[Budj Bim](https://babel.tokens4humanity.com/bible/religions/budj-bim)** · At least 6,600 years ago · [UNESCO · Budj Bim Cultural Landscape](https://whc.unesco.org/en/list/1577/)
 
   - 2010 · Water returns to Tae Rak · [UNESCO · Budj Bim Cultural Landscape](https://whc.unesco.org/en/list/1577/)
 
-**[Chavín de Huántar](https://babel.tokens4humanity.com/bible/religions/chavin)** · 1500–500 BCE · [UNESCO · Chavin (Archaeological Site)](https://whc.unesco.org/pg.cfm?cid=31&id_site=330) · [UNESCO · Chavín archaeological site](https://whc.unesco.org/en/list/330)
+**[Chavín de Huántar](https://babel.tokens4humanity.com/bible/religions/chavin)** · 1500–500 BC · [UNESCO · Chavin (Archaeological Site)](https://whc.unesco.org/pg.cfm?cid=31&id_site=330) · [UNESCO · Chavín archaeological site](https://whc.unesco.org/en/list/330)
 
-**[Greek worship](https://babel.tokens4humanity.com/bible/religions/greek-rites)** · 8th century BCE · [The Met · Greek Gods and Religious Practices](https://www.metmuseum.org/essays/greek-gods-and-religious-practices)
+**[Greek worship](https://babel.tokens4humanity.com/bible/religions/greek-rites)** · 8th century BC · [The Met · Greek Gods and Religious Practices](https://www.metmuseum.org/essays/greek-gods-and-religious-practices)
 
-  - 447–432 BCE · The Parthenon · [The Met · The Art of Ancient Greece, Parthenon](https://www.metmuseum.org/de/-/media/files/learn/for-educators/publications-for-educators/greek.pdf#page=44)
+  - 447–432 BC · The Parthenon · [The Met · The Art of Ancient Greece, Parthenon](https://www.metmuseum.org/de/-/media/files/learn/for-educators/publications-for-educators/greek.pdf#page=44)
 
-**[Capitoline worship](https://babel.tokens4humanity.com/bible/religions/rome-temple)** · Traditionally 509 BCE · [Smarthistory · Temple of Jupiter Optimus Maximus](https://smarthistory.org/jupiter-optimus/)
+**[Capitoline worship](https://babel.tokens4humanity.com/bible/religions/rome-temple)** · Traditionally 509 BC · [Smarthistory · Temple of Jupiter Optimus Maximus](https://smarthistory.org/jupiter-optimus/)
 
-  - 83–60s BCE · Rededication in Rome · [Smarthistory · Temple of Jupiter Optimus Maximus](https://smarthistory.org/jupiter-optimus/)
+  - 83–60s BC · Rededication in Rome · [Smarthistory · Temple of Jupiter Optimus Maximus](https://smarthistory.org/jupiter-optimus/)
 
-  - 80 CE · Fire on the Capitoline · [Smarthistory · Temple of Jupiter Optimus Maximus](https://smarthistory.org/jupiter-optimus/)
+  - 80 AD · Fire on the Capitoline · [Smarthistory · Temple of Jupiter Optimus Maximus](https://smarthistory.org/jupiter-optimus/)
 
 **[Maya sacred calendar](https://babel.tokens4humanity.com/bible/religions/maya-calendar)** · Over 2,000 years ago · [Smithsonian NMAI · Maya Skies](https://americanindian.si.edu/nk360/informational/maya-skies) · [Smithsonian NMAI · The Calendar System](https://maya.nmai.si.edu/calendar/calendar-system)
 
@@ -979,45 +979,45 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
 ### [Western Asia and Egypt](data/lineages-west.json)
 
-**[Mesopotamian temples](https://babel.tokens4humanity.com/bible/religions/mesopotamia)** · Late 4th millennium BCE · [Smarthistory · White Temple and ziggurat, Uruk](https://smarthistory.org/white-temple-and-ziggurat-uruk/) · [The Metropolitan Museum of Art · Mesopotamian Deities](https://www.metmuseum.org/essays/mesopotamian-deities) · [Smarthistory · Ziggurat of Ur](https://smarthistory.org/ziggurat-of-ur/)
+**[Mesopotamian temples](https://babel.tokens4humanity.com/bible/religions/mesopotamia)** · Late 4th millennium BC · [Smarthistory · White Temple and ziggurat, Uruk](https://smarthistory.org/white-temple-and-ziggurat-uruk/) · [The Metropolitan Museum of Art · Mesopotamian Deities](https://www.metmuseum.org/essays/mesopotamian-deities) · [Smarthistory · Ziggurat of Ur](https://smarthistory.org/ziggurat-of-ur/)
 
-  - 3rd millennium BCE · City gods · [The Metropolitan Museum of Art · Mesopotamian Deities](https://www.metmuseum.org/essays/mesopotamian-deities)
+  - 3rd millennium BC · City gods · [The Metropolitan Museum of Art · Mesopotamian Deities](https://www.metmuseum.org/essays/mesopotamian-deities)
 
-  - c. 2100 BCE · Ziggurat of Ur · [Smarthistory · Ziggurat of Ur](https://smarthistory.org/ziggurat-of-ur/)
+  - c. 2100 BC · Ziggurat of Ur · [Smarthistory · Ziggurat of Ur](https://smarthistory.org/ziggurat-of-ur/)
 
-**[Ancient Egyptian religion](https://babel.tokens4humanity.com/bible/religions/egypt)** · c. 24th century BCE · [Egyptian Ministry of Tourism and Antiquities · Pyramid of Unas](https://egymonuments.gov.eg/monuments/pyramid-of-unas/) · [University College London · King Unas](https://www.ucl.ac.uk/museums-static/digitalegypt/chronology/kingunas.html) · [University College London · King Khufu](https://www.ucl.ac.uk/museums-static/digitalegypt/chronology/kingkheops.html) · [University College London · Book of the Dead, chapter 131](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/bd131.html)
+**[Ancient Egyptian religion](https://babel.tokens4humanity.com/bible/religions/egypt)** · c. 24th century BC · [Egyptian Ministry of Tourism and Antiquities · Pyramid of Unas](https://egymonuments.gov.eg/monuments/pyramid-of-unas/) · [University College London · King Unas](https://www.ucl.ac.uk/museums-static/digitalegypt/chronology/kingunas.html) · [University College London · King Khufu](https://www.ucl.ac.uk/museums-static/digitalegypt/chronology/kingkheops.html) · [University College London · Book of the Dead, chapter 131](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/bd131.html)
 
-  - c. 2025–1700 BCE · Coffin Texts · [University College London · Coffin Texts](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/coffin.html)
+  - c. 2025–1700 BC · Coffin Texts · [University College London · Coffin Texts](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/coffin.html)
 
-  - New Kingdom, c. 1550–1069 BCE · Book of the Dead · [University College London · Book of the Dead, chapter 131](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/bd131.html)
+  - New Kingdom, c. 1550–1069 BC · Book of the Dead · [University College London · Book of the Dead, chapter 131](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/bd131.html)
 
-**[Akhenaten and the Aten](https://babel.tokens4humanity.com/bible/religions/aten)** · c. 1353–1336 BCE · [The Metropolitan Museum of Art · Tutankhamun’s World](https://www.metmuseum.org/perspectives/tutankhamuns-world) · [The Met Bulletin · The Amarna Period](https://resources.metmuseum.org/resources/metpublications/pdf/Ancient_Art_The_Metropolitan_Museum_of_Art_Bulletin_v_49_no_4_Spring_1992.pdf#page=27) · [The Met · Relief with the rays of Aten](https://www.metmuseum.org/art/collection/search/544933)
+**[Akhenaten and the Aten](https://babel.tokens4humanity.com/bible/religions/aten)** · c. 1353–1336 BC · [The Metropolitan Museum of Art · Tutankhamun’s World](https://www.metmuseum.org/perspectives/tutankhamuns-world) · [The Met Bulletin · The Amarna Period](https://resources.metmuseum.org/resources/metpublications/pdf/Ancient_Art_The_Metropolitan_Museum_of_Art_Bulletin_v_49_no_4_Spring_1992.pdf#page=27) · [The Met · Relief with the rays of Aten](https://www.metmuseum.org/art/collection/search/544933)
 
-  - c. 1336–1327 BCE · Tutankhamun’s court · [The Metropolitan Museum of Art · Tutankhamun’s World](https://www.metmuseum.org/pt/perspectives/tutankhamuns-world)
+  - c. 1336–1327 BC · Tutankhamun’s court · [The Metropolitan Museum of Art · Tutankhamun’s World](https://www.metmuseum.org/pt/perspectives/tutankhamuns-world)
 
-**[Marduk in Babylon](https://babel.tokens4humanity.com/bible/religions/babylon)** · Late 2nd millennium BCE · [The Metropolitan Museum of Art · Mesopotamian Deities](https://www.metmuseum.org/essays/mesopotamian-deities) · [ORACC · Nebuchadnezzar II, Ištar Gate inscription Q005475](https://oracc.museum.upenn.edu/ribo/babylon7/Q005475) · [Berlin State Museums · Ancient Near Eastern Cultures](https://www.smb.museum/en/museums-institutions/pergamonmuseum/exhibitions/detail/ancient-near-eastern-cultures/)
+**[Marduk in Babylon](https://babel.tokens4humanity.com/bible/religions/babylon)** · Late 2nd millennium BC · [The Metropolitan Museum of Art · Mesopotamian Deities](https://www.metmuseum.org/essays/mesopotamian-deities) · [ORACC · Nebuchadnezzar II, Ištar Gate inscription Q005475](https://oracc.museum.upenn.edu/ribo/babylon7/Q005475) · [Berlin State Museums · Ancient Near Eastern Cultures](https://www.smb.museum/en/museums-institutions/pergamonmuseum/exhibitions/detail/ancient-near-eastern-cultures/)
 
-  - 6th century BCE · Ishtar Gate · [ORACC · Nebuchadnezzar II, Ištar Gate inscription Q005475](https://oracc.museum.upenn.edu/ribo/babylon7/Q005475) · [Berlin State Museums · Ancient Near Eastern Cultures](https://www.smb.museum/en/museums-institutions/pergamonmuseum/exhibitions/detail/ancient-near-eastern-cultures/)
+  - 6th century BC · Ishtar Gate · [ORACC · Nebuchadnezzar II, Ištar Gate inscription Q005475](https://oracc.museum.upenn.edu/ribo/babylon7/Q005475) · [Berlin State Museums · Ancient Near Eastern Cultures](https://www.smb.museum/en/museums-institutions/pergamonmuseum/exhibitions/detail/ancient-near-eastern-cultures/)
 
-**[Zoroastrianism](https://babel.tokens4humanity.com/bible/religions/zoroastrianism)** · Disputed, often c. 1000 BCE · [Encyclopaedia Iranica · Zoroaster, general survey](https://www.iranicaonline.org/articles/zoroaster-ii-general-survey/) · [Encyclopaedia Iranica · Goštāsp, competing chronologies](https://www.iranicaonline.org/articles/gostasp/) · [Encyclopaedia Iranica · Gathas](https://www.iranicaonline.org/articles/gathas/) · [Encyclopaedia Iranica · Yasna](https://www.iranicaonline.org/articles/yasna/)
+**[Zoroastrianism](https://babel.tokens4humanity.com/bible/religions/zoroastrianism)** · Disputed, often c. 1000 BC · [Encyclopaedia Iranica · Zoroaster, general survey](https://www.iranicaonline.org/articles/zoroaster-ii-general-survey/) · [Encyclopaedia Iranica · Goštāsp, competing chronologies](https://www.iranicaonline.org/articles/gostasp/) · [Encyclopaedia Iranica · Gathas](https://www.iranicaonline.org/articles/gathas/) · [Encyclopaedia Iranica · Yasna](https://www.iranicaonline.org/articles/yasna/)
 
-  - Probably 6th century CE · Writing the Avesta · [Encyclopaedia Iranica · Pre-Islamic Persian literature](https://www.iranicaonline.org/articles/iran-viii1-persian-literature-pre-islamic/)
+  - Probably 6th century AD · Writing the Avesta · [Encyclopaedia Iranica · Pre-Islamic Persian literature](https://www.iranicaonline.org/articles/iran-viii1-persian-literature-pre-islamic/)
 
-**[Israelite religion](https://babel.tokens4humanity.com/bible/religions/israelite)** · Early 1st millennium BCE · [Harvard Divinity School · Judaism, pp. 4–9](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8) · [University of Michigan · Ketef Hinnom Amulet](https://image-database.nes.lsa.umich.edu/items/show/96) · [My Jewish Learning · Blessing the Children](https://www.myjewishlearning.com/article/blessing-the-children/)
+**[Israelite religion](https://babel.tokens4humanity.com/bible/religions/israelite)** · Early 1st millennium BC · [Harvard Divinity School · Judaism, pp. 4–9](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8) · [University of Michigan · Ketef Hinnom Amulet](https://image-database.nes.lsa.umich.edu/items/show/96) · [My Jewish Learning · Blessing the Children](https://www.myjewishlearning.com/article/blessing-the-children/)
 
-  - 722 BCE · Fall of the northern kingdom · [Harvard Divinity School · Judaism, pp. 4–9](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8)
+  - 722 BC · Fall of the northern kingdom · [Harvard Divinity School · Judaism, pp. 4–9](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8)
 
-  - c. 600 BCE · Ketef Hinnom · [University of Michigan · Ketef Hinnom Amulet](https://image-database.nes.lsa.umich.edu/items/show/96)
+  - c. 600 BC · Ketef Hinnom · [University of Michigan · Ketef Hinnom Amulet](https://image-database.nes.lsa.umich.edu/items/show/96)
 
-**[Judaism and the exile](https://babel.tokens4humanity.com/bible/religions/judaism)** · 586 BCE and after · [Harvard Divinity School · Judaism, pp. 4–9](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8) · [My Jewish Learning · Tisha B’Av](https://www.myjewishlearning.com/article/tisha-bav-101/)
+**[Judaism and the exile](https://babel.tokens4humanity.com/bible/religions/judaism)** · 586 BC and after · [Harvard Divinity School · Judaism, pp. 4–9](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8) · [My Jewish Learning · Tisha B’Av](https://www.myjewishlearning.com/article/tisha-bav-101/)
 
-  - c. 515 BCE · The Second Temple · [Harvard Divinity School · Judaism, pp. 4–9](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8)
+  - c. 515 BC · The Second Temple · [Harvard Divinity School · Judaism, pp. 4–9](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8)
 
-  - 70 CE · Loss of the rebuilt sanctuary · [Harvard Divinity School · Judaism, pp. 4–9](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8) · [My Jewish Learning · Tisha B’Av](https://www.myjewishlearning.com/article/tisha-bav-101/)
+  - 70 AD · Loss of the rebuilt sanctuary · [Harvard Divinity School · Judaism, pp. 4–9](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8) · [My Jewish Learning · Tisha B’Av](https://www.myjewishlearning.com/article/tisha-bav-101/)
 
-  - c. 200 CE · The Mishnah · [Harvard Divinity School · Judaism, pp. 4–9](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8) · [My Jewish Learning · What Is the Mishnah?](https://www.myjewishlearning.com/article/mishnah/) · [Harvard Pluralism Project · Rabbinic Text](https://pluralism.org/rabbinic-text)
+  - c. 200 AD · The Mishnah · [Harvard Divinity School · Judaism, pp. 4–9](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8) · [My Jewish Learning · What Is the Mishnah?](https://www.myjewishlearning.com/article/mishnah/) · [Harvard Pluralism Project · Rabbinic Text](https://pluralism.org/rabbinic-text)
 
-  - c. 500 CE · Babylonian Talmud · [UCLA Law Library · Basic Sources of Jewish Law](https://libguides.law.ucla.edu/jewishlaw/primary) · [Harvard Pluralism Project · Rabbinic Text](https://pluralism.org/rabbinic-text)
+  - c. 500 AD · Babylonian Talmud · [UCLA Law Library · Basic Sources of Jewish Law](https://libguides.law.ucla.edu/jewishlaw/primary) · [Harvard Pluralism Project · Rabbinic Text](https://pluralism.org/rabbinic-text)
 
   - 9th century · Order of prayers · [My Jewish Learning · Shabbat and holiday liturgy](https://www.myjewishlearning.com/article/siddur-contents-shabbat-holiday-liturgy/)
 
@@ -1025,15 +1025,15 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 1488 · Printing in Italy · [Library of Congress · The Preservation of Hebrew Books by Christians](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/71/54/53/2020715453/2020715453.pdf#page=221)
 
-**[Second Temple Judaism](https://babel.tokens4humanity.com/bible/religions/second-temple)** · c. 515 BCE–70 CE · [Harvard Divinity School · Judaism, pp. 4–9](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8) · [Israel Museum · The Faces behind the Scrolls](https://www.imj.org.il/en/exhibitions/faces-behind-scrolls-0)
+**[Second Temple Judaism](https://babel.tokens4humanity.com/bible/religions/second-temple)** · c. 515 BC–70 AD · [Harvard Divinity School · Judaism, pp. 4–9](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8) · [Israel Museum · The Faces behind the Scrolls](https://www.imj.org.il/en/exhibitions/faces-behind-scrolls-0)
 
-  - 70 CE · Destruction of the Temple · [Harvard Divinity School · Judaism, pp. 4–9](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8)
+  - 70 AD · Destruction of the Temple · [Harvard Divinity School · Judaism, pp. 4–9](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8)
 
   - 1947 · Qumran caves · [Israel Museum · The Faces behind the Scrolls](https://www.imj.org.il/en/exhibitions/faces-behind-scrolls-0)
 
-**[Rabbinic Judaism](https://babel.tokens4humanity.com/bible/religions/rabbinic)** · c. 200 CE · [Harvard Divinity School · Judaism, pp. 4–9](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8) · [My Jewish Learning · What Is the Mishnah?](https://www.myjewishlearning.com/article/mishnah/) · [Harvard Pluralism Project · Rabbinic Text](https://pluralism.org/rabbinic-text)
+**[Rabbinic Judaism](https://babel.tokens4humanity.com/bible/religions/rabbinic)** · c. 200 AD · [Harvard Divinity School · Judaism, pp. 4–9](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8) · [My Jewish Learning · What Is the Mishnah?](https://www.myjewishlearning.com/article/mishnah/) · [Harvard Pluralism Project · Rabbinic Text](https://pluralism.org/rabbinic-text)
 
-  - c. 500 CE · Babylonian Talmud · [UCLA Law Library · Basic Sources of Jewish Law](https://libguides.law.ucla.edu/jewishlaw/primary) · [Harvard Pluralism Project · Rabbinic Text](https://pluralism.org/rabbinic-text)
+  - c. 500 AD · Babylonian Talmud · [UCLA Law Library · Basic Sources of Jewish Law](https://libguides.law.ucla.edu/jewishlaw/primary) · [Harvard Pluralism Project · Rabbinic Text](https://pluralism.org/rabbinic-text)
 
   - 9th century · Order of prayers · [My Jewish Learning · Shabbat and holiday liturgy](https://www.myjewishlearning.com/article/siddur-contents-shabbat-holiday-liturgy/)
 
@@ -1041,7 +1041,7 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 1488 · Printing in Italy · [Library of Congress · The Preservation of Hebrew Books by Christians](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/71/54/53/2020715453/2020715453.pdf#page=221)
 
-**[Manichaeism](https://babel.tokens4humanity.com/bible/religions/manichaeism)** · c. 240 CE · [Encyclopaedia Iranica · Manicheism](https://www.iranicaonline.org/articles/iran-ix1-religions-in-iran/iran-ix12-manicheism/) · [Encyclopaedia Iranica · Manichean Script](https://www.iranicaonline.org/articles/manichean-script/)
+**[Manichaeism](https://babel.tokens4humanity.com/bible/religions/manichaeism)** · c. 240 AD · [Encyclopaedia Iranica · Manicheism](https://www.iranicaonline.org/articles/iran-ix1-religions-in-iran/iran-ix12-manicheism/) · [Encyclopaedia Iranica · Manichean Script](https://www.iranicaonline.org/articles/manichean-script/)
 
   - c. 274–277 · Mani’s death · [Encyclopaedia Iranica · Manicheism](https://www.iranicaonline.org/articles/iran-ix1-religions-in-iran/iran-ix12-manicheism/)
 
@@ -1149,27 +1149,9 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
 ### [Christianity and related movements](data/lineages-christian.json)
 
-**[Followers of Jesus](https://babel.tokens4humanity.com/bible/religions/christianity)** · c. 30 CE · [Harvard Pluralism Project · Life and Teachings of Jesus](https://pluralism.org/life-and-teachings-of-jesus) · [Harvard Pluralism Project · Birth of the Church](https://pluralism.org/birth-of-the-church)
+**[Followers of Jesus](https://babel.tokens4humanity.com/bible/religions/christianity)** · c. 30 AD · [Harvard Pluralism Project · Life and Teachings of Jesus](https://pluralism.org/life-and-teachings-of-jesus) · [Harvard Pluralism Project · Birth of the Church](https://pluralism.org/birth-of-the-church)
 
-  - c. 50 CE · Gentile converts · [Harvard Pluralism Project · Birth of the Church](https://pluralism.org/birth-of-the-church)
-
-  - Early 2nd century · Bishops and the Eucharist · [Benedict XVI · Ignatius of Antioch, 14 March 2007](https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070314.html) · [Ignatius of Antioch · Letter to the Smyrnaeans, §8](https://www.newadvent.org/fathers/0109.htm)
-
-  - 313 · Religious toleration · [Harvard Pluralism Project · Christianity timeline](https://pluralism.org/christianity)
-
-  - 325 · Council of Nicaea · [International Theological Commission · Nicaea and Constantinople](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20250403_comunicato-1700-nicea_en.html) · [Catechism of the Catholic Church · §242](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_2_the_father.html)
-
-  - 381 · Constantinople · [International Theological Commission · Nicaea and Constantinople](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20250403_comunicato-1700-nicea_en.html)
-
-  - 1054 · Rome and Constantinople · [Paul VI and Athenagoras · Common Declaration, 7 December 1965](https://www.vatican.va/content/paul-vi/en/speeches/1965/documents/hf_p-vi_spe_19651207_common-declaration.html)
-
-  - 1450s · Printed Bibles · [Harvard Pluralism Project · Christianity timeline](https://pluralism.org/christianity)
-
-  - 1517 · Indulgences challenged · [Musée protestant · Martin Luther and the Diet of Speyer](https://museeprotestant.org/en/notice/martin-luther-1483-1546/) · [Harvard Pluralism Project · Christianity timeline](https://pluralism.org/christianity)
-
-  - 1948 · World Council of Churches · [World Council of Churches · First Assembly, Amsterdam](https://www.oikoumene.org/about-the-wcc/organizational-structure/assembly)
-
-**[Early Christian networks](https://babel.tokens4humanity.com/bible/religions/early-churches)** · c. 50 CE · [Harvard Pluralism Project · Birth of the Church](https://pluralism.org/birth-of-the-church) · [Catholic–Oriental Orthodox dialogue · The Exercise of Communion, §§10–14](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-orientali/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/the-exercise-of-communion-in-the-life-of-the-early-church-and-its-implications-for-our-search-for-communion-today.html) · [USCCB · Introduction to Romans](https://bible.usccb.org/bible/romans/0)
+  - c. 50 AD · Gentile converts · [Harvard Pluralism Project · Birth of the Church](https://pluralism.org/birth-of-the-church)
 
   - Early 2nd century · Bishops and the Eucharist · [Benedict XVI · Ignatius of Antioch, 14 March 2007](https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070314.html) · [Ignatius of Antioch · Letter to the Smyrnaeans, §8](https://www.newadvent.org/fathers/0109.htm)
 
@@ -1187,9 +1169,27 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 1948 · World Council of Churches · [World Council of Churches · First Assembly, Amsterdam](https://www.oikoumene.org/about-the-wcc/organizational-structure/assembly)
 
-**[Rome and Catholicism](https://babel.tokens4humanity.com/bible/religions/catholic)** · 56–58 CE · [USCCB · Introduction to Romans](https://bible.usccb.org/bible/romans/0) · [USCCB · Equal dignity of Eastern Catholic Churches](https://www.usccb.org/news/2026/pope-stresses-equal-dignity-eastern-catholic-churches) · [Vatican II · Orientalium Ecclesiarum, §§2–6](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html)
+**[Early Christian networks](https://babel.tokens4humanity.com/bible/religions/early-churches)** · c. 50 AD · [Harvard Pluralism Project · Birth of the Church](https://pluralism.org/birth-of-the-church) · [Catholic–Oriental Orthodox dialogue · The Exercise of Communion, §§10–14](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-orientali/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/the-exercise-of-communion-in-the-life-of-the-early-church-and-its-implications-for-our-search-for-communion-today.html) · [USCCB · Introduction to Romans](https://bible.usccb.org/bible/romans/0)
 
-  - c. 96 CE · Rome writes to Corinth · [Catholic–Oriental Orthodox dialogue · The Exercise of Communion, §§10–14](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-orientali/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/the-exercise-of-communion-in-the-life-of-the-early-church-and-its-implications-for-our-search-for-communion-today.html) · [Benedict XVI · Clement of Rome, 7 March 2007](https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070307.html)
+  - Early 2nd century · Bishops and the Eucharist · [Benedict XVI · Ignatius of Antioch, 14 March 2007](https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070314.html) · [Ignatius of Antioch · Letter to the Smyrnaeans, §8](https://www.newadvent.org/fathers/0109.htm)
+
+  - 313 · Religious toleration · [Harvard Pluralism Project · Christianity timeline](https://pluralism.org/christianity)
+
+  - 325 · Council of Nicaea · [International Theological Commission · Nicaea and Constantinople](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20250403_comunicato-1700-nicea_en.html) · [Catechism of the Catholic Church · §242](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_2_the_father.html)
+
+  - 381 · Constantinople · [International Theological Commission · Nicaea and Constantinople](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20250403_comunicato-1700-nicea_en.html)
+
+  - 1054 · Rome and Constantinople · [Paul VI and Athenagoras · Common Declaration, 7 December 1965](https://www.vatican.va/content/paul-vi/en/speeches/1965/documents/hf_p-vi_spe_19651207_common-declaration.html)
+
+  - 1450s · Printed Bibles · [Harvard Pluralism Project · Christianity timeline](https://pluralism.org/christianity)
+
+  - 1517 · Indulgences challenged · [Musée protestant · Martin Luther and the Diet of Speyer](https://museeprotestant.org/en/notice/martin-luther-1483-1546/) · [Harvard Pluralism Project · Christianity timeline](https://pluralism.org/christianity)
+
+  - 1948 · World Council of Churches · [World Council of Churches · First Assembly, Amsterdam](https://www.oikoumene.org/about-the-wcc/organizational-structure/assembly)
+
+**[Rome and Catholicism](https://babel.tokens4humanity.com/bible/religions/catholic)** · 56–58 AD · [USCCB · Introduction to Romans](https://bible.usccb.org/bible/romans/0) · [USCCB · Equal dignity of Eastern Catholic Churches](https://www.usccb.org/news/2026/pope-stresses-equal-dignity-eastern-catholic-churches) · [Vatican II · Orientalium Ecclesiarum, §§2–6](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html)
+
+  - c. 96 AD · Rome writes to Corinth · [Catholic–Oriental Orthodox dialogue · The Exercise of Communion, §§10–14](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-orientali/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/the-exercise-of-communion-in-the-life-of-the-early-church-and-its-implications-for-our-search-for-communion-today.html) · [Benedict XVI · Clement of Rome, 7 March 2007](https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070307.html)
 
   - 313 · Religious toleration · [Harvard Pluralism Project · Christianity timeline](https://pluralism.org/christianity)
 
@@ -1409,33 +1409,33 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
 ### [South, East and Southeast Asia](data/lineages-asia.json)
 
-**[Vedic hymns](https://babel.tokens4humanity.com/bible/religions/vedic)** · c. 1400–900 BCE · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism) · [Harvard Pluralism Project · The Textures of Tradition](https://pluralism.org/the-textures-of-tradition) · [UNESCO · Rigveda manuscripts in Pune](https://media.unesco.org/sites/default/files/webform/mow001/india_rigveda.pdf) · [UNESCO · Tradition of Vedic chanting](https://ich.unesco.org/en/RL/tradition-of-vedic-chanting-00062)
+**[Vedic hymns](https://babel.tokens4humanity.com/bible/religions/vedic)** · c. 1400–900 BC · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism) · [Harvard Pluralism Project · The Textures of Tradition](https://pluralism.org/the-textures-of-tradition) · [UNESCO · Rigveda manuscripts in Pune](https://media.unesco.org/sites/default/files/webform/mow001/india_rigveda.pdf) · [UNESCO · Tradition of Vedic chanting](https://ich.unesco.org/en/RL/tradition-of-vedic-chanting-00062)
 
-  - c. 1000–600 BCE · Early Upanishads · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism)
+  - c. 1000–600 BC · Early Upanishads · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism)
 
   - 1464 · Rig Veda manuscript · [UNESCO · Rigveda manuscripts in Pune](https://media.unesco.org/sites/default/files/webform/mow001/india_rigveda.pdf)
 
   - 2008 · Heritage recognition · [UNESCO · Tradition of Vedic chanting](https://ich.unesco.org/en/RL/tradition-of-vedic-chanting-00062)
 
-**[Shang divination](https://babel.tokens4humanity.com/bible/religions/shang)** · c. 1300–1050 BCE · [Smithsonian National Museum of Asian Art · Inscribed tortoiseshell S2012.9.445](https://asia.si.edu/wp-content/uploads/2020/06/O2-S2012.9.445-Inscribed-tortoiseshell-FA.pdf) · [Smithsonian National Museum of Asian Art · Shang dynasty](https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/explore-by-dynasty/shang-dynasty-2/)
+**[Shang divination](https://babel.tokens4humanity.com/bible/religions/shang)** · c. 1300–1050 BC · [Smithsonian National Museum of Asian Art · Inscribed tortoiseshell S2012.9.445](https://asia.si.edu/wp-content/uploads/2020/06/O2-S2012.9.445-Inscribed-tortoiseshell-FA.pdf) · [Smithsonian National Museum of Asian Art · Shang dynasty](https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/explore-by-dynasty/shang-dynasty-2/)
 
   - 1928 · Excavations at Anyang · [Academia Sinica · Yinxu excavations and the inscribed deer skull](https://museum.sinica.edu.tw/en/exhibitions/205/)
 
   - 2017 · Inscription archive · [UNESCO · Chinese Oracle-Bone Inscriptions](https://www.unesco.org/en/memory-world/chinese-oracle-bone-inscriptions)
 
-**[Jainism](https://babel.tokens4humanity.com/bible/religions/jainism)** · 6th c. BCE · tradition · [Harvard Pluralism Project · Tirthankaras](https://pluralism.org/tirthankaras-%E2%80%9Cford-makers%E2%80%9D) · [Harvard Pluralism Project · Jain Renouncers](https://pluralism.org/jain-renouncers-sky-clad-and-white-clad) · [Stanford Encyclopedia of Philosophy · Jaina Philosophy](https://plato.stanford.edu/entries/jaina-philosophy/) · [Harvard Pluralism Project · Ahimsa in Daily Life](https://pluralism.org/ahimsa-in-daily-life)
+**[Jainism](https://babel.tokens4humanity.com/bible/religions/jainism)** · 6th c. BC · tradition · [Harvard Pluralism Project · Tirthankaras](https://pluralism.org/tirthankaras-%E2%80%9Cford-makers%E2%80%9D) · [Harvard Pluralism Project · Jain Renouncers](https://pluralism.org/jain-renouncers-sky-clad-and-white-clad) · [Stanford Encyclopedia of Philosophy · Jaina Philosophy](https://plato.stanford.edu/entries/jaina-philosophy/) · [Harvard Pluralism Project · Ahimsa in Daily Life](https://pluralism.org/ahimsa-in-daily-life)
 
-  - From 4th c. BCE · Monastic traditions · [Harvard Pluralism Project · Jain Renouncers](https://pluralism.org/jain-renouncers-sky-clad-and-white-clad)
+  - From 4th c. BC · Monastic traditions · [Harvard Pluralism Project · Jain Renouncers](https://pluralism.org/jain-renouncers-sky-clad-and-white-clad)
 
-  - 5th c. CE · Council of Valabhi · [Jainpedia · Śvetāmbara canon](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/)
+  - 5th c. AD · Council of Valabhi · [Jainpedia · Śvetāmbara canon](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/)
 
   - 1981 · North American federation · [JAINA · Federation of Jain Associations in North America](https://www.jaina.org/)
 
-**[Hindu traditions](https://babel.tokens4humanity.com/bible/religions/hinduism)** · 500 BCE–500 CE · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism) · [Harvard Pluralism Project · The Textures of Tradition](https://pluralism.org/the-textures-of-tradition) · [Harvard Pluralism Project · Hinduism overview](https://pluralism.org/hinduism-0) · [Harvard Pluralism Project · Home Altar](https://pluralism.org/home-altar)
+**[Hindu traditions](https://babel.tokens4humanity.com/bible/religions/hinduism)** · 500 BC–500 AD · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism) · [Harvard Pluralism Project · The Textures of Tradition](https://pluralism.org/the-textures-of-tradition) · [Harvard Pluralism Project · Hinduism overview](https://pluralism.org/hinduism-0) · [Harvard Pluralism Project · Home Altar](https://pluralism.org/home-altar)
 
-  - 3rd–1st c. BCE · Early temples · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism)
+  - 3rd–1st c. BC · Early temples · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism)
 
-  - c. 200 BCE–100 CE · Bhagavad Gita · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism)
+  - c. 200 BC–100 AD · Bhagavad Gita · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism)
 
   - 2nd–6th c. · Southeast Asia · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism)
 
@@ -1443,51 +1443,51 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 1893 · Chicago parliament · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism)
 
-**[Confucian traditions](https://babel.tokens4humanity.com/bible/religions/confucianism)** · 6th–5th c. BCE · [Stanford Encyclopedia of Philosophy · Confucius](https://plato.stanford.edu/entries/confucius/index.html) · [Stanford Encyclopedia of Philosophy · Chinese Ethics](https://plato.stanford.edu/entries/ethics-chinese/) · [UNESCO · Royal ancestral ritual in the Jongmyo shrine](https://ich.unesco.org/en/RL/royal-ancestral-ritual-in-the-jongmyo-shrine-and-its-music-00016?RL=00016)
+**[Confucian traditions](https://babel.tokens4humanity.com/bible/religions/confucianism)** · 6th–5th c. BC · [Stanford Encyclopedia of Philosophy · Confucius](https://plato.stanford.edu/entries/confucius/index.html) · [Stanford Encyclopedia of Philosophy · Chinese Ethics](https://plato.stanford.edu/entries/ethics-chinese/) · [UNESCO · Royal ancestral ritual in the Jongmyo shrine](https://ich.unesco.org/en/RL/royal-ancestral-ritual-in-the-jongmyo-shrine-and-its-music-00016?RL=00016)
 
-  - 478 BCE · Temple at Qufu · [UNESCO · Temple of Confucius at Qufu](https://whc.unesco.org/en/list/704)
+  - 478 BC · Temple at Qufu · [UNESCO · Temple of Confucius at Qufu](https://whc.unesco.org/en/list/704)
 
-  - 136 BCE · Imperial education · [Columbia University · Confucianism](https://afe.easia.columbia.edu/cosmos/ort/confucianism.htm)
+  - 136 BC · Imperial education · [Columbia University · Confucianism](https://afe.easia.columbia.edu/cosmos/ort/confucianism.htm)
 
   - 12th c. · The Four Books · [Stanford Encyclopedia of Philosophy · Song-Ming Confucianism](https://plato.stanford.edu/entries/song-ming-confucianism/) · [Stanford Encyclopedia of Philosophy · Zhu Xi](https://plato.stanford.edu/entries/zhu-xi/)
 
   - 2008 · Ritual in Korea · [UNESCO · Royal ancestral ritual in the Jongmyo shrine](https://ich.unesco.org/en/RL/royal-ancestral-ritual-in-the-jongmyo-shrine-and-its-music-00016?RL=00016)
 
-**[Buddhism](https://babel.tokens4humanity.com/bible/religions/buddhism)** · 5th c. BCE · [Harvard Pluralism Project · The Path of Awakening](https://pluralism.org/the-path-of-awakening) · [Stanford Encyclopedia of Philosophy · Buddha](https://plato.stanford.edu/entries/buddha/) · [United Nations · Vesak Day](https://www.un.org/en/observances/vesak-day)
+**[Buddhism](https://babel.tokens4humanity.com/bible/religions/buddhism)** · 5th c. BC · [Harvard Pluralism Project · The Path of Awakening](https://pluralism.org/the-path-of-awakening) · [Stanford Encyclopedia of Philosophy · Buddha](https://plato.stanford.edu/entries/buddha/) · [United Nations · Vesak Day](https://www.un.org/en/observances/vesak-day)
 
   - After the Buddha’s death · First council · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism)
 
-  - 3rd c. BCE · Ashoka’s patronage · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism) · [Harvard Pluralism Project · The Expansion of Buddhism](https://pluralism.org/the-expansion-of-buddhism)
+  - 3rd c. BC · Ashoka’s patronage · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism) · [Harvard Pluralism Project · The Expansion of Buddhism](https://pluralism.org/the-expansion-of-buddhism)
 
   - 1893 · Chicago parliament · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism)
 
   - 1999 · Vesak · [United Nations · Vesak Day](https://www.un.org/en/observances/vesak-day)
 
-**[Digambara and Shvetambara](https://babel.tokens4humanity.com/bible/religions/jain-orders)** · From 4th c. BCE · [Harvard Pluralism Project · Jain Renouncers](https://pluralism.org/jain-renouncers-sky-clad-and-white-clad)
+**[Digambara and Shvetambara](https://babel.tokens4humanity.com/bible/religions/jain-orders)** · From 4th c. BC · [Harvard Pluralism Project · Jain Renouncers](https://pluralism.org/jain-renouncers-sky-clad-and-white-clad)
 
-  - 5th c. CE · Shvetambara scriptures · [Jainpedia · Śvetāmbara canon](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/)
+  - 5th c. AD · Shvetambara scriptures · [Jainpedia · Śvetāmbara canon](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/)
 
-**[Early Daoist texts](https://babel.tokens4humanity.com/bible/religions/daoism)** · Late 4th c. BCE · [Stanford Encyclopedia of Philosophy · Religious Daoism](https://plato.stanford.edu/entries/daoism-religion/) · [University of Georgia · The Guodian Lao-tzu texts](https://religion.uga.edu/sites/default/files/inline-files/guodian.pdf) · [Stanford Encyclopedia of Philosophy · Laozi](https://plato.stanford.edu/archives/spr2004/entries/laozi/)
+**[Early Daoist texts](https://babel.tokens4humanity.com/bible/religions/daoism)** · Late 4th c. BC · [Stanford Encyclopedia of Philosophy · Religious Daoism](https://plato.stanford.edu/entries/daoism-religion/) · [University of Georgia · The Guodian Lao-tzu texts](https://religion.uga.edu/sites/default/files/inline-files/guodian.pdf) · [Stanford Encyclopedia of Philosophy · Laozi](https://plato.stanford.edu/archives/spr2004/entries/laozi/)
 
-  - 168 BCE · Silk manuscripts · [Stanford Encyclopedia of Philosophy · Laozi](https://plato.stanford.edu/archives/spr2004/entries/laozi/)
+  - 168 BC · Silk manuscripts · [Stanford Encyclopedia of Philosophy · Laozi](https://plato.stanford.edu/archives/spr2004/entries/laozi/)
 
   - 1993 · Guodian discovery · [Stanford Encyclopedia of Philosophy · Religious Daoism](https://plato.stanford.edu/entries/daoism-religion/) · [University of Georgia · The Guodian Lao-tzu texts](https://religion.uga.edu/sites/default/files/inline-files/guodian.pdf)
 
-**[Theravada](https://babel.tokens4humanity.com/bible/religions/theravada)** · 3rd c. BCE–5th c. CE · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism) · [Harvard Pluralism Project · The Expansion of Buddhism](https://pluralism.org/the-expansion-of-buddhism) · [Pali Text Society · About the society](https://palitextsociety.org/about-the-pali-text-society/)
+**[Theravada](https://babel.tokens4humanity.com/bible/religions/theravada)** · 3rd c. BC–5th c. AD · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism) · [Harvard Pluralism Project · The Expansion of Buddhism](https://pluralism.org/the-expansion-of-buddhism) · [Pali Text Society · About the society](https://palitextsociety.org/about-the-pali-text-society/)
 
-  - 1st c. BCE · From memory to palm leaves · [Vipassana Research Institute · Theravada account of the councils](https://www.tipitaka.org/chattha)
+  - 1st c. BC · From memory to palm leaves · [Vipassana Research Institute · Theravada account of the councils](https://www.tipitaka.org/chattha)
 
   - 5th c. · Buddhaghosa · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism)
 
   - 1881 · Pali Text Society · [Pali Text Society · About the society](https://palitextsociety.org/about-the-pali-text-society/)
 
-**[Mahayana](https://babel.tokens4humanity.com/bible/religions/mahayana)** · Early centuries CE · [Harvard Pluralism Project · Mahayana](https://pluralism.org/mahayana-the-great-vehicle) · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism) · [Harvard Pluralism Project · Bodhisattva](https://pluralism.org/bodhisattva)
+**[Mahayana](https://babel.tokens4humanity.com/bible/religions/mahayana)** · Early centuries AD · [Harvard Pluralism Project · Mahayana](https://pluralism.org/mahayana-the-great-vehicle) · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism) · [Harvard Pluralism Project · Bodhisattva](https://pluralism.org/bodhisattva)
 
   - 406 · Lotus Sutra · [Columbia University Press · The Essential Lotus](https://cup.columbia.edu/book/the-essential-lotus/9780231125079/) · [Stanford Encyclopedia of Philosophy · Chan Buddhism](https://plato.stanford.edu/entries/buddhism-chan/)
 
   - 1253 · Lotus devotion in Japan · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism)
 
-**[Buddhism in China](https://babel.tokens4humanity.com/bible/religions/chinese-buddhism)** · c. 65 CE · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism) · [Harvard Pluralism Project · The Expansion of Buddhism](https://pluralism.org/the-expansion-of-buddhism) · [Stanford Encyclopedia of Philosophy · Chan Buddhism](https://plato.stanford.edu/entries/buddhism-chan/) · [CBETA · About us](https://cbeta.org/en/about)
+**[Buddhism in China](https://babel.tokens4humanity.com/bible/religions/chinese-buddhism)** · c. 65 AD · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism) · [Harvard Pluralism Project · The Expansion of Buddhism](https://pluralism.org/the-expansion-of-buddhism) · [Stanford Encyclopedia of Philosophy · Chan Buddhism](https://plato.stanford.edu/entries/buddhism-chan/) · [CBETA · About us](https://cbeta.org/en/about)
 
   - 406 · Translation at Chang’an · [Columbia University Press · The Essential Lotus](https://cup.columbia.edu/book/the-essential-lotus/9780231125079/) · [Stanford Encyclopedia of Philosophy · Chan Buddhism](https://plato.stanford.edu/entries/buddhism-chan/)
 
@@ -1507,19 +1507,19 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 15th c. · Haeinsa · [UNESCO · Haeinsa Temple and the Tripitaka Koreana](https://whc.unesco.org/en/list/737)
 
-**[Vaishnavism](https://babel.tokens4humanity.com/bible/religions/vaishnavism)** · c. 400 CE · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism) · [Harvard Pluralism Project · Vishnu](https://pluralism.org/vishnu)
+**[Vaishnavism](https://babel.tokens4humanity.com/bible/religions/vaishnavism)** · c. 400 AD · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism) · [Harvard Pluralism Project · Vishnu](https://pluralism.org/vishnu)
 
   - 8th–9th c. · Alvar hymns · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism)
 
   - 11th–12th c. · Ramanuja · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism)
 
-**[Shaivism](https://babel.tokens4humanity.com/bible/religions/shaivism)** · c. 400 CE · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism) · [Harvard Pluralism Project · The Great Night of Shiva](https://pluralism.org/the-great-night-of-shiva)
+**[Shaivism](https://babel.tokens4humanity.com/bible/religions/shaivism)** · c. 400 AD · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism) · [Harvard Pluralism Project · The Great Night of Shiva](https://pluralism.org/the-great-night-of-shiva)
 
   - 6th–8th c. · Nayanar poets · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism)
 
   - Late 11th c. · Shiva in bronze · [The Met · Shiva as Lord of Dance, 39328](https://www.metmuseum.org/art/collection/search/39328)
 
-**[Shaktism](https://babel.tokens4humanity.com/bible/religions/shaktism)** · c. 400 CE · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism) · [Harvard Pluralism Project · Shakta](https://pluralism.org/shakta) · [UNESCO · Durga Puja in Kolkata](https://ich.unesco.org/en/RL/durga-puja-in-kolkata-00703?RL=00703)
+**[Shaktism](https://babel.tokens4humanity.com/bible/religions/shaktism)** · c. 400 AD · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism) · [Harvard Pluralism Project · Shakta](https://pluralism.org/shakta) · [UNESCO · Durga Puja in Kolkata](https://ich.unesco.org/en/RL/durga-puja-in-kolkata-00703?RL=00703)
 
   - 5th–7th c. · Devi Mahatmya · [The Met · South Asia, North, 500–1000](https://artistproject.metmuseum.org/toah/ht/06/ssn.html)
 
@@ -3147,8 +3147,8 @@ October 2018 · A month of prayer for the Church · [Holy See Press Office · Co
 
 | Period or speaker | Passage | Evidence |
 | --- | --- | --- |
-| Persian period, 5th–4th centuries BCE | Explaining the Torah in public | [NABRE · Nehemiah 8:1–8](https://bible.usccb.org/bible/nehemiah/8) · [NABRE · Ezra 7:7–8, chronological note](https://bible.usccb.org/bible/ezra/7) · [The Bible and Interpretation · The Nature and Origins of the 1st-Century Synagogue](https://bibleinterp.arizona.edu/articles/2004/07/run288001) |
-| 1st century CE | Who speaks after the reading? | [NABRE · Luke 4:16–22](https://bible.usccb.org/bible/luke/4) · [NABRE · Acts 13:14–16](https://bible.usccb.org/bible/acts/13) · [The Bible and Interpretation · The Nature and Origins of the 1st-Century Synagogue](https://bibleinterp.arizona.edu/articles/2004/07/run288001) |
+| Persian period, 5th–4th centuries BC | Explaining the Torah in public | [NABRE · Nehemiah 8:1–8](https://bible.usccb.org/bible/nehemiah/8) · [NABRE · Ezra 7:7–8, chronological note](https://bible.usccb.org/bible/ezra/7) · [The Bible and Interpretation · The Nature and Origins of the 1st-Century Synagogue](https://bibleinterp.arizona.edu/articles/2004/07/run288001) |
+| 1st century AD | Who speaks after the reading? | [NABRE · Luke 4:16–22](https://bible.usccb.org/bible/luke/4) · [NABRE · Acts 13:14–16](https://bible.usccb.org/bible/acts/13) · [The Bible and Interpretation · The Nature and Origins of the 1st-Century Synagogue](https://bibleinterp.arizona.edu/articles/2004/07/run288001) |
 | Around 155 | A Christian Sunday gathering | [Justin Martyr · First Apology, ch. 67](https://www.newadvent.org/fathers/0126.htm) · [Catechism of the Catholic Church · §§1345, 1349](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_3/iv_the_liturgical_celebration_of_the_eucharist.index.html) · [Oxford · homily, word origin](https://www.oxfordlearnersdictionaries.com/us/definition/english/homily) |
 | 3rd century | Origen explains Scripture verse by verse | [The Jurist · 21st-Century Preaching, p. 362, on the word homily](https://www.scs.edu/wp-content/uploads/2023/12/Gregory-JURIST-21st-century-preaching.pdf#page=2) · [Benedict XVI · Origen of Alexandria I, 25 April 2007, commentary and homilies](https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070425.html) · [Indiana University · Origen, Homilies on the Psalms, Codex Monacensis Graecus 314](https://iucat.iu.edu/iui/19043620) |
 | Late 4th century | Interpreters in Jerusalem | [Egeria · Itinerary 47.3–4, quoted in University of Michigan dissertation, n. 123](https://deepblue.lib.umich.edu/bitstream/handle/2027.42/137163/aetalari_1.pdf?sequence=1#page=54) · [Joseph Lupi · The Homily, Melita Theologica 64/2, p. 81, nn. 1–2](https://www.um.edu.mt/library/oar/bitstream/123456789/15290/1/MT%2064.2%20%282014%29%2081-83%20Lupi%20Joseph%2C%20The%20Homily.pdf#page=1) · [Review of Ecumenical Studies · Egeria’s Itinerarium, discussion of 47.4](https://sciendo.com/2/v2/download/article/10.2478/ress-2021-0020.pdf#page=8) |
@@ -3164,7 +3164,7 @@ October 2018 · A month of prayer for the Church · [Holy See Press Office · Co
 
 | Period or speaker | Passage | Evidence |
 | --- | --- | --- |
-| Mid-50s CE | A shared meal in Corinth | [1 Corinthians 11:17–22, 33–34 · USCCB](https://bible.usccb.org/bible/1corinthians/11) · [1 Corinthians 14:15–17 · USCCB](https://bible.usccb.org/bible/1corinthians/14?37=) · [USCCB · 1 Corinthians, introduction](https://bible.usccb.org/bible/1corinthians/0) |
+| Mid-50s AD | A shared meal in Corinth | [1 Corinthians 11:17–22, 33–34 · USCCB](https://bible.usccb.org/bible/1corinthians/11) · [1 Corinthians 14:15–17 · USCCB](https://bible.usccb.org/bible/1corinthians/14?37=) · [USCCB · 1 Corinthians, introduction](https://bible.usccb.org/bible/1corinthians/0) |
 | Around 155 | Justin describes the Sunday gathering | [Justin Martyr · First Apology, 65 and 67](https://www.newadvent.org/fathers/0126.htm) · [Catechism of the Catholic Church · §1345](https://www.usccb.org/es/node/48987) |
 | By the 4th century | Latin takes hold in Rome | [Francis Arinze · Language in the Roman Rite Liturgy, §§2–3](https://www.fides.org/en/news/8617-VATICAN_LANGUAGE_IN_THE_ROMAN_RITE_LITURGY_LATIN_AND_VERNACULAR_Keynote_Address_at_Gateway_Liturgical_Conference_St_Louis_Missouri_11_November_2006) |
 | 9th century | A lesson for priests | [Els Rose · The Role of the People in the Early Medieval Liturgy of Mass, §3.3, pp. 471–472](https://citizenshipdiscourses.sites.uu.nl/wp-content/uploads/sites/296/2019/11/Els-Rose-Plebs-sancta-ideo-meminere-debet.-The-Role-of-the-People-in-the-Early-Medieval-Liturgy-of-Mass.pdf#page=17) |
@@ -3578,31 +3578,31 @@ E · ps.23.1 / john.10.11 · [Bible Gateway · Psalm 23:1 · John 10:11 (KJV)](h
 
 [Bilingual chronology](history.md) · [Event records](history.json)
 
-**1st millennium BCE · The Hebrew Bible takes shape**
+**1st millennium BC · The Hebrew Bible takes shape**
 
 - [Christine Hayes, Open Yale Courses · The Parts of the Whole, lecture 1](https://oyc.yale.edu/religious-studies/rlst-145/lecture-1)
 - [Geoffrey Khan · The Languages of the Old Testament, The New Cambridge History of the Bible I, p. 3](https://assets.cambridge.org/97805218/59387/excerpt/9780521859387_excerpt.pdf#page=3)
 
-**From the 3rd century BCE · The Septuagint**
+**From the 3rd century BC · The Septuagint**
 
 - [Smithsonian, National Museum of Asian Art · In the Beginning: Bibles Before the Year 1000](https://asia.si.edu/whats-on/exhibitions/in-the-beginning-bibles-before-the-year-1000/)
 - [University of Michigan Library · Sacred Hands: The Greek Bible](https://apps.lib.umich.edu/online-exhibits/exhibits/show/sacred-hands/greek-papyri)
 
-**c. 250 BCE–68 CE · The Dead Sea Scrolls**
+**c. 250 BC–68 AD · The Dead Sea Scrolls**
 
 - [Royal Ontario Museum · Dead Sea Scrolls: Words That Changed the World](https://www.rom.on.ca/news-releases/dead-sea-scrolls-words-changed-world)
 
-**1st century CE · Letters before Gospels**
+**1st century AD · Letters before Gospels**
 
 - [Smithsonian, National Museum of Asian Art · In the Beginning: Bibles Before the Year 1000](https://asia.si.edu/whats-on/exhibitions/in-the-beginning-bibles-before-the-year-1000/)
 
-**2nd–4th centuries CE · A fragment and a whole New Testament**
+**2nd–4th centuries AD · A fragment and a whole New Testament**
 
 - [Dunham Bible Museum · Biblical Manuscripts: Where Is the Original Bible?](https://hc.edu/museums/dunham-bible-museum/tour-of-the-museum/past-exhibits/biblical-manuscripts/)
 - [University of Manchester Library · John Rylands papyrus collection](https://library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876726801631)
 - [Codex Sinaiticus Project · What Is Codex Sinaiticus?](https://codexsinaiticus.org/en/codex/default.aspx)
 
-**From 382 CE · The Latin Vulgate**
+**From 382 AD · The Latin Vulgate**
 
 - [Brigham Young University Library · The Bible in the Middle Ages](https://exhibits.lib.byu.edu/kingjamesbible/middle-ages.html)
 - [BYU Studies · An Overview of Premodern New Testament Translations, Jerome’s preface to the Gospels](https://byustudies.byu.edu/online-book/essential-tools-for-understanding-the-new-testament/1877)
@@ -3809,6 +3809,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [tests/correlation.cjs](tests/correlation.cjs)
 - [tests/coverage.cjs](tests/coverage.cjs)
 - [tests/explore.cjs](tests/explore.cjs)
+- [tests/image-viewer.cjs](tests/image-viewer.cjs)
 - [tests/images.cjs](tests/images.cjs)
 - [tests/indexing.cjs](tests/indexing.cjs)
 - [tests/live.py](tests/live.py)

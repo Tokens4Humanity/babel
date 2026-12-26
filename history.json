@@ -2,8 +2,8 @@
   {
     "id": "origins",
     "date": {
-      "en": "1st millennium BCE",
-      "pt": "1º milênio a.C."
+      "en": "1st millennium BC",
+      "pt": "1º milênio AC"
     },
     "title": {
       "en": "The Hebrew Bible takes shape",
@@ -27,8 +27,8 @@
   {
     "id": "septuagint",
     "date": {
-      "en": "From the 3rd century BCE",
-      "pt": "A partir do século III a.C."
+      "en": "From the 3rd century BC",
+      "pt": "A partir do século III AC"
     },
     "title": {
       "en": "The Septuagint",
@@ -52,8 +52,8 @@
   {
     "id": "scrolls",
     "date": {
-      "en": "c. 250 BCE–68 CE",
-      "pt": "c. 250 a.C.–68 d.C."
+      "en": "c. 250 BC–68 AD",
+      "pt": "c. 250 AC–68 DC"
     },
     "title": {
       "en": "The Dead Sea Scrolls",
@@ -73,8 +73,8 @@
   {
     "id": "greek",
     "date": {
-      "en": "1st century CE",
-      "pt": "Século I d.C."
+      "en": "1st century AD",
+      "pt": "Século I DC"
     },
     "title": {
       "en": "Letters before Gospels",
@@ -94,8 +94,8 @@
   {
     "id": "witnesses",
     "date": {
-      "en": "2nd–4th centuries CE",
-      "pt": "Séculos II–IV d.C."
+      "en": "2nd–4th centuries AD",
+      "pt": "Séculos II–IV DC"
     },
     "title": {
       "en": "A fragment and a whole New Testament",
@@ -123,8 +123,8 @@
   {
     "id": "vulgate",
     "date": {
-      "en": "From 382 CE",
-      "pt": "A partir de 382 d.C."
+      "en": "From 382 AD",
+      "pt": "A partir de 382 DC"
     },
     "title": {
       "en": "The Latin Vulgate",

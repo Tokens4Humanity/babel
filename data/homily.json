@@ -1,8 +1,8 @@
 [
   {
     "date": {
-      "en": "Persian period, 5th–4th centuries BCE",
-      "pt": "Período persa, séculos V–IV a.C."
+      "en": "Persian period, 5th–4th centuries BC",
+      "pt": "Período persa, séculos V–IV AC"
     },
     "title": {
       "en": "Explaining the Torah in public",
@@ -30,8 +30,8 @@
   },
   {
     "date": {
-      "en": "1st century CE",
-      "pt": "Século I d.C."
+      "en": "1st century AD",
+      "pt": "Século I DC"
     },
     "title": {
       "en": "Who speaks after the reading?",

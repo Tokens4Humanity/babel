@@ -160,8 +160,8 @@
         -201
       ],
       "kind": "translation",
-      "en": "Jewish translators began translating the five books of the Torah into Greek in the third century BCE. Individual dates are uncertain.",
-      "pt": "Tradutores judeus começaram a traduzir os cinco livros da Torá para o grego no século III a.C. A data de cada livro é incerta.",
+      "en": "Jewish translators began translating the five books of the Torah into Greek in the third century BC. Individual dates are uncertain.",
+      "pt": "Tradutores judeus começaram a traduzir os cinco livros da Torá para o grego no século III AC. A data de cada livro é incerta.",
       "sources": [
         {
           "title": "University of Michigan · The Greek Bible",
@@ -169,8 +169,8 @@
         }
       ],
       "date": {
-        "en": "3rd century BCE",
-        "pt": "Século III a.C."
+        "en": "3rd century BC",
+        "pt": "Século III AC"
       }
     },
     {
@@ -285,8 +285,8 @@
         -1
       ],
       "kind": "copy",
-      "en": "8ḤevXIIgr preserves parts of six prophets together in Greek. This date follows the Israel Antiquities Authority catalogue. Other estimates extend into the first century CE.",
-      "pt": "8ḤevXIIgr reúne trechos de seis profetas em grego. A data segue o catálogo da Autoridade de Antiguidades de Israel. Outras estimativas chegam ao século I d.C.",
+      "en": "8ḤevXIIgr preserves parts of six prophets together in Greek. This date follows the Israel Antiquities Authority catalogue. Other estimates extend into the first century AD.",
+      "pt": "8ḤevXIIgr reúne trechos de seis profetas em grego. A data segue o catálogo da Autoridade de Antiguidades de Israel. Outras estimativas chegam ao século I DC.",
       "sources": [
         {
           "title": "Israel Antiquities Authority · Featured Scrolls",
@@ -365,8 +365,8 @@
         300
       ],
       "date": {
-        "en": "2nd–3rd century CE",
-        "pt": "Séculos II–III d.C."
+        "en": "2nd–3rd century AD",
+        "pt": "Séculos II–III DC"
       },
       "kind": "copy",
       "en": "The Rylands fragment P52 preserves parts of John 18. Comparisons of handwriting favor the second century for many scholars. Nongbri argues that a third-century copy is also possible.",
@@ -407,8 +407,8 @@
         }
       ],
       "date": {
-        "en": "c. 200 CE",
-        "pt": "c. 200 d.C."
+        "en": "c. 200 AD",
+        "pt": "c. 200 DC"
       }
     },
     {
@@ -432,8 +432,8 @@
         }
       ],
       "date": {
-        "en": "c. 200 CE",
-        "pt": "c. 200 d.C."
+        "en": "c. 200 AD",
+        "pt": "c. 200 DC"
       }
     },
     {
@@ -457,8 +457,8 @@
         }
       ],
       "date": {
-        "en": "c. 200 CE",
-        "pt": "c. 200 d.C."
+        "en": "c. 200 AD",
+        "pt": "c. 200 DC"
       }
     },
     {
@@ -482,8 +482,8 @@
         }
       ],
       "date": {
-        "en": "c. 200 CE",
-        "pt": "c. 200 d.C."
+        "en": "c. 200 AD",
+        "pt": "c. 200 DC"
       }
     },
     {
@@ -507,8 +507,8 @@
         }
       ],
       "date": {
-        "en": "c. 200 CE",
-        "pt": "c. 200 d.C."
+        "en": "c. 200 AD",
+        "pt": "c. 200 DC"
       }
     },
     {
@@ -532,8 +532,8 @@
         }
       ],
       "date": {
-        "en": "c. 200 CE",
-        "pt": "c. 200 d.C."
+        "en": "c. 200 AD",
+        "pt": "c. 200 DC"
       }
     },
     {
@@ -557,8 +557,8 @@
         }
       ],
       "date": {
-        "en": "c. 200 CE",
-        "pt": "c. 200 d.C."
+        "en": "c. 200 AD",
+        "pt": "c. 200 DC"
       }
     },
     {
@@ -582,8 +582,8 @@
         }
       ],
       "date": {
-        "en": "c. 200 CE",
-        "pt": "c. 200 d.C."
+        "en": "c. 200 AD",
+        "pt": "c. 200 DC"
       }
     },
     {
@@ -607,8 +607,8 @@
         }
       ],
       "date": {
-        "en": "c. 200 CE",
-        "pt": "c. 200 d.C."
+        "en": "c. 200 AD",
+        "pt": "c. 200 DC"
       }
     },
     {
@@ -637,8 +637,8 @@
         }
       ],
       "date": {
-        "en": "3rd century CE",
-        "pt": "Século III d.C."
+        "en": "3rd century AD",
+        "pt": "Século III DC"
       }
     },
     {
@@ -659,8 +659,8 @@
         }
       ],
       "date": {
-        "en": "Late 3rd century CE",
-        "pt": "Fim do século III d.C."
+        "en": "Late 3rd century AD",
+        "pt": "Fim do século III DC"
       }
     },
     {
@@ -706,8 +706,8 @@
         }
       ],
       "date": {
-        "en": "c. 350 CE",
-        "pt": "c. 350 d.C."
+        "en": "c. 350 AD",
+        "pt": "c. 350 DC"
       }
     },
     {
@@ -952,8 +952,8 @@
         }
       ],
       "date": {
-        "en": "c. 1010 CE",
-        "pt": "c. 1010 d.C."
+        "en": "c. 1010 AD",
+        "pt": "c. 1010 DC"
       }
     },
     {

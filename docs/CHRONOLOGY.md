@@ -10,7 +10,7 @@ The [composition records](../data/book-dates.json) follow one proposal or a rang
 
 The bar may refer to a particular layer, such as the visions in Daniel, the opening chapters of Numbers or the arrangement of the Psalms. Read the argument before comparing bars. We use approximate editorial bounds for broad periods such as “late first century.” Some intervals cover mutually exclusive proposals. For instance, different identifications of Paul's prison yield different dates for Philippians. No probability distribution or continuous writing activity is implied. A narrow interval can still rest on a disputed premise.
 
-The chronological view sorts by the earliest proposed year and then by the end of the range within each testament. Equal spans retain collection order. A combined row takes the outer bounds of the parts. The separate entries give the evidence for each part. The chart expands the time scale for New Testament texts. The printed years take precedence over the minimum visible bar width. In the data, BCE years are negative, CE years positive and there is no year zero.
+The chronological view sorts by the earliest proposed year and then by the end of the range within each testament. Equal spans retain collection order. A combined row takes the outer bounds of the parts. The separate entries give the evidence for each part. The chart expands the time scale for New Testament texts. The printed years take precedence over the minimum visible bar width. In the data, BC years are negative, AD years positive and there is no year zero.
 
 ## When was a surviving copy made?
 

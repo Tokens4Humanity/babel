@@ -40,6 +40,14 @@ const home =
       await ready();
       const select = await p.locator("#xref-level").elementHandle();
       assert.equal(await select.inputValue(), "-1");
+      assert.equal(
+        await p.locator('#xref-until option[value="-500"]').textContent(),
+        lang === "en" ? "500 BC" : "500 AC",
+      );
+      assert.equal(
+        await p.locator('#xref-until option[value="50"]').textContent(),
+        lang === "en" ? "50 AD" : "50 DC",
+      );
       assert.equal(await p.locator("#xref-level option").count(), 7);
       await p.selectOption("#xref-level", "1");
       await ready();

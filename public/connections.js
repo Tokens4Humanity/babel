@@ -216,7 +216,7 @@ const ConnectionMap = (() => {
         "until",
         cutoffs.map((n) => [
           n,
-          Math.abs(n) + (n < 0 ? T(" BCE", " a.C.") : T(" CE", " d.C.")),
+          Math.abs(n) + (n < 0 ? T(" BC", " AC") : T(" AD", " DC")),
         ]),
         view.until,
         T("Any date", "Qualquer data"),

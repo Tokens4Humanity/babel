@@ -37,6 +37,11 @@ const home =
       assert(
         await p.locator(".papyrus img").evaluate((x) => x.naturalWidth === 600),
       );
+      assert(
+        (await p.locator(".papyrus figcaption").innerText()).includes(
+          lang === "en" ? "200 AD" : "200 DC",
+        ),
+      );
       await shot("evidence");
       await p.locator(".expansion summary").click();
       assert(await p.locator(".expansion details p").first().isVisible());
@@ -68,7 +73,7 @@ const home =
       assert.match(await p.locator(".book-trail .carbon").innerText(), /4Q114/);
       assert.match(
         await p.locator(".book-trail .composition").innerText(),
-        /167–164/,
+        lang === "en" ? /167–164 BC/ : /167–164 AC/,
       );
       assert.match(
         await p.locator(".book-trail .copy").first().innerText(),
@@ -116,9 +121,11 @@ const home =
           );
         }
       }
-      assert.match(
-        await p.locator('.book-group [href$="/wis"]').innerText(),
-        /30 (BCE|a.c.)–40 (CE|d.c.)/i,
+      assert.equal(
+        await p
+          .locator('.book-group [href$="/wis"] > span:last-child')
+          .innerText(),
+        lang === "en" ? "30 BC–40 AD" : "30 AC–40 DC",
       );
       if (width === 375 || width === 1280) {
         const failed = await p.evaluate(async () => {
@@ -174,6 +181,11 @@ const home =
       await p.goto(pageURL(home, "/bible/translations/god", lang));
       await p.locator(".explore-link").first().click();
       await p.waitForSelector(".psalm");
+      assert(
+        (await p.locator(".leaves .small").first().innerText()).includes(
+          lang === "en" ? "930 AD" : "930 DC",
+        ),
+      );
       for (const [i, word] of ["YHWH", "la’adoni", "Adonai"].entries()) {
         await p.locator('[data-act="psalmLine:' + i + '"]').click();
         await p.evaluate(() =>

@@ -199,7 +199,7 @@ const Constitution = (() => {
       `<a href="${url}" target="_blank" rel="noopener noreferrer">${label} ↗</a>`;
     const records = [
       [
-        T("4th century BCE", "Século IV a.C."),
+        T("4th century BC", "Século IV AC"),
         T("Carthage", "Cartago"),
         T(
           "Aristotle describes how kings, elders and the people shared decisions. His account is evidence of a constitutional order. It does not date a founding document.",
@@ -261,7 +261,7 @@ const Constitution = (() => {
     return `<div class="origins"><h1>${T("What was the first constitution?", "Qual foi a primeira constituição?")}</h1>
     <p class="intro">${T("The answer depends on what we count. Rules for sharing power, a written charter and a constitution still in force each have a different history.", "A resposta depende do critério. As regras de divisão do poder, uma carta escrita e uma constituição ainda em vigor têm histórias diferentes.")}</p>
     <figure>${photo("athens", 1132, 557, T("Greek handwriting on a surviving papyrus of the Constitution of the Athenians", "Manuscrito grego em papiro da Constituição dos Atenienses"))}
-    <figcaption>${T("Constitution of the Athenians. This copy from around 100 CE describes the government of ancient Athens. The political system it describes is older.", "Constituição dos Atenienses. Esta cópia de cerca de 100 d.C. descreve o governo da antiga Atenas. A data do papiro indica quando o texto foi copiado. O sistema político é anterior.")} ${archive("https://commons.wikimedia.org/wiki/File:BL_Papyrus_131-10v_Constitution_of_Athens.jpg", "British Library · Papyrus 131, 10v")}</figcaption></figure>
+    <figcaption>${T("Constitution of the Athenians. This copy from around 100 AD describes the government of ancient Athens. The political system it describes is older.", "Constituição dos Atenienses. Esta cópia de cerca de 100 DC descreve o governo da antiga Atenas. A data do papiro indica quando o texto foi copiado. O sistema político é anterior.")} ${archive("https://commons.wikimedia.org/wiki/File:BL_Papyrus_131-10v_Constitution_of_Athens.jpg", "British Library · Papyrus 131, 10v")}</figcaption></figure>
     <div class="events">${records.map((record, i) => eventHTML(record, plates[i])).join("")}</div></div>`;
   }
   function eventHTML([year, label, text, link], plate = "") {

@@ -39,7 +39,7 @@ function evidence() {
       ${citations(d.letter)}</div>
       <figure><div class="papyrus-image">
       <img width="600" height="281" src="assets/galatians-p46.jpg" alt="${T("Papyrus 46, Galatians 1. The abbreviations for Jesus and Christ appear on the second line.", "Papiro 46, Gálatas 1. As abreviações de Jesus e Cristo aparecem na segunda linha.")}"><i></i></div>
-      <figcaption>P46 · ${T("Galatians", "Gálatas")} 1:1–5 · ${T("c. 200 CE", "c. 200 d.C.")} · ${out(d.papyrus.sources[0].url, "University of Michigan Library")}</figcaption>
+      <figcaption>P46 · ${T("Galatians", "Gálatas")} 1:1–5 · ${T("c. 200 AD", "c. 200 DC")} · ${out(d.papyrus.sources[0].url, "University of Michigan Library")}</figcaption>
       </figure>
     </section>
     <section class="papyrus reading"><div class="record"><h2>${tr(d.papyrus.title)}</h2>
@@ -56,14 +56,14 @@ function evidence() {
         "Como dois autores identificaram Tiago?",
       ),
       [
-        T("Paul · 50s CE", "Paulo · Década de 50 d.C."),
+        T("Paul · 50s AD", "Paulo · Década de 50 DC"),
         T(
           "Paul recalls meeting James, whom he calls the Lord’s brother.",
           "Paulo conta que conheceu Tiago, a quem chama de irmão do Senhor.",
         ),
       ],
       [
-        T("Josephus · 93–94 CE", "Josefo · 93–94 d.C."),
+        T("Josephus · 93–94 AD", "Josefo · 93–94 DC"),
         T(
           "Josephus identifies James through Jesus, whom others called Christ.",
           "Josefo identifica Tiago por sua relação com Jesus, a quem chamavam Cristo.",
@@ -77,7 +77,7 @@ function evidence() {
         "O que relataram os historiadores posteriores?",
       ),
       [
-        T("Josephus · 93–94 CE", "Josefo · 93–94 d.C."),
+        T("Josephus · 93–94 AD", "Josefo · 93–94 DC"),
         T(
           "Josephus reports the title people used for Jesus.",
           "Josefo registra o título que as pessoas usavam para Jesus.",
@@ -163,12 +163,12 @@ function evidence() {
 let byDate = true;
 function years([start, end]) {
   if (start < 0 && end > 0) return years([start]) + "–" + years([end]);
-  const era = start < 0 ? T("BCE", "a.C.") : T("CE", "d.C.");
+  const era = start < 0 ? T("BC", "AC") : T("AD", "DC");
   return Math.abs(start) + (end ? "–" + Math.abs(end) : "") + " " + era;
 }
 
 function bookScale(year, nt) {
-  // BCE and CE meet without a year zero.
+  // BC and AD meet without a year zero.
   return nt ? (100 * (year - 40)) / 80 : (year + 800 - (year > 0 ? 1 : 0)) / 10;
 }
 function barStyle([a, b], nt) {
@@ -201,8 +201,8 @@ function bookChart(set, code, active, title, parts) {
         );
       return `<div class="book-group" style="--step:${nt ? 25 : 20}%">
       <div class="time-row axis"><strong>${tr(group)}</strong>
-      <div>${ticks.map((y) => `<span style="left:${bookScale(y, nt)}%">${y === 1 ? T("1 CE", "1 d.C.") : Math.abs(y)}</span>`).join("")}</div>
-      <span>${nt ? T("Years CE", "Anos d.C.") : T("Years BCE", "Anos a.C.")}</span></div>
+      <div>${ticks.map((y) => `<span style="left:${bookScale(y, nt)}%">${y === 1 ? T("1 AD", "1 DC") : Math.abs(y)}</span>`).join("")}</div>
+      <span>${nt ? T("AD", "DC") : T("BC", "AC")}</span></div>
       ${items
         .map((k) => {
           const r = span(k);
@@ -270,7 +270,7 @@ function bookTrail(key) {
   const leaf = v.folios[key];
   const codex = {
     range: [401, 500],
-    date: { en: "5th century CE", pt: "Século V d.C." },
+    date: { en: "5th century AD", pt: "Século V DC" },
     kind: "copy",
     en:
       "A Greek copy survives in Codex Alexandrinus. " + (notes[key]?.en || ""),

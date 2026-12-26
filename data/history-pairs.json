@@ -939,12 +939,12 @@
         "pt": "O Evangelho de Marcos costuma ser datado de cerca de duas décadas depois."
       },
       "beforeDate": {
-        "en": "50s CE",
-        "pt": "Década de 50 d.C."
+        "en": "50s AD",
+        "pt": "Década de 50 DC"
       },
       "afterDate": {
-        "en": "c. 70 CE",
-        "pt": "c. 70 d.C."
+        "en": "c. 70 AD",
+        "pt": "c. 70 DC"
       },
       "topic": "texts"
     },
@@ -1251,8 +1251,8 @@
         "pt": "Os revisores da NRSV reconsideraram leituras à luz de testemunhos antigos, inclusive esses manuscritos."
       },
       "beforeDate": {
-        "en": "c. 250 BCE–68 CE",
-        "pt": "c. 250 a.C.–68 d.C."
+        "en": "c. 250 BC–68 AD",
+        "pt": "c. 250 AC–68 DC"
       },
       "afterDate": {
         "en": "2021",

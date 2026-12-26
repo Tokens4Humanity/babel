@@ -19,6 +19,8 @@ We welcome disagreement. Be specific about the evidence and respectful of the pe
 
 ## Compare historical records
 
+Use **BC** and **AD** in English and **AC** and **DC** in Brazilian Portuguese. Put the uppercase label after the date, without periods, as in *250 BC–68 AD* and *250 AC–68 DC*. Keep the original wording of quotations, transcriptions and source titles.
+
 Lead each history view with a question and two concise, dated readings. Use **Before** and **After** for a documented change. Use **Earlier account** and **Later account** for independent witnesses. Show parallel traditions by name, without a directional arrow. Keep uncertain dates visible and distinguish an estimated composition from a surviving copy.
 
 Use the [shared timeline](public/history.js) and put the full passage, source links and alternative readings under **Evidence and sources**. The [comparisons](data/history-pairs.json) point to the source records by ID. Keep the pairs in order of the later record and check both sort directions, both themes and narrow screens with [the history tests](tests/timelines.cjs).

@@ -44,8 +44,8 @@
     "parent": null,
     "year": -9600,
     "date": {
-      "en": "9600–8200 BCE",
-      "pt": "9600–8200 a.C."
+      "en": "9600–8200 BC",
+      "pt": "9600–8200 AC"
     },
     "name": {
       "en": "Göbekli Tepe",
@@ -143,8 +143,8 @@
     "parent": null,
     "year": -1500,
     "date": {
-      "en": "1500–500 BCE",
-      "pt": "1500–500 a.C."
+      "en": "1500–500 BC",
+      "pt": "1500–500 AC"
     },
     "name": {
       "en": "Chavín de Huántar",
@@ -183,8 +183,8 @@
     "parent": null,
     "year": -750,
     "date": {
-      "en": "8th century BCE",
-      "pt": "Século VIII a.C."
+      "en": "8th century BC",
+      "pt": "Século VIII AC"
     },
     "name": {
       "en": "Greek worship",
@@ -217,8 +217,8 @@
       {
         "year": -447,
         "date": {
-          "en": "447–432 BCE",
-          "pt": "447–432 a.C."
+          "en": "447–432 BC",
+          "pt": "447–432 AC"
         },
         "name": {
           "en": "The Parthenon",
@@ -242,8 +242,8 @@
     "parent": null,
     "year": -509,
     "date": {
-      "en": "Traditionally 509 BCE",
-      "pt": "Data tradicional de 509 a.C."
+      "en": "Traditionally 509 BC",
+      "pt": "Data tradicional de 509 AC"
     },
     "name": {
       "en": "Capitoline worship",
@@ -276,8 +276,8 @@
       {
         "year": -83,
         "date": {
-          "en": "83–60s BCE",
-          "pt": "83 à década de 60 a.C."
+          "en": "83–60s BC",
+          "pt": "83 à década de 60 AC"
         },
         "name": {
           "en": "Rededication in Rome",
@@ -297,8 +297,8 @@
       {
         "year": 80,
         "date": {
-          "en": "80 CE",
-          "pt": "80 d.C."
+          "en": "80 AD",
+          "pt": "80 DC"
         },
         "name": {
           "en": "Fire on the Capitoline",

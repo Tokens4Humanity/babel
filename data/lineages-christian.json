@@ -4,8 +4,8 @@
     "parent": "second-temple",
     "year": 30,
     "date": {
-      "en": "c. 30 CE",
-      "pt": "c. 30 d.C."
+      "en": "c. 30 AD",
+      "pt": "c. 30 DC"
     },
     "name": {
       "en": "Followers of Jesus",
@@ -44,8 +44,8 @@
       {
         "year": 50,
         "date": {
-          "en": "c. 50 CE",
-          "pt": "c. 50 d.C."
+          "en": "c. 50 AD",
+          "pt": "c. 50 DC"
         },
         "name": {
           "en": "Gentile converts",
@@ -249,8 +249,8 @@
     "parent": "christianity",
     "year": 50,
     "date": {
-      "en": "c. 50 CE",
-      "pt": "c. 50 d.C."
+      "en": "c. 50 AD",
+      "pt": "c. 50 DC"
     },
     "name": {
       "en": "Early Christian networks",
@@ -476,8 +476,8 @@
     "parent": "early-churches",
     "year": 56,
     "date": {
-      "en": "56–58 CE",
-      "pt": "56–58 d.C."
+      "en": "56–58 AD",
+      "pt": "56–58 DC"
     },
     "name": {
       "en": "Rome and Catholicism",
@@ -525,8 +525,8 @@
       {
         "year": 96,
         "date": {
-          "en": "c. 96 CE",
-          "pt": "c. 96 d.C."
+          "en": "c. 96 AD",
+          "pt": "c. 96 DC"
         },
         "name": {
           "en": "Rome writes to Corinth",

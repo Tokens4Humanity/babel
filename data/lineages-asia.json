@@ -4,8 +4,8 @@
     "parent": null,
     "year": -1400,
     "date": {
-      "en": "c. 1400–900 BCE",
-      "pt": "c. 1400–900 a.C."
+      "en": "c. 1400–900 BC",
+      "pt": "c. 1400–900 AC"
     },
     "name": {
       "en": "Vedic hymns",
@@ -17,8 +17,8 @@
       "pt": "Os povos do vale do Indo já construíam cidades muito antes da composição desses hinos."
     },
     "after": {
-      "en": "Poets composed the Rig Veda in Sanskrit and passed the hymns on orally. The oldest of 30 manuscripts in the Pune collection listed by UNESCO dates to 1464 CE.",
-      "pt": "Poetas compuseram o Rig Veda em sânscrito e transmitiram os hinos oralmente. O mais antigo dos 30 manuscritos da coleção de Pune listados pela UNESCO data de 1464 d.C."
+      "en": "Poets composed the Rig Veda in Sanskrit and passed the hymns on orally. The oldest of 30 manuscripts in the Pune collection listed by UNESCO dates to 1464 AD.",
+      "pt": "Poetas compuseram o Rig Veda em sânscrito e transmitiram os hinos oralmente. O mais antigo dos 30 manuscritos da coleção de Pune listados pela UNESCO data de 1464 DC."
     },
     "sources": [
       {
@@ -50,8 +50,8 @@
       {
         "year": -800,
         "date": {
-          "en": "c. 1000–600 BCE",
-          "pt": "c. 1000–600 a.C."
+          "en": "c. 1000–600 BC",
+          "pt": "c. 1000–600 AC"
         },
         "name": {
           "en": "Early Upanishads",
@@ -117,8 +117,8 @@
     "parent": "vedic",
     "year": -500,
     "date": {
-      "en": "500 BCE–500 CE",
-      "pt": "500 a.C.–500 d.C."
+      "en": "500 BC–500 AD",
+      "pt": "500 AC–500 DC"
     },
     "name": {
       "en": "Hindu traditions",
@@ -163,8 +163,8 @@
       {
         "year": -200,
         "date": {
-          "en": "3rd–1st c. BCE",
-          "pt": "Sécs. III–I a.C."
+          "en": "3rd–1st c. BC",
+          "pt": "Sécs. III–I AC"
         },
         "name": {
           "en": "Early temples",
@@ -184,8 +184,8 @@
       {
         "year": -100,
         "date": {
-          "en": "c. 200 BCE–100 CE",
-          "pt": "c. 200 a.C.–100 d.C."
+          "en": "c. 200 BC–100 AD",
+          "pt": "c. 200 AC–100 DC"
         },
         "name": {
           "en": "Bhagavad Gita",
@@ -272,8 +272,8 @@
     "parent": "hinduism",
     "year": 400,
     "date": {
-      "en": "c. 400 CE",
-      "pt": "c. 400 d.C."
+      "en": "c. 400 AD",
+      "pt": "c. 400 DC"
     },
     "name": {
       "en": "Vaishnavism",
@@ -356,8 +356,8 @@
     "parent": "hinduism",
     "year": 400,
     "date": {
-      "en": "c. 400 CE",
-      "pt": "c. 400 d.C."
+      "en": "c. 400 AD",
+      "pt": "c. 400 DC"
     },
     "name": {
       "en": "Shaivism",
@@ -440,8 +440,8 @@
     "parent": "hinduism",
     "year": 400,
     "date": {
-      "en": "c. 400 CE",
-      "pt": "c. 400 d.C."
+      "en": "c. 400 AD",
+      "pt": "c. 400 DC"
     },
     "name": {
       "en": "Shaktism",
@@ -662,8 +662,8 @@
     "parent": null,
     "year": -550,
     "date": {
-      "en": "6th c. BCE · tradition",
-      "pt": "Séc. VI a.C. · tradição"
+      "en": "6th c. BC · tradition",
+      "pt": "Séc. VI AC · tradição"
     },
     "name": {
       "en": "Jainism",
@@ -708,8 +708,8 @@
       {
         "year": -350,
         "date": {
-          "en": "From 4th c. BCE",
-          "pt": "Desde o séc. IV a.C."
+          "en": "From 4th c. BC",
+          "pt": "Desde o séc. IV AC"
         },
         "name": {
           "en": "Monastic traditions",
@@ -729,8 +729,8 @@
       {
         "year": 450,
         "date": {
-          "en": "5th c. CE",
-          "pt": "Séc. V d.C."
+          "en": "5th c. AD",
+          "pt": "Séc. V DC"
         },
         "name": {
           "en": "Council of Valabhi",
@@ -775,8 +775,8 @@
     "parent": "jainism",
     "year": -350,
     "date": {
-      "en": "From 4th c. BCE",
-      "pt": "Desde o séc. IV a.C."
+      "en": "From 4th c. BC",
+      "pt": "Desde o séc. IV AC"
     },
     "name": {
       "en": "Digambara and Shvetambara",
@@ -809,8 +809,8 @@
       {
         "year": 450,
         "date": {
-          "en": "5th c. CE",
-          "pt": "Séc. V d.C."
+          "en": "5th c. AD",
+          "pt": "Séc. V DC"
         },
         "name": {
           "en": "Shvetambara scriptures",
@@ -1074,8 +1074,8 @@
     "parent": null,
     "year": -450,
     "date": {
-      "en": "5th c. BCE",
-      "pt": "Séc. V a.C."
+      "en": "5th c. BC",
+      "pt": "Séc. V AC"
     },
     "name": {
       "en": "Buddhism",
@@ -1137,8 +1137,8 @@
       {
         "year": -260,
         "date": {
-          "en": "3rd c. BCE",
-          "pt": "Séc. III a.C."
+          "en": "3rd c. BC",
+          "pt": "Séc. III AC"
         },
         "name": {
           "en": "Ashoka’s patronage",
@@ -1208,8 +1208,8 @@
     "parent": "buddhism",
     "year": -250,
     "date": {
-      "en": "3rd c. BCE–5th c. CE",
-      "pt": "Séc. III a.C.–V d.C."
+      "en": "3rd c. BC–5th c. AD",
+      "pt": "Séc. III AC–V DC"
     },
     "name": {
       "en": "Theravada",
@@ -1221,8 +1221,8 @@
       "pt": "Relatos do reinado do imperador Ashoka descrevem missões budistas ao Sri Lanka."
     },
     "after": {
-      "en": "Over centuries, a Theravada tradition developed on the island. In the fifth century CE Buddhaghosa reworked earlier Sinhalese commentaries in Pali.",
-      "pt": "Ao longo de séculos, uma tradição theravada se desenvolveu na ilha. No século V d.C., Buddhaghosa reelaborou em páli comentários anteriores em cingalês."
+      "en": "Over centuries, a Theravada tradition developed on the island. In the fifth century AD Buddhaghosa reworked earlier Sinhalese commentaries in Pali.",
+      "pt": "Ao longo de séculos, uma tradição theravada se desenvolveu na ilha. No século V DC, Buddhaghosa reelaborou em páli comentários anteriores em cingalês."
     },
     "sources": [
       {
@@ -1250,8 +1250,8 @@
       {
         "year": -29,
         "date": {
-          "en": "1st c. BCE",
-          "pt": "Séc. I a.C."
+          "en": "1st c. BC",
+          "pt": "Séc. I AC"
         },
         "name": {
           "en": "From memory to palm leaves",
@@ -1468,8 +1468,8 @@
     "parent": "buddhism",
     "year": 1,
     "date": {
-      "en": "Early centuries CE",
-      "pt": "Primeiros séculos d.C."
+      "en": "Early centuries AD",
+      "pt": "Primeiros séculos DC"
     },
     "name": {
       "en": "Mahayana",
@@ -1677,8 +1677,8 @@
     "parent": "buddhism",
     "year": 65,
     "date": {
-      "en": "c. 65 CE",
-      "pt": "c. 65 d.C."
+      "en": "c. 65 AD",
+      "pt": "c. 65 DC"
     },
     "name": {
       "en": "Buddhism in China",
@@ -2388,8 +2388,8 @@
     "parent": null,
     "year": -1300,
     "date": {
-      "en": "c. 1300–1050 BCE",
-      "pt": "c. 1300–1050 a.C."
+      "en": "c. 1300–1050 BC",
+      "pt": "c. 1300–1050 AC"
     },
     "name": {
       "en": "Shang divination",
@@ -2472,8 +2472,8 @@
     "parent": null,
     "year": -500,
     "date": {
-      "en": "6th–5th c. BCE",
-      "pt": "Sécs. VI–V a.C."
+      "en": "6th–5th c. BC",
+      "pt": "Sécs. VI–V AC"
     },
     "name": {
       "en": "Confucian traditions",
@@ -2514,8 +2514,8 @@
       {
         "year": -478,
         "date": {
-          "en": "478 BCE",
-          "pt": "478 a.C."
+          "en": "478 BC",
+          "pt": "478 AC"
         },
         "name": {
           "en": "Temple at Qufu",
@@ -2535,8 +2535,8 @@
       {
         "year": -136,
         "date": {
-          "en": "136 BCE",
-          "pt": "136 a.C."
+          "en": "136 BC",
+          "pt": "136 AC"
         },
         "name": {
           "en": "Imperial education",
@@ -2704,8 +2704,8 @@
     "parent": null,
     "year": -325,
     "date": {
-      "en": "Late 4th c. BCE",
-      "pt": "Fim do séc. IV a.C."
+      "en": "Late 4th c. BC",
+      "pt": "Fim do séc. IV AC"
     },
     "name": {
       "en": "Early Daoist texts",
@@ -2746,8 +2746,8 @@
       {
         "year": -168,
         "date": {
-          "en": "168 BCE",
-          "pt": "168 a.C."
+          "en": "168 BC",
+          "pt": "168 AC"
         },
         "name": {
           "en": "Silk manuscripts",

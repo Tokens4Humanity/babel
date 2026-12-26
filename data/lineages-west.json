@@ -4,8 +4,8 @@
     "parent": null,
     "year": -3200,
     "date": {
-      "en": "Late 4th millennium BCE",
-      "pt": "Fim do IV milênio a.C."
+      "en": "Late 4th millennium BC",
+      "pt": "Fim do IV milênio AC"
     },
     "name": {
       "en": "Mesopotamian temples",
@@ -46,8 +46,8 @@
       {
         "year": -2600,
         "date": {
-          "en": "3rd millennium BCE",
-          "pt": "III milênio a.C."
+          "en": "3rd millennium BC",
+          "pt": "III milênio AC"
         },
         "name": {
           "en": "City gods",
@@ -67,8 +67,8 @@
       {
         "year": -2100,
         "date": {
-          "en": "c. 2100 BCE",
-          "pt": "c. 2100 a.C."
+          "en": "c. 2100 BC",
+          "pt": "c. 2100 AC"
         },
         "name": {
           "en": "Ziggurat of Ur",
@@ -92,8 +92,8 @@
     "parent": "mesopotamia",
     "year": -1100,
     "date": {
-      "en": "Late 2nd millennium BCE",
-      "pt": "Fim do II milênio a.C."
+      "en": "Late 2nd millennium BC",
+      "pt": "Fim do II milênio AC"
     },
     "name": {
       "en": "Marduk in Babylon",
@@ -134,8 +134,8 @@
       {
         "year": -580,
         "date": {
-          "en": "6th century BCE",
-          "pt": "Século VI a.C."
+          "en": "6th century BC",
+          "pt": "Século VI AC"
         },
         "name": {
           "en": "Ishtar Gate",
@@ -163,8 +163,8 @@
     "parent": null,
     "year": -2350,
     "date": {
-      "en": "c. 24th century BCE",
-      "pt": "c. séc. XXIV a.C."
+      "en": "c. 24th century BC",
+      "pt": "c. séc. XXIV AC"
     },
     "name": {
       "en": "Ancient Egyptian religion",
@@ -209,8 +209,8 @@
       {
         "year": -2000,
         "date": {
-          "en": "c. 2025–1700 BCE",
-          "pt": "c. 2025–1700 a.C."
+          "en": "c. 2025–1700 BC",
+          "pt": "c. 2025–1700 AC"
         },
         "name": {
           "en": "Coffin Texts",
@@ -230,8 +230,8 @@
       {
         "year": -1550,
         "date": {
-          "en": "New Kingdom, c. 1550–1069 BCE",
-          "pt": "Império Novo, c. 1550–1069 a.C."
+          "en": "New Kingdom, c. 1550–1069 BC",
+          "pt": "Império Novo, c. 1550–1069 AC"
         },
         "name": {
           "en": "Book of the Dead",
@@ -255,8 +255,8 @@
     "parent": "egypt",
     "year": -1353,
     "date": {
-      "en": "c. 1353–1336 BCE",
-      "pt": "c. 1353–1336 a.C."
+      "en": "c. 1353–1336 BC",
+      "pt": "c. 1353–1336 AC"
     },
     "name": {
       "en": "Akhenaten and the Aten",
@@ -297,8 +297,8 @@
       {
         "year": -1336,
         "date": {
-          "en": "c. 1336–1327 BCE",
-          "pt": "c. 1336–1327 a.C."
+          "en": "c. 1336–1327 BC",
+          "pt": "c. 1336–1327 AC"
         },
         "name": {
           "en": "Tutankhamun’s court",
@@ -322,8 +322,8 @@
     "parent": null,
     "year": -1000,
     "date": {
-      "en": "Disputed, often c. 1000 BCE",
-      "pt": "Data incerta, talvez c. 1000 a.C."
+      "en": "Disputed, often c. 1000 BC",
+      "pt": "Data incerta, talvez c. 1000 AC"
     },
     "name": {
       "en": "Zoroastrianism",
@@ -335,8 +335,8 @@
       "pt": "Os Gatas descrevem divergências entre sacerdotes do antigo Irã sobre a prática dos rituais."
     },
     "after": {
-      "en": "These hymns invoke Ahura Mazda and preserve teachings attributed to Zarathustra. Proposed dates for his life range from the second to the first millennium BCE.",
-      "pt": "Esses hinos invocam Ahura Mazda e preservam ensinamentos atribuídos a Zaratustra. As datas propostas para sua vida vão do segundo ao primeiro milênio a.C."
+      "en": "These hymns invoke Ahura Mazda and preserve teachings attributed to Zarathustra. Proposed dates for his life range from the second to the first millennium BC.",
+      "pt": "Esses hinos invocam Ahura Mazda e preservam ensinamentos atribuídos a Zaratustra. As datas propostas para sua vida vão do segundo ao primeiro milênio AC."
     },
     "sources": [
       {
@@ -368,8 +368,8 @@
       {
         "year": 550,
         "date": {
-          "en": "Probably 6th century CE",
-          "pt": "Provavelmente no séc. VI d.C."
+          "en": "Probably 6th century AD",
+          "pt": "Provavelmente no séc. VI DC"
         },
         "name": {
           "en": "Writing the Avesta",
@@ -477,8 +477,8 @@
     "parent": null,
     "year": -900,
     "date": {
-      "en": "Early 1st millennium BCE",
-      "pt": "Início do I milênio a.C."
+      "en": "Early 1st millennium BC",
+      "pt": "Início do I milênio AC"
     },
     "name": {
       "en": "Israelite religion",
@@ -490,8 +490,8 @@
       "pt": "Em Canaã, os reinos de Israel e Judá conviviam com povos de diferentes tradições religiosas."
     },
     "after": {
-      "en": "Worship of YHWH left traces in Judah. Around 600 BCE, someone engraved words also found in the priestly blessing of Numbers 6 on silver amulets near Jerusalem.",
-      "pt": "O culto a YHWH deixou vestígios em Judá. Por volta de 600 a.C., alguém gravou em amuletos de prata perto de Jerusalém palavras também presentes na bênção sacerdotal de Números 6."
+      "en": "Worship of YHWH left traces in Judah. Around 600 BC, someone engraved words also found in the priestly blessing of Numbers 6 on silver amulets near Jerusalem.",
+      "pt": "O culto a YHWH deixou vestígios em Judá. Por volta de 600 AC, alguém gravou em amuletos de prata perto de Jerusalém palavras também presentes na bênção sacerdotal de Números 6."
     },
     "sources": [
       {
@@ -519,8 +519,8 @@
       {
         "year": -722,
         "date": {
-          "en": "722 BCE",
-          "pt": "722 a.C."
+          "en": "722 BC",
+          "pt": "722 AC"
         },
         "name": {
           "en": "Fall of the northern kingdom",
@@ -540,8 +540,8 @@
       {
         "year": -600,
         "date": {
-          "en": "c. 600 BCE",
-          "pt": "c. 600 a.C."
+          "en": "c. 600 BC",
+          "pt": "c. 600 AC"
         },
         "name": {
           "en": "Ketef Hinnom",
@@ -565,8 +565,8 @@
     "parent": "israelite",
     "year": -586,
     "date": {
-      "en": "586 BCE and after",
-      "pt": "A partir de 586 a.C."
+      "en": "586 BC and after",
+      "pt": "A partir de 586 AC"
     },
     "name": {
       "en": "Judaism and the exile",
@@ -607,8 +607,8 @@
       {
         "year": -515,
         "date": {
-          "en": "c. 515 BCE",
-          "pt": "c. 515 a.C."
+          "en": "c. 515 BC",
+          "pt": "c. 515 AC"
         },
         "name": {
           "en": "The Second Temple",
@@ -628,8 +628,8 @@
       {
         "year": 70,
         "date": {
-          "en": "70 CE",
-          "pt": "70 d.C."
+          "en": "70 AD",
+          "pt": "70 DC"
         },
         "name": {
           "en": "Loss of the rebuilt sanctuary",
@@ -653,8 +653,8 @@
       {
         "year": 200,
         "date": {
-          "en": "c. 200 CE",
-          "pt": "c. 200 d.C."
+          "en": "c. 200 AD",
+          "pt": "c. 200 DC"
         },
         "name": {
           "en": "The Mishnah",
@@ -682,8 +682,8 @@
       {
         "year": 500,
         "date": {
-          "en": "c. 500 CE",
-          "pt": "c. 500 d.C."
+          "en": "c. 500 AD",
+          "pt": "c. 500 DC"
         },
         "name": {
           "en": "Babylonian Talmud",
@@ -774,8 +774,8 @@
     "parent": "judaism",
     "year": -515,
     "date": {
-      "en": "c. 515 BCE–70 CE",
-      "pt": "c. 515 a.C.–70 d.C."
+      "en": "c. 515 BC–70 AD",
+      "pt": "c. 515 AC–70 DC"
     },
     "name": {
       "en": "Second Temple Judaism",
@@ -787,8 +787,8 @@
       "pt": "A conquista babilônica deixara Jerusalém sem seu Templo."
     },
     "after": {
-      "en": "Judeans rebuilt the Temple and resumed worship there. The period lasted until Roman forces destroyed the sanctuary in 70 CE.",
-      "pt": "Os judeus reconstruíram o Templo e retomaram o culto no local. O período durou até que as forças romanas destruíssem o santuário em 70 d.C."
+      "en": "Judeans rebuilt the Temple and resumed worship there. The period lasted until Roman forces destroyed the sanctuary in 70 AD.",
+      "pt": "Os judeus reconstruíram o Templo e retomaram o culto no local. O período durou até que as forças romanas destruíssem o santuário em 70 DC."
     },
     "sources": [
       {
@@ -812,8 +812,8 @@
       {
         "year": 70,
         "date": {
-          "en": "70 CE",
-          "pt": "70 d.C."
+          "en": "70 AD",
+          "pt": "70 DC"
         },
         "name": {
           "en": "Destruction of the Temple",
@@ -858,8 +858,8 @@
     "parent": "second-temple",
     "year": 200,
     "date": {
-      "en": "c. 200 CE",
-      "pt": "c. 200 d.C."
+      "en": "c. 200 AD",
+      "pt": "c. 200 DC"
     },
     "name": {
       "en": "Rabbinic Judaism",
@@ -867,8 +867,8 @@
     },
     "kind": "branch",
     "before": {
-      "en": "After the loss of the Temple in 70 CE, rabbis passed on teachings about how to apply the Torah.",
-      "pt": "Depois da perda do Templo em 70 d.C., os rabinos transmitiram ensinamentos sobre como aplicar a Torá."
+      "en": "After the loss of the Temple in 70 AD, rabbis passed on teachings about how to apply the Torah.",
+      "pt": "Depois da perda do Templo em 70 DC, os rabinos transmitiram ensinamentos sobre como aplicar a Torá."
     },
     "after": {
       "en": "Around 200, editors gathered many of these teachings into the Mishnah. Its date marks a compilation in a longer process of change.",
@@ -900,8 +900,8 @@
       {
         "year": 500,
         "date": {
-          "en": "c. 500 CE",
-          "pt": "c. 500 d.C."
+          "en": "c. 500 AD",
+          "pt": "c. 500 DC"
         },
         "name": {
           "en": "Babylonian Talmud",
@@ -1202,8 +1202,8 @@
     "parent": null,
     "year": 240,
     "date": {
-      "en": "c. 240 CE",
-      "pt": "c. 240 d.C."
+      "en": "c. 240 AD",
+      "pt": "c. 240 DC"
     },
     "name": {
       "en": "Manichaeism",

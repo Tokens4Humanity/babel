@@ -6,53 +6,53 @@ Esta seleção reúne histórias que se sobrepõem. Conforme cada verbete, as da
 
 Sources consulted 2026-12-25 · Fontes consultadas em 25/12/2026
 
-## 1st millennium BCE · The Hebrew Bible takes shape
+## 1st millennium BC · The Hebrew Bible takes shape
 
 Writers and editors assembled these books over centuries. Most passages are in Hebrew. Parts of Ezra and Daniel are in Aramaic. Scholars still debate how early some traditions began.
 
-**1º milênio a.C. · A formação da Bíblia Hebraica**
+**1º milênio AC · A formação da Bíblia Hebraica**
 
 Autores e editores reuniram esses livros ao longo de séculos. A maior parte do texto está em hebraico. Há trechos em aramaico em Esdras e Daniel. A data de origem de algumas tradições ainda é debatida.
 
 - [Christine Hayes, Open Yale Courses · The Parts of the Whole, lecture 1](https://oyc.yale.edu/religious-studies/rlst-145/lecture-1)
 - [Geoffrey Khan · The Languages of the Old Testament, The New Cambridge History of the Bible I, p. 3](https://assets.cambridge.org/97805218/59387/excerpt/9780521859387_excerpt.pdf#page=3)
 
-## From the 3rd century BCE · The Septuagint
+## From the 3rd century BC · The Septuagint
 
 Jewish translators began rendering the Torah into Greek. Other books followed over many decades. When Paul quoted Scripture, he often drew on this Greek tradition.
 
-**A partir do século III a.C. · A Septuaginta**
+**A partir do século III AC · A Septuaginta**
 
 Tradutores judeus começaram a verter a Torá para o grego. A tradução de outros livros se estendeu por décadas. Ao citar as Escrituras, Paulo recorreu muitas vezes a essa tradição grega.
 
 - [Smithsonian, National Museum of Asian Art · In the Beginning: Bibles Before the Year 1000](https://asia.si.edu/whats-on/exhibitions/in-the-beginning-bibles-before-the-year-1000/)
 - [University of Michigan Library · Sacred Hands: The Greek Bible](https://apps.lib.umich.edu/online-exhibits/exhibits/show/sacred-hands/greek-papyri)
 
-## c. 250 BCE–68 CE · The Dead Sea Scrolls
+## c. 250 BC–68 AD · The Dead Sea Scrolls
 
 The Qumran caves preserved copies of biblical books alongside prayers and other writings. For Psalms alone, researchers identified 35 manuscripts. These dates describe surviving copies.
 
-**c. 250 a.C.–68 d.C. · Os Manuscritos do Mar Morto**
+**c. 250 AC–68 DC · Os Manuscritos do Mar Morto**
 
 As cavernas de Qumran preservaram cópias de livros bíblicos ao lado de orações e outros escritos. Só de Salmos, pesquisadores identificaram 35 manuscritos. As datas se referem às cópias preservadas.
 
 - [Royal Ontario Museum · Dead Sea Scrolls: Words That Changed the World](https://www.rom.on.ca/news-releases/dead-sea-scrolls-words-changed-world)
 
-## 1st century CE · Letters before Gospels
+## 1st century AD · Letters before Gospels
 
 Paul wrote letters in Greek to early Christian communities in the 50s. The Gospel of Mark is commonly dated around 70. These works circulated before they became part of the New Testament.
 
-**Século I d.C. · Cartas antes dos Evangelhos**
+**Século I DC · Cartas antes dos Evangelhos**
 
 Na década de 50, Paulo escreveu cartas em grego às primeiras comunidades cristãs. Costuma-se situar o Evangelho de Marcos por volta do ano 70. Esses escritos circularam antes de integrar o Novo Testamento.
 
 - [Smithsonian, National Museum of Asian Art · In the Beginning: Bibles Before the Year 1000](https://asia.si.edu/whats-on/exhibitions/in-the-beginning-bibles-before-the-year-1000/)
 
-## 2nd–4th centuries CE · A fragment and a whole New Testament
+## 2nd–4th centuries AD · A fragment and a whole New Testament
 
 No known New Testament manuscript is an author’s original. The Rylands fragment of John may date to the second century. The fourth-century Codex Sinaiticus preserves the earliest known complete New Testament, with corrections in several hands.
 
-**Séculos II–IV d.C. · Um fragmento e um Novo Testamento completo**
+**Séculos II–IV DC · Um fragmento e um Novo Testamento completo**
 
 Não se conhece nenhum manuscrito original dos autores do Novo Testamento. O fragmento de João da coleção Rylands pode ser do século II. O Códice Sinaítico, do século IV, preserva a cópia completa mais antiga conhecida do Novo Testamento, com correções de várias mãos.
 
@@ -60,11 +60,11 @@ Não se conhece nenhum manuscrito original dos autores do Novo Testamento. O fra
 - [University of Manchester Library · John Rylands papyrus collection](https://library.manchester.ac.uk/rylands/special-collections/a-to-z/detail/?mms_id=992983876726801631)
 - [Codex Sinaiticus Project · What Is Codex Sinaiticus?](https://codexsinaiticus.org/en/codex/default.aspx)
 
-## From 382 CE · The Latin Vulgate
+## From 382 AD · The Latin Vulgate
 
 In 382, Pope Damasus commissioned Jerome to revise the Latin text. Jerome checked the Gospels against Greek and later translated from Hebrew. The medieval Vulgate also preserved work by other translators.
 
-**A partir de 382 d.C. · A Vulgata latina**
+**A partir de 382 DC · A Vulgata latina**
 
 Em 382, o papa Dâmaso encarregou Jerônimo de revisar o texto latino. Jerônimo conferiu os Evangelhos com o grego e mais tarde traduziu do hebraico. A Vulgata medieval também preservou o trabalho de outros tradutores.
 

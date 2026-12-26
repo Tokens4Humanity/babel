@@ -197,10 +197,10 @@ def catalog():
     add("[How to interpret the ranges](docs/CHRONOLOGY.md) · [Estimates](data/book-dates.json) · [Manuscripts and lists](data/book-evidence.json)")
     evidence = read("data/book-evidence.json")
     def span(years):
-        return "–".join(str(abs(y))+(" BCE" if y<0 else " CE") for y in years)
+        return "–".join(str(abs(y))+(" BC" if y<0 else " AD") for y in years)
     def book_citations(record):
         return " · ".join(link(s["title"],s["url"]) for s in record["sources"])
-    table = ["| Book | Proposed period | Dating argument | References | Greek copy in Codex Alexandrinus (5th century CE) |","| --- | --- | --- | --- | --- |"]
+    table = ["| Book | Proposed period | Dating argument | References | Greek copy in Codex Alexandrinus (5th century AD) |","| --- | --- | --- | --- | --- |"]
     for k,item in read("data/book-dates.json").items():
         v = next(v for v in evidence["volumes"].values() if k in v["folios"])
         folio = link(v["title"]+", "+v["folios"][k],v["url"])
