@@ -10,7 +10,7 @@ fs.mkdirSync("raw/review", { recursive: true });
   try {
     for (const [root, width] of [
       [home, 1366],
-      [pathToFileURL(process.cwd() + "/public/index.html").href, 390],
+      [pathToFileURL(process.cwd() + "/public/bible.html").href, 390],
     ]) {
       const page = await browser.newPage({
         viewport: { width, height: 960 },
@@ -37,7 +37,7 @@ fs.mkdirSync("raw/review", { recursive: true });
         )
           errors.push(r.url());
       });
-      await page.goto(path(root, "/church", local ? "pt" : "en"), {
+      await page.goto(path(root, "/bible/church", local ? "pt" : "en"), {
         waitUntil: "domcontentloaded",
       });
       await page.locator(".org-pope img").waitFor();
@@ -80,7 +80,7 @@ fs.mkdirSync("raw/review", { recursive: true });
         ["manuscripts", ".page-base img"],
         ["manuscripts/psalm-110", ".fragment img"],
       ]) {
-        await page.evaluate((url) => Site.visit("/" + url), url);
+        await page.evaluate((url) => Site.visit("/bible/" + url), url);
         await page.locator(selector).first().waitFor();
         await page.locator(selector).evaluateAll((imgs) =>
           Promise.all(

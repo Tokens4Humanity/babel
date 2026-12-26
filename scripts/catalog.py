@@ -25,6 +25,10 @@ def checksum_list():
     files = set()
     for folder in (ARCHIVE, ROOT / "data"):
         files.update(p for p in folder.rglob("*") if p.is_file() and p.name != ".DS_Store")
+    files.add(ROOT / "public/chronology.js")
+    for source in ("characteristics","changes","amendments","indicators"):
+        files.add(ROOT / ("public/"+source+".js"))
+    files.update((ROOT/"public/assets/flags").glob("*.svg"))
     files.update((ROOT/"public").glob("gahan*.txt"))
     files.discard(CHECKSUMS)
     files.update(ROOT / p for p in ("lexicon.json", "history.json", "witnesses.json", "film/mark.jpg"))
@@ -66,10 +70,15 @@ def catalog():
         alignment = {r["id"]: r for r in csv.DictReader(stream, delimiter="\t")}
 
     add("# Manuscripts and research files")
-    add("Start with [books](#books-and-collections), [historical evidence](#evidence-for-jesus), a [manuscript page](#codex-sinaiticus), a [printed verse](#historical-printings), a [downloadable text](#edition-files) or a [research question](#research-by-topic). [Open Babel](https://babel.tokens4humanity.com/) to compare the readings.")
+    add("Start with [books](#books-and-collections), [historical evidence](#evidence-for-jesus), a [manuscript page](#codex-sinaiticus), a [printed verse](#historical-printings), a [downloadable text](#edition-files) or a [research question](#research-by-topic). [Open Babel](https://babel.tokens4humanity.com/bible) to compare the readings.")
     add("A handwritten page, a printed edition and an electronic transcription answer different questions. The page links below open the actual images used by Babel. The complete-volume links open the holding archive. See [file checksums](research/SHA256SUMS), [archive notes](research/README.md) and [credits and reuse terms](docs/SOURCES.md).")
+    add("## Constitutions")
+    add("[Country histories](https://babel.tokens4humanity.com/constitution) · [Sources and coverage](docs/CONSTITUTIONS.md) · [Chronology of Constitutional Events v6](https://comparativeconstitutionsproject.org/download-data/) · [Series names](data/constitutional-series.json) · [Import](scripts/constitutions.py) · [Selected legal texts and annotations](public/constitution.js)")
+    add("[Correlation](https://babel.tokens4humanity.com/constitution/correlation) · [Scoring method](https://babel.tokens4humanity.com/constitution/method) · [Characteristics of National Constitutions v5](https://comparativeconstitutionsproject.org/download-data/) · [Import](scripts/constitutional_scores.py) · [Indicators and calculations](public/correlation.js)")
+    add("[Amendments by instrument](public/amendments.js) · [Change labels](data/constitutional-topics.tsv) · [Change extraction](scripts/constitutional_changes.py) · [Comparison](https://babel.tokens4humanity.com/constitution/compare) · [Scenarios](https://babel.tokens4humanity.com/constitution/scenarios) · [Quiz](https://babel.tokens4humanity.com/constitution/quiz)")
+    add("[HDI](https://hdr.undp.org/data-center/documentation-and-downloads) · [OECD tax statistics](https://www.oecd.org/en/data/datasets/global-revenue-statistics-database.html) · [UNU-WIDER via OWID](https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider) · [Country codes](data/constitutional-codes.json) · [Data import](scripts/constitutional_indicators.py)")
     add("## Psalm 110 in Hebrew and Greek")
-    add("[Compare the pages](https://babel.tokens4humanity.com/manuscripts/psalm-110) · [Readings and coordinates](data/psalm.json) · [Research notes](lexicon.md#can-kyrios-identify-the-hebrew-word)")
+    add("[Compare the pages](https://babel.tokens4humanity.com/bible/manuscripts/psalm-110) · [Readings and coordinates](data/psalm.json) · [Research notes](lexicon.md#can-kyrios-identify-the-hebrew-word)")
     add("[Aleppo page](public/assets/aleppo-ps110.jpg) · [Complete Aleppo Psalms scan](research/scans/Aleppo-HighRes3-Ketuvim2-Psalms.pdf) · [Sinaiticus page](public/assets/sinaiticus-ps109.jpg) · [Lake facsimile, full volume](https://archive.org/details/per_the-ancient-biblical-manuscripts_codex-sinaiticus-the-ol_helen-and-kirsopp-lake)")
     add("\n".join("- "+link(r["title"],r["url"]) for r in read("data/psalm.json")["sources"]))
     add("## Codex Sinaiticus")
@@ -212,12 +221,12 @@ def catalog():
     add("## Historical comparisons")
     add("[Comparison method](CONTRIBUTING.md#compare-historical-records) · [Bible origins, prayers and preaching](data/history-pairs.json) · [Institutional history](data/church-history.json) · [Mass responses](data/mass-comparisons.json) · [Book witnesses](data/book-evidence.json)")
     add("## Family tree of religions")
-    add("[How to read the tree](docs/RELIGIONS.md) · [Interactive chart](https://babel.tokens4humanity.com/religions)")
+    add("[How to read the tree](docs/RELIGIONS.md) · [Interactive chart](https://babel.tokens4humanity.com/bible/religions)")
     for file,title in (("world","Ritual evidence and regional traditions"), ("west","Western Asia and Egypt"), ("christian","Christianity and related movements"), ("asia","South, East and Southeast Asia")):
         path="data/lineages-"+file+".json"
         add("### "+link(title,path))
         for r in sorted(read(path),key=lambda row:row["year"]):
-            add("**"+link(r["name"]["en"],"https://babel.tokens4humanity.com/religions/"+r["id"])+"** · "+r["date"]["en"]+" · "+book_citations(r))
+            add("**"+link(r["name"]["en"],"https://babel.tokens4humanity.com/bible/religions/"+r["id"])+"** · "+r["date"]["en"]+" · "+book_citations(r))
             for step in r.get("milestones", []):
                 add("  - "+step["date"]["en"]+" · "+step["name"]["en"]+" · "+book_citations(step))
     add("## Church and prayers")
@@ -225,7 +234,7 @@ def catalog():
     add("### Parish coverage")
     add("[Capture register and SHA-256 digests](docs/PARISH-CAPTURES.md) · [Country-by-country review](scripts/parish_audit.py) · [Reconcile releases](scripts/parish_checkpoint.py)")
     add("[Directory sources and methods](docs/CHURCH.md#parish-coverage) · [Country queue](scripts/parish_countries.py) · [Preserve evidence](scripts/parish_archive.py) · [Incremental refresh](scripts/refresh_parishes.py) · [Scheduled runs](https://github.com/Tokens4Humanity/babel/actions/workflows/refresh-parishes.yml)")
-    add("[Public tracker](https://babel.tokens4humanity.com/church/coverage) · [Local record sources and assignments](public/parish-pack.js) · [Current data](https://babel.tokens4humanity.com/api/church/parishes) · [Evidence and limitations](docs/CHURCH.md#parish-coverage) · [Display](public/coverage.js) · [Import and reconciliation](scripts/parish_pack.py)")
+    add("[Public tracker](https://babel.tokens4humanity.com/bible/church/coverage) · [Local record sources and assignments](public/parish-pack.js) · [Current data](https://babel.tokens4humanity.com/api/church/parishes) · [Evidence and limitations](docs/CHURCH.md#parish-coverage) · [Display](public/coverage.js) · [Import and reconciliation](scripts/parish_pack.py)")
     add("### Personnel directory and careers")
     add("[Daily records and sources](docs/CHURCH.md#daily-records) · [Last successful check](https://babel.tokens4humanity.com/api/church/status) · [Current data](https://babel.tokens4humanity.com/api/church/records) · [Import](scripts/refresh_church.py) · [Publication](scripts/church-feed.mjs) · [Schedule](.github/workflows/refresh-church.yml)")
     add("[Personnel snapshot](data/church-roster.json) · [Directory extractor](scripts/roster.py) · [Identity mapping](data/church-identity.json) · [2024 global pastoral workforce and clergy totals](https://www.vaticannews.va/en/vatican-city/news/2026-03/new-data-from-annuario-pontificio-2026-shows-catholics-growing.html)")
@@ -301,7 +310,7 @@ def catalog():
     add("[Directions](data/citations.json) · [Evidence categories](data/relations.json)")
     for row in read("data/relations.json"):
         add(row["level"]+" · "+row["a"]+" / "+row["b"]+" · "+link(row["title"],row["url"]))
-    add("[Interactive map](https://babel.tokens4humanity.com/connections) · [Method and credits](docs/CONNECTIONS.md) · [Full-resolution chart](public/assets/connections.png)")
+    add("[Interactive map](https://babel.tokens4humanity.com/bible/connections) · [Method and credits](docs/CONNECTIONS.md) · [Full-resolution chart](public/assets/connections.png)")
     add("[OpenBible.info](https://www.openbible.info/labs/cross-references/) · [Original download](https://a.openbible.info/data/cross-references.zip) · [Archived ZIP](research/connections/openbible.zip) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Babel counts 314,921 distinct links from the 344,799 directed records in the 21 December 2026 snapshot. Exact reverse pairs count once. The [Harrison and Römhild graphic](https://www.chrisharrison.net/index.php/Visualizations/BibleViz) uses a separate list of 63,779 references.")
     add("[King James](research/editions/KJV.json) · [Bíblia Livre](research/editions/PorBLivre.json) · [Packer](scripts/connections.py) · [Renderer](public/arcs.js) · [Interaction](public/connections.js) · [Packed data](public/reference-data.js)")
     add("### Citation direction")

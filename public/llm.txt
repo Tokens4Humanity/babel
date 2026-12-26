@@ -1,10 +1,12 @@
 # Babel
 
-> Open research from Tokens4Humanity on how manuscripts and their meanings changed over time. Current research covers the Bible, its reception and the history of religious traditions.
+> Babel is an open research project from Tokens4Humanity that traces how important texts for society have changed over time. Its first two collections cover constitutions and the Bible.
 
 ## Explore
 
-- [Family tree of religions](https://babel.tokens4humanity.com/religions) · [Sources and dating](https://github.com/Tokens4Humanity/babel/blob/main/docs/RELIGIONS.md)
+- [Constitution](https://babel.tokens4humanity.com/constitution) · [Compare](https://babel.tokens4humanity.com/constitution/compare) · [Scenarios](https://babel.tokens4humanity.com/constitution/scenarios) · [Quiz](https://babel.tokens4humanity.com/constitution/quiz) · [Origins](https://babel.tokens4humanity.com/constitution/origins) · [Correlation](https://babel.tokens4humanity.com/constitution/correlation) · [Scoring method](https://babel.tokens4humanity.com/constitution/method) · [Country coverage and limits](https://github.com/Tokens4Humanity/babel/blob/main/docs/CONSTITUTIONS.md)
+- [Bible](https://babel.tokens4humanity.com/bible)
+- [Family tree of religions](https://babel.tokens4humanity.com/bible/religions) · [Sources and dating](https://github.com/Tokens4Humanity/babel/blob/main/docs/RELIGIONS.md)
 - [Research pages](https://babel.tokens4humanity.com/pages)
 - [Canonical sitemap](https://babel.tokens4humanity.com/sitemap.xml)
 - [Sources and manuscripts](https://github.com/Tokens4Humanity/babel/blob/main/manuscripts.md)

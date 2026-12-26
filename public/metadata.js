@@ -3,116 +3,148 @@
 // metadata stable when the reader changes interface language or filters.
 const sections = {
   "/": [
+    "Babel - analyze how important texts for society have changed over time",
+    "Trace how texts that shape society change over time. Compare constitutional amendments across countries or follow a passage through Bible manuscripts and translations.",
+  ],
+  "/constitution": [
+    "Constitutional history by country",
+    "Find constitutional changes by country, examine the origins of written constitutions and compare the legal effects of individual amendments.",
+  ],
+  "/constitution/compare": [
+    "Compare two constitutions",
+    "Match coded provisions in two national constitutions. Flip through seven dimensions and check shared rights, differences and article references.",
+  ],
+  "/constitution/scenarios": [
+    "Fifty years of constitutional change",
+    "Explore scenarios for amendment frequency in the next 50 years by country and test historical rates against subsequent observations.",
+  ],
+  "/constitution/quiz": [
+    "Which constitution is it?",
+    "Identify a country from a constitutional provision, choose from three flags and check the article evidence behind each answer.",
+  ],
+  "/constitution/correlation": [
+    "Correlation between constitutional features",
+    "Compare seven constitutional dimensions with HDI and tax revenue as a percentage of GDP. Change the year or weights and inspect the underlying provisions.",
+  ],
+  "/constitution/method": [
+    "How Babel scores constitutional provisions",
+    "Review the coding rules for social protections, liberties, elections and other dimensions. Learn how coverage limits affect comparisons between countries.",
+  ],
+  "/constitution/origins": [
+    "What was the first constitution?",
+    "Compare Aristotle’s account of Carthage, San Marino’s statutes, the Instrument of Government and the signed US Constitution. Which dates count and why?",
+  ],
+  "/bible": [
     "Bible translations and ancient manuscripts",
     "Why did Gehenna, Hades and Sheol become “hell”? Trace changes in biblical language, compare manuscript images and read the evidence behind each translation.",
   ],
-  "/books": [
+  "/bible/books": [
     "Books of the Bible and their dates",
     "Compare the Torah, Tanakh, Protestant and Catholic collections. Follow the evidence for when each book was written, copied and included.",
   ],
-  "/authors": [
+  "/bible/authors": [
     "Who wrote the books of the Bible?",
     "Compare traditional authorship with textual clues and scholarly proposals for 73 biblical books, with sources for each assessment.",
   ],
-  "/evidence": [
+  "/bible/evidence": [
     "Historical evidence for Jesus",
     "Compare Paul, Josephus and Tacitus, examine early manuscript images and distinguish the name Jesus from the title Christ.",
   ],
-  "/origins": [
+  "/bible/origins": [
     "How the Bible took shape",
     "Follow the transmission of biblical texts from early Hebrew records to printed Bibles and modern translations through dated comparisons.",
   ],
-  "/sources": [
+  "/bible/sources": [
     "Sources for biblical manuscript research",
     "Find editions, transcriptions, verse references, archives and scholarly sources behind Babel’s comparisons of ancient texts.",
   ],
-  "/manuscripts": [
+  "/bible/manuscripts": [
     "Biblical manuscripts and the ending of Mark",
     "Examine Mark 16 in Codex Sinaiticus. Compare the ending with the Textus Receptus and inspect the Greek transcription against the manuscript.",
   ],
-  "/manuscripts/psalm-110": [
+  "/bible/manuscripts/psalm-110": [
     "Psalm 110 in Hebrew and Greek",
     "Compare the divine name and the two lords in Psalm 110 using images of the Aleppo Codex and Codex Sinaiticus.",
   ],
-  "/connections": [
+  "/bible/connections": [
     "Bible cross-references by chapter and verse",
     "Explore the connections between 1,189 chapters. Read paired passages and distinguish documented quotations from editorial associations.",
   ],
-  "/interpret": [
+  "/bible/interpret": [
     "Bible verse search and interpretations",
     "Find a biblical passage by reference or phrase and compare published interpretations, cited sources and related verses.",
   ],
-  "/homily": [
+  "/bible/homily": [
     "Spoken words of the Roman Mass",
     "Follow the priest, deacon and congregation through recurring prayers and responses of the Roman Rite. Listen to the spoken parts and compare earlier wording.",
   ],
-  "/homily/preaching": [
+  "/bible/homily/preaching": [
     "Origins and history of the homily",
     "Who explained the reading? Compare synagogue accounts, early Christian preaching and later rules for the homily.",
   ],
-  "/homily/history": [
+  "/bible/homily/history": [
     "How the words of the Mass changed",
     "Compare earlier and later words and speakers in the Roman Mass, from the first Amen to the dismissal. Hear each version and check the sources.",
   ],
-  "/homily/1844": [
+  "/bible/homily/1844": [
     "Mass responses in the 1844 server’s manual",
     "Compare Gahan’s 1844 instructions for altar servers with modern spoken responses in the Roman Rite.",
   ],
-  "/prayers": [
+  "/bible/prayers": [
     "The Lord’s Prayer and the history of Christian prayers",
     "Compare Matthew and Luke, trace the ending of the Lord’s Prayer and explore the origins and revisions of ten prayers and creeds.",
   ],
-  "/religions": [
+  "/bible/religions": [
     "A family tree of world religions",
     "Trace the branches of world religions. Each dot on a selected path links a tradition or event with a date, historical context and sources.",
   ],
-  "/church": [
+  "/bible/church": [
     "The Catholic Church · Org Chart",
     "Trace Catholic offices from the pope through dioceses and parishes. Find clergy by name or place and inspect their documented career records.",
   ],
-  "/church/coverage": [
+  "/bible/church/coverage": [
     "Catholic parish directory coverage and missing clergy records",
     "Check which Catholic jurisdictions list named parish clergy, see unresolved directory lookups and inspect the sources for each parish.",
   ],
-  "/church/changes": [
+  "/bible/church/changes": [
     "Career changes in the Catholic Church",
     "Search announcements of appointments, resignations, transfers and other changes in Church offices by person, place and year.",
   ],
-  "/church/history": [
+  "/bible/church/history": [
     "History of Catholic Church governance",
     "Compare earlier and later records of leadership, councils, papal authority, missions and participation in Catholic institutions.",
   ],
-  "/church/world": [
+  "/bible/church/world": [
     "World index of Catholic dioceses",
     "Find dioceses and other Catholic jurisdictions by region, name or country and explore the geographic groups and sources.",
   ],
-  "/church/east": [
+  "/bible/church/east": [
     "Eastern Catholic Churches",
     "Compare the traditions, governance and historical records of Eastern Catholic Churches in communion with Rome.",
   ],
-  "/church/pope": [
+  "/bible/church/pope": [
     "The pope and the governance of the Church",
     "Explore the roles of the pope, Curia, Synod of Bishops and College of Cardinals, with links to institutional sources.",
   ],
-  "/church/counsel": [
+  "/bible/church/counsel": [
     "Advisory bodies of the Catholic Church",
     "How do the College of Cardinals and the Synod of Bishops advise the pope? Compare their functions and sources.",
   ],
-  "/church/curia": [
+  "/bible/church/curia": [
     "Roman Curia offices and leadership",
     "Explore the functions and leadership of the Roman Curia. Find dicasteries, tribunals and other offices by name.",
   ],
-  "/church/diocese/atl": [
+  "/bible/church/diocese/atl": [
     "Archdiocese of Atlanta",
     "Browse pastors, parishes and Church offices in the Archdiocese of Atlanta and check the local sources for each record.",
   ],
-  "/church/diocese/sj": [
+  "/bible/church/diocese/sj": [
     "Diocese of São João da Boa Vista",
     "Find priests and parishes of São João da Boa Vista in Brazil, including Mogi Guaçu, and inspect local clergy records.",
   ],
   "/pages": [
     "Babel page directory",
-    "Browse all research pages by subject, including manuscript comparisons, biblical books, prayers, Church jurisdictions and clergy records.",
+    "Browse all research pages by subject, including constitutional histories, manuscript comparisons, biblical books, prayers, Church jurisdictions and clergy records.",
   ],
 };
 const seeNames = new Set(),
@@ -126,11 +158,29 @@ function metadata(model) {
     [section, key, id, sub] = Site.parts();
   const book = (k) => db["books-ot"][k] || db["books-nt"][k];
   const finish = (title, desc) => ({
-    title: title + " | Babel",
+    title: path === "/" ? title : title + " | Babel",
     description: desc.replace(/\s+/g, " ").trim(),
     url: Site.origin + path,
   });
   if (Object.hasOwn(sections, path)) return finish(...sections[path]);
+  if (section === "constitution") {
+    const row = window.Constitutions?.[key];
+    if (row) {
+      const years = row.start + "–" + row.end;
+      const topic = row.events.length
+        ? "Constitutional events"
+        : "Constitutional records";
+      return finish(
+        row.en + " · Constitutional history",
+        topic +
+          " for " +
+          row.en +
+          " (" +
+          years +
+          "). Review the available sources and gaps in coverage.",
+      );
+    }
+  }
   if (section === "religions") {
     const row = db.lineages.find((r) => r.id === key);
     if (row)

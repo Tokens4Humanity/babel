@@ -23,7 +23,7 @@ const ConnectionMap = (() => {
   function pageHTML() {
     return `<section class="block connections">
       <div class="book-heading"><h1>${T("Bible cross-references", "Referências cruzadas")}</h1>
-      <a href="/books">← ${T("Book timeline", "Cronologia dos livros")}</a></div>
+      <a href="/bible/books">← ${T("Book timeline", "Cronologia dos livros")}</a></div>
       ${subviews(false)}
       <p class="lead">${T("Select an arc to read the linked passages. Longer arcs connect chapters farther apart in the Bible.", "Selecione um arco para ler as passagens. Arcos maiores ligam capítulos mais distantes na Bíblia.")}</p>
       <div id="map-body" aria-busy="true">${T("Loading references…", "Carregando referências…")}</div>

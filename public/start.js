@@ -1,30 +1,4 @@
 "use strict";
-function bindDirectory() {
-  const input = $("#find-page");
-  input.hidden = false;
-  input.placeholder = T("Find a page", "Buscar página");
-  input.setAttribute("aria-label", input.placeholder);
-  const fold = (s) => s.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
-  const groups = [...document.querySelectorAll(".page-list details")].map(
-    (group) => [
-      group,
-      [...group.querySelectorAll("a")].map((a) => [a, fold(a.textContent)]),
-    ],
-  );
-  input.oninput = () => {
-    const q = fold(input.value.trim());
-    for (const [group, entries] of groups) {
-      let any = false;
-      for (const [a, text] of entries) {
-        const show = text.includes(q);
-        if (a.hidden === show) a.hidden = !show;
-        any ||= show;
-      }
-      group.hidden = !any;
-      group.open = !!q && any;
-    }
-  };
-}
 document.addEventListener("input", (e) => {
   if (e.target.id === "find-book") filterBooks(e.target.value);
 });

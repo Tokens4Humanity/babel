@@ -3,7 +3,7 @@ const { chromium } = require("playwright"),
   assert = require("node:assert/strict");
 const home =
   process.env.BABEL_URL ||
-  require("node:url").pathToFileURL(process.cwd() + "/public/index.html").href;
+  require("node:url").pathToFileURL(process.cwd() + "/public/bible.html").href;
 (async () => {
   const b = await chromium.launch({ channel: "chrome" });
   require("node:fs").mkdirSync("raw/review", { recursive: true });
@@ -54,17 +54,17 @@ const home =
       };
       const click = async (href) => {
         await p
-          .locator('a[href="/' + href + '"]')
+          .locator('a[href="/bible/' + href + '"]')
           .first()
           .click();
-        await p.waitForFunction((h) => Site.path() === "/" + h, href);
+        await p.waitForFunction((h) => Site.path() === "/bible/" + h, href);
         await p.waitForTimeout(80);
       };
       const go = async (h) => {
-        await p.evaluate((h) => Site.visit("/" + h), h);
+        await p.evaluate((h) => Site.visit("/bible/" + h), h);
         await p.waitForTimeout(120);
       };
-      await p.goto(pageURL(home, "/church", lang), {
+      await p.goto(pageURL(home, "/bible/church", lang), {
         waitUntil: "domcontentloaded",
       });
       await p.waitForSelector(".org-pope");
@@ -97,7 +97,7 @@ const home =
       assert.equal(await p.locator("dialog.org-modal").count(), 0);
       assert.equal(
         await p.evaluate(() => Site.path()),
-        "/church/person/bprevost",
+        "/bible/church/person/bprevost",
       );
       await p.locator(".org-pope").click();
       await p.locator("dialog.org-modal[open]").waitFor();
@@ -143,7 +143,7 @@ const home =
       );
       assert.equal(
         await p.evaluate(() => Site.path()),
-        "/church/person/bbarmar",
+        "/bible/church/person/bbarmar",
       );
       await p.locator(".org-close").click();
       await p.locator("dialog.org-modal").waitFor({ state: "detached" });
@@ -171,7 +171,7 @@ const home =
       await click("church/diocese/atl");
       await p.fill("#directory", "carlos gustavo");
       assert(
-        await p.locator('#church-results a[href="/church/parish/ihm"]').count(),
+        await p.locator('#church-results a[href="/bible/church/parish/ihm"]').count(),
       );
       await shot("atlanta");
       await go("church/diocese/sj");
@@ -189,7 +189,7 @@ const home =
       await click("church");
       assert.equal(await p.locator(".church-page .reading-tabs a").count(), 4);
       await p.locator(".org-search input").fill("sao joao da boa vista");
-      await p.locator('#org-matches a[href="/church/see/1534"]').waitFor();
+      await p.locator('#org-matches a[href="/bible/church/see/1534"]').waitFor();
       await p.locator(".org-search input").fill("");
       await p.locator('[data-branch="east"]').first().click();
       await shot("eastern");
@@ -231,7 +231,7 @@ const home =
       await p.fill("#directory", "sao joao da boa vista");
       await shot("world");
       await p.locator(".world-record a").first().click();
-      await p.locator('.faith h2 + p a[href="/church/diocese/sj"]').waitFor();
+      await p.locator('.faith h2 + p a[href="/bible/church/diocese/sj"]').waitFor();
       await shot("see");
       for (const [name, count] of [
         ["curia", 26],

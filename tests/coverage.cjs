@@ -32,7 +32,7 @@ fs.mkdirSync("raw/review", { recursive: true });
           n,
         );
       };
-      await p.goto(path(home, "/church/coverage", lang), {
+      await p.goto(path(home, "/bible/church/coverage", lang), {
         waitUntil: "domcontentloaded",
       });
       await p.waitForSelector(".coverage-list article");
@@ -102,7 +102,7 @@ fs.mkdirSync("raw/review", { recursive: true });
       assert(await p.locator("dialog a[href^='https://']").count());
       await shot("record");
       await p.keyboard.press("Escape");
-      await p.goto(path(home, "/church/chart/dtoro", lang), {
+      await p.goto(path(home, "/bible/church/chart/dtoro", lang), {
         waitUntil: "domcontentloaded",
       });
       await p.waitForSelector("#org-sheet [data-branch^=par-]");
@@ -116,7 +116,7 @@ fs.mkdirSync("raw/review", { recursive: true });
       await shot("path");
       await p.reload({ waitUntil: "domcontentloaded" });
       await p.waitForSelector(".path-target");
-      const poznan = new URL(path(home, "/church/chart/dpozn", lang));
+      const poznan = new URL(path(home, "/bible/church/chart/dpozn", lang));
       poznan.searchParams.set("parish", "46346aa6271a52");
       await p.goto(poznan.href, { waitUntil: "domcontentloaded" });
       await p

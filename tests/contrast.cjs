@@ -3,7 +3,7 @@ const { chromium } = require("playwright");
 const assert = require("node:assert/strict");
 const home =
   process.env.BABEL_URL ||
-  require("node:url").pathToFileURL(process.cwd() + "/public/index.html").href;
+  require("node:url").pathToFileURL(process.cwd() + "/public/bible.html").href;
 require("node:fs").mkdirSync("raw/review", { recursive: true });
 function contrast() {
   const canvas = document
@@ -95,7 +95,7 @@ function contrast() {
         viewport: { width, height: 900 },
       });
       const lang = width === 375 ? "pt" : "en";
-      await p.goto(pageURL(home, "/church/changes", lang), {
+      await p.goto(pageURL(home, "/bible/church/changes", lang), {
         waitUntil: "domcontentloaded",
       });
       await p.waitForSelector("#notice-type");
@@ -139,7 +139,7 @@ function contrast() {
         "sources",
       ]) {
         await p.evaluate((t) => {
-          Site.visit("/" + t);
+          Site.visit(t === "translations" ? "/bible" : "/bible/" + t);
         }, t);
         await p.waitForTimeout(140);
         if (t === "church") await p.waitForSelector(".org-pope");

@@ -16,8 +16,9 @@ fs.mkdirSync(out, { recursive: true });
     const errors = [];
     p.on("pageerror", (e) => errors.push(String(e)));
     await p.goto(
-      process.env.BABEL_URL ||
-        pathToFileURL(process.cwd() + "/public/index.html").href,
+      (process.env.BABEL_URL &&
+        new URL("/bible", process.env.BABEL_URL).href) ||
+        pathToFileURL(process.cwd() + "/public/bible.html").href,
     );
     await p.evaluate(() => document.fonts.ready);
     const shot = async (n) => {
@@ -258,7 +259,7 @@ fs.mkdirSync(out, { recursive: true });
     await act("pt");
     assert.deepEqual(await editionValues("column"), swapped);
     await select("column0", "PorAlmeida");
-    await p.locator('a[href="/manuscripts"]').click();
+    await p.locator('a[href="/bible/manuscripts"]').click();
     await shot("mark");
     const divider = p.locator(".folio input");
     const bounds = await divider.boundingBox();
@@ -303,11 +304,11 @@ fs.mkdirSync(out, { recursive: true });
       await p.locator("#reveal").waitFor();
       if (i === 0) await shot("john");
     }
-    await p.locator('nav a[href="/sources"]').click();
-    await p.locator('a[href="/origins"]').click();
+    await p.locator('nav a[href="/bible/sources"]').click();
+    await p.locator('a[href="/bible/origins"]').click();
     await p.locator(".history-pair summary").first().click();
     await shot("origins");
-    await p.locator('a[href="/sources"]').click();
+    await p.locator('a[href="/bible/sources"]').click();
     await shot("sources");
     const checkContribution = async (name) => {
       const link = p.getByRole("link", { name, exact: true });
@@ -321,7 +322,7 @@ fs.mkdirSync(out, { recursive: true });
     await checkContribution("Contribute to Babel");
     await shot("sources-en");
     await act("pt");
-    await p.locator('nav a[href="/"]').click();
+    await p.locator('nav a[href="/bible"]').click();
     await p.setViewportSize({ width: 375, height: 812 });
     for (const k of [
       "hell",
@@ -398,9 +399,10 @@ fs.mkdirSync(out, { recursive: true });
     });
     await phone.goto(
       pageURL(
-        process.env.BABEL_URL ||
-          pathToFileURL(process.cwd() + "/public/index.html").href,
-        "/manuscripts",
+        (process.env.BABEL_URL &&
+          new URL("/bible", process.env.BABEL_URL).href) ||
+          pathToFileURL(process.cwd() + "/public/bible.html").href,
+        "/bible/manuscripts",
       ),
     );
     await phone.evaluate(() => document.fonts.ready);
@@ -422,8 +424,9 @@ fs.mkdirSync(out, { recursive: true });
     await phone.screenshot({ path: out + "/overlay-phone.png" });
     await phone.close();
     const home =
-      process.env.BABEL_URL ||
-      pathToFileURL(process.cwd() + "/public/index.html").href;
+      (process.env.BABEL_URL &&
+        new URL("/bible", process.env.BABEL_URL).href) ||
+      pathToFileURL(process.cwd() + "/public/bible.html").href;
     for (const locale of [
       "pt",
       "pt-BR",
@@ -474,9 +477,9 @@ fs.mkdirSync(out, { recursive: true });
         await first.locator('[data-act="pt"]').click();
         await first.reload();
         assert.equal(await language(), "pt-BR");
-        await first.goto(pageURL(home, "/sources", "en"));
+        await first.goto(pageURL(home, "/bible/sources", "en"));
         assert.equal(await language(), "en");
-        await first.goto(pageURL(home, "/", "pt"));
+        await first.goto(pageURL(home, "/bible", "pt"));
         assert.equal(await language(), "pt-BR");
         await first.locator('[data-act="en"]').click();
         if (process.env.BABEL_URL) {
@@ -486,7 +489,7 @@ fs.mkdirSync(out, { recursive: true });
       }
       if (locale === "pt-PT") {
         await first.goto(
-          pageURL(home, "/translations/metanoia?editions=pt", "pt"),
+          pageURL(home, "/bible/translations/metanoia?editions=pt", "pt"),
         );
         assert.equal(
           await first.locator('[data-act="column0"]').inputValue(),

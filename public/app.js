@@ -2,17 +2,6 @@
 const db = window.BABEL,
   $ = (s) => document.querySelector(s),
   E = db.editions;
-function initialLanguage() {
-  const requested = new URLSearchParams(location.search).get("lang");
-  if (requested && /^(pt|en)(-|$)/i.test(requested)) return requested;
-  try {
-    const saved = localStorage.getItem("babel-language");
-    if (saved === "pt" || saved === "en") return saved;
-  } catch {
-    // Browsers can disable storage for private or local files.
-  }
-  return navigator.language || navigator.languages?.[0] || "en";
-}
 let pt = /^pt(-|$)/i.test(initialLanguage());
 const T = (en, br) => (pt ? br : en),
   tr = (o) => o[pt ? "pt" : "en"];
@@ -239,7 +228,7 @@ function subviews(books, key) {
         ["connections", T("Map", "Mapa"), !reading],
         ["interpret", T("Interpretations", "Interpretações"), reading],
       ];
-  return `<div class="section-switch">${choices.map(([path, label, on]) => `<a href="/${path}" ${on ? 'aria-current="page"' : ""}>${label}</a>`).join("")}</div>`;
+  return `<div class="section-switch">${choices.map(([path, label, on]) => `<a href="/bible/${path}" ${on ? 'aria-current="page"' : ""}>${label}</a>`).join("")}</div>`;
 }
 function headerHTML() {
   const pages = {
@@ -265,8 +254,8 @@ function headerHTML() {
       Object.entries(pages)
         .map(
           ([k, n]) =>
-            '<a href="/' +
-            (k === "translations" ? "" : k) +
+            '<a href="/bible' +
+            (k === "translations" ? "" : "/" + k) +
             '" class="' +
             (current === k ? "on" : "") +
             '">' +
@@ -286,6 +275,7 @@ function headerHTML() {
 }
 function nav() {
   $("header").innerHTML = headerHTML();
+  if (Site.local) $(".brand").href = "index.html";
   document.documentElement.lang = T("en", "pt-BR");
   updateMetadata();
 }
@@ -901,7 +891,7 @@ function translations() {
     "</p>" +
     sourceUsage() +
     (concept === "god"
-      ? '<a href="/manuscripts/psalm-110" class="explore-link">' +
+      ? '<a href="/bible/manuscripts/psalm-110" class="explore-link">' +
         T(
           "Compare Hebrew and Greek manuscripts",
           "Comparar manuscritos em hebraico e grego",
@@ -909,7 +899,7 @@ function translations() {
         " →</a>"
       : "") +
     (concept === "christ"
-      ? '<a href="/evidence" class="explore-link">' +
+      ? '<a href="/bible/evidence" class="explore-link">' +
         T(
           "What evidence survives for Jesus?",
           "Que evidências temos da existência de Jesus?",
@@ -1154,7 +1144,7 @@ function bindViewer() {
 }
 
 function manuscripts() {
-  const paired = Site.path() === "/manuscripts/psalm-110";
+  const paired = Site.path() === "/bible/manuscripts/psalm-110";
   const tabs =
     '<div class="tabs">' +
     db.witnesses
@@ -1163,7 +1153,7 @@ function manuscripts() {
       )
       .join("") +
     tabLink(
-      "/manuscripts/psalm-110",
+      "/bible/manuscripts/psalm-110",
       "psalm",
       T("Psalm 110", "Salmo 110"),
       paired,
@@ -1320,7 +1310,7 @@ function sources() {
       "Uma cópia posterior pode preservar uma leitura mais antiga. Datar um manuscrito fornece informações sobre aquela cópia, sem dizer quem copiou quem.",
     ) +
     "</p>" +
-    '<p><a href="/origins">' +
+    '<p><a href="/bible/origins">' +
     T("Archive · How the Bible took shape", "Arquivo · Formação da Bíblia") +
     "</a></p>" +
     refs(methodLinks.slice(0, 1)) +
@@ -1451,7 +1441,6 @@ function render() {
   if (Site.local) directoryLink.removeAttribute("href");
   directoryLink.hidden = Site.local;
   directoryLink.textContent = T("All pages", "Todas as páginas");
-  if (page() === "pages") return bindDirectory();
   $("main").innerHTML = pageHTML();
   draw();
   bindViewer();

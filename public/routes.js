@@ -10,23 +10,30 @@ const Site = (() => {
     if (!seeIds.has(key)) seeIds.set(key, i);
     return seeIds.get(key);
   });
+  const bible = /^\/bible(?:\/|$)/;
   const path = () =>
     local
       ? history.state?.babel ||
         new URLSearchParams(location.search).get("page") ||
-        "/"
+        "/bible"
       : location.pathname;
-  const parts = () => path().slice(1).split("/");
+  const split = (url) =>
+    url
+      .replace(/^\/bible(?=\/|$)/, "")
+      .slice(1)
+      .split("/");
+  const parts = () => split(path());
   const asset = (name) => (local ? "" : "/") + name;
   const resources = (html) =>
     local ? html : html.replace(/(src|href)="assets\//g, '$1="/assets/');
-  const topic = (key) => (key === "hell" ? "/" : "/translations/" + key);
+  const topic = (key) =>
+    key === "hell" ? "/bible" : "/bible/translations/" + key;
   const witness = (id) =>
-    id === "mark-16-8" ? "/manuscripts" : "/manuscripts/" + id;
+    id === "mark-16-8" ? "/bible/manuscripts" : "/bible/manuscripts/" + id;
   function verse(ref) {
     return window.BABEL.interpretations.cases.some((x) => x.refs.includes(ref))
-      ? "/interpret/" + ref.replaceAll(".", "/")
-      : "/interpret?verse=" + encodeURIComponent(ref);
+      ? "/bible/interpret/" + ref.replaceAll(".", "/")
+      : "/bible/interpret?verse=" + encodeURIComponent(ref);
   }
   const filters = ["chapter", "verse", "to", "position", "rating", "until"];
   function map(book, ...values) {
@@ -35,7 +42,7 @@ const Site = (() => {
       if (values[i]) params.set(key, values[i]);
     });
     return (
-      "/connections" +
+      "/bible/connections" +
       (book && book !== "all" ? "/" + book : "") +
       (params.size ? "?" + params : "")
     );
@@ -46,7 +53,7 @@ const Site = (() => {
     );
   // A fragment never reaches the server. Migrate only known legacy routes on the old homepage.
   function migrate() {
-    if (path() !== "/" || (local && history.state?.babel)) return false;
+    if (path() !== "/bible" || (local && history.state?.babel)) return false;
     const dest = "/" + location.hash.slice(1).replace(/^\//, "");
     const q = params();
     const legacy =
@@ -56,7 +63,7 @@ const Site = (() => {
     let next = legacy ? dest : "/";
     if (next === "/" || next === "/translations") {
       const k = q.get("topic");
-      next = Object.hasOwn(window.BABEL.lexicon, k) ? topic(k) : "/";
+      next = Object.hasOwn(window.BABEL.lexicon, k) ? topic(k) : "/bible";
     }
     if (section === "church" && id === "see" && Number.isInteger(see[sub]))
       next = "/church/see/" + see[sub];
@@ -70,16 +77,14 @@ const Site = (() => {
     if (next === "/homily/order") next = "/homily";
     if (next === "/homily/texts") next = "/homily/history";
     if (next === "/prayers/pater") next = "/prayers";
-    write(next, true);
+    if (next === "/translations/hell") next = "/bible";
+    if (next === "/church/chart/world") next = "/church";
+    write(bible.test(next) ? next : "/bible" + next, true);
     return true;
   }
   function write(destination, replace = false) {
     const url = new URL(destination, origin);
-    if (
-      url.origin !== origin ||
-      !(roots.test(url.pathname) || url.pathname === "/")
-    )
-      return;
+    if (url.origin !== origin || !bible.test(url.pathname)) return;
     for (const key of [
       "lang",
       "editions",
@@ -116,8 +121,8 @@ const Site = (() => {
       )
         return;
       const to = a.getAttribute("href");
-      if (a.pathname !== "/" && !roots.test(a.pathname)) return;
-      if (a.hash || a.pathname === "/pages" || path() === "/pages") return;
+      if (!bible.test(a.pathname)) return;
+      if (a.hash) return;
       e.preventDefault();
       if (
         to !== path() ||
@@ -129,7 +134,7 @@ const Site = (() => {
         visit(to);
     });
     window.addEventListener("popstate", () => {
-      const old = last.split("?")[0].slice(1).split("/");
+      const old = split(last.split("?")[0]);
       if (migrate() || path() + "?" + params() !== last) onPageChange(old);
     });
     const remember = () => {

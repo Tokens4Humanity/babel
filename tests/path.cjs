@@ -1,4 +1,4 @@
-// The downloadable copy uses a single file. Test clean paths on any HTTP server.
+// The offline Bible uses one entry file. Test clean paths on any HTTP server.
 module.exports = (home, path, lang) => {
   const url = new URL(home);
   const page = new URL(path, "https://babel.tokens4humanity.com/");

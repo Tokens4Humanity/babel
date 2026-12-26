@@ -34,7 +34,7 @@ const Authorship = (() => {
           ${Object.entries(records)
             .map(
               ([id, row]) =>
-                `<a href="/authors/${id}" ${key === id ? 'aria-current="true"' : ""}><span>${text(id)}</span><span>${tr(row.name)}</span></a>`,
+                `<a href="/bible/authors/${id}" ${key === id ? 'aria-current="true"' : ""}><span>${text(id)}</span><span>${tr(row.name)}</span></a>`,
             )
             .join("")}
           <p hidden role="status">${T("No matching book or attribution.", "Nenhum livro ou atribuição encontrado.")}</p>
@@ -42,10 +42,10 @@ const Authorship = (() => {
         </div>
         <article id="author-detail">
           <button class="back-index" id="author-back">↑ ${T("All books", "Todos os livros")}</button>
-          <div class="book-heading"><h2>${text(key)}</h2><a href="/books/catholic/${key}">${T("Book timeline", "Cronologia")} · ${years(db["book-dates"][key].range)} →</a></div>
+          <div class="book-heading"><h2>${text(key)}</h2><a href="/bible/books/catholic/${key}">${T("Book timeline", "Cronologia")} · ${years(db["book-dates"][key].range)} →</a></div>
           ${labels.map(([field, label]) => `<h3>${label}</h3><p>${tr(item[field])}</p>`).join("")}
           <div class="author-sources"><h3>${T("Sources", "Fontes")}</h3>${refs(item.sources)}</div>
-          ${Object.hasOwn(db.openings[key], "KJV") ? `<a class="explore-link" href="/connections/${key}">${T("Explore cross-references", "Explorar referências cruzadas")} →</a>` : ""}
+          ${Object.hasOwn(db.openings[key], "KJV") ? `<a class="explore-link" href="/bible/connections/${key}">${T("Explore cross-references", "Explorar referências cruzadas")} →</a>` : ""}
         </article>
       </div>
     </section>`;

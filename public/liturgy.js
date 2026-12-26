@@ -88,7 +88,7 @@ const Liturgy = (() => {
       T("Eucharist & Communion", "Eucaristia e Comunhão"),
       T("Blessing & dismissal", "Bênção e despedida"),
     ];
-    const tabs = `<div class="reading-tabs">${views.map(([k, n]) => `<a href="/homily${k === "order" ? "" : "/" + k}" ${k === key ? 'aria-current="page"' : ""}>${n}</a>`).join("")}</div>`;
+    const tabs = `<div class="reading-tabs">${views.map(([k, n]) => `<a href="/bible/homily${k === "order" ? "" : "/" + k}" ${k === key ? 'aria-current="page"' : ""}>${n}</a>`).join("")}</div>`;
     const title =
       key === "history"
         ? T("How the words changed", "Como as falas mudaram")

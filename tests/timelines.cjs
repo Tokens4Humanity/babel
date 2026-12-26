@@ -3,7 +3,7 @@ const { chromium } = require("playwright");
 const assert = require("node:assert/strict");
 const home =
   process.env.BABEL_URL ||
-  require("node:url").pathToFileURL(process.cwd() + "/public/index.html").href;
+  require("node:url").pathToFileURL(process.cwd() + "/public/bible.html").href;
 require("node:fs").mkdirSync("raw/review", { recursive: true });
 (async () => {
   const b = await chromium.launch({ channel: "chrome" });
@@ -20,7 +20,7 @@ require("node:fs").mkdirSync("raw/review", { recursive: true });
       const errors = [];
       p.on("pageerror", (e) => errors.push(e.message));
       p.setDefaultTimeout(5000);
-      await p.goto(pageURL(home, "/origins", lang), {
+      await p.goto(pageURL(home, "/bible/origins", lang), {
         waitUntil: "domcontentloaded",
       });
       const shot = async (n) => {
@@ -46,7 +46,7 @@ require("node:fs").mkdirSync("raw/review", { recursive: true });
         ].map((k) => "prayers/" + k),
       ]) {
         await p.evaluate((t) => {
-          Site.visit("/" + t);
+          Site.visit("/bible/" + t);
         }, t);
         await p.waitForTimeout(100);
         await p.waitForSelector(".history-pair");

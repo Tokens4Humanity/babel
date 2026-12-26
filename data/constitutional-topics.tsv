@@ -1,0 +1,152 @@
+democ	Democracy mentioned	Menção à democracia
+socialsm	Socialism mentioned	Menção ao socialismo
+market	Free market mentioned	Menção ao livre mercado
+dignity	Human dignity	Dignidade humana
+god	Reference to God	Menção a Deus
+solid	Solidarity	Solidariedade
+overthrw	Right to overthrow the government	Direito de derrubar o governo
+truthcom	Truth commission	Comissão da verdade
+amend	Amendment procedure	Processo de emenda
+unamend	Unamendable provisions	Cláusulas pétreas
+amndamaj	Supermajority for amendments	Maioria qualificada para emendas
+hosdiss	Removal of head of state	Destituição da chefia de Estado
+hosdec	Head of state decree power	Decretos da chefia de Estado
+hospard	Head of state pardon power	Indulto pela chefia de Estado
+hogdiss	Removal of head of government	Destituição da chefia de governo
+hogdec	Head of government decree power	Decretos da chefia de governo
+cabinet	Cabinet or ministers	Gabinete ou ministros
+em	Emergency powers	Poderes de emergência
+emrights	Emergency limits on rights	Restrições de direitos na emergência
+legisl	Legislature	Poder legislativo
+lhquota	First chamber quotas	Cotas na primeira câmara
+uhquota	Upper chamber quotas	Cotas na segunda câmara
+remleg	Removal of legislators	Destituição de parlamentares
+invexe	Legislative inquiries into the executive	Investigação do Executivo pelo Legislativo
+assets	Legislator financial disclosure	Divulgação de patrimônio ou renda de parlamentares
+judind	Judicial independence	Independência judicial
+illadmin	Protection from unlawful administrative acts	Proteção contra atos administrativos ilegais
+amparo	Amparo petition	Recurso de amparo
+jrem	Removal of judges	Destituição de juízes
+judsal	Judicial salary protection	Proteção salarial dos juízes
+part	Political parties	Partidos políticos
+voteun	Universal adult suffrage	Sufrágio universal adulto
+compvote	Compulsory voting	Voto obrigatório
+bank	Central bank	Banco central
+medcom	Media commission	Comissão de mídia
+civil	Merit in civil service recruitment	Mérito no recrutamento de servidores
+intlaw	Relationship to international law	Relação com o direito internacional
+treat	International treaties	Tratados internacionais
+treatrvw	Constitutional review of treaties	Controle de constitucionalidade dos tratados
+provwork	State duty to provide work	Dever estatal de oferecer trabalho
+provhlth	State duty to provide health care	Dever estatal de prestar assistência à saúde
+taxes	Duty to pay taxes	Dever de pagar impostos
+milserv	Military service duty	Dever de serviço militar
+work	Duty to work	Dever de trabalhar
+jury	Citizen participation in trials	Participação popular em julgamentos
+vicright	Victims’ rights	Direitos das vítimas
+evidence	Evidence collection	Coleta de provas
+wolaw	No punishment without law	Sem pena sem lei
+rghtapp	Right to appeal	Direito de recorrer
+prisonrg	Prisoners’ rights	Direitos dos presos
+falseimp	Redress for wrongful imprisonment or judicial error	Reparação por prisão indevida ou erro judicial
+speedtri	Speedy trial	Julgamento célere
+trilang	Trial language safeguards	Garantias linguísticas no julgamento
+juvenile	Juvenile justice	Justiça juvenil
+miranda	Right to silence or protection against self-incrimination	Silêncio ou proteção contra autoincriminação
+counscos	State-funded counsel	Defesa custeada pelo Estado
+debtors	Protection from detention for debt	Proteção contra prisão por dívida
+rulelaw	Rule of law	Estado de direito
+equal	Equality	Igualdade
+seprel	Separation of religion and state	Separação entre religião e Estado
+rellawv	Invalidity of laws contrary to religion	Invalidade de leis contrárias à religião
+exprop	Expropriation power	Poder de desapropriação
+testate	Right to make a will	Direito de fazer testamento
+conright	Consumer rights	Direitos do consumidor
+scifree	Benefits of scientific progress	Benefícios do progresso científico
+childwrk	Restrictions on child labor	Restrições ao trabalho infantil
+samesexm	Same-sex marriage	Casamento entre pessoas do mesmo sexo
+fndfam	Right to found a family	Direito de constituir família
+matequal	Equality within marriage	Igualdade no casamento
+healthf	Free public health care	Saúde pública gratuita
+life	Right to life	Direito à vida
+nomil	Exemption from military service	Dispensa do serviço militar
+asylum	Refugees, stateless persons or asylum	Refugiados, apátridas ou asilo
+arms	Right to bear arms	Direito de portar armas
+env	Environmental protection	Proteção ambiental
+econplan	Economic planning	Planejamento econômico
+langprot	Language protections	Proteção linguística
+educate	Education	Educação
+edcomp	Compulsory schooling	Escolaridade obrigatória
+hosterm	Head of state term (years)	Mandato da chefia de Estado (anos)
+hosterml	Head of state term limit	Limite de mandatos da chefia de Estado
+hogterm	Head of government term (years)	Mandato da chefia de governo (anos)
+lhterm	First chamber term (years)	Mandato da primeira câmara (anos)
+uhterm	Upper chamber term (years)	Mandato da segunda câmara (anos)
+votemin	Voting age	Idade para votar
+housenum	Legislative chambers	Câmaras legislativas
+cappun	Death penalty	Pena de morte
+hoselect	Selection of head of state	Escolha da chefia de Estado
+hogelect	Selection of head of government	Escolha da chefia de governo
+hoselsys	Head of state election system	Sistema de eleição da chefia de Estado
+fedunit	State organization	Organização do Estado
+partprh	Party bans	Proibição de partidos
+supterm	Highest ordinary court tenure	Mandato na corte superior comum
+equalgr_1	Gender equality	Igualdade de gênero
+equalgr_2	Equality by nationality	Igualdade de nacionalidade
+equalgr_3	Equality by country of origin	Igualdade de origem nacional
+equalgr_4	Racial equality	Igualdade racial
+equalgr_5	Language equality	Igualdade linguística
+equalgr_6	Religious equality	Igualdade religiosa
+equalgr_7	Equality by sexual orientation	Igualdade de orientação sexual
+equalgr_8	Age equality	Igualdade etária
+equalgr_9	Disability equality	Igualdade para pessoas com deficiência
+equalgr_10	Equality by color	Igualdade de cor
+equalgr_11	Equality of belief	Igualdade de crença
+equalgr_12	Equality by social status	Igualdade de condição social
+equalgr_13	Equality by wealth or property	Igualdade patrimonial
+equalgr_14	Tribal or clan equality	Igualdade de tribo ou clã
+equalgr_15	Political party equality	Igualdade de filiação partidária
+equalgr_16	Equality by parentage	Igualdade de filiação
+votelim_1	Voting restriction for incapacity	Restrição do voto por incapacidade
+votelim_2	Criminal conviction voting restriction	Restrição do voto por condenação criminal
+votelim_3	Male-only voting	Voto exclusivamente masculino
+votelim_4	Voter identity or religion restriction	Restrição identitária ou religiosa ao voto
+votelim_5	Citizenship required to vote	Cidadania obrigatória para votar
+votelim_6	Literacy requirement for voting	Alfabetização obrigatória para votar
+votelim_7	Property or monetary test for voting	Voto censitário
+votelim_8	Official language requirement to vote	Domínio da língua oficial para votar
+votelim_9	Residence requirement to vote	Residência obrigatória para votar
+votelim_10	Election day presence required	Presença obrigatória no dia da eleição
+votelim_11	Registration required to vote	Registro eleitoral obrigatório
+votelim_12	Nationality requirement to vote	Nacionalidade obrigatória para votar
+votelim_13	Marriage requirement to vote	Casamento obrigatório para votar
+votelim_14	Military voting exclusion	Exclusão de militares do voto
+votelim_15	Clergy voting exclusion	Exclusão do clero do voto
+amndappr_1	Head of state approves amendments	Aprovação de emendas pela chefia de Estado
+amndappr_2	Head of government approves amendments	Aprovação de emendas pela chefia de governo
+amndappr_3	Cabinet approves amendments	Emendas aprovadas pelo gabinete
+amndappr_4	First chamber approves amendments	Emendas aprovadas pela primeira câmara
+amndappr_5	Upper chamber approves amendments	Emendas aprovadas pela segunda câmara
+amndappr_6	Both chambers must approve amendments	Emendas exigem aprovação das duas câmaras
+amndappr_7	Regional units approve amendments	Aprovação de emendas por unidades regionais
+amndappr_8	Public approval of amendments	Aprovação popular de emendas
+federal_1	Local governments	Governos locais
+federal_2	Regional governments	Governos regionais
+federal_3	Autonomous Indigenous groups	Grupos indígenas autônomos
+emcond_1	War emergency	Emergência por guerra
+emcond_2	Internal security emergency	Emergência de segurança interna
+emcond_3	Disaster emergency	Emergência por desastre
+emcond_4	Emergency for general danger	Emergência por perigo geral
+emcond_5	Economic emergency	Emergência econômica
+emcond_6	Emergency for constitutional threats	Emergência por ameaça à ordem constitucional
+judcrts_1	Administrative courts	Tribunais administrativos
+judcrts_2	Constitutional court	Tribunal constitucional
+judcrts_3	Amparo courts	Tribunais de amparo
+judcrts_4	Military courts	Tribunais militares
+judcrts_6	Tax courts	Tribunais tributários
+judcrts_7	Labor courts	Tribunais do trabalho
+judcrts_8	Religious courts	Tribunais religiosos
+finsup_1	State support for older people	Apoio estatal aos idosos
+finsup_2	State support for unemployed people	Apoio estatal aos desempregados
+finsup_3	State support for people with disabilities	Apoio estatal às pessoas com deficiência
+finsup_4	State support for children or orphans	Apoio estatal a crianças ou órfãos

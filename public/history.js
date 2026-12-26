@@ -41,7 +41,7 @@ const Timeline = (() => {
       context:
         e.context ||
         `<p>${tr(e.text)}</p>${refs(e.sources)}
-        ${branch ? `<a class="today" href="/church/chart/${e.chart}">${T("In today’s chart", "No organograma atual")} · ${branch} →</a>` : ""}`,
+        ${branch ? `<a class="today" href="/bible/church/chart/${e.chart}">${T("In today’s chart", "No organograma atual")} · ${branch} →</a>` : ""}`,
     });
   }
   function archive(id, rows, topics) {

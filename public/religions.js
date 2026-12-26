@@ -43,7 +43,7 @@ const Religions = (() => {
     contact: T("Contact", "Contato"),
     communion: T("Communion", "Comunhão"),
   });
-  const link = (id, txt) => `<a href="/religions/${id}">${txt}</a>`;
+  const link = (id, txt) => `<a href="/bible/religions/${id}">${txt}</a>`;
   let index;
   function model() {
     if (index) return index;
@@ -98,7 +98,7 @@ const Religions = (() => {
         const when = context
           ? `${label(owner.name)} · ${label(owner.date)}`
           : label(owner.date);
-        return `<a href="/religions/${other.id}" data-connection="${other.id}">
+        return `<a href="/bible/religions/${other.id}" data-connection="${other.id}">
           <span class="contact-mark" aria-hidden="true"></span>
           <span><b>${label(other.name)}</b><small>${connectionLabel(type)} · ${when}</small></span>
           <span aria-hidden="true">→</span>
@@ -182,8 +182,8 @@ const Religions = (() => {
     const examples =
       r.id === "catholic"
         ? `<div class="line-rel"><h3>${T("Within the Catholic Church", "Na Igreja Católica")}</h3>
-   <a href="/church/chart/east">${T("The 23 Eastern Catholic Churches", "As 23 Igrejas Católicas Orientais")} →</a>
-   <a href="/church/history/east">${T("East and West through time", "Oriente e Ocidente ao longo do tempo")} →</a></div>`
+   <a href="/bible/church/chart/east">${T("The 23 Eastern Catholic Churches", "As 23 Igrejas Católicas Orientais")} →</a>
+   <a href="/bible/church/history/east">${T("East and West through time", "Oriente e Ocidente ao longo do tempo")} →</a></div>`
         : "";
     return `<article id="lineage-record" tabindex="-1" aria-live="polite">
    <h2>${label(r.name)}</h2>
@@ -193,7 +193,7 @@ const Religions = (() => {
    </div>
    ${chronology(r, match)}
    ${connectionList(relations)}
-   ${rome ? `<p class="rome-status">${rome}${Object.hasOwn(live, r.id) ? ` · <a href="/church${live[r.id] ? "/" + live[r.id] : ""}">${T("Org Chart", "Organograma")} →</a>` : ""}</p>` : ""}
+   ${rome ? `<p class="rome-status">${rome}${Object.hasOwn(live, r.id) ? ` · <a href="/bible/church${live[r.id] ? "/" + live[r.id] : ""}">${T("Org Chart", "Organograma")} →</a>` : ""}</p>` : ""}
    ${
      branches.length || examples
        ? `<details class="line-extras"><summary>${T("More branches", "Outros ramos")}</summary>
@@ -315,7 +315,7 @@ const Religions = (() => {
             ),
           ),
       );
-      labels += `<a href="/religions/${r.id}" data-line="${r.id}" ${stageAttr(ancestors, r.id)} transform="rotate(${deg}) translate(${end} 0)" class="wheel-name${sel ? " selected" : ""}${active ? " related" : ""}" style="color:${ink}" aria-label="${esc(name + " · " + tr(r.date))}" ${sel ? 'aria-current="page"' : ""}>
+      labels += `<a href="/bible/religions/${r.id}" data-line="${r.id}" ${stageAttr(ancestors, r.id)} transform="rotate(${deg}) translate(${end} 0)" class="wheel-name${sel ? " selected" : ""}${active ? " related" : ""}" style="color:${ink}" aria-label="${esc(name + " · " + tr(r.date))}" ${sel ? 'aria-current="page"' : ""}>
      <title>${label(r.name)} · ${label(r.date)}</title>
      <rect x="-6" y="${many ? -8.2 : -14}" width="${498 - end}" height="${many ? 16.4 : 28}" rx="5"/>
      <circle ${atTip ? `data-dot="${r.id}"` : ""} cx="0" cy="0" r="${sel && atTip ? 6 : 3.6}"/>
@@ -357,7 +357,7 @@ const Religions = (() => {
       .map(({ r, depth }, i) => {
         const x = (10 + 25 * depth) / (max * 25 + 20);
         const kind = ["split", "union"].includes(r.kind) ? types()[r.kind] : "";
-        return `<a href="/religions/${r.id}" data-line="${r.id}" ${stageAttr(chain, r.id)} style="--line:${color(r)};--indent:${x}" ${r === selected ? 'aria-current="page"' : ""}><b>${label(r.name)}</b><span>${label(r.date)}${kind ? ` <small>${kind}</small>` : ""}</span></a>`;
+        return `<a href="/bible/religions/${r.id}" data-line="${r.id}" ${stageAttr(chain, r.id)} style="--line:${color(r)};--indent:${x}" ${r === selected ? 'aria-current="page"' : ""}><b>${label(r.name)}</b><span>${label(r.date)}${kind ? ` <small>${kind}</small>` : ""}</span></a>`;
       })
       .join("")}</div>`;
   }
@@ -376,7 +376,7 @@ const Religions = (() => {
         return `<path d="M119 ${y} C${119 - dx} ${y}, ${119 - dx} ${b}, 119 ${b}" stroke="${color(r)}" ${r.setting ? 'stroke-dasharray="4 5"' : ""} opacity="${path.has(r.id) ? 1 : 0.5}" stroke-width="${path.has(r.id) ? 3 : 2}" vector-effect="non-scaling-stroke"/>`;
       })
       .join("");
-    return `<div class="line-list"><svg viewBox="0 0 120 ${rows.length * 60}" preserveAspectRatio="none" aria-hidden="true" fill="none">${curves}</svg>${rows.map((r) => `<a href="/religions/${r.id}" data-line="${r.id}" ${stageAttr(path, r.id)} style="--line:${color(r)}" ${r === selected ? 'aria-current="page"' : ""}><span>${label(r.date)}</span><b>${label(r.name)}</b></a>`).join("")}</div>`;
+    return `<div class="line-list"><svg viewBox="0 0 120 ${rows.length * 60}" preserveAspectRatio="none" aria-hidden="true" fill="none">${curves}</svg>${rows.map((r) => `<a href="/bible/religions/${r.id}" data-line="${r.id}" ${stageAttr(path, r.id)} style="--line:${color(r)}" ${r === selected ? 'aria-current="page"' : ""}><span>${label(r.date)}</span><b>${label(r.name)}</b></a>`).join("")}</div>`;
   }
   function controls() {
     const prompt = T("Search traditions or dates", "Buscar tradições ou datas");
@@ -525,7 +525,7 @@ const Religions = (() => {
       if (view === "dates") params.set("view", "dates");
       if (family !== groups.get(selected.id)) params.set("family", family);
       const url =
-        "/religions/" + selected.id + (params.size ? "?" + params : "");
+        "/bible/religions/" + selected.id + (params.size ? "?" + params : "");
       Site.write(url, !push);
       updateMetadata();
     }
@@ -582,7 +582,7 @@ const Religions = (() => {
                 `${label(r.name)} <small>${label(r.date)}</small>`,
               );
             const index = r.milestones.indexOf(match);
-            return `<a href="/religions/${r.id}" data-position="${index}">${label(r.name)} <small>${label(match.date)} · ${label(match.name)}</small></a>`;
+            return `<a href="/bible/religions/${r.id}" data-position="${index}">${label(r.name)} <small>${label(match.date)} · ${label(match.name)}</small></a>`;
           })
           .join("") || `<p>${T("No results", "Sem resultados")}</p>`;
     };
@@ -671,7 +671,7 @@ const Religions = (() => {
           $(".line-controls").scrollIntoView();
         return;
       }
-      const a = e.target.closest('a[href^="/religions/"]');
+      const a = e.target.closest('a[href^="/bible/religions/"]');
       if (
         !a ||
         e.defaultPrevented ||
@@ -681,7 +681,7 @@ const Religions = (() => {
         e.shiftKey
       )
         return;
-      const r = nodes.get(a.getAttribute("href").split("/")[2]);
+      const r = nodes.get(a.getAttribute("href").split("/")[3]);
       if (!r) return;
       e.preventDefault();
       const match = r.milestones?.[a.dataset.position];

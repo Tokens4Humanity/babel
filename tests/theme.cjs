@@ -1,8 +1,8 @@
 const { chromium } = require("playwright");
 const assert = require("node:assert/strict");
 const home =
-  process.env.BABEL_URL ||
-  require("node:url").pathToFileURL(process.cwd() + "/public/index.html").href;
+  (process.env.BABEL_URL && new URL("/bible", process.env.BABEL_URL).href) ||
+  require("node:url").pathToFileURL(process.cwd() + "/public/bible.html").href;
 require("node:fs").mkdirSync("raw/review", { recursive: true });
 
 (async () => {
@@ -65,7 +65,7 @@ require("node:fs").mkdirSync("raw/review", { recursive: true });
           "church",
           "church/history",
         ]) {
-          await p.evaluate((t) => Site.visit("/" + t), tab);
+          await p.evaluate((t) => Site.visit("/bible/" + t), tab);
           await p.waitForTimeout(120);
           if (tab === "church") await p.waitForSelector(".org-pope");
           await check(true);

@@ -14,7 +14,7 @@ const Coverage = (() => {
   const index = (u) =>
     "https://www.catholic-hierarchy.org/diocese/" + u.id + ".html";
   const chart = (u, id = "") =>
-    (u.chart ? "/church/chart/" + u.id : "/church?see=" + u.id) +
+    (u.chart ? "/bible/church/chart/" + u.id : "/bible/church?see=" + u.id) +
     (id ? (u.chart ? "?" : "&") + "parish=" + id : "");
   const assisted = (provider) =>
     ["review", "detail", "br-ai"].includes(provider)
@@ -350,7 +350,7 @@ const Coverage = (() => {
           const [k, id, name, city, uid, staff, date, provider, other] = r,
             u = units.get(k);
           const path =
-            provider === "base" ? "/church/chart/local-" + id : chart(u, id);
+            provider === "base" ? "/bible/church/chart/local-" + id : chart(u, id);
           return `<article><div><b><a href="${path}">${esc(name)}</a></b><small>${esc([...new Set([city, u.name, u.country].filter(Boolean))].join(" · "))}</small></div>
       <div>${staff.length ? staff.map(([role, name]) => `<div>${esc(name)} <small>${esc(Church.ministryName(role))}</small></div>`).join("") : `<span>${T("No named clergy found", "Nenhum nome encontrado")}</span>`}</div><div>${source(data.urls[uid])}${other == null ? "" : " · " + source(data.urls[other], T("Appointment", "Nomeação"))}<small>${esc(date)}</small>${assisted(provider) ? `<small>${assisted(provider)}</small>` : ""}</div></article>`;
         };
@@ -386,7 +386,7 @@ const Coverage = (() => {
         params.set("type", failureType);
       if (country.value) params.set("country", country.value);
       if (search.value) params.set("q", search.value);
-      Site.write("/church/coverage" + (params.size ? "?" + params : ""), true);
+      Site.write("/bible/church/coverage" + (params.size ? "?" + params : ""), true);
       draw();
     }
     holder.onclick = (e) => {

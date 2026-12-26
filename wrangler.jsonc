@@ -17,8 +17,8 @@
       "/Church.mp4",
       "/api/speech/*",
       "/api/church/*",
-      "/church",
-      "/church/*",
+      "/bible/church",
+      "/bible/church/*",
       "/pages",
       "/sitemap.xml"
     ]

@@ -7,7 +7,7 @@ const status = "/api/church/status";
 const pointer = "current.json";
 const limit = 48 * 1024 * 1024;
 const page =
-  /^\/(?:church(?:\/(?:chart|person)\/[\w-]+|\/changes|\/coverage)?|pages|sitemap\.xml)$/;
+  /^\/(?:bible\/church(?:\/(?:chart|person)\/[\w-]+|\/changes|\/coverage)?|pages|sitemap\.xml)$/;
 const noCache = { "cache-control": "no-store" };
 const empty = (code) => new Response(null, { status: code, headers: noCache });
 const json = (value) => Response.json(value, { headers: noCache });
@@ -129,7 +129,7 @@ async function publish(request, env) {
   await env.CHURCH.put(key, bytes);
   const written = await env.CHURCH.put(
     pointer,
-    JSON.stringify({ key, info, routes }),
+    JSON.stringify({ key, info, routes, layout: "bible" }),
     {
       onlyIf: old ? { etagMatches: old.etag } : { etagDoesNotMatch: "*" },
     },
@@ -178,8 +178,11 @@ export async function church(request, env) {
   try {
     const current = await env.CHURCH.get(pointer);
     if (!current) return api ? empty(204) : fallback();
-    const { info, key, routes } = await current.json();
+    const { info, key, routes, layout } = await current.json();
     if (path === status) return json(info);
+    // Older releases used unprefixed URLs. Never overlay their directory or
+    // sitemap on the new site. The records API remains backward compatible.
+    if (!api && layout !== "bible") return fallback();
     const range = routes[path];
     if (!range) return api ? empty(503) : fallback();
     const headers = {

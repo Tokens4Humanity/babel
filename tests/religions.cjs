@@ -31,7 +31,7 @@ require("node:fs").mkdirSync("raw/review", { recursive: true });
           n + width,
         );
       };
-      await p.goto(new URL("religions?lang=" + lang, home).href, {
+      await p.goto(new URL("bible/religions?lang=" + lang, home).href, {
         waitUntil: "domcontentloaded",
       });
       await shot("roots");
@@ -151,7 +151,7 @@ require("node:fs").mkdirSync("raw/review", { recursive: true });
       await checkPath("qafzeh");
       await p.fill("#line-search", lang === "en" ? "Nicaea" : "Niceia");
       await p
-        .locator('#line-matches a[data-position][href="/religions/catholic"]')
+        .locator('#line-matches a[data-position][href="/bible/religions/catholic"]')
         .click();
       await checkPath("catholic");
       assert.match(
@@ -183,12 +183,12 @@ require("node:fs").mkdirSync("raw/review", { recursive: true });
       await shot("orthodoxsources");
       await p.locator(".line-extras > summary").click();
       await p
-        .locator(".line-rel a[href='/religions/ukrainian-catholic']")
+        .locator(".line-rel a[href='/bible/religions/ukrainian-catholic']")
         .first()
         .click();
       assert(
         await p
-          .locator('.rome-status a[href="/church/chart/east-ukrainian"]')
+          .locator('.rome-status a[href="/bible/church/chart/east-ukrainian"]')
           .count(),
       );
       await checkPath("ukrainian-catholic");
@@ -218,16 +218,16 @@ require("node:fs").mkdirSync("raw/review", { recursive: true });
       await checkPath("casa-branca");
       await shot("line_brazil");
       await p.fill("#line-search", "budismo");
-      await p.locator('#line-matches [href="/religions/buddhism"]').click();
+      await p.locator('#line-matches [href="/bible/religions/buddhism"]').click();
       await p.locator("[data-view=tree]").click();
       await p.selectOption("#line-family", "buddhism");
       await shot("line_buddhism");
-      await p.goto(new URL("church/history?lang=" + lang, home).href, {
+      await p.goto(new URL("bible/church/history?lang=" + lang, home).href, {
         waitUntil: "domcontentloaded",
       });
       await shot("line_history");
       await p
-        .locator(".religion-history a[href='/religions/orthodox']")
+        .locator(".religion-history a[href='/bible/religions/orthodox']")
         .click();
       await p
         .locator(".branch-list [aria-current][data-line=orthodox]")
@@ -250,7 +250,7 @@ require("node:fs").mkdirSync("raw/review", { recursive: true });
             const expected = [];
             for (let r = records.get(id); r; r = records.get(r.parent))
               expected.unshift(r.id);
-            Site.visit("/religions/" + id + "?family=all");
+            Site.visit("/bible/religions/" + id + "?family=all");
             const connected = new Set(
               (records.get(id).links || []).map((l) => l.id),
             );

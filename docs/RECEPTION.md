@@ -2,11 +2,11 @@
 
 ## Authorship
 
-[Authors](https://babel.tokens4humanity.com/authors) covers the 73 books in the current union of collections. Each [record](../data/authors.json) separates the received name from internal testimony and historical argument. A named narrator, an attributed title, an editor, the author of an embedded letter, a translator and the hand that copied a codex can all be different people. A date for a whole book need not date any individual contribution. Compare each claim with the sources linked at the end of that entry. A traditional attribution may preserve genuine information. Its age and independence also need to be established.
+[Authors](https://babel.tokens4humanity.com/bible/authors) covers the 73 books in the current union of collections. Each [record](../data/authors.json) separates the received name from internal testimony and historical argument. A named narrator, an attributed title, an editor, the author of an embedded letter, a translator and the hand that copied a codex can all be different people. A date for a whole book need not date any individual contribution. Compare each claim with the sources linked at the end of that entry. A traditional attribution may preserve genuine information. Its age and independence also need to be established.
 
 ## Interpretation
 
-[Search](https://babel.tokens4humanity.com/interpret) follows the 66 books of the [reference readers](CONNECTIONS.md#reading-editions). Use a verse address or a contiguous phrase from the displayed edition. Search ignores accents, case and punctuation. It works one verse at a time. Full results are available by narrowing the query when over twelve verses match.
+[Search](https://babel.tokens4humanity.com/bible/interpret) follows the 66 books of the [reference readers](CONNECTIONS.md#reading-editions). Use a verse address or a contiguous phrase from the displayed edition. Search ignores accents, case and punctuation. It works one verse at a time. Full results are available by narrowing the query when over twelve verses match.
 
 The [five discussions](../data/interpretations.json) are a deliberately small convenience sample. They cover citations, grammar and divine titles. We selected individual arguments to illustrate differing approaches. One answer may discuss several readings and some answers were left out. A selection does not measure agreement among scholars or among religious communities.
 
@@ -16,7 +16,7 @@ Each credited summary and its translation adapt the linked answer under the lice
 
 ## Homily and Mass
 
-[Spoken Mass](https://babel.tokens4humanity.com/homily) presents 88 speaking turns in 37 parts of an illustrative Roman Rite order. [Before and after](https://babel.tokens4humanity.com/homily/history) compares dated pairs. [The homily](https://babel.tokens4humanity.com/homily/preaching) retains the historical research on preaching.
+[Spoken Mass](https://babel.tokens4humanity.com/bible/homily) presents 88 speaking turns in 37 parts of an illustrative Roman Rite order. [Before and after](https://babel.tokens4humanity.com/bible/homily/history) compares dated pairs. [The homily](https://babel.tokens4humanity.com/bible/homily/preaching) retains the historical research on preaching.
 
 The [script](../data/rites.json) uses Form B of the penitential act, a Gospel announcement for John and examples of optional responses. The sequence includes the Gloria, Apostles’ Creed and the full words over the bread and chalice. Where the prayer or reading varies by day, only its fixed invitation, conclusion or response may appear. This is a selection of recurring speech. A complete celebration also includes variable texts and a choice of Eucharistic Prayer. The older lines are readings of a printed manual, often its English translation of Latin. They do not establish that the congregation in 1844 spoke English together. Each pair in the [comparison file](../data/mass-comparisons.json) identifies the document, speaker and location. The 2011 label refers to use of the new English wording. A papal Mass in 2024 is evidence for that celebration.
 

@@ -133,7 +133,7 @@ ${subviews(false)}
     const other = item?.refs.find((k) => k !== ref);
     return `<article><h2>${label(ref)}</h2><blockquote>${line}</blockquote>
 <p>${out(sourceURL(ed), pt ? "Bíblia Livre" : "King James Version")}</p>
-<div class="part-links">${other ? `<a href="${link(other)}">${T("Compare", "Compare com")} ${label(other)}</a>` : ""}<a href="${Site.map(...ref.split("."), other?.split(".")[0]).replaceAll("&", "&amp;")}">${T("Cross-references", "Referências cruzadas")}</a><a href="/authors/${ref.split(".")[0]}">${T("Authorship", "Autoria")}</a></div></article>
+<div class="part-links">${other ? `<a href="${link(other)}">${T("Compare", "Compare com")} ${label(other)}</a>` : ""}<a href="${Site.map(...ref.split("."), other?.split(".")[0]).replaceAll("&", "&amp;")}">${T("Cross-references", "Referências cruzadas")}</a><a href="/bible/authors/${ref.split(".")[0]}">${T("Authorship", "Autoria")}</a></div></article>
 <section><h2>${T("Interpretations", "Interpretações")}</h2>
 ${
   item

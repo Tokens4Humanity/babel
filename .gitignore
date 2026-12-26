@@ -15,3 +15,5 @@ corpus-list.json
 # Prerendered from the research records for Cloudflare. Keep the offline entry page.
 /public/**/*.html
 !/public/index.html
+!/public/bible.html
+!/public/constitution.html

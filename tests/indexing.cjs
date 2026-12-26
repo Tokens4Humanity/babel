@@ -14,29 +14,38 @@ fs.mkdirSync("raw/review", { recursive: true });
     });
     page.setDefaultTimeout(15000);
     const urls = [
-      ["/", "Gehenna"],
-      ["/translations/christ", "Christ"],
-      ["/books/catholic/dan", "Daniel"],
-      ["/authors/rom", "Paul"],
-      ["/religions", "Qafzeh"],
-      ["/religions/orthodox", "Constantinople"],
-      ["/religions/restoration", "Joseph Smith"],
-      ["/church/chart/central", "Pope Leo XIV"],
-      ["/church/chart/east-ukrainian", "Saint Josaphat"],
-      ["/church/person/bbarmar", "Paróquia Imaculada Conceição"],
-      ["/church/history/pope", "pope"],
+      ["/", "Constitution"],
+      ["/constitution", "Brazil"],
+      ["/constitution/origins", "Carthage"],
+      ["/constitution/brazil", "housing"],
+      ["/constitution/correlation", "Pearson"],
+      ["/constitution/scenarios", "2076"],
+      ["/constitution/compare", "Brazil"],
+      ["/constitution/quiz", "provision"],
+      ["/constitution/method", "provisions"],
+      ["/bible", "Gehenna"],
+      ["/bible/translations/christ", "Christ"],
+      ["/bible/books/catholic/dan", "Daniel"],
+      ["/bible/authors/rom", "Paul"],
+      ["/bible/religions", "Qafzeh"],
+      ["/bible/religions/orthodox", "Constantinople"],
+      ["/bible/religions/restoration", "Joseph Smith"],
+      ["/bible/church/chart/central", "Pope Leo XIV"],
+      ["/bible/church/chart/east-ukrainian", "Saint Josaphat"],
+      ["/bible/church/person/bbarmar", "Paróquia Imaculada Conceição"],
+      ["/bible/church/history/pope", "pope"],
       [
-        "/church/person/local-joao_paulo_ferreira_ielo",
+        "/bible/church/person/local-joao_paulo_ferreira_ielo",
         "João Paulo Ferreira Ielo",
       ],
-      ["/church/see/1534", "São João da Boa Vista"],
-      ["/church/changes", "Appointment"],
-      ["/church/coverage", "Parish coverage"],
-      ["/manuscripts/psalm-110", "Psalm"],
-      ["/connections/gen", "Genesis"],
-      ["/interpret/john/1/1", "In the beginning"],
-      ["/homily/history", "Amen"],
-      ["/prayers/rosary", "Rosary"],
+      ["/bible/church/see/1534", "São João da Boa Vista"],
+      ["/bible/church/changes", "Appointment"],
+      ["/bible/church/coverage", "Parish coverage"],
+      ["/bible/manuscripts/psalm-110", "Psalm"],
+      ["/bible/connections/gen", "Genesis"],
+      ["/bible/interpret/john/1/1", "In the beginning"],
+      ["/bible/homily/history", "Amen"],
+      ["/bible/prayers/rosary", "Rosary"],
     ];
     const titles = new Set(),
       descriptions = new Set();
@@ -51,6 +60,19 @@ fs.mkdirSync("raw/review", { recursive: true });
         origin + path,
       );
       const title = await page.title();
+      if (path === "/") {
+        assert.equal(
+          title,
+          "Babel - analyze how important texts for society have changed over time",
+        );
+        assert.equal(await page.locator("main h1").textContent(), title);
+        assert.equal(
+          await page
+            .locator('meta[name="twitter:title"]')
+            .getAttribute("content"),
+          title,
+        );
+      }
       const description = await page
         .locator("meta[name=description]")
         .getAttribute("content");
@@ -75,7 +97,7 @@ fs.mkdirSync("raw/review", { recursive: true });
         path,
       );
       assert.equal(await page.locator('a[href^="/#"]').count(), 0);
-      if (path === "/church/chart/central") {
+      if (path === "/bible/church/chart/central") {
         const note = page.locator("#organization .branch-record");
         assert.equal(await note.isVisible(), false);
         await page.locator("#organization > details > summary").click();
@@ -129,17 +151,21 @@ fs.mkdirSync("raw/review", { recursive: true });
           n,
         );
       };
+      await go("/books/catholic/dan?editions=pt");
+      await check("/bible/books/catholic/dan");
+      assert.equal(new URL(p.url()).searchParams.get("editions"), "pt");
+      await go("/");
       await go("/#books/catholic/dan");
-      await check("/books/catholic/dan");
+      await check("/bible/books/catholic/dan");
       await p.click(".book-writer");
-      await check("/authors/dan");
+      await check("/bible/authors/dan");
       await p.goBack();
-      await check("/books/catholic/dan");
+      await check("/bible/books/catholic/dan");
       await p.goForward();
-      await check("/authors/dan");
+      await check("/bible/authors/dan");
       await p.reload();
-      await check("/authors/dan");
-      await go("/church");
+      await check("/bible/authors/dan");
+      await go("/bible/church");
       await p.waitForSelector(".org-pope");
       assert.equal(
         await p.locator("main h1").textContent(),
@@ -153,12 +179,12 @@ fs.mkdirSync("raw/review", { recursive: true });
       );
       await shot("newchart");
       await go("/#church/person/local-joao_paulo_ferreira_ielo");
-      await check("/church/person/local-joao_paulo_ferreira_ielo");
+      await check("/bible/church/person/local-joao_paulo_ferreira_ielo");
       await p.waitForSelector(".path-target");
       await go("/#connections/gen/1/1/john");
-      await check("/connections/gen");
+      await check("/bible/connections/gen");
       assert.equal(new URL(p.url()).searchParams.get("to"), "john");
-      await go("/church/history/pope#change-infallibility");
+      await go("/bible/church/history/pope#change-infallibility");
       assert.equal(new URL(p.url()).hash, "#change-infallibility");
       await p.waitForFunction(
         () =>
@@ -173,15 +199,54 @@ fs.mkdirSync("raw/review", { recursive: true });
       await p.fill("#find-page", "Joao Paulo Ferreira Ielo");
       await shot("directoryfound");
       await p.click(
-        '.page-list a[href="/church/person/local-joao_paulo_ferreira_ielo"]',
+        '.page-list a[href="/bible/church/person/local-joao_paulo_ferreira_ielo"]',
       );
-      await check("/church/person/local-joao_paulo_ferreira_ielo");
+      await check("/bible/church/person/local-joao_paulo_ferreira_ielo");
       await go("/");
+      await p.evaluate(() =>
+        Promise.all(Array.from(document.images, (img) => img.decode())),
+      );
+      await p.waitForSelector(".volume img");
       await shot("sitehome");
-      await p.click('a[href="/translations/god"]');
-      await check("/translations/god");
-      await p.click('a[href="/manuscripts/psalm-110"]');
-      await check("/manuscripts/psalm-110");
+      await p.click('a[href="/constitution"]');
+      await check("/constitution");
+      await shot("constitutional");
+      await p.click(".opening");
+      await check("/constitution/origins");
+      await shot("first");
+      await p.click(".back");
+      await p.fill("#country-search", "brasil");
+      await p.click('.country-list a[href="/constitution/brazil"]');
+      await check("/constitution/brazil");
+      await shot("constitution-brazil");
+      await p.goBack();
+      await check("/constitution");
+      await p.waitForFunction(
+        () =>
+          document.querySelectorAll(".country-list li:not([hidden])").length ===
+          1,
+      );
+      await p.goForward();
+      await check("/constitution/brazil");
+      await p.click("#event-order");
+      assert.equal(await p.locator("time").first().innerText(), "1824");
+      await p.click("#event-order");
+      assert.equal(await p.locator("time").first().innerText(), "2026");
+      await p.click(".brand");
+      await check("/");
+      await p.click('a[href="/bible"]');
+      await check("/bible");
+      await p.waitForFunction(
+        (expected) =>
+          document.documentElement.lang === expected &&
+          typeof Site !== "undefined",
+        lang === "pt" ? "pt-BR" : "en",
+      );
+      await shot("bible");
+      await p.click('a[href="/bible/translations/god"]');
+      await check("/bible/translations/god");
+      await p.click('a[href="/bible/manuscripts/psalm-110"]');
+      await check("/bible/manuscripts/psalm-110");
       await p.evaluate(() =>
         Promise.all(
           [...document.querySelectorAll(".fragment img")].map((x) =>

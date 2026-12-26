@@ -1,0 +1,798 @@
+{
+  "abkhazia": [
+    null,
+    null
+  ],
+  "afghanistan": [
+    "af",
+    "AFG"
+  ],
+  "albania": [
+    "al",
+    "ALB"
+  ],
+  "algeria": [
+    "dz",
+    "DZA"
+  ],
+  "andorra": [
+    "ad",
+    "AND"
+  ],
+  "angola": [
+    "ao",
+    "AGO"
+  ],
+  "antigua-barbuda": [
+    "ag",
+    "ATG"
+  ],
+  "argentina": [
+    "ar",
+    "ARG"
+  ],
+  "armenia": [
+    "am",
+    "ARM"
+  ],
+  "australia": [
+    "au",
+    "AUS"
+  ],
+  "austria": [
+    "at",
+    "AUT"
+  ],
+  "azerbaijan": [
+    "az",
+    "AZE"
+  ],
+  "bahamas": [
+    "bs",
+    "BHS"
+  ],
+  "bahrain": [
+    "bh",
+    "BHR"
+  ],
+  "bangladesh": [
+    "bd",
+    "BGD"
+  ],
+  "barbados": [
+    "bb",
+    "BRB"
+  ],
+  "belarus": [
+    "by",
+    "BLR"
+  ],
+  "belgium": [
+    "be",
+    "BEL"
+  ],
+  "belize": [
+    "bz",
+    "BLZ"
+  ],
+  "benin": [
+    "bj",
+    "BEN"
+  ],
+  "bhutan": [
+    "bt",
+    "BTN"
+  ],
+  "bolivia": [
+    "bo",
+    "BOL"
+  ],
+  "bosnia-herzegovina": [
+    "ba",
+    "BIH"
+  ],
+  "botswana": [
+    "bw",
+    "BWA"
+  ],
+  "brazil": [
+    "br",
+    "BRA"
+  ],
+  "brunei": [
+    "bn",
+    "BRN"
+  ],
+  "bulgaria": [
+    "bg",
+    "BGR"
+  ],
+  "burkina-faso": [
+    "bf",
+    "BFA"
+  ],
+  "burundi": [
+    "bi",
+    "BDI"
+  ],
+  "cambodia": [
+    "kh",
+    "KHM"
+  ],
+  "cameroon": [
+    "cm",
+    "CMR"
+  ],
+  "canada": [
+    "ca",
+    "CAN"
+  ],
+  "cape-verde": [
+    "cv",
+    "CPV"
+  ],
+  "central-african-republic": [
+    "cf",
+    "CAF"
+  ],
+  "chad": [
+    "td",
+    "TCD"
+  ],
+  "chile": [
+    "cl",
+    "CHL"
+  ],
+  "china": [
+    "cn",
+    "CHN"
+  ],
+  "colombia": [
+    "co",
+    "COL"
+  ],
+  "comoros": [
+    "km",
+    "COM"
+  ],
+  "costa-rica": [
+    "cr",
+    "CRI"
+  ],
+  "cote-divoire": [
+    "ci",
+    "CIV"
+  ],
+  "croatia": [
+    "hr",
+    "HRV"
+  ],
+  "cuba": [
+    "cu",
+    "CUB"
+  ],
+  "cyprus": [
+    "cy",
+    "CYP"
+  ],
+  "czechia": [
+    "cz",
+    "CZE"
+  ],
+  "democratic-republic-of-the-congo": [
+    "cd",
+    "COD"
+  ],
+  "denmark": [
+    "dk",
+    "DNK"
+  ],
+  "djibouti": [
+    "dj",
+    "DJI"
+  ],
+  "dominica": [
+    "dm",
+    "DMA"
+  ],
+  "dominican-republic": [
+    "do",
+    "DOM"
+  ],
+  "ecuador": [
+    "ec",
+    "ECU"
+  ],
+  "egypt": [
+    "eg",
+    "EGY"
+  ],
+  "el-salvador": [
+    "sv",
+    "SLV"
+  ],
+  "equatorial-guinea": [
+    "gq",
+    "GNQ"
+  ],
+  "eritrea": [
+    "er",
+    "ERI"
+  ],
+  "estonia": [
+    "ee",
+    "EST"
+  ],
+  "eswatini": [
+    "sz",
+    "SWZ"
+  ],
+  "ethiopia": [
+    "et",
+    "ETH"
+  ],
+  "fiji": [
+    "fj",
+    "FJI"
+  ],
+  "finland": [
+    "fi",
+    "FIN"
+  ],
+  "france": [
+    "fr",
+    "FRA"
+  ],
+  "gabon": [
+    "ga",
+    "GAB"
+  ],
+  "gambia": [
+    "gm",
+    "GMB"
+  ],
+  "georgia": [
+    "ge",
+    "GEO"
+  ],
+  "germany": [
+    "de",
+    "DEU"
+  ],
+  "ghana": [
+    "gh",
+    "GHA"
+  ],
+  "greece": [
+    "gr",
+    "GRC"
+  ],
+  "grenada": [
+    "gd",
+    "GRD"
+  ],
+  "guatemala": [
+    "gt",
+    "GTM"
+  ],
+  "guinea": [
+    "gn",
+    "GIN"
+  ],
+  "guinea-bissau": [
+    "gw",
+    "GNB"
+  ],
+  "guyana": [
+    "gy",
+    "GUY"
+  ],
+  "haiti": [
+    "ht",
+    "HTI"
+  ],
+  "honduras": [
+    "hn",
+    "HND"
+  ],
+  "hungary": [
+    "hu",
+    "HUN"
+  ],
+  "iceland": [
+    "is",
+    "ISL"
+  ],
+  "india": [
+    "in",
+    "IND"
+  ],
+  "indonesia": [
+    "id",
+    "IDN"
+  ],
+  "iran": [
+    "ir",
+    "IRN"
+  ],
+  "iraq": [
+    "iq",
+    "IRQ"
+  ],
+  "ireland": [
+    "ie",
+    "IRL"
+  ],
+  "israel": [
+    "il",
+    "ISR"
+  ],
+  "italy": [
+    "it",
+    "ITA"
+  ],
+  "jamaica": [
+    "jm",
+    "JAM"
+  ],
+  "japan": [
+    "jp",
+    "JPN"
+  ],
+  "jordan": [
+    "jo",
+    "JOR"
+  ],
+  "kazakhstan": [
+    "kz",
+    "KAZ"
+  ],
+  "kenya": [
+    "ke",
+    "KEN"
+  ],
+  "kiribati": [
+    "ki",
+    "KIR"
+  ],
+  "kosovo": [
+    "xk",
+    "XKX"
+  ],
+  "kuwait": [
+    "kw",
+    "KWT"
+  ],
+  "kyrgyzstan": [
+    "kg",
+    "KGZ"
+  ],
+  "laos": [
+    "la",
+    "LAO"
+  ],
+  "latvia": [
+    "lv",
+    "LVA"
+  ],
+  "lebanon": [
+    "lb",
+    "LBN"
+  ],
+  "lesotho": [
+    "ls",
+    "LSO"
+  ],
+  "liberia": [
+    "lr",
+    "LBR"
+  ],
+  "libya": [
+    "ly",
+    "LBY"
+  ],
+  "liechtenstein": [
+    "li",
+    "LIE"
+  ],
+  "lithuania": [
+    "lt",
+    "LTU"
+  ],
+  "luxembourg": [
+    "lu",
+    "LUX"
+  ],
+  "madagascar": [
+    "mg",
+    "MDG"
+  ],
+  "malawi": [
+    "mw",
+    "MWI"
+  ],
+  "malaysia": [
+    "my",
+    "MYS"
+  ],
+  "maldives": [
+    "mv",
+    "MDV"
+  ],
+  "mali": [
+    "ml",
+    "MLI"
+  ],
+  "malta": [
+    "mt",
+    "MLT"
+  ],
+  "marshall-islands": [
+    "mh",
+    "MHL"
+  ],
+  "mauritania": [
+    "mr",
+    "MRT"
+  ],
+  "mauritius": [
+    "mu",
+    "MUS"
+  ],
+  "mexico": [
+    "mx",
+    "MEX"
+  ],
+  "micronesia": [
+    "fm",
+    "FSM"
+  ],
+  "moldova": [
+    "md",
+    "MDA"
+  ],
+  "monaco": [
+    "mc",
+    "MCO"
+  ],
+  "mongolia": [
+    "mn",
+    "MNG"
+  ],
+  "montenegro": [
+    "me",
+    "MNE"
+  ],
+  "morocco": [
+    "ma",
+    "MAR"
+  ],
+  "mozambique": [
+    "mz",
+    "MOZ"
+  ],
+  "myanmar": [
+    "mm",
+    "MMR"
+  ],
+  "namibia": [
+    "na",
+    "NAM"
+  ],
+  "nauru": [
+    "nr",
+    "NRU"
+  ],
+  "nepal": [
+    "np",
+    "NPL"
+  ],
+  "netherlands": [
+    "nl",
+    "NLD"
+  ],
+  "new-zealand": [
+    "nz",
+    "NZL"
+  ],
+  "nicaragua": [
+    "ni",
+    "NIC"
+  ],
+  "niger": [
+    "ne",
+    "NER"
+  ],
+  "nigeria": [
+    "ng",
+    "NGA"
+  ],
+  "north-korea": [
+    "kp",
+    "PRK"
+  ],
+  "north-macedonia": [
+    "mk",
+    "MKD"
+  ],
+  "norway": [
+    "no",
+    "NOR"
+  ],
+  "oman": [
+    "om",
+    "OMN"
+  ],
+  "pakistan": [
+    "pk",
+    "PAK"
+  ],
+  "palau": [
+    "pw",
+    "PLW"
+  ],
+  "palestine": [
+    "ps",
+    "PSE"
+  ],
+  "panama": [
+    "pa",
+    "PAN"
+  ],
+  "papua-new-guinea": [
+    "pg",
+    "PNG"
+  ],
+  "paraguay": [
+    "py",
+    "PRY"
+  ],
+  "peru": [
+    "pe",
+    "PER"
+  ],
+  "philippines": [
+    "ph",
+    "PHL"
+  ],
+  "poland": [
+    "pl",
+    "POL"
+  ],
+  "portugal": [
+    "pt",
+    "PRT"
+  ],
+  "qatar": [
+    "qa",
+    "QAT"
+  ],
+  "republic-of-the-congo": [
+    "cg",
+    "COG"
+  ],
+  "romania": [
+    "ro",
+    "ROU"
+  ],
+  "russia": [
+    "ru",
+    "RUS"
+  ],
+  "rwanda": [
+    "rw",
+    "RWA"
+  ],
+  "samoa": [
+    "ws",
+    "WSM"
+  ],
+  "san-marino": [
+    "sm",
+    "SMR"
+  ],
+  "sao-tome-principe": [
+    "st",
+    "STP"
+  ],
+  "saudi-arabia": [
+    "sa",
+    "SAU"
+  ],
+  "senegal": [
+    "sn",
+    "SEN"
+  ],
+  "serbia": [
+    "rs",
+    "SRB"
+  ],
+  "seychelles": [
+    "sc",
+    "SYC"
+  ],
+  "sierra-leone": [
+    "sl",
+    "SLE"
+  ],
+  "singapore": [
+    "sg",
+    "SGP"
+  ],
+  "slovakia": [
+    "sk",
+    "SVK"
+  ],
+  "slovenia": [
+    "si",
+    "SVN"
+  ],
+  "solomon-islands": [
+    "sb",
+    "SLB"
+  ],
+  "somalia": [
+    "so",
+    "SOM"
+  ],
+  "south-africa": [
+    "za",
+    "ZAF"
+  ],
+  "south-korea": [
+    "kr",
+    "KOR"
+  ],
+  "south-ossetia": [
+    null,
+    null
+  ],
+  "south-sudan": [
+    "ss",
+    "SSD"
+  ],
+  "spain": [
+    "es",
+    "ESP"
+  ],
+  "sri-lanka": [
+    "lk",
+    "LKA"
+  ],
+  "st-kitts-nevis": [
+    "kn",
+    "KNA"
+  ],
+  "st-lucia": [
+    "lc",
+    "LCA"
+  ],
+  "st-vincent-grenadines": [
+    "vc",
+    "VCT"
+  ],
+  "sudan": [
+    "sd",
+    "SDN"
+  ],
+  "suriname": [
+    "sr",
+    "SUR"
+  ],
+  "sweden": [
+    "se",
+    "SWE"
+  ],
+  "switzerland": [
+    "ch",
+    "CHE"
+  ],
+  "syria": [
+    "sy",
+    "SYR"
+  ],
+  "taiwan": [
+    "tw",
+    "TWN"
+  ],
+  "tajikistan": [
+    "tj",
+    "TJK"
+  ],
+  "tanzania": [
+    "tz",
+    "TZA"
+  ],
+  "thailand": [
+    "th",
+    "THA"
+  ],
+  "timor-leste": [
+    "tl",
+    "TLS"
+  ],
+  "togo": [
+    "tg",
+    "TGO"
+  ],
+  "tonga": [
+    "to",
+    "TON"
+  ],
+  "trinidad-tobago": [
+    "tt",
+    "TTO"
+  ],
+  "tunisia": [
+    "tn",
+    "TUN"
+  ],
+  "turkiye": [
+    "tr",
+    "TUR"
+  ],
+  "turkmenistan": [
+    "tm",
+    "TKM"
+  ],
+  "tuvalu": [
+    "tv",
+    "TUV"
+  ],
+  "uganda": [
+    "ug",
+    "UGA"
+  ],
+  "ukraine": [
+    "ua",
+    "UKR"
+  ],
+  "united-arab-emirates": [
+    "ae",
+    "ARE"
+  ],
+  "united-kingdom": [
+    "gb",
+    "GBR"
+  ],
+  "united-states": [
+    "us",
+    "USA"
+  ],
+  "uruguay": [
+    "uy",
+    "URY"
+  ],
+  "uzbekistan": [
+    "uz",
+    "UZB"
+  ],
+  "vanuatu": [
+    "vu",
+    "VUT"
+  ],
+  "vatican-city": [
+    "va",
+    "VAT"
+  ],
+  "venezuela": [
+    "ve",
+    "VEN"
+  ],
+  "vietnam": [
+    "vn",
+    "VNM"
+  ],
+  "yemen": [
+    "ye",
+    "YEM"
+  ],
+  "zambia": [
+    "zm",
+    "ZMB"
+  ],
+  "zimbabwe": [
+    "zw",
+    "ZWE"
+  ]
+}

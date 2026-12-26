@@ -526,18 +526,18 @@ const Organization = (() => {
       ? Coverage.chart(g.parish.unit, g.parish.id)
       : g.extra
         ? Coverage.chart(g.extra)
-        : "/church/chart/" + g.id;
+        : "/bible/church/chart/" + g.id;
   const parishLink = (p, label) =>
     p.unit
       ? out(esc(p.sources[0].url), label || T("Source", "Fonte"))
-      : `<a href="/church/parish/${p.id}">${label}</a>`;
+      : `<a href="/bible/church/parish/${p.id}">${label}</a>`;
   function biography(p) {
     const history = window.PERSONNEL.events[p.key] || [];
     const direct = p.groups.filter((x) => x.parish);
     const photoSource = db["church-photos"][p.pic]?.source;
     return `<div class="person-detail"><div class="person-intro">${portrait(p)}<div><h2>${esc(p.name)}</h2>${p.card ? `<span>${T("Cardinal", "Cardeal")} · ${p.card.elector ? T("Elector", "Eleitor") : T("Non-elector", "Não eleitor")}</span>` : ""}<p>${esc(p.role)}</p></div></div>
  ${p.missing ? `<p>${T("Absent from the directory since", "Ausente do diretório desde")} ${esc(p.missing)}. ${T("Reason unknown.", "Motivo desconhecido.")}</p>` : ""}
- <div class="role-paths">${p.groups.map((g) => `<a href="${g.parish && !g.parish.unit ? "/church/parish/" + g.parish.id : chartUrl(g)}">${esc(g.name)} →</a>`).join("")}</div>
+ <div class="role-paths">${p.groups.map((g) => `<a href="${g.parish && !g.parish.unit ? "/bible/church/parish/" + g.parish.id : chartUrl(g)}">${esc(g.name)} →</a>`).join("")}</div>
  <div class="refs">${p.local ? "" : out(ch + "bishop/" + p.key + ".html", "Catholic-Hierarchy") + out(ch + "bishop/" + p.page + ".html", T("Roster", "Diretório"))}
  ${p.card ? out(p.card.url, T("Vatican biography & portrait", "Biografia e foto do Vaticano")) : photoSource ? out(photoSource, T("Photo", "Foto")) : ""}</div>
  ${p.offices?.length ? `<div class="role-paths">${p.offices.map((o) => out(o.url, tr(o.name))).join("")}</div>` : ""}
@@ -689,7 +689,7 @@ const Organization = (() => {
  <div class="org-controls"><button data-zoom="-1" aria-label="Zoom −">−</button><button data-zoom="0" aria-label="${T("Fit width", "Ajustar largura")}">↔</button><button data-zoom="1" aria-label="Zoom +">+</button><button id="enlarge" title="${T("Full screen", "Tela cheia")}" aria-label="${T("Full screen", "Tela cheia")}">⛶</button></div></div>
  <div id="org-window" tabindex="0"><div id="org-sheet"></div></div>
  <div class="org-foot"><span>${T("Click a name to expand its branch. Click the selected name or anyone without a branch to see career records.", "Clique no nome para expandir o ramo. Clique no nome selecionado ou em alguém sem ramificações para ver a trajetória.")}</span>
- <div class="org-index"><span>${syncLabel()}</span><a href="/church/world">${T("Browse the geographic index", "Explorar o índice geográfico")} →</a></div></div>`;
+ <div class="org-index"><span>${syncLabel()}</span><a href="/bible/church/world">${T("Browse the geographic index", "Explorar o índice geográfico")} →</a></div></div>`;
     const view = $("#org-window"),
       sheet = $("#org-sheet"),
       trail = $("#org-trail"),
@@ -701,7 +701,7 @@ const Organization = (() => {
         m.groups.get(params.get("see")) ||
         m.groups.get(Site.parts()[2]) ||
         m.root,
-      selected = Site.path().startsWith("/church/person/")
+      selected = Site.path().startsWith("/bible/church/person/")
         ? m.people.get(Site.parts()[2])
         : m.people.get(params.get("clergy")) || null,
       mode = "all",
@@ -1028,7 +1028,7 @@ const Organization = (() => {
           `<div class="org-focus">${branchHeading(current)}
  ${current.parish ? parishLink(current.parish, T("Parish record", "Paróquia") + " →") : ""}
           ${current.parish && !current.people.length ? `<small>${T("No named clergy found", "Nenhum nome encontrado")}</small>` : ""}
- ${["datla", "dsajb"].includes(current.id) ? `<a href="/church/diocese/${current.id === "datla" ? "atl" : "sj"}">${T("Diocesan record", "Diocese")} →</a>` : ""}
+ ${["datla", "dsajb"].includes(current.id) ? `<a href="/bible/church/diocese/${current.id === "datla" ? "atl" : "sj"}">${T("Diocesan record", "Diocese")} →</a>` : ""}
  ${sub.length && direct.length ? `<div class="org-leads">${direct.map((p) => card(p, current)).join("")}</div>` : ""}</div>`;
       sheet.style.setProperty("--cols", n);
       sheet.style.width =
@@ -1076,7 +1076,7 @@ const Organization = (() => {
       if (g === m.root || !count(g)) {
         $("#org-filter").value = mode = "all";
       }
-      Site.write(g === m.root ? "/church" : chartUrl(g), true);
+      Site.write(g === m.root ? "/bible/church" : chartUrl(g), true);
       updateMetadata(m);
       draw();
     }
@@ -1108,7 +1108,7 @@ const Organization = (() => {
             .slice(0, 5)
             .map(
               (p) =>
-                `<a class="place-match" href="/church/see/${Site.see[p.i]}">${esc(p.name)} <small>${esc(p.area)} ↗</small></a>`,
+                `<a class="place-match" href="/bible/church/see/${Site.see[p.i]}">${esc(p.name)} <small>${esc(p.area)} ↗</small></a>`,
             )
             .join("") +
           people
@@ -1145,7 +1145,7 @@ const Organization = (() => {
             (selected.unit.chart ? "?" : "&") +
             "clergy=" +
             selected.key
-          : "/church/person/" + selected.key;
+          : "/bible/church/person/" + selected.key;
         if (Site.path() !== next) Site.write(next);
         updateMetadata(m);
         draw();

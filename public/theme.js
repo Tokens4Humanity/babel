@@ -50,3 +50,15 @@ const Theme = (() => {
   }
   return { control, toggle };
 })();
+
+function initialLanguage() {
+  const requested = new URLSearchParams(location.search).get("lang");
+  if (requested && /^(pt|en)(-|$)/i.test(requested)) return requested;
+  try {
+    const saved = localStorage.getItem("babel-language");
+    if (saved === "pt" || saved === "en") return saved;
+  } catch {
+    // Browsers can disable storage for private or local files.
+  }
+  return navigator.language || navigator.languages?.[0] || "en";
+}

@@ -1,6 +1,6 @@
 # Bible cross-references
 
-[Explore the map](https://babel.tokens4humanity.com/connections) · [Genesis 1:1 and John 1:1–3](https://babel.tokens4humanity.com/connections/gen?chapter=1&verse=1&to=john) · [Download the full chart](../public/assets/connections.png)
+[Explore the map](https://babel.tokens4humanity.com/bible/connections) · [Genesis 1:1 and John 1:1–3](https://babel.tokens4humanity.com/bible/connections/gen?chapter=1&verse=1&to=john) · [Download the full chart](../public/assets/connections.png)
 
 ## Two different datasets
 
@@ -46,6 +46,6 @@ The [rasterizer](../public/arcs.js) powers both the interactive canvas and the 3
 
 The [first review](../data/relations.json) classifies 51 pairs. Each has a reason and a source. The starting view shows every link. Individual filters show 37 explicit quotations (A) and three strong parallels (B). Further filters show three possible allusions (C), four links through a person or event (D), and four thematic links (E). These categories describe the relationship. No numerical probability is implied. Selections favor conspicuous examples and cannot estimate proportions across the entire corpus.
 
-Direction and classification have independent evidence. The 76 directed citation checks can overlap the 51 reviewed pairs. They must never be added as independent discoveries. Open [the entire archive](https://babel.tokens4humanity.com/connections) for the broadest view. Legacy links to a specific passage also include unclassified matches. A filtered URL can append a class code and signed year to the five fields described above.
+Direction and classification have independent evidence. The 76 directed citation checks can overlap the 51 reviewed pairs. They must never be added as independent discoveries. Open [the entire archive](https://babel.tokens4humanity.com/bible/connections) for the broadest view. Legacy links to a specific passage also include unclassified matches. A filtered URL can append a class code and signed year to the five fields described above.
 
 The optional year filter compares the upper end of each book’s [estimated composition interval](CHRONOLOGY.md) with the selected year. It cannot date an individual sentence, prove that a copy circulated in that year, or date a relationship recognized by a later reader.

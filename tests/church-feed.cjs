@@ -33,7 +33,7 @@ fs.mkdirSync("raw/review", { recursive: true });
         }
         return route.continue();
       });
-      await p.goto(path(host, "/church", lang), {
+      await p.goto(path(host, "/bible/church", lang), {
         waitUntil: "domcontentloaded",
       });
       await p.waitForSelector(".org-pope");
@@ -64,7 +64,7 @@ fs.mkdirSync("raw/review", { recursive: true });
       }
       assert.equal(
         await footer.locator("a").getAttribute("href"),
-        "/church/world",
+        "/bible/church/world",
       );
       await footer.scrollIntoViewIfNeeded();
       await p.screenshot({
@@ -81,7 +81,7 @@ fs.mkdirSync("raw/review", { recursive: true });
       await p.screenshot({
         path: "raw/review/refresh-" + width + "-" + lang + ".png",
       });
-      await p.evaluate(() => Site.visit("/church/changes"));
+      await p.evaluate(() => Site.visit("/bible/church/changes"));
       await p.waitForSelector(".notice-row");
       assert.equal(calls, 1);
       assert.equal(bundled, Number(offline));

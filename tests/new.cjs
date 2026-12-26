@@ -4,7 +4,7 @@ const assert = require("node:assert/strict");
 const { pathToFileURL } = require("node:url");
 const home =
   process.env.BABEL_URL ||
-  pathToFileURL(process.cwd() + "/public/index.html").href;
+  pathToFileURL(process.cwd() + "/public/bible.html").href;
 (async () => {
   const b = await chromium.launch({ channel: "chrome" });
   require("node:fs").mkdirSync("raw/review", { recursive: true });
@@ -31,7 +31,7 @@ const home =
           n + width,
         );
       };
-      await p.goto(pageURL(home, "/homily", lang));
+      await p.goto(pageURL(home, "/bible/homily", lang));
       await p.waitForSelector(".ritual");
       await shot("homily");
       assert.equal(await p.locator(".rite-current [data-speech]").count(), 88);
@@ -75,7 +75,7 @@ const home =
         }
       }
       const tab = async (key) =>
-        p.locator('.reading-tabs [href="/homily/' + key + '"]').click();
+        p.locator('.reading-tabs [href="/bible/homily/' + key + '"]').click();
       await tab("history");
       await p.waitForSelector(".rite-change");
       assert.equal(await p.locator(".rite-change").count(), 18);
@@ -87,9 +87,25 @@ const home =
       assert.equal(await p.locator(".history-pair").count(), 8);
       assert.equal(await p.locator(".history-record").count(), 16);
       await shot("preaching");
-      await p.locator('nav [href="/connections"]').click();
-      await p.locator('.section-switch [href="/interpret"]').click();
-      assert.equal(await p.locator("nav a").count(), 9);
+      await p.locator('nav [href="/bible/connections"]').click();
+      await p.locator('.section-switch [href="/bible/interpret"]').click();
+      assert.deepEqual(
+        await p
+          .locator("nav a")
+          .evaluateAll((links) => links.map((a) => a.getAttribute("href"))),
+        [
+          "/bible",
+          "/bible/books",
+          "/bible/manuscripts",
+          "/bible/evidence",
+          "/bible/connections",
+          "/bible/religions",
+          "/bible/church",
+          "/bible/prayers",
+          "/bible/homily",
+          "/bible/sources",
+        ],
+      );
       await p.waitForSelector("#answers");
       await shot("readings");
       assert.equal(await p.locator("#minimum").count(), 0);
@@ -97,7 +113,9 @@ const home =
       assert.equal(await p.locator("#answers article").count(), 3);
       await p.fill("#quote-search", lang === "pt" ? "Joao 1,1" : "John 1:1");
       await p.locator("#found a").click();
-      await p.waitForFunction(() => Site.path() === "/interpret/john/1/1");
+      await p.waitForFunction(
+        () => Site.path() === "/bible/interpret/john/1/1",
+      );
       await p.waitForSelector('a[href*="questions/13375"]', {
         state: "attached",
       });
@@ -108,20 +126,20 @@ const home =
       );
       await shot("phrase");
       await p.locator("#found a").first().click();
-      await p.waitForFunction(() => Site.path() === "/interpret/gen/1/1");
-      await p.locator('nav [href="/books"]').click();
-      await p.locator('.section-switch [href^="/authors/"]').click();
+      await p.waitForFunction(() => Site.path() === "/bible/interpret/gen/1/1");
+      await p.locator('nav [href="/bible/books"]').click();
+      await p.locator('.section-switch [href^="/bible/authors/"]').click();
       await p.waitForSelector("#author-detail");
       await shot("author");
       assert.equal(await p.locator(".author-list a").count(), 73);
       await p.fill("#find-author", lang === "pt" ? "romanos" : "romans");
-      await p.locator('.author-list a[href="/authors/rom"]').click();
-      await p.waitForFunction(() => Site.path() === "/authors/rom");
+      await p.locator('.author-list a[href="/bible/authors/rom"]').click();
+      await p.waitForFunction(() => Site.path() === "/bible/authors/rom");
       await p.waitForSelector(
-        '.author-list a[aria-current][href="/authors/rom"]',
+        '.author-list a[aria-current][href="/bible/authors/rom"]',
       );
       await shot("romans");
-      await p.locator('nav [href="/connections"]').click();
+      await p.locator('nav [href="/bible/connections"]').click();
       await p.waitForSelector("#xref-until");
       await p.selectOption("#xref-level", "2");
       await p.selectOption("#xref-until", "-500");

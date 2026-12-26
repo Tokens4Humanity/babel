@@ -14,9 +14,9 @@ def check(name, path=None):
     if path:
         assert status == 200, name
         if b"x-babel-snapshot:" in head.lower():
-            assert name in ("pages","sitemap.xml","church") or name.startswith("church/"), name
+            assert name in ("pages","sitemap.xml","bible/church") or name.startswith("bible/church/"), name
             if name == "sitemap.xml":
-                assert b"<urlset " in body and b"/church</loc>" in body, name
+                assert b"<urlset " in body and b"/bible/church</loc>" in body, name
             else:
                 assert ('rel="canonical" href="'+host+name+'"').encode() in body, name
                 assert b"<title>" in body and b'name="description"' in body, name
@@ -33,11 +33,14 @@ assets[""] = root/"index.html"
 for name in ("religions", "religions/orthodox", "religions/restoration", "church/chart/dtoro",
              "church/chart/east-ukrainian", "church/person/bbarmar", "church","church/coverage","church/changes","church/history/pope","church/person/local-joao_paulo_ferreira_ielo",
              "translations/god","connections/gen","authors/dan","books/catholic/dan","prayers/rosary",
-             "manuscripts/psalm-110","homily","interpret/john/1/1","pages"):
+             "manuscripts/psalm-110","homily","interpret/john/1/1"):
+    name = "bible/" + name
+    assets[name] = root/(name+".html")
+for name in ("bible","constitution","constitution/origins","constitution/brazil","constitution/correlation","constitution/method","pages"):
     assets[name] = root/(name+".html")
 for name in ("README.md","manuscripts.md","research/editions/61-Mt.txt","data/passages.json",
              "docs/METHOD.md","scripts/bundle.py","private/README.md","raw/review/phone.png",
-             "wrangler.jsonc","_headers","_redirects","books/not-a-book","church/person/unknown",
+             "wrangler.jsonc","_headers","_redirects","bible/books/not-a-book","bible/church/person/unknown","constitution/unknown",
              "api/church/current.json","api/church/sources.zip","api/church/publish"):
     assets[name] = None
 with ThreadPoolExecutor(4) as pool:

@@ -1,12 +1,22 @@
 # Manuscripts and research files
 
-Start with [books](#books-and-collections), [historical evidence](#evidence-for-jesus), a [manuscript page](#codex-sinaiticus), a [printed verse](#historical-printings), a [downloadable text](#edition-files) or a [research question](#research-by-topic). [Open Babel](https://babel.tokens4humanity.com/) to compare the readings.
+Start with [books](#books-and-collections), [historical evidence](#evidence-for-jesus), a [manuscript page](#codex-sinaiticus), a [printed verse](#historical-printings), a [downloadable text](#edition-files) or a [research question](#research-by-topic). [Open Babel](https://babel.tokens4humanity.com/bible) to compare the readings.
 
 A handwritten page, a printed edition and an electronic transcription answer different questions. The page links below open the actual images used by Babel. The complete-volume links open the holding archive. See [file checksums](research/SHA256SUMS), [archive notes](research/README.md) and [credits and reuse terms](docs/SOURCES.md).
 
+## Constitutions
+
+[Country histories](https://babel.tokens4humanity.com/constitution) · [Sources and coverage](docs/CONSTITUTIONS.md) · [Chronology of Constitutional Events v6](https://comparativeconstitutionsproject.org/download-data/) · [Series names](data/constitutional-series.json) · [Import](scripts/constitutions.py) · [Selected legal texts and annotations](public/constitution.js)
+
+[Correlation](https://babel.tokens4humanity.com/constitution/correlation) · [Scoring method](https://babel.tokens4humanity.com/constitution/method) · [Characteristics of National Constitutions v5](https://comparativeconstitutionsproject.org/download-data/) · [Import](scripts/constitutional_scores.py) · [Indicators and calculations](public/correlation.js)
+
+[Amendments by instrument](public/amendments.js) · [Change labels](data/constitutional-topics.tsv) · [Change extraction](scripts/constitutional_changes.py) · [Comparison](https://babel.tokens4humanity.com/constitution/compare) · [Scenarios](https://babel.tokens4humanity.com/constitution/scenarios) · [Quiz](https://babel.tokens4humanity.com/constitution/quiz)
+
+[HDI](https://hdr.undp.org/data-center/documentation-and-downloads) · [OECD tax statistics](https://www.oecd.org/en/data/datasets/global-revenue-statistics-database.html) · [UNU-WIDER via OWID](https://ourworldindata.org/grapher/tax-revenues-as-a-share-of-gdp-unu-wider) · [Country codes](data/constitutional-codes.json) · [Data import](scripts/constitutional_indicators.py)
+
 ## Psalm 110 in Hebrew and Greek
 
-[Compare the pages](https://babel.tokens4humanity.com/manuscripts/psalm-110) · [Readings and coordinates](data/psalm.json) · [Research notes](lexicon.md#can-kyrios-identify-the-hebrew-word)
+[Compare the pages](https://babel.tokens4humanity.com/bible/manuscripts/psalm-110) · [Readings and coordinates](data/psalm.json) · [Research notes](lexicon.md#can-kyrios-identify-the-hebrew-word)
 
 [Aleppo page](public/assets/aleppo-ps110.jpg) · [Complete Aleppo Psalms scan](research/scans/Aleppo-HighRes3-Ketuvim2-Psalms.pdf) · [Sinaiticus page](public/assets/sinaiticus-ps109.jpg) · [Lake facsimile, full volume](https://archive.org/details/per_the-ancient-biblical-manuscripts_codex-sinaiticus-the-ol_helen-and-kirsopp-lake)
 
@@ -899,107 +909,107 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
 ## Family tree of religions
 
-[How to read the tree](docs/RELIGIONS.md) · [Interactive chart](https://babel.tokens4humanity.com/religions)
+[How to read the tree](docs/RELIGIONS.md) · [Interactive chart](https://babel.tokens4humanity.com/bible/religions)
 
 ### [Ritual evidence and regional traditions](data/lineages-world.json)
 
-**[Qafzeh burials](https://babel.tokens4humanity.com/religions/qafzeh)** · c. 100,000 years ago · [Smithsonian Human Origins · Qafzeh](https://humanorigins.si.edu/evidence/behavior/burial/qafzeh-oldest-intentional-burial) · [Smithsonian Human Origins · Burial](https://humanorigins.si.edu/evidence/behavior/burial)
+**[Qafzeh burials](https://babel.tokens4humanity.com/bible/religions/qafzeh)** · c. 100,000 years ago · [Smithsonian Human Origins · Qafzeh](https://humanorigins.si.edu/evidence/behavior/burial/qafzeh-oldest-intentional-burial) · [Smithsonian Human Origins · Burial](https://humanorigins.si.edu/evidence/behavior/burial)
 
-**[Göbekli Tepe](https://babel.tokens4humanity.com/religions/gobekli-tepe)** · 9600–8200 BCE · [UNESCO · Göbekli Tepe](https://whc.unesco.org/en/list/1572/) · [UNESCO · Dating the enclosures](https://www.unesco.org/en/articles/four-sites-added-unescos-world-heritage-list-0)
+**[Göbekli Tepe](https://babel.tokens4humanity.com/bible/religions/gobekli-tepe)** · 9600–8200 BCE · [UNESCO · Göbekli Tepe](https://whc.unesco.org/en/list/1572/) · [UNESCO · Dating the enclosures](https://www.unesco.org/en/articles/four-sites-added-unescos-world-heritage-list-0)
 
-**[Budj Bim](https://babel.tokens4humanity.com/religions/budj-bim)** · At least 6,600 years ago · [UNESCO · Budj Bim Cultural Landscape](https://whc.unesco.org/en/list/1577/)
+**[Budj Bim](https://babel.tokens4humanity.com/bible/religions/budj-bim)** · At least 6,600 years ago · [UNESCO · Budj Bim Cultural Landscape](https://whc.unesco.org/en/list/1577/)
 
   - 2010 · Water returns to Tae Rak · [UNESCO · Budj Bim Cultural Landscape](https://whc.unesco.org/en/list/1577/)
 
-**[Chavín de Huántar](https://babel.tokens4humanity.com/religions/chavin)** · 1500–500 BCE · [UNESCO · Chavin (Archaeological Site)](https://whc.unesco.org/pg.cfm?cid=31&id_site=330) · [UNESCO · Chavín archaeological site](https://whc.unesco.org/en/list/330)
+**[Chavín de Huántar](https://babel.tokens4humanity.com/bible/religions/chavin)** · 1500–500 BCE · [UNESCO · Chavin (Archaeological Site)](https://whc.unesco.org/pg.cfm?cid=31&id_site=330) · [UNESCO · Chavín archaeological site](https://whc.unesco.org/en/list/330)
 
-**[Greek worship](https://babel.tokens4humanity.com/religions/greek-rites)** · 8th century BCE · [The Met · Greek Gods and Religious Practices](https://www.metmuseum.org/essays/greek-gods-and-religious-practices)
+**[Greek worship](https://babel.tokens4humanity.com/bible/religions/greek-rites)** · 8th century BCE · [The Met · Greek Gods and Religious Practices](https://www.metmuseum.org/essays/greek-gods-and-religious-practices)
 
   - 447–432 BCE · The Parthenon · [The Met · The Art of Ancient Greece, Parthenon](https://www.metmuseum.org/de/-/media/files/learn/for-educators/publications-for-educators/greek.pdf#page=44)
 
-**[Capitoline worship](https://babel.tokens4humanity.com/religions/rome-temple)** · Traditionally 509 BCE · [Smarthistory · Temple of Jupiter Optimus Maximus](https://smarthistory.org/jupiter-optimus/)
+**[Capitoline worship](https://babel.tokens4humanity.com/bible/religions/rome-temple)** · Traditionally 509 BCE · [Smarthistory · Temple of Jupiter Optimus Maximus](https://smarthistory.org/jupiter-optimus/)
 
   - 83–60s BCE · Rededication in Rome · [Smarthistory · Temple of Jupiter Optimus Maximus](https://smarthistory.org/jupiter-optimus/)
 
   - 80 CE · Fire on the Capitoline · [Smarthistory · Temple of Jupiter Optimus Maximus](https://smarthistory.org/jupiter-optimus/)
 
-**[Maya sacred calendar](https://babel.tokens4humanity.com/religions/maya-calendar)** · Over 2,000 years ago · [Smithsonian NMAI · Maya Skies](https://americanindian.si.edu/nk360/informational/maya-skies) · [Smithsonian NMAI · The Calendar System](https://maya.nmai.si.edu/calendar/calendar-system)
+**[Maya sacred calendar](https://babel.tokens4humanity.com/bible/religions/maya-calendar)** · Over 2,000 years ago · [Smithsonian NMAI · Maya Skies](https://americanindian.si.edu/nk360/informational/maya-skies) · [Smithsonian NMAI · The Calendar System](https://maya.nmai.si.edu/calendar/calendar-system)
 
-**[Ancestral Pueblo](https://babel.tokens4humanity.com/religions/pueblo)** · 6th–12th centuries · [UNESCO · Mesa Verde National Park](https://whc.unesco.org/pg.cfm?cid=31&id_site=27)
+**[Ancestral Pueblo](https://babel.tokens4humanity.com/bible/religions/pueblo)** · 6th–12th centuries · [UNESCO · Mesa Verde National Park](https://whc.unesco.org/pg.cfm?cid=31&id_site=27)
 
   - By 1300 · Leaving Mesa Verde · [National Park Service · Mesa Verde](https://www.nps.gov/articles/000/mesa-verde-national-park-colorado.htm)
 
-**[Yoruba traditions](https://babel.tokens4humanity.com/religions/yoruba)** · From the 6th century · [The Met · Ife (from ca. 6th century)](https://www.metmuseum.org/it/essays/ife-from-ca-6th-century) · [The Met · Ideas of Origin in African Sculpture](https://resources.metmuseum.org/resources/metpublications/pdf/Genesis_Ideas_of_Origin_in_African_Sculpture.pdf#page=35)
+**[Yoruba traditions](https://babel.tokens4humanity.com/bible/religions/yoruba)** · From the 6th century · [The Met · Ife (from ca. 6th century)](https://www.metmuseum.org/it/essays/ife-from-ca-6th-century) · [The Met · Ideas of Origin in African Sculpture](https://resources.metmuseum.org/resources/metpublications/pdf/Genesis_Ideas_of_Origin_in_African_Sculpture.pdf#page=35)
 
   - 1000–1400 · Terracottas of Ifẹ̀ · [The Met · Ife Terracottas](https://www.metmuseum.org/essays/ife-terracottas-1000-1400-a-d)
 
-**[Norse religion](https://babel.tokens4humanity.com/religions/norse)** · 9th century · [National Museum of Denmark · Religion and ritual](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/) · [National Museum of Denmark · Christianity comes to Denmark](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/christianity-comes-to-denmark/?force=desktop) · [National Museum of Denmark · The old Nordic religion today](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/the-old-nordic-religion-today/)
+**[Norse religion](https://babel.tokens4humanity.com/bible/religions/norse)** · 9th century · [National Museum of Denmark · Religion and ritual](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/) · [National Museum of Denmark · Christianity comes to Denmark](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/christianity-comes-to-denmark/?force=desktop) · [National Museum of Denmark · The old Nordic religion today](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/the-old-nordic-religion-today/)
 
   - c. 965 · Harald’s conversion claim · [National Museum of Denmark · Christianity comes to Denmark](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/christianity-comes-to-denmark/?force=desktop)
 
   - 1997 · Forn Sidr · [National Museum of Denmark · The old Nordic religion today](https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/the-old-nordic-religion-today/)
 
-**[Māori traditions](https://babel.tokens4humanity.com/religions/maori)** · c. 1250–1300 · [Te Ara · Traditional Māori religion](https://teara.govt.nz/en/traditional-maori-religion-nga-karakia-a-te-maori/page-1) · [Te Ara · First arrivals](https://teara.govt.nz/en/history/page-1) · [Te Ara · Whakapapa](https://teara.govt.nz/en/whakapapa-genealogy)
+**[Māori traditions](https://babel.tokens4humanity.com/bible/religions/maori)** · c. 1250–1300 · [Te Ara · Traditional Māori religion](https://teara.govt.nz/en/traditional-maori-religion-nga-karakia-a-te-maori/page-1) · [Te Ara · First arrivals](https://teara.govt.nz/en/history/page-1) · [Te Ara · Whakapapa](https://teara.govt.nz/en/whakapapa-genealogy)
 
   - 1814 · Contact with Christian missions · [Te Ara · Cultural go-betweens](https://teara.govt.nz/en/cultural-go-betweens/print)
 
-**[Haitian Vodou](https://babel.tokens4humanity.com/religions/vodou)** · Late 18th century · [Harvard Pluralism Project · Vodou, Serving the Spirits](https://pluralism.org/vodou-serving-the-spirits)
+**[Haitian Vodou](https://babel.tokens4humanity.com/bible/religions/vodou)** · Late 18th century · [Harvard Pluralism Project · Vodou, Serving the Spirits](https://pluralism.org/vodou-serving-the-spirits)
 
   - 1804 · Haitian independence · [Harvard Pluralism Project · Vodou, Serving the Spirits](https://pluralism.org/vodou-serving-the-spirits)
 
-**[Candomblé · Casa Branca](https://babel.tokens4humanity.com/religions/casa-branca)** · Early 19th century · [IPHAN · Terreiro da Casa Branca, p. 64](https://portal.iphan.gov.br/uploads/ckfinder/arquivos/ARAUJO_Jefferson-Dissertacao_PEP.pdf#page=64) · [IPHAN · História dos terreiros na Bahia](https://www.gov.br/iphan/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/banco-de-pareceres/tombamento/parecer-terreiro-cachoeira-ba-conselheira-marcia-santanna.pdf#page=4) · [Iphan · Proteção do Terreiro Casa Branca em Salvador](https://www.gov.br/iphan/pt-br/assuntos/noticias/obra-irregular-barrada-pelo-iphan-e-demolida-em-salvador)
+**[Candomblé · Casa Branca](https://babel.tokens4humanity.com/bible/religions/casa-branca)** · Early 19th century · [IPHAN · Terreiro da Casa Branca, p. 64](https://portal.iphan.gov.br/uploads/ckfinder/arquivos/ARAUJO_Jefferson-Dissertacao_PEP.pdf#page=64) · [IPHAN · História dos terreiros na Bahia](https://www.gov.br/iphan/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/banco-de-pareceres/tombamento/parecer-terreiro-cachoeira-ba-conselheira-marcia-santanna.pdf#page=4) · [Iphan · Proteção do Terreiro Casa Branca em Salvador](https://www.gov.br/iphan/pt-br/assuntos/noticias/obra-irregular-barrada-pelo-iphan-e-demolida-em-salvador)
 
   - 1984 · Protection for the terreiro · [Iphan · Proteção do Terreiro Casa Branca em Salvador](https://www.gov.br/iphan/pt-br/assuntos/noticias/obra-irregular-barrada-pelo-iphan-e-demolida-em-salvador)
 
-**[Ifá](https://babel.tokens4humanity.com/religions/ifa)** · 19th–20th centuries · [The Met · Ifa Divination Tray](https://www.metmuseum.org/art/collection/search/314973) · [UNESCO · Ifa divination system](https://ich.unesco.org/en/RL/ifa-divination-system-00146?lang=en)
+**[Ifá](https://babel.tokens4humanity.com/bible/religions/ifa)** · 19th–20th centuries · [The Met · Ifa Divination Tray](https://www.metmuseum.org/art/collection/search/314973) · [UNESCO · Ifa divination system](https://ich.unesco.org/en/RL/ifa-divination-system-00146?lang=en)
 
   - 2008 · Recognition of oral knowledge · [UNESCO · Ifa divination system](https://ich.unesco.org/en/RL/ifa-divination-system-00146?lang=en)
 
-**[Lucumí / Santería](https://babel.tokens4humanity.com/religions/lucumi)** · 19th century · [Harvard Pluralism Project · Lucumi](https://pluralism.org/lucumi) · [Harvard Pluralism Project · Encounter in the Courts](https://pluralism.org/encounter-in-the-courts) · [Harvard Pluralism Project · La Regla de Ocha-Ifa and Lukumi](https://pluralism.org/%E2%80%9Csanter%C3%ADa%E2%80%9D-the-lucumi-way)
+**[Lucumí / Santería](https://babel.tokens4humanity.com/bible/religions/lucumi)** · 19th century · [Harvard Pluralism Project · Lucumi](https://pluralism.org/lucumi) · [Harvard Pluralism Project · Encounter in the Courts](https://pluralism.org/encounter-in-the-courts) · [Harvard Pluralism Project · La Regla de Ocha-Ifa and Lukumi](https://pluralism.org/%E2%80%9Csanter%C3%ADa%E2%80%9D-the-lucumi-way)
 
   - 1993 · Public worship in Florida · [Harvard Pluralism Project · Encounter in the Courts](https://pluralism.org/encounter-in-the-courts)
 
-**[Rātana](https://babel.tokens4humanity.com/religions/ratana)** · 1918–1925 · [Te Ara · Rātana Church](https://teara.govt.nz/en/ratana-church-te-haahi-ratana)
+**[Rātana](https://babel.tokens4humanity.com/bible/religions/ratana)** · 1918–1925 · [Te Ara · Rātana Church](https://teara.govt.nz/en/ratana-church-te-haahi-ratana)
 
   - 1936 · Political alliance · [Te Ara · Rātana Church](https://teara.govt.nz/en/ratana-church-te-haahi-ratana)
 
-**[Gardnerian Wicca](https://babel.tokens4humanity.com/religions/wicca)** · 1950s · [Harvard Pluralism Project · Gardnerian tradition](https://pluralism.org/gardnerian-tradition)
+**[Gardnerian Wicca](https://babel.tokens4humanity.com/bible/religions/wicca)** · 1950s · [Harvard Pluralism Project · Gardnerian tradition](https://pluralism.org/gardnerian-tradition)
 
   - 1960s · Wicca in the United States · [Harvard Pluralism Project · Traditions, Texts, and Values](https://pluralism.org/traditions-texts-and-values)
 
 ### [Western Asia and Egypt](data/lineages-west.json)
 
-**[Mesopotamian temples](https://babel.tokens4humanity.com/religions/mesopotamia)** · Late 4th millennium BCE · [Smarthistory · White Temple and ziggurat, Uruk](https://smarthistory.org/white-temple-and-ziggurat-uruk/) · [The Metropolitan Museum of Art · Mesopotamian Deities](https://www.metmuseum.org/essays/mesopotamian-deities) · [Smarthistory · Ziggurat of Ur](https://smarthistory.org/ziggurat-of-ur/)
+**[Mesopotamian temples](https://babel.tokens4humanity.com/bible/religions/mesopotamia)** · Late 4th millennium BCE · [Smarthistory · White Temple and ziggurat, Uruk](https://smarthistory.org/white-temple-and-ziggurat-uruk/) · [The Metropolitan Museum of Art · Mesopotamian Deities](https://www.metmuseum.org/essays/mesopotamian-deities) · [Smarthistory · Ziggurat of Ur](https://smarthistory.org/ziggurat-of-ur/)
 
   - 3rd millennium BCE · City gods · [The Metropolitan Museum of Art · Mesopotamian Deities](https://www.metmuseum.org/essays/mesopotamian-deities)
 
   - c. 2100 BCE · Ziggurat of Ur · [Smarthistory · Ziggurat of Ur](https://smarthistory.org/ziggurat-of-ur/)
 
-**[Ancient Egyptian religion](https://babel.tokens4humanity.com/religions/egypt)** · c. 24th century BCE · [Egyptian Ministry of Tourism and Antiquities · Pyramid of Unas](https://egymonuments.gov.eg/monuments/pyramid-of-unas/) · [University College London · King Unas](https://www.ucl.ac.uk/museums-static/digitalegypt/chronology/kingunas.html) · [University College London · King Khufu](https://www.ucl.ac.uk/museums-static/digitalegypt/chronology/kingkheops.html) · [University College London · Book of the Dead, chapter 131](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/bd131.html)
+**[Ancient Egyptian religion](https://babel.tokens4humanity.com/bible/religions/egypt)** · c. 24th century BCE · [Egyptian Ministry of Tourism and Antiquities · Pyramid of Unas](https://egymonuments.gov.eg/monuments/pyramid-of-unas/) · [University College London · King Unas](https://www.ucl.ac.uk/museums-static/digitalegypt/chronology/kingunas.html) · [University College London · King Khufu](https://www.ucl.ac.uk/museums-static/digitalegypt/chronology/kingkheops.html) · [University College London · Book of the Dead, chapter 131](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/bd131.html)
 
   - c. 2025–1700 BCE · Coffin Texts · [University College London · Coffin Texts](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/coffin.html)
 
   - New Kingdom, c. 1550–1069 BCE · Book of the Dead · [University College London · Book of the Dead, chapter 131](https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/bd131.html)
 
-**[Akhenaten and the Aten](https://babel.tokens4humanity.com/religions/aten)** · c. 1353–1336 BCE · [The Metropolitan Museum of Art · Tutankhamun’s World](https://www.metmuseum.org/perspectives/tutankhamuns-world) · [The Met Bulletin · The Amarna Period](https://resources.metmuseum.org/resources/metpublications/pdf/Ancient_Art_The_Metropolitan_Museum_of_Art_Bulletin_v_49_no_4_Spring_1992.pdf#page=27) · [The Met · Relief with the rays of Aten](https://www.metmuseum.org/art/collection/search/544933)
+**[Akhenaten and the Aten](https://babel.tokens4humanity.com/bible/religions/aten)** · c. 1353–1336 BCE · [The Metropolitan Museum of Art · Tutankhamun’s World](https://www.metmuseum.org/perspectives/tutankhamuns-world) · [The Met Bulletin · The Amarna Period](https://resources.metmuseum.org/resources/metpublications/pdf/Ancient_Art_The_Metropolitan_Museum_of_Art_Bulletin_v_49_no_4_Spring_1992.pdf#page=27) · [The Met · Relief with the rays of Aten](https://www.metmuseum.org/art/collection/search/544933)
 
   - c. 1336–1327 BCE · Tutankhamun’s court · [The Metropolitan Museum of Art · Tutankhamun’s World](https://www.metmuseum.org/pt/perspectives/tutankhamuns-world)
 
-**[Marduk in Babylon](https://babel.tokens4humanity.com/religions/babylon)** · Late 2nd millennium BCE · [The Metropolitan Museum of Art · Mesopotamian Deities](https://www.metmuseum.org/essays/mesopotamian-deities) · [ORACC · Nebuchadnezzar II, Ištar Gate inscription Q005475](https://oracc.museum.upenn.edu/ribo/babylon7/Q005475) · [Berlin State Museums · Ancient Near Eastern Cultures](https://www.smb.museum/en/museums-institutions/pergamonmuseum/exhibitions/detail/ancient-near-eastern-cultures/)
+**[Marduk in Babylon](https://babel.tokens4humanity.com/bible/religions/babylon)** · Late 2nd millennium BCE · [The Metropolitan Museum of Art · Mesopotamian Deities](https://www.metmuseum.org/essays/mesopotamian-deities) · [ORACC · Nebuchadnezzar II, Ištar Gate inscription Q005475](https://oracc.museum.upenn.edu/ribo/babylon7/Q005475) · [Berlin State Museums · Ancient Near Eastern Cultures](https://www.smb.museum/en/museums-institutions/pergamonmuseum/exhibitions/detail/ancient-near-eastern-cultures/)
 
   - 6th century BCE · Ishtar Gate · [ORACC · Nebuchadnezzar II, Ištar Gate inscription Q005475](https://oracc.museum.upenn.edu/ribo/babylon7/Q005475) · [Berlin State Museums · Ancient Near Eastern Cultures](https://www.smb.museum/en/museums-institutions/pergamonmuseum/exhibitions/detail/ancient-near-eastern-cultures/)
 
-**[Zoroastrianism](https://babel.tokens4humanity.com/religions/zoroastrianism)** · Disputed, often c. 1000 BCE · [Encyclopaedia Iranica · Zoroaster, general survey](https://www.iranicaonline.org/articles/zoroaster-ii-general-survey/) · [Encyclopaedia Iranica · Goštāsp, competing chronologies](https://www.iranicaonline.org/articles/gostasp/) · [Encyclopaedia Iranica · Gathas](https://www.iranicaonline.org/articles/gathas/) · [Encyclopaedia Iranica · Yasna](https://www.iranicaonline.org/articles/yasna/)
+**[Zoroastrianism](https://babel.tokens4humanity.com/bible/religions/zoroastrianism)** · Disputed, often c. 1000 BCE · [Encyclopaedia Iranica · Zoroaster, general survey](https://www.iranicaonline.org/articles/zoroaster-ii-general-survey/) · [Encyclopaedia Iranica · Goštāsp, competing chronologies](https://www.iranicaonline.org/articles/gostasp/) · [Encyclopaedia Iranica · Gathas](https://www.iranicaonline.org/articles/gathas/) · [Encyclopaedia Iranica · Yasna](https://www.iranicaonline.org/articles/yasna/)
 
   - Probably 6th century CE · Writing the Avesta · [Encyclopaedia Iranica · Pre-Islamic Persian literature](https://www.iranicaonline.org/articles/iran-viii1-persian-literature-pre-islamic/)
 
-**[Israelite religion](https://babel.tokens4humanity.com/religions/israelite)** · Early 1st millennium BCE · [Harvard Divinity School · Judaism, pp. 4–9](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8) · [University of Michigan · Ketef Hinnom Amulet](https://image-database.nes.lsa.umich.edu/items/show/96) · [My Jewish Learning · Blessing the Children](https://www.myjewishlearning.com/article/blessing-the-children/)
+**[Israelite religion](https://babel.tokens4humanity.com/bible/religions/israelite)** · Early 1st millennium BCE · [Harvard Divinity School · Judaism, pp. 4–9](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8) · [University of Michigan · Ketef Hinnom Amulet](https://image-database.nes.lsa.umich.edu/items/show/96) · [My Jewish Learning · Blessing the Children](https://www.myjewishlearning.com/article/blessing-the-children/)
 
   - 722 BCE · Fall of the northern kingdom · [Harvard Divinity School · Judaism, pp. 4–9](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8)
 
   - c. 600 BCE · Ketef Hinnom · [University of Michigan · Ketef Hinnom Amulet](https://image-database.nes.lsa.umich.edu/items/show/96)
 
-**[Judaism and the exile](https://babel.tokens4humanity.com/religions/judaism)** · 586 BCE and after · [Harvard Divinity School · Judaism, pp. 4–9](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8) · [My Jewish Learning · Tisha B’Av](https://www.myjewishlearning.com/article/tisha-bav-101/)
+**[Judaism and the exile](https://babel.tokens4humanity.com/bible/religions/judaism)** · 586 BCE and after · [Harvard Divinity School · Judaism, pp. 4–9](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8) · [My Jewish Learning · Tisha B’Av](https://www.myjewishlearning.com/article/tisha-bav-101/)
 
   - c. 515 BCE · The Second Temple · [Harvard Divinity School · Judaism, pp. 4–9](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8)
 
@@ -1015,13 +1025,13 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 1488 · Printing in Italy · [Library of Congress · The Preservation of Hebrew Books by Christians](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/71/54/53/2020715453/2020715453.pdf#page=221)
 
-**[Second Temple Judaism](https://babel.tokens4humanity.com/religions/second-temple)** · c. 515 BCE–70 CE · [Harvard Divinity School · Judaism, pp. 4–9](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8) · [Israel Museum · The Faces behind the Scrolls](https://www.imj.org.il/en/exhibitions/faces-behind-scrolls-0)
+**[Second Temple Judaism](https://babel.tokens4humanity.com/bible/religions/second-temple)** · c. 515 BCE–70 CE · [Harvard Divinity School · Judaism, pp. 4–9](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8) · [Israel Museum · The Faces behind the Scrolls](https://www.imj.org.il/en/exhibitions/faces-behind-scrolls-0)
 
   - 70 CE · Destruction of the Temple · [Harvard Divinity School · Judaism, pp. 4–9](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8)
 
   - 1947 · Qumran caves · [Israel Museum · The Faces behind the Scrolls](https://www.imj.org.il/en/exhibitions/faces-behind-scrolls-0)
 
-**[Rabbinic Judaism](https://babel.tokens4humanity.com/religions/rabbinic)** · c. 200 CE · [Harvard Divinity School · Judaism, pp. 4–9](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8) · [My Jewish Learning · What Is the Mishnah?](https://www.myjewishlearning.com/article/mishnah/) · [Harvard Pluralism Project · Rabbinic Text](https://pluralism.org/rabbinic-text)
+**[Rabbinic Judaism](https://babel.tokens4humanity.com/bible/religions/rabbinic)** · c. 200 CE · [Harvard Divinity School · Judaism, pp. 4–9](https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8) · [My Jewish Learning · What Is the Mishnah?](https://www.myjewishlearning.com/article/mishnah/) · [Harvard Pluralism Project · Rabbinic Text](https://pluralism.org/rabbinic-text)
 
   - c. 500 CE · Babylonian Talmud · [UCLA Law Library · Basic Sources of Jewish Law](https://libguides.law.ucla.edu/jewishlaw/primary) · [Harvard Pluralism Project · Rabbinic Text](https://pluralism.org/rabbinic-text)
 
@@ -1031,13 +1041,13 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 1488 · Printing in Italy · [Library of Congress · The Preservation of Hebrew Books by Christians](https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/71/54/53/2020715453/2020715453.pdf#page=221)
 
-**[Manichaeism](https://babel.tokens4humanity.com/religions/manichaeism)** · c. 240 CE · [Encyclopaedia Iranica · Manicheism](https://www.iranicaonline.org/articles/iran-ix1-religions-in-iran/iran-ix12-manicheism/) · [Encyclopaedia Iranica · Manichean Script](https://www.iranicaonline.org/articles/manichean-script/)
+**[Manichaeism](https://babel.tokens4humanity.com/bible/religions/manichaeism)** · c. 240 CE · [Encyclopaedia Iranica · Manicheism](https://www.iranicaonline.org/articles/iran-ix1-religions-in-iran/iran-ix12-manicheism/) · [Encyclopaedia Iranica · Manichean Script](https://www.iranicaonline.org/articles/manichean-script/)
 
   - c. 274–277 · Mani’s death · [Encyclopaedia Iranica · Manicheism](https://www.iranicaonline.org/articles/iran-ix1-religions-in-iran/iran-ix12-manicheism/)
 
   - 762 · Uyghur patronage · [Encyclopaedia Iranica · Chinese-Iranian Relations](https://www.iranicaonline.org/articles/chinese-iranian-i/)
 
-**[Islam](https://babel.tokens4humanity.com/religions/islam)** · 610–622 · [The Metropolitan Museum of Art · The Birth of Islam](https://www.metmuseum.org/essays/the-birth-of-islam) · [Quran 3:3–4 · Arabic and translations](https://quran.com/3%3A3-3%3A4) · [Harvard Pluralism Project · Five Pillars of Islam](https://pluralism.org/five-pillars-islam) · [Harvard Pluralism Project · Salat](https://pluralism.org/salat)
+**[Islam](https://babel.tokens4humanity.com/bible/religions/islam)** · 610–622 · [The Metropolitan Museum of Art · The Birth of Islam](https://www.metmuseum.org/essays/the-birth-of-islam) · [Quran 3:3–4 · Arabic and translations](https://quran.com/3%3A3-3%3A4) · [Harvard Pluralism Project · Five Pillars of Islam](https://pluralism.org/five-pillars-islam) · [Harvard Pluralism Project · Salat](https://pluralism.org/salat)
 
   - 622 · The Hijra · [The Metropolitan Museum of Art · The Birth of Islam](https://www.metmuseum.org/essays/the-birth-of-islam)
 
@@ -1051,27 +1061,27 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 1924 · Cairo edition · [Smithsonian · Visual codifications of the Quran](https://asia-archive.si.edu/wp-content/uploads/2017/07/Art-of-Quran-Preview-2.pdf#page=3)
 
-**[Sunni Islam](https://babel.tokens4humanity.com/religions/sunni)** · After 632 · [The Metropolitan Museum of Art · The Birth of Islam](https://www.metmuseum.org/essays/the-birth-of-islam) · [Harvard Pluralism Project · Sunni and Shi’i Interpretations](https://pluralism.org/sunni-and-shi%E2%80%99i-interpretations) · [Harvard Pluralism Project · Following the Straight Path](https://pluralism.org/sites/g/files/omnuum10836/files/pluralism/files/8._shariah-_following_the_straight_path.docx_1.pdf#page=1)
+**[Sunni Islam](https://babel.tokens4humanity.com/bible/religions/sunni)** · After 632 · [The Metropolitan Museum of Art · The Birth of Islam](https://www.metmuseum.org/essays/the-birth-of-islam) · [Harvard Pluralism Project · Sunni and Shi’i Interpretations](https://pluralism.org/sunni-and-shi%E2%80%99i-interpretations) · [Harvard Pluralism Project · Following the Straight Path](https://pluralism.org/sites/g/files/omnuum10836/files/pluralism/files/8._shariah-_following_the_straight_path.docx_1.pdf#page=1)
 
   - 8th–9th centuries · Circles of jurists · [Stanford Law School · Introduction to the Law of Afghanistan](https://law.stanford.edu/wp-content/uploads/2017/11/ALEP-Intoduction-to-Law-of-AFG_4th-Ed_ENGLISH.pdf#page=26)
 
   - By the 11th century · Schools of law · [Stanford Law School · Introduction to the Law of Afghanistan](https://law.stanford.edu/wp-content/uploads/2017/11/ALEP-Intoduction-to-Law-of-AFG_4th-Ed_ENGLISH.pdf#page=26) · [Harvard Pluralism Project · Following the Straight Path](https://pluralism.org/sites/g/files/omnuum10836/files/pluralism/files/8._shariah-_following_the_straight_path.docx_1.pdf#page=1)
 
-**[Shia Islam](https://babel.tokens4humanity.com/religions/shia)** · After 632 · [The Metropolitan Museum of Art · The Birth of Islam](https://www.metmuseum.org/essays/the-birth-of-islam) · [Harvard Pluralism Project · Sunni and Shi’i Interpretations](https://pluralism.org/sunni-and-shi%E2%80%99i-interpretations)
+**[Shia Islam](https://babel.tokens4humanity.com/bible/religions/shia)** · After 632 · [The Metropolitan Museum of Art · The Birth of Islam](https://www.metmuseum.org/essays/the-birth-of-islam) · [Harvard Pluralism Project · Sunni and Shi’i Interpretations](https://pluralism.org/sunni-and-shi%E2%80%99i-interpretations)
 
   - 680 · Death of Husayn · [Harvard Pluralism Project · Sunni and Shi’i Interpretations](https://pluralism.org/sunni-and-shi%E2%80%99i-interpretations)
 
-**[Ibadi Islam](https://babel.tokens4humanity.com/religions/ibadi)** · Late 7th–8th centuries · [Cambridge University Press · The establishment of the Ibāḍīya](https://www.cambridge.org/core/books/abs/gateway-to-hell-a-gateway-to-paradise/survival-through-alliance-the-establishment-of-the-ibadiya/6F3B954C303CCBDA380452B261675F40) · [Oxford University Press · Ibâḍism, Origins and Early Development in Oman](https://academic.oup.com/book/11314) · [Cambridge University Press · The interpretation of Islam under Sultan Qaboos](https://www.cambridge.org/core/books/abs/sultan-qaboos-and-modern-oman-19702020/interpretation-of-islam-under-sultan-qaboos/97403CEE961EAEF922D6CD936DD8C0CE)
+**[Ibadi Islam](https://babel.tokens4humanity.com/bible/religions/ibadi)** · Late 7th–8th centuries · [Cambridge University Press · The establishment of the Ibāḍīya](https://www.cambridge.org/core/books/abs/gateway-to-hell-a-gateway-to-paradise/survival-through-alliance-the-establishment-of-the-ibadiya/6F3B954C303CCBDA380452B261675F40) · [Oxford University Press · Ibâḍism, Origins and Early Development in Oman](https://academic.oup.com/book/11314) · [Cambridge University Press · The interpretation of Islam under Sultan Qaboos](https://www.cambridge.org/core/books/abs/sultan-qaboos-and-modern-oman-19702020/interpretation-of-islam-under-sultan-qaboos/97403CEE961EAEF922D6CD936DD8C0CE)
 
   - 751 · Omani imamate · [Cambridge University Press · Sultan Qaboos and Modern Oman](https://www.cambridge.org/core/books/abs/sultan-qaboos-and-modern-oman-19702020/from-the-first-renaissance-to-the-second-the-historical-and-legal-basis-for-the-sultanate/BBADC121A91029F931373477CA346AA0)
 
-**[Zaydi Shia Islam](https://babel.tokens4humanity.com/religions/zaydi)** · 740 · [Institute of Ismaili Studies · Zaydiyya](https://www.iis.ac.uk/scholarly-contributions/zaydiyya/) · [Defense Language Institute · Yemen cultural orientation](https://fieldsupport.dliflc.edu/products/yemeni/au_co/website/arabic-yemeni.pdf#page=29)
+**[Zaydi Shia Islam](https://babel.tokens4humanity.com/bible/religions/zaydi)** · 740 · [Institute of Ismaili Studies · Zaydiyya](https://www.iis.ac.uk/scholarly-contributions/zaydiyya/) · [Defense Language Institute · Yemen cultural orientation](https://fieldsupport.dliflc.edu/products/yemeni/au_co/website/arabic-yemeni.pdf#page=29)
 
   - 897 · Imamate in Yemen · [Institute of Ismaili Studies · What is Shia Islam?](https://www.iis.ac.uk/wp-content/uploads/2024/10/whatis-shia-islam.pdf#page=32)
 
   - 1962 · End of the imamate · [Defense Language Institute · Yemen cultural orientation](https://fieldsupport.dliflc.edu/products/yemeni/au_co/website/arabic-yemeni.pdf#page=29)
 
-**[Sufism](https://babel.tokens4humanity.com/religions/sufism)** · 8th century onward · [Harvard Pluralism Project · Sufism, Seeking God](https://pluralism.org/sufism-seeking-god) · [The Metropolitan Museum of Art · Art of the Sufis](https://www.metmuseum.org/essays/art-of-the-sufis) · [UNESCO · Mevlevi Sema ceremony](https://ich.unesco.org/en/RL/mevlevi-sema-ceremony-00100?RL=00100)
+**[Sufism](https://babel.tokens4humanity.com/bible/religions/sufism)** · 8th century onward · [Harvard Pluralism Project · Sufism, Seeking God](https://pluralism.org/sufism-seeking-god) · [The Metropolitan Museum of Art · Art of the Sufis](https://www.metmuseum.org/essays/art-of-the-sufis) · [UNESCO · Mevlevi Sema ceremony](https://ich.unesco.org/en/RL/mevlevi-sema-ceremony-00100?RL=00100)
 
   - 1273 · Mevlevi order · [UNESCO · Mevlevi Sema ceremony](https://ich.unesco.org/en/RL/mevlevi-sema-ceremony-00100?RL=00100)
 
@@ -1079,7 +1089,7 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 1950s · Public ceremonies · [UNESCO · Mevlevi Sema ceremony, transmission](https://ich.unesco.org/en/RL/manas-00100)
 
-**[Ismailism](https://babel.tokens4humanity.com/religions/ismaili)** · 765 · [Encyclopaedia Iranica · Ismaʿili history](https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/) · [Institute of Ismaili Studies · Modern Ismaili communities](https://www.iis.ac.uk/wp-content/uploads/2024/10/modern-ismaili-communities.pdf#page=1)
+**[Ismailism](https://babel.tokens4humanity.com/bible/religions/ismaili)** · 765 · [Encyclopaedia Iranica · Ismaʿili history](https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/) · [Institute of Ismaili Studies · Modern Ismaili communities](https://www.iis.ac.uk/wp-content/uploads/2024/10/modern-ismaili-communities.pdf#page=1)
 
   - 909 · Fatimid caliphate · [Encyclopaedia Iranica · Fatimids](https://www.iranicaonline.org/articles/fatimids/)
 
@@ -1087,45 +1097,45 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 1094 · Disputed succession · [Institute of Ismaili Studies · Contested succession to al-Mustansir](https://www.iis.ac.uk/multimedia/succession-to-fatimid-imam-al-mustansir/)
 
-**[Karaite Judaism](https://babel.tokens4humanity.com/religions/karaite)** · Late 8th century · [My Jewish Learning · The Karaites](https://www.myjewishlearning.com/article/the-karaites-a-medieval-jewish-sect/) · [Karaite Jews of America · Our Synagogue](https://karaites.org/our-synagogue/)
+**[Karaite Judaism](https://babel.tokens4humanity.com/bible/religions/karaite)** · Late 8th century · [My Jewish Learning · The Karaites](https://www.myjewishlearning.com/article/the-karaites-a-medieval-jewish-sect/) · [Karaite Jews of America · Our Synagogue](https://karaites.org/our-synagogue/)
 
   - 9th–11th centuries · Karaite learning · [Cambridge University Press · Medieval Karaism and Science](https://www.cambridge.org/core/books/abs/science-in-medieval-jewish-cultures/medieval-karaism-and-science/F551B76314D45622FC26F12964E8F1A6)
 
   - 1982 · San Francisco · [Karaite Jews of America · Foundation for the Future](https://www.karaites.org/uploads/7/4/1/3/7413835/kja_faq_update_2-14-17_2.pdf#page=2)
 
-**[Parsis in India](https://babel.tokens4humanity.com/religions/parsi)** · 8th–10th centuries · [Encyclopaedia Iranica · Parsi communities, early history](https://www.iranicaonline.org/articles/parsi-communities-i-early-history/) · [Bombay Parsi Punchayet · Parukh Dharamshala](https://bombayparsipunchayet.org/parukh-dharamshala/)
+**[Parsis in India](https://babel.tokens4humanity.com/bible/religions/parsi)** · 8th–10th centuries · [Encyclopaedia Iranica · Parsi communities, early history](https://www.iranicaonline.org/articles/parsi-communities-i-early-history/) · [Bombay Parsi Punchayet · Parukh Dharamshala](https://bombayparsipunchayet.org/parukh-dharamshala/)
 
   - 1478 · Letters from Iran · [Encyclopaedia Iranica · Parsi communities, early history](https://www.iranicaonline.org/articles/parsi-communities-i-early-history/)
 
   - 17th century · Bombay Parsi Panchayat · [Encyclopaedia Iranica · Bombay Parsi Panchayat](https://www.iranicaonline.org/articles/bombay-parsi-panchayat-the-largest-zoroastrian-institution-in-modern-history/)
 
-**[Twelver Shia Islam](https://babel.tokens4humanity.com/religions/twelver)** · 874 and after · [Encyclopaedia Iranica · The concept of Mahdi in Twelver Shiʿism](https://www.iranicaonline.org/articles/islam-in-iran-vii-the-concept-of-mahdi-in-twelver-shiism/) · [Harvard Pluralism Project · Sunni and Shi’i Interpretations](https://pluralism.org/sunni-and-shi%E2%80%99i-interpretations)
+**[Twelver Shia Islam](https://babel.tokens4humanity.com/bible/religions/twelver)** · 874 and after · [Encyclopaedia Iranica · The concept of Mahdi in Twelver Shiʿism](https://www.iranicaonline.org/articles/islam-in-iran-vii-the-concept-of-mahdi-in-twelver-shiism/) · [Harvard Pluralism Project · Sunni and Shi’i Interpretations](https://pluralism.org/sunni-and-shi%E2%80%99i-interpretations)
 
   - 1501 · Safavid Iran · [Encyclopaedia Iranica · Safavid historiography](https://www.iranicaonline.org/articles/historiography-vi/) · [Encyclopaedia Iranica · Safavid and later inscriptions](https://www.iranicaonline.org/articles/epigraphy-iv/)
 
-**[Druze faith](https://babel.tokens4humanity.com/religions/druze)** · From c. 1017 · [Encyclopaedia Iranica · al-Hakim](https://www.iranicaonline.org/articles/hakem-be-amr-allah/) · [Encyclopaedia Iranica · Ismaʿili history](https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/) · [Pew Research Center · Religious practices in Israel](https://www.pewresearch.org/religion/2016/03/08/muslim-and-christian-beliefs-and-practices/)
+**[Druze faith](https://babel.tokens4humanity.com/bible/religions/druze)** · From c. 1017 · [Encyclopaedia Iranica · al-Hakim](https://www.iranicaonline.org/articles/hakem-be-amr-allah/) · [Encyclopaedia Iranica · Ismaʿili history](https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/) · [Pew Research Center · Religious practices in Israel](https://www.pewresearch.org/religion/2016/03/08/muslim-and-christian-beliefs-and-practices/)
 
   - 1043 · End of the mission · [Institute of Ismaili Studies · The Druzes](https://www.iis.ac.uk/multimedia/the-druzes-from-ismaili-esotericism-to-the-formation-of-a-doctrinal-school-of-law/)
 
-**[Nizari Ismailis](https://babel.tokens4humanity.com/religions/nizari)** · 1094 · [Institute of Ismaili Studies · Contested succession to al-Mustansir](https://www.iis.ac.uk/multimedia/succession-to-fatimid-imam-al-mustansir/) · [The Ismaili · Mawlana Shah Rahim, our 50th Imam](https://the.ismaili/au/en/news/mawlana-shah-rahim-our-50th-imam) · [Institute of Ismaili Studies · Modern Ismaili communities](https://www.iis.ac.uk/wp-content/uploads/2024/10/modern-ismaili-communities.pdf#page=1)
+**[Nizari Ismailis](https://babel.tokens4humanity.com/bible/religions/nizari)** · 1094 · [Institute of Ismaili Studies · Contested succession to al-Mustansir](https://www.iis.ac.uk/multimedia/succession-to-fatimid-imam-al-mustansir/) · [The Ismaili · Mawlana Shah Rahim, our 50th Imam](https://the.ismaili/au/en/news/mawlana-shah-rahim-our-50th-imam) · [Institute of Ismaili Studies · Modern Ismaili communities](https://www.iis.ac.uk/wp-content/uploads/2024/10/modern-ismaili-communities.pdf#page=1)
 
   - 1256 · Fall of Alamut · [Institute of Ismaili Studies · Alamut](https://www.iis.ac.uk/scholarly-contributions/alamut/)
 
   - 2025 · Succession to the imamate · [The Ismaili · Mawlana Shah Rahim, our 50th Imam](https://the.ismaili/au/en/news/mawlana-shah-rahim-our-50th-imam)
 
-**[Mustaʿli Ismailis](https://babel.tokens4humanity.com/religions/mustali)** · 1094 · [Institute of Ismaili Studies · Contested succession to al-Mustansir](https://www.iis.ac.uk/multimedia/succession-to-fatimid-imam-al-mustansir/) · [Dawoodi Bohras · Al-Daʿi Al-Mutlaq](https://www.thedawoodibohras.com/glossary/al-da%CA%BFi-al-mutlaq/) · [Institute of Ismaili Studies · Modern Ismaili communities](https://www.iis.ac.uk/wp-content/uploads/2024/10/modern-ismaili-communities.pdf#page=1)
+**[Mustaʿli Ismailis](https://babel.tokens4humanity.com/bible/religions/mustali)** · 1094 · [Institute of Ismaili Studies · Contested succession to al-Mustansir](https://www.iis.ac.uk/multimedia/succession-to-fatimid-imam-al-mustansir/) · [Dawoodi Bohras · Al-Daʿi Al-Mutlaq](https://www.thedawoodibohras.com/glossary/al-da%CA%BFi-al-mutlaq/) · [Institute of Ismaili Studies · Modern Ismaili communities](https://www.iis.ac.uk/wp-content/uploads/2024/10/modern-ismaili-communities.pdf#page=1)
 
   - From the 16th century · Tayyibi branches · [Institute of Ismaili Studies · Modern Ismaili Communities](https://www.iis.ac.uk/media/fdgast5u/modern-ismaili-communities.pdf#page=1)
 
-**[Hasidism](https://babel.tokens4humanity.com/religions/hasidism)** · 18th century · [Harvard Pluralism Project · Kabbalah and Hasidism](https://pluralism.org/kabbalah-and-hasidism) · [Chabad · History and Ideology](https://www.chabad.org/library/article_cdo/aid/2346204/jewish/Background-History-and-Ideology.htm)
+**[Hasidism](https://babel.tokens4humanity.com/bible/religions/hasidism)** · 18th century · [Harvard Pluralism Project · Kabbalah and Hasidism](https://pluralism.org/kabbalah-and-hasidism) · [Chabad · History and Ideology](https://www.chabad.org/library/article_cdo/aid/2346204/jewish/Background-History-and-Ideology.htm)
 
   - 1772 · Chabad · [Chabad · History and Ideology](https://www.chabad.org/library/article_cdo/aid/2346204/jewish/Background-History-and-Ideology.htm)
 
-**[Reform Judaism](https://babel.tokens4humanity.com/religions/reform-judaism)** · 1818 · [Harvard Pluralism Project · Modern Jewish Culture](https://pluralism.org/modern-jewish-culture) · [Union for Reform Judaism · Who We Are](https://urj.org/who-we-are)
+**[Reform Judaism](https://babel.tokens4humanity.com/bible/religions/reform-judaism)** · 1818 · [Harvard Pluralism Project · Modern Jewish Culture](https://pluralism.org/modern-jewish-culture) · [Union for Reform Judaism · Who We Are](https://urj.org/who-we-are)
 
   - 1873 · American congregations · [Union for Reform Judaism · Who We Are](https://urj.org/who-we-are)
 
-**[Babi movement](https://babel.tokens4humanity.com/religions/babi)** · 1844–1848 · [Encyclopaedia Iranica · The Babi movement](https://www.iranicaonline.org/articles/babism-index/babism-i-the-babi-movement/) · [Encyclopaedia Iranica · The concept of Mahdi in Twelver Shiʿism](https://www.iranicaonline.org/articles/islam-in-iran-vii-the-concept-of-mahdi-in-twelver-shiism/) · [Bahá’í World Community · Shrine of the Báb](https://www.bahai.org/the-bab/shrine) · [Bahá’í World News Service · Shrine of the Báb](https://dl.bahai.org/bwns/assets/documentlibrary/643/ShrineOfTheBab.pdf#page=1)
+**[Babi movement](https://babel.tokens4humanity.com/bible/religions/babi)** · 1844–1848 · [Encyclopaedia Iranica · The Babi movement](https://www.iranicaonline.org/articles/babism-index/babism-i-the-babi-movement/) · [Encyclopaedia Iranica · The concept of Mahdi in Twelver Shiʿism](https://www.iranicaonline.org/articles/islam-in-iran-vii-the-concept-of-mahdi-in-twelver-shiism/) · [Bahá’í World Community · Shrine of the Báb](https://www.bahai.org/the-bab/shrine) · [Bahá’í World News Service · Shrine of the Báb](https://dl.bahai.org/bwns/assets/documentlibrary/643/ShrineOfTheBab.pdf#page=1)
 
   - 1848 · A new claim · [Encyclopaedia Iranica · The Babi movement](https://www.iranicaonline.org/articles/babism-index/babism-i-the-babi-movement/)
 
@@ -1133,13 +1143,13 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 1909 · Burial on Mount Carmel · [Bahá’í World News Service · Shrine of the Báb](https://dl.bahai.org/bwns/assets/documentlibrary/643/ShrineOfTheBab.pdf#page=1)
 
-**[Bahá’í Faith](https://babel.tokens4humanity.com/religions/bahai)** · 1863 · [Encyclopaedia Iranica · Conversion to Babism and the Bahai faith](https://www.iranicaonline.org/articles/conversion-v/) · [Bahá’í World News Service · Administration](https://news.bahai.org/media-information/administration)
+**[Bahá’í Faith](https://babel.tokens4humanity.com/bible/religions/bahai)** · 1863 · [Encyclopaedia Iranica · Conversion to Babism and the Bahai faith](https://www.iranicaonline.org/articles/conversion-v/) · [Bahá’í World News Service · Administration](https://news.bahai.org/media-information/administration)
 
   - 1963 · First global election · [Bahá’í World News Service · Administration](https://news.bahai.org/media-information/administration)
 
 ### [Christianity and related movements](data/lineages-christian.json)
 
-**[Followers of Jesus](https://babel.tokens4humanity.com/religions/christianity)** · c. 30 CE · [Harvard Pluralism Project · Life and Teachings of Jesus](https://pluralism.org/life-and-teachings-of-jesus) · [Harvard Pluralism Project · Birth of the Church](https://pluralism.org/birth-of-the-church)
+**[Followers of Jesus](https://babel.tokens4humanity.com/bible/religions/christianity)** · c. 30 CE · [Harvard Pluralism Project · Life and Teachings of Jesus](https://pluralism.org/life-and-teachings-of-jesus) · [Harvard Pluralism Project · Birth of the Church](https://pluralism.org/birth-of-the-church)
 
   - c. 50 CE · Gentile converts · [Harvard Pluralism Project · Birth of the Church](https://pluralism.org/birth-of-the-church)
 
@@ -1159,7 +1169,7 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 1948 · World Council of Churches · [World Council of Churches · First Assembly, Amsterdam](https://www.oikoumene.org/about-the-wcc/organizational-structure/assembly)
 
-**[Early Christian networks](https://babel.tokens4humanity.com/religions/early-churches)** · c. 50 CE · [Harvard Pluralism Project · Birth of the Church](https://pluralism.org/birth-of-the-church) · [Catholic–Oriental Orthodox dialogue · The Exercise of Communion, §§10–14](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-orientali/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/the-exercise-of-communion-in-the-life-of-the-early-church-and-its-implications-for-our-search-for-communion-today.html) · [USCCB · Introduction to Romans](https://bible.usccb.org/bible/romans/0)
+**[Early Christian networks](https://babel.tokens4humanity.com/bible/religions/early-churches)** · c. 50 CE · [Harvard Pluralism Project · Birth of the Church](https://pluralism.org/birth-of-the-church) · [Catholic–Oriental Orthodox dialogue · The Exercise of Communion, §§10–14](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-orientali/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/the-exercise-of-communion-in-the-life-of-the-early-church-and-its-implications-for-our-search-for-communion-today.html) · [USCCB · Introduction to Romans](https://bible.usccb.org/bible/romans/0)
 
   - Early 2nd century · Bishops and the Eucharist · [Benedict XVI · Ignatius of Antioch, 14 March 2007](https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070314.html) · [Ignatius of Antioch · Letter to the Smyrnaeans, §8](https://www.newadvent.org/fathers/0109.htm)
 
@@ -1177,7 +1187,7 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 1948 · World Council of Churches · [World Council of Churches · First Assembly, Amsterdam](https://www.oikoumene.org/about-the-wcc/organizational-structure/assembly)
 
-**[Rome and Catholicism](https://babel.tokens4humanity.com/religions/catholic)** · 56–58 CE · [USCCB · Introduction to Romans](https://bible.usccb.org/bible/romans/0) · [USCCB · Equal dignity of Eastern Catholic Churches](https://www.usccb.org/news/2026/pope-stresses-equal-dignity-eastern-catholic-churches) · [Vatican II · Orientalium Ecclesiarum, §§2–6](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html)
+**[Rome and Catholicism](https://babel.tokens4humanity.com/bible/religions/catholic)** · 56–58 CE · [USCCB · Introduction to Romans](https://bible.usccb.org/bible/romans/0) · [USCCB · Equal dignity of Eastern Catholic Churches](https://www.usccb.org/news/2026/pope-stresses-equal-dignity-eastern-catholic-churches) · [Vatican II · Orientalium Ecclesiarum, §§2–6](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html)
 
   - c. 96 CE · Rome writes to Corinth · [Catholic–Oriental Orthodox dialogue · The Exercise of Communion, §§10–14](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-orientali/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/the-exercise-of-communion-in-the-life-of-the-early-church-and-its-implications-for-our-search-for-communion-today.html) · [Benedict XVI · Clement of Rome, 7 March 2007](https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070307.html)
 
@@ -1209,7 +1219,7 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 2025 · Election of Leo XIV · [Holy See · Biography of Leo XIV](https://www.vatican.va/content/leo-xiv/en/biography/documents/biografia_leone-xiv.html)
 
-**[Church of the East](https://babel.tokens4humanity.com/religions/church-east)** · c. 300 · [CNEWA · The Assyrian Church of the East](https://cnewa.org/eastern-christian-churches/the-assyrian-church-of-the-east/) · [Vatican II · Unitatis redintegratio, §§13–15 and 19–22](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html) · [Holy See · Chaldean and Assyrian Eucharistic guidelines, 2001](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2001/10/25/0586/01717.html)
+**[Church of the East](https://babel.tokens4humanity.com/bible/religions/church-east)** · c. 300 · [CNEWA · The Assyrian Church of the East](https://cnewa.org/eastern-christian-churches/the-assyrian-church-of-the-east/) · [Vatican II · Unitatis redintegratio, §§13–15 and 19–22](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html) · [Holy See · Chaldean and Assyrian Eucharistic guidelines, 2001](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2001/10/25/0586/01717.html)
 
   - 410 · Synod of Ctesiphon · [Encyclopaedia Iranica · Christianity in pre-Islamic Persia](https://www.iranicaonline.org/articles/christianity-i/)
 
@@ -1217,7 +1227,7 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 1994 · Common declaration · [Catholic and Assyrian leaders · Common Christological Declaration, 1994](https://www.vatican.va/content/john-paul-ii/en/speeches/1994/november/documents/hf_jp-ii_spe_19941111_dichiarazione-cristologica.html)
 
-**[Latin Church](https://babel.tokens4humanity.com/religions/latin-catholic)** · 4th century · [Francis Arinze · Languages in Liturgy, 2006](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20061111_gateway-conference_en.html) · [Vatican II · Orientalium Ecclesiarum, §§2–6](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html)
+**[Latin Church](https://babel.tokens4humanity.com/bible/religions/latin-catholic)** · 4th century · [Francis Arinze · Languages in Liturgy, 2006](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20061111_gateway-conference_en.html) · [Vatican II · Orientalium Ecclesiarum, §§2–6](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html)
 
   - 381 · Constantinople · [International Theological Commission · Nicaea and Constantinople](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20250403_comunicato-1700-nicea_en.html)
 
@@ -1251,11 +1261,11 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 2023 · Synod of Bishops · [General Secretariat of the Synod, changes to the XVI Ordinary General Assembly, §2](https://www.synod.va/content/dam/synod/news/2023-04-26_punto_stampa/2024.04.26_EN_FAQ_Partecipanti_Assemblea.pdf) · [Vatican News, participation and votes in the General Assembly (26 April 2023)](https://www.vaticannews.va/en/vatican-city/news/2023-04/synod-synodality-general-assemblies-laypeople-eligible-vote.html) · [Synod of Bishops, final report of group 5 on women’s participation, p. 72, note 164](https://www.synod.va/content/dam/synod/process/implementation/10workinggroups/final-reports/sg5/SG-5_ENG_Final-Report.pdf#page=72)
 
-**[Oriental Orthodox Churches](https://babel.tokens4humanity.com/religions/oriental-orthodox)** · 451 · [CNEWA · Oriental Orthodox Churches](https://cnewa.org/eastern-christian-churches/oriental-orthodox-churches/) · [Vatican II · Unitatis redintegratio, §§13–15 and 19–22](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html)
+**[Oriental Orthodox Churches](https://babel.tokens4humanity.com/bible/religions/oriental-orthodox)** · 451 · [CNEWA · Oriental Orthodox Churches](https://cnewa.org/eastern-christian-churches/oriental-orthodox-churches/) · [Vatican II · Unitatis redintegratio, §§13–15 and 19–22](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html)
 
   - 1973 · Coptic–Catholic dialogue · [Holy See · Paul VI and Shenouda III, 50 years after the joint declaration](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2023/05/11/230511a.html)
 
-**[Eastern Orthodoxy](https://babel.tokens4humanity.com/religions/orthodox)** · 1054–1204 · [Catholic–Orthodox dialogue · Alexandria document, §§1.1–1.9](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/document-d-alexandrie---synodalite-et-primaute-au-deuxieme-mille.html) · [Paul VI and Athenagoras · Common Declaration, 7 December 1965](https://www.vatican.va/content/paul-vi/en/speeches/1965/documents/hf_p-vi_spe_19651207_common-declaration.html) · [Vatican II · Unitatis redintegratio, §§13–15 and 19–22](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html) · [Leo XIV and Bartholomew · Joint Declaration, 29 November 2025](https://www.vatican.va/content/leo-xiv/en/travels/2025/documents/20251129-dichiarazione-congiunta.html) · [Orthodox Church in America · How the Orthodox Church is organized](https://www.oca.org/questions/teaching/how-is-the-orthodox-church-organized-and-held-together-as-one-worldwide-chu)
+**[Eastern Orthodoxy](https://babel.tokens4humanity.com/bible/religions/orthodox)** · 1054–1204 · [Catholic–Orthodox dialogue · Alexandria document, §§1.1–1.9](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/document-d-alexandrie---synodalite-et-primaute-au-deuxieme-mille.html) · [Paul VI and Athenagoras · Common Declaration, 7 December 1965](https://www.vatican.va/content/paul-vi/en/speeches/1965/documents/hf_p-vi_spe_19651207_common-declaration.html) · [Vatican II · Unitatis redintegratio, §§13–15 and 19–22](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html) · [Leo XIV and Bartholomew · Joint Declaration, 29 November 2025](https://www.vatican.va/content/leo-xiv/en/travels/2025/documents/20251129-dichiarazione-congiunta.html) · [Orthodox Church in America · How the Orthodox Church is organized](https://www.oca.org/questions/teaching/how-is-the-orthodox-church-organized-and-held-together-as-one-worldwide-chu)
 
   - 1204 · Fourth Crusade · [Catholic–Orthodox dialogue · Alexandria document, §§1.1–1.9](https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/document-d-alexandrie---synodalite-et-primaute-au-deuxieme-mille.html)
 
@@ -1269,7 +1279,7 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 2025 · Joint declaration · [Leo XIV and Bartholomew · Joint Declaration, 29 November 2025](https://www.vatican.va/content/leo-xiv/en/travels/2025/documents/20251129-dichiarazione-congiunta.html)
 
-**[Maronite Church](https://babel.tokens4humanity.com/religions/maronite)** · 1182 · [CNEWA · The Maronite Catholic Church](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/churches-with-no-orthodox-counterpart/the-maronite-catholic-church/) · [Vatican II · Orientalium Ecclesiarum, §§2–6](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html)
+**[Maronite Church](https://babel.tokens4humanity.com/bible/religions/maronite)** · 1182 · [CNEWA · The Maronite Catholic Church](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/churches-with-no-orthodox-counterpart/the-maronite-catholic-church/) · [Vatican II · Orientalium Ecclesiarum, §§2–6](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html)
 
   - 1215 · Lateran Council · [CNEWA · The Maronite Catholic Church](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/churches-with-no-orthodox-counterpart/the-maronite-catholic-church/)
 
@@ -1277,25 +1287,25 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 1790 · Bkerke · [CNEWA · The Maronite Catholic Church](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/churches-with-no-orthodox-counterpart/the-maronite-catholic-church/)
 
-**[Protestant Reformation](https://babel.tokens4humanity.com/religions/protestant)** · 1517–1529 · [Musée protestant · Martin Luther and the Diet of Speyer](https://museeprotestant.org/en/notice/martin-luther-1483-1546/) · [Vatican II · Unitatis redintegratio, §§13–15 and 19–22](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html) · [Lutheran World Federation · History of the LWF](https://lutheranworld.org/who-we-are/history-lwf) · [World Communion of Reformed Churches · History](https://wcrc.eu/about/history/)
+**[Protestant Reformation](https://babel.tokens4humanity.com/bible/religions/protestant)** · 1517–1529 · [Musée protestant · Martin Luther and the Diet of Speyer](https://museeprotestant.org/en/notice/martin-luther-1483-1546/) · [Vatican II · Unitatis redintegratio, §§13–15 and 19–22](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html) · [Lutheran World Federation · History of the LWF](https://lutheranworld.org/who-we-are/history-lwf) · [World Communion of Reformed Churches · History](https://wcrc.eu/about/history/)
 
   - 1529 · Protest at Speyer · [Musée protestant · Martin Luther and the Diet of Speyer](https://museeprotestant.org/en/notice/martin-luther-1483-1546/)
 
-**[Reformed churches](https://babel.tokens4humanity.com/religions/reformed)** · 1523 · [Musée protestant · Ulrich Zwingli](https://museeprotestant.org/en/notice/ulrich-zwingli-1484-1531/) · [Musée protestant · Protestantism in Switzerland](https://museeprotestant.org/en/notice/protestantism-in-switzerland/) · [World Communion of Reformed Churches · History](https://wcrc.eu/about/history/)
+**[Reformed churches](https://babel.tokens4humanity.com/bible/religions/reformed)** · 1523 · [Musée protestant · Ulrich Zwingli](https://museeprotestant.org/en/notice/ulrich-zwingli-1484-1531/) · [Musée protestant · Protestantism in Switzerland](https://museeprotestant.org/en/notice/protestantism-in-switzerland/) · [World Communion of Reformed Churches · History](https://wcrc.eu/about/history/)
 
   - 1536 · Geneva · [Musée protestant · Protestantism in Switzerland](https://museeprotestant.org/en/notice/protestantism-in-switzerland/)
 
   - 2010 · World communion · [World Communion of Reformed Churches · History](https://wcrc.eu/about/history/)
 
-**[Anabaptists](https://babel.tokens4humanity.com/religions/anabaptist)** · 1525 · [Mennonite World Conference · How Mennonites came to be](https://mwc-cmm.org/en/stories/how-mennonites-came-be/) · [Musée protestant · The Mennonite Churches](https://museeprotestant.org/en/notice/the-mennonite-churches/)
+**[Anabaptists](https://babel.tokens4humanity.com/bible/religions/anabaptist)** · 1525 · [Mennonite World Conference · How Mennonites came to be](https://mwc-cmm.org/en/stories/how-mennonites-came-be/) · [Musée protestant · The Mennonite Churches](https://museeprotestant.org/en/notice/the-mennonite-churches/)
 
-**[Lutheran churches](https://babel.tokens4humanity.com/religions/lutheran)** · 1530 · [Musée protestant · The Augsburg Confession](https://museeprotestant.org/en/notice/the-augsburg-confession-1530/) · [Lutheran World Federation · History of the LWF](https://lutheranworld.org/who-we-are/history-lwf)
+**[Lutheran churches](https://babel.tokens4humanity.com/bible/religions/lutheran)** · 1530 · [Musée protestant · The Augsburg Confession](https://museeprotestant.org/en/notice/the-augsburg-confession-1530/) · [Lutheran World Federation · History of the LWF](https://lutheranworld.org/who-we-are/history-lwf)
 
   - 1947 · Lund assembly · [Lutheran World Federation · History of the LWF](https://lutheranworld.org/who-we-are/history-lwf)
 
   - 1999 · Agreement on justification · [Lutheran World Federation and Catholic Church · Joint Declaration on the Doctrine of Justification](https://lutheranworld.org/sites/default/files/2022-02/original_jddj_english.pdf#page=23)
 
-**[Church of England](https://babel.tokens4humanity.com/religions/anglican)** · 1534–1559 · [UK Parliament · Religious legislation, 1275–1592](https://www.parliament.uk/about/living-heritage/transformingsociety/private-lives/religion/key-dates1/key-dates/) · [UK Parliament · Act of Supremacy 1534](https://www.parliament.uk/about/living-heritage/transformingsociety/private-lives/religion/collections/common-prayer/act-of-supremacy/) · [Church of England · The Church and the Monarch](https://www.churchofengland.org/about/church-and-state/church-and-monarch) · [Church of England · General Synod](https://www.churchofengland.org/national-bodies/general-synod)
+**[Church of England](https://babel.tokens4humanity.com/bible/religions/anglican)** · 1534–1559 · [UK Parliament · Religious legislation, 1275–1592](https://www.parliament.uk/about/living-heritage/transformingsociety/private-lives/religion/key-dates1/key-dates/) · [UK Parliament · Act of Supremacy 1534](https://www.parliament.uk/about/living-heritage/transformingsociety/private-lives/religion/collections/common-prayer/act-of-supremacy/) · [Church of England · The Church and the Monarch](https://www.churchofengland.org/about/church-and-state/church-and-monarch) · [Church of England · General Synod](https://www.churchofengland.org/national-bodies/general-synod)
 
   - 1553–1558 · Mary I · [UK Parliament · Religious legislation, 1275–1592](https://www.parliament.uk/about/living-heritage/transformingsociety/private-lives/religion/key-dates1/key-dates/)
 
@@ -1303,11 +1313,11 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 1970 · General Synod · [Church of England · General Synod](https://www.churchofengland.org/national-bodies/general-synod)
 
-**[Mennonites](https://babel.tokens4humanity.com/religions/mennonite)** · 1536 · [Musée protestant · The Mennonite Churches](https://museeprotestant.org/en/notice/the-mennonite-churches/) · [Mennonite World Conference · First assembly, Basel, 1925](https://mwc-cmm.org/en/resources/assembly-news-1/)
+**[Mennonites](https://babel.tokens4humanity.com/bible/religions/mennonite)** · 1536 · [Musée protestant · The Mennonite Churches](https://museeprotestant.org/en/notice/the-mennonite-churches/) · [Mennonite World Conference · First assembly, Basel, 1925](https://mwc-cmm.org/en/resources/assembly-news-1/)
 
   - 1925 · Basel gathering · [Mennonite World Conference · First assembly, Basel, 1925](https://mwc-cmm.org/en/resources/assembly-news-1/)
 
-**[Chaldean Catholics](https://babel.tokens4humanity.com/religions/chaldean)** · 1552–1553 · [CNEWA · The Chaldean Catholic Church](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/from-the-assyrian-church-of-the-east/the-chaldean-catholic-church/) · [Holy See · Election of the Chaldean Patriarch, 13 April 2026](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/04/13/260413c.html) · [Holy See · Chaldean and Assyrian Eucharistic guidelines, 2001](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2001/10/25/0586/01717.html)
+**[Chaldean Catholics](https://babel.tokens4humanity.com/bible/religions/chaldean)** · 1552–1553 · [CNEWA · The Chaldean Catholic Church](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/from-the-assyrian-church-of-the-east/the-chaldean-catholic-church/) · [Holy See · Election of the Chaldean Patriarch, 13 April 2026](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/04/13/260413c.html) · [Holy See · Chaldean and Assyrian Eucharistic guidelines, 2001](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2001/10/25/0586/01717.html)
 
   - 1553 · Papal confirmation · [CNEWA · The Chaldean Catholic Church](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/from-the-assyrian-church-of-the-east/the-chaldean-catholic-church/)
 
@@ -1315,7 +1325,7 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 2026 · Patriarchal election · [Holy See · Election of the Chaldean Patriarch, 13 April 2026](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/04/13/260413c.html)
 
-**[Ukrainian Greek Catholics](https://babel.tokens4humanity.com/religions/ukrainian-catholic)** · 1595–1596 · [CNEWA · The Ukrainian Catholic Church](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/from-the-orthodox-church/the-ukrainian-catholic-church/) · [Vatican II · Orientalium Ecclesiarum, §§2–6](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html) · [Ukrainian Greek Catholic Church · Return to Kyiv, 2005](https://ugcc.ua/en/church/history/return-to-kyiv/)
+**[Ukrainian Greek Catholics](https://babel.tokens4humanity.com/bible/religions/ukrainian-catholic)** · 1595–1596 · [CNEWA · The Ukrainian Catholic Church](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/from-the-orthodox-church/the-ukrainian-catholic-church/) · [Vatican II · Orientalium Ecclesiarum, §§2–6](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html) · [Ukrainian Greek Catholic Church · Return to Kyiv, 2005](https://ugcc.ua/en/church/history/return-to-kyiv/)
 
   - 1700 · Lviv joins · [CNEWA · The Ukrainian Catholic Church](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/from-the-orthodox-church/the-ukrainian-catholic-church/)
 
@@ -1325,19 +1335,19 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 2005 · Kyiv · [Ukrainian Greek Catholic Church · Return to Kyiv, 2005](https://ugcc.ua/en/church/history/return-to-kyiv/)
 
-**[English Baptists](https://babel.tokens4humanity.com/religions/baptist)** · 1609–1612 · [Baptist–Anglican dialogue · The Two World Communions](https://baptistworld.org/wp-content/uploads/2021/01/Baptist-Anglican-Dialogue.pdf#page=21) · [Musée protestant · The Baptist Churches](https://museeprotestant.org/en/notice/the-baptist-churches/) · [Baptist World Alliance · Membership](https://baptistworld.org/membership-information/)
+**[English Baptists](https://babel.tokens4humanity.com/bible/religions/baptist)** · 1609–1612 · [Baptist–Anglican dialogue · The Two World Communions](https://baptistworld.org/wp-content/uploads/2021/01/Baptist-Anglican-Dialogue.pdf#page=21) · [Musée protestant · The Baptist Churches](https://museeprotestant.org/en/notice/the-baptist-churches/) · [Baptist World Alliance · Membership](https://baptistworld.org/membership-information/)
 
   - 1612 · Return to England · [Baptist–Anglican dialogue · The Two World Communions](https://baptistworld.org/wp-content/uploads/2021/01/Baptist-Anglican-Dialogue.pdf#page=21) · [Musée protestant · The Baptist Churches](https://museeprotestant.org/en/notice/the-baptist-churches/)
 
   - 1905 · World alliance · [Baptist World Alliance · Membership](https://baptistworld.org/membership-information/)
 
-**[Evangelical revival](https://babel.tokens4humanity.com/religions/evangelical)** · 1730s–1740s · [Library of Congress · Religion in Eighteenth-Century America](https://loc.gov/exhibits/religion/rel02.html) · [Lausanne Movement · First International Congress on World Evangelization](https://lausanne.org/gathering/lausanne-1974)
+**[Evangelical revival](https://babel.tokens4humanity.com/bible/religions/evangelical)** · 1730s–1740s · [Library of Congress · Religion in Eighteenth-Century America](https://loc.gov/exhibits/religion/rel02.html) · [Lausanne Movement · First International Congress on World Evangelization](https://lausanne.org/gathering/lausanne-1974)
 
   - 1974 · Lausanne Covenant · [Lausanne Movement · First International Congress on World Evangelization](https://lausanne.org/gathering/lausanne-1974)
 
   - 2024 · Seoul congress · [Lausanne Movement · Fourth Congress, Seoul 2024](https://congress.lausanne.org/)
 
-**[Methodists](https://babel.tokens4humanity.com/religions/methodist)** · 1738–1784 · [Musée protestant · John Wesley](https://museeprotestant.org/en/notice/john-wesley-1703-1791-founder-of-methodism/) · [United Methodist Church · Methodist Episcopal Church](https://www.umc.org/en/content/glossary-methodist-episcopal-church-the) · [Library of Congress · Religion in Eighteenth-Century America](https://loc.gov/exhibits/religion/rel02.html) · [United Methodist Church · United Methodists at a Glance](https://www.umc.org/en/content/united-methodists-at-a-glance) · [Global Methodist Church · Our Formation](https://www.globalmethodist.org/launch-information)
+**[Methodists](https://babel.tokens4humanity.com/bible/religions/methodist)** · 1738–1784 · [Musée protestant · John Wesley](https://museeprotestant.org/en/notice/john-wesley-1703-1791-founder-of-methodism/) · [United Methodist Church · Methodist Episcopal Church](https://www.umc.org/en/content/glossary-methodist-episcopal-church-the) · [Library of Congress · Religion in Eighteenth-Century America](https://loc.gov/exhibits/religion/rel02.html) · [United Methodist Church · United Methodists at a Glance](https://www.umc.org/en/content/united-methodists-at-a-glance) · [Global Methodist Church · Our Formation](https://www.globalmethodist.org/launch-information)
 
   - 1784 · Baltimore conference · [United Methodist Church · Methodist Episcopal Church](https://www.umc.org/en/content/glossary-methodist-episcopal-church-the)
 
@@ -1345,61 +1355,61 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 1939 · Methodist reunion · [United Methodist Church · United Methodists at a Glance](https://www.umc.org/en/content/united-methodists-at-a-glance)
 
-**[US revival movements](https://babel.tokens4humanity.com/religions/us-revival)** · c. 1800 · [Library of Congress · Religion in Eighteenth-Century America](https://loc.gov/exhibits/religion/rel02.html) · [Library of Congress · Religion and the New Republic](https://www.loc.gov/exhibits/religion/rel07.html) · [United Methodist Church · Revival and Growth, 1817–1843](https://www.umc.org/en/content/the-churches-grow-1817-1843)
+**[US revival movements](https://babel.tokens4humanity.com/bible/religions/us-revival)** · c. 1800 · [Library of Congress · Religion in Eighteenth-Century America](https://loc.gov/exhibits/religion/rel02.html) · [Library of Congress · Religion and the New Republic](https://www.loc.gov/exhibits/religion/rel07.html) · [United Methodist Church · Revival and Growth, 1817–1843](https://www.umc.org/en/content/the-churches-grow-1817-1843)
 
-**[Latter Day Saint movement](https://babel.tokens4humanity.com/religions/restoration)** · 1830 · [Library of Congress · Religion and the New Republic](https://www.loc.gov/exhibits/religion/rel07.html) · [The Church of Jesus Christ of Latter-day Saints · Our History](https://www.churchofjesuschrist.org/welcome/our-history?lang=eng) · [Community of Christ · History](https://cofchrist.org/history/)
+**[Latter Day Saint movement](https://babel.tokens4humanity.com/bible/religions/restoration)** · 1830 · [Library of Congress · Religion and the New Republic](https://www.loc.gov/exhibits/religion/rel07.html) · [The Church of Jesus Christ of Latter-day Saints · Our History](https://www.churchofjesuschrist.org/welcome/our-history?lang=eng) · [Community of Christ · History](https://cofchrist.org/history/)
 
   - 1844 · Disputed succession · [The Church of Jesus Christ of Latter-day Saints · First Presidency](https://www.churchofjesuschrist.org/study/history/topics/first-presidency?lang=eng) · [Community of Christ · History](https://cofchrist.org/history/)
 
-**[Seventh-day Adventists](https://babel.tokens4humanity.com/religions/adventist)** · 1844–1863 · [Encyclopedia of Seventh-day Adventists · Millerite Movement](https://encyclopedia.adventist.org/article?id=C9SQ) · [A. Mustard · Seventh-day Adventist Polity, p. 1](https://bri.adventist.org/wp-content/uploads/2020/05/AMustard-SDA-polity.pdf#page=1) · [Seventh-day Adventist General Conference · The Sabbath](https://gc.adventist.org/beliefs/)
+**[Seventh-day Adventists](https://babel.tokens4humanity.com/bible/religions/adventist)** · 1844–1863 · [Encyclopedia of Seventh-day Adventists · Millerite Movement](https://encyclopedia.adventist.org/article?id=C9SQ) · [A. Mustard · Seventh-day Adventist Polity, p. 1](https://bri.adventist.org/wp-content/uploads/2020/05/AMustard-SDA-polity.pdf#page=1) · [Seventh-day Adventist General Conference · The Sabbath](https://gc.adventist.org/beliefs/)
 
   - 1863 · Battle Creek · [Adventist General Conference · Organizing in Battle Creek, 1863](https://executivecommittee.adventist.org/newsletter/wp-content/uploads/2023/05/ECN-April-June-2023.pdf?searchsite=adventist.news&searchterm=Planned+Giving+and+Trust+Services#page=29) · [A. Mustard · Seventh-day Adventist Polity, p. 1](https://bri.adventist.org/wp-content/uploads/2020/05/AMustard-SDA-polity.pdf#page=1)
 
-**[Latter-day Saints (LDS)](https://babel.tokens4humanity.com/religions/latter-day-saints)** · 1844–1847 · [The Church of Jesus Christ of Latter-day Saints · History of the First Presidency](https://www.churchofjesuschrist.org/study/history/topics/first-presidency?lang=eng) · [Community of Christ · History](https://cofchrist.org/history/) · [Congregation for the Doctrine of the Faith · Response on baptism, 5 June 2001](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20010605_battesimo_mormoni_en.html) · [The Church of Jesus Christ of Latter-day Saints · Role of the First Presidency](https://www.churchofjesuschrist.org/learn/first-presidency?lang=eng)
+**[Latter-day Saints (LDS)](https://babel.tokens4humanity.com/bible/religions/latter-day-saints)** · 1844–1847 · [The Church of Jesus Christ of Latter-day Saints · History of the First Presidency](https://www.churchofjesuschrist.org/study/history/topics/first-presidency?lang=eng) · [Community of Christ · History](https://cofchrist.org/history/) · [Congregation for the Doctrine of the Faith · Response on baptism, 5 June 2001](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20010605_battesimo_mormoni_en.html) · [The Church of Jesus Christ of Latter-day Saints · Role of the First Presidency](https://www.churchofjesuschrist.org/learn/first-presidency?lang=eng)
 
   - 1978 · Priesthood eligibility · [The Church of Jesus Christ of Latter-day Saints · Official Declaration 2](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/od/2?lang=eng)
 
   - 2001 · Catholic ruling · [Congregation for the Doctrine of the Faith · Response on baptism, 5 June 2001](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20010605_battesimo_mormoni_en.html)
 
-**[Community of Christ](https://babel.tokens4humanity.com/religions/community-christ)** · 1860 · [Community of Christ · History](https://cofchrist.org/history/)
+**[Community of Christ](https://babel.tokens4humanity.com/bible/religions/community-christ)** · 1860 · [Community of Christ · History](https://cofchrist.org/history/)
 
   - 1994 · Independence Temple · [Community of Christ · History](https://cofchrist.org/history/)
 
   - 2001 · Community of Christ · [Community of Christ · History](https://cofchrist.org/history/)
 
-**[Pentecostalism](https://babel.tokens4humanity.com/religions/pentecostal)** · 1906 · [Harvard Pluralism Project · Evangelicalism, Fundamentalism, and Pentecostalism](https://pluralism.org/fundamentalism-evangelicalism-and-pentecostalism) · [Assemblies of God · William J. Seymour and the Azusa Street Revival](https://news.ag.org/en/articles/news/1999/04/william-j-seymour-and-the-azusa-street-revival) · [Assemblies of God · Statement of Fundamental Truths, §8](https://ag.org/Beliefs/Statement-of-fundamental-truths)
+**[Pentecostalism](https://babel.tokens4humanity.com/bible/religions/pentecostal)** · 1906 · [Harvard Pluralism Project · Evangelicalism, Fundamentalism, and Pentecostalism](https://pluralism.org/fundamentalism-evangelicalism-and-pentecostalism) · [Assemblies of God · William J. Seymour and the Azusa Street Revival](https://news.ag.org/en/articles/news/1999/04/william-j-seymour-and-the-azusa-street-revival) · [Assemblies of God · Statement of Fundamental Truths, §8](https://ag.org/Beliefs/Statement-of-fundamental-truths)
 
-**[Assemblies of God USA](https://babel.tokens4humanity.com/religions/assemblies-god)** · 1914 · [Assemblies of God · William J. Seymour and the Azusa Street Revival](https://news.ag.org/en/articles/news/1999/04/william-j-seymour-and-the-azusa-street-revival) · [Assemblies of God USA · About the AG](https://ag.org/about/about-the-ag) · [Assemblies of God · Statement of Fundamental Truths, §8](https://ag.org/Beliefs/Statement-of-fundamental-truths)
+**[Assemblies of God USA](https://babel.tokens4humanity.com/bible/religions/assemblies-god)** · 1914 · [Assemblies of God · William J. Seymour and the Azusa Street Revival](https://news.ag.org/en/articles/news/1999/04/william-j-seymour-and-the-azusa-street-revival) · [Assemblies of God USA · About the AG](https://ag.org/about/about-the-ag) · [Assemblies of God · Statement of Fundamental Truths, §8](https://ag.org/Beliefs/Statement-of-fundamental-truths)
 
   - 1916 · Shared teachings · [Assemblies of God · Adoption of the Statement of Fundamental Truths in 1916](https://news.ag.org/en/article-repository/news/2021/12/this-week-in-ag-history-dec-16-1916-sft)
 
-**[Brazilian Catholic Apostolic Church](https://babel.tokens4humanity.com/religions/icab)** · 1945 · [Catholic-Hierarchy · Carlos Duarte Costa, offices and dates](https://www.catholic-hierarchy.org/bishop/bduco.html) · [ICAB · Sobre a Igreja Católica Apostólica Brasileira](https://igrejacatolicabrasileira.org/sobre) · [ICAB, Diocese de Joinville · A Igreja](https://diocesedejoinville.com.br/site/a-igreja/) · [ICAB · Estatuto do XX Concílio Nacional](https://www.igrejacatolicabrasileira.org/documentos/estatuto_xx_cn.pdf#page=5)
+**[Brazilian Catholic Apostolic Church](https://babel.tokens4humanity.com/bible/religions/icab)** · 1945 · [Catholic-Hierarchy · Carlos Duarte Costa, offices and dates](https://www.catholic-hierarchy.org/bishop/bduco.html) · [ICAB · Sobre a Igreja Católica Apostólica Brasileira](https://igrejacatolicabrasileira.org/sobre) · [ICAB, Diocese de Joinville · A Igreja](https://diocesedejoinville.com.br/site/a-igreja/) · [ICAB · Estatuto do XX Concílio Nacional](https://www.igrejacatolicabrasileira.org/documentos/estatuto_xx_cn.pdf#page=5)
 
-**[United Methodist Church](https://babel.tokens4humanity.com/religions/united-methodist)** · 1968 · [United Methodist Commission on Archives and History · Uniting Conference of 1968](https://www.umc.org/en/content/methodist-history-the-uniting-conference-of-1968) · [UM News · General Conference vote on clergy, 2024](https://www.umnews.org/en/news/40-year-ban-on-gay-clergy-struck-down) · [United Methodist Church · Book of Discipline, ¶2553](https://www.umc.org/en/content/book-of-discipline-2553-disaffiliation-over-human-sexuality) · [UM News · Heartbreak, hope follow season of church exits](https://www.umnews.org/en/news/heartbreak-hope-follow-season-of-church-exits)
+**[United Methodist Church](https://babel.tokens4humanity.com/bible/religions/united-methodist)** · 1968 · [United Methodist Commission on Archives and History · Uniting Conference of 1968](https://www.umc.org/en/content/methodist-history-the-uniting-conference-of-1968) · [UM News · General Conference vote on clergy, 2024](https://www.umnews.org/en/news/40-year-ban-on-gay-clergy-struck-down) · [United Methodist Church · Book of Discipline, ¶2553](https://www.umc.org/en/content/book-of-discipline-2553-disaffiliation-over-human-sexuality) · [UM News · Heartbreak, hope follow season of church exits](https://www.umnews.org/en/news/heartbreak-hope-follow-season-of-church-exits)
 
   - 2019 · Temporary exit rule · [United Methodist Church · Book of Discipline, ¶2553](https://www.umc.org/en/content/book-of-discipline-2553-disaffiliation-over-human-sexuality) · [UM News · Heartbreak, hope follow season of church exits](https://www.umnews.org/en/news/heartbreak-hope-follow-season-of-church-exits)
 
   - 2024 · Ordination rules · [UM News · General Conference vote on clergy, 2024](https://www.umnews.org/en/news/40-year-ban-on-gay-clergy-struck-down)
 
-**[Universal Church of the Kingdom of God](https://babel.tokens4humanity.com/religions/universal-brazil)** · 1977 · [Igreja Universal do Reino de Deus · 47 anos](https://www.universal.org/noticias/post/universal-completa-47-anos-transformando-vidas-por-meio-da-fe/) · [Revista Brasileira de Ciências Sociais · Igreja como partido](https://www.scielo.br/j/rbcsoc/a/YWZWKnDk6LwvPpbSZ3PRnVQ) · [Universal · A inauguração do Templo de Salomão](https://www.universal.org/noticias/post/templo-de-salomao-um-marco-na-historia-da-universal/?p=113706)
+**[Universal Church of the Kingdom of God](https://babel.tokens4humanity.com/bible/religions/universal-brazil)** · 1977 · [Igreja Universal do Reino de Deus · 47 anos](https://www.universal.org/noticias/post/universal-completa-47-anos-transformando-vidas-por-meio-da-fe/) · [Revista Brasileira de Ciências Sociais · Igreja como partido](https://www.scielo.br/j/rbcsoc/a/YWZWKnDk6LwvPpbSZ3PRnVQ) · [Universal · A inauguração do Templo de Salomão](https://www.universal.org/noticias/post/templo-de-salomao-um-marco-na-historia-da-universal/?p=113706)
 
   - 2014 · Temple of Solomon · [Universal · A inauguração do Templo de Salomão](https://www.universal.org/noticias/post/templo-de-salomao-um-marco-na-historia-da-universal/?p=113706)
 
-**[Catholic Anglican ordinariates](https://babel.tokens4humanity.com/religions/anglican-ordinariates)** · 2009–2011 · [Benedict XVI · Anglicanorum coetibus, 2009, I and III](https://www.vatican.va/content/benedict-xvi/en/apost_constitutions/documents/hf_ben-xvi_apc_20091104_anglicanorum-coetibus.html) · [Holy See Press Office · Our Lady of Walsingham, 15 January 2011](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2011/01/15/0030/00078.html) · [Ordinariate of Our Lady of Walsingham · Worship and governance](https://www.ordinariate.org.uk/)
+**[Catholic Anglican ordinariates](https://babel.tokens4humanity.com/bible/religions/anglican-ordinariates)** · 2009–2011 · [Benedict XVI · Anglicanorum coetibus, 2009, I and III](https://www.vatican.va/content/benedict-xvi/en/apost_constitutions/documents/hf_ben-xvi_apc_20091104_anglicanorum-coetibus.html) · [Holy See Press Office · Our Lady of Walsingham, 15 January 2011](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2011/01/15/0030/00078.html) · [Ordinariate of Our Lady of Walsingham · Worship and governance](https://www.ordinariate.org.uk/)
 
   - 2011 · Walsingham · [Holy See Press Office · Our Lady of Walsingham, 15 January 2011](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2011/01/15/0030/00078.html)
 
-**[Orthodox Church of Ukraine](https://babel.tokens4humanity.com/religions/orthodox-ukraine)** · 2018–2019 · [Orthodox Church of Ukraine · Kyiv Metropolitanate statement, 16 May 2019](https://www.pomisna.info/uk/vsi-novyny/roz-yasnennya-pres-sluzhby-kyyivskoyi-mytropoliyi-ukrayinskoyi-pravoslavnoyi-tserkvy-ptsu/) · [Orthodox Church of Ukraine · Metropolitan Epiphanius, biography](https://www.pomisna.info/uk/predstoyatel/biografiya/) · [Russian Orthodox Church · Holy Synod statement, 4 April 2019](https://old.mospat.ru/en/2019/04/04/news172309/) · [Orthodox Church of Ukraine · Holy Synod, 2 February 2026](https://www.pomisna.info/uk/document-post/dokumenty-zasidannya-svyashhennogo-synodu-2-lyutogo-2026-r/)
+**[Orthodox Church of Ukraine](https://babel.tokens4humanity.com/bible/religions/orthodox-ukraine)** · 2018–2019 · [Orthodox Church of Ukraine · Kyiv Metropolitanate statement, 16 May 2019](https://www.pomisna.info/uk/vsi-novyny/roz-yasnennya-pres-sluzhby-kyyivskoyi-mytropoliyi-ukrayinskoyi-pravoslavnoyi-tserkvy-ptsu/) · [Orthodox Church of Ukraine · Metropolitan Epiphanius, biography](https://www.pomisna.info/uk/predstoyatel/biografiya/) · [Russian Orthodox Church · Holy Synod statement, 4 April 2019](https://old.mospat.ru/en/2019/04/04/news172309/) · [Orthodox Church of Ukraine · Holy Synod, 2 February 2026](https://www.pomisna.info/uk/document-post/dokumenty-zasidannya-svyashhennogo-synodu-2-lyutogo-2026-r/)
 
   - 2019 · Autocephaly · [Orthodox Church of Ukraine · Metropolitan Epiphanius, biography](https://www.pomisna.info/uk/predstoyatel/biografiya/) · [Russian Orthodox Church · Holy Synod statement, 4 April 2019](https://old.mospat.ru/en/2019/04/04/news172309/)
 
-**[Global Methodist Church](https://babel.tokens4humanity.com/religions/global-methodist)** · 2022–2024 · [United Methodist Church · Book of Discipline, ¶2553](https://www.umc.org/en/content/book-of-discipline-2553-disaffiliation-over-human-sexuality) · [UM News · Heartbreak, hope follow season of church exits](https://www.umnews.org/en/news/heartbreak-hope-follow-season-of-church-exits) · [Global Methodist Church · Our Formation](https://www.globalmethodist.org/launch-information) · [Global Methodist Church · Book of Doctrines and Discipline, 2024](https://globalmethodist.org/wp-content/uploads/2024/12/2024-BOOK-OF-DOCTRINES-FINAL-2-288-copy.pdf#page=25)
+**[Global Methodist Church](https://babel.tokens4humanity.com/bible/religions/global-methodist)** · 2022–2024 · [United Methodist Church · Book of Discipline, ¶2553](https://www.umc.org/en/content/book-of-discipline-2553-disaffiliation-over-human-sexuality) · [UM News · Heartbreak, hope follow season of church exits](https://www.umnews.org/en/news/heartbreak-hope-follow-season-of-church-exits) · [Global Methodist Church · Our Formation](https://www.globalmethodist.org/launch-information) · [Global Methodist Church · Book of Doctrines and Discipline, 2024](https://globalmethodist.org/wp-content/uploads/2024/12/2024-BOOK-OF-DOCTRINES-FINAL-2-288-copy.pdf#page=25)
 
   - 2024 · First conference · [Global Methodist Church · Our Formation](https://www.globalmethodist.org/launch-information)
 
 ### [South, East and Southeast Asia](data/lineages-asia.json)
 
-**[Vedic hymns](https://babel.tokens4humanity.com/religions/vedic)** · c. 1400–900 BCE · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism) · [Harvard Pluralism Project · The Textures of Tradition](https://pluralism.org/the-textures-of-tradition) · [UNESCO · Rigveda manuscripts in Pune](https://media.unesco.org/sites/default/files/webform/mow001/india_rigveda.pdf) · [UNESCO · Tradition of Vedic chanting](https://ich.unesco.org/en/RL/tradition-of-vedic-chanting-00062)
+**[Vedic hymns](https://babel.tokens4humanity.com/bible/religions/vedic)** · c. 1400–900 BCE · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism) · [Harvard Pluralism Project · The Textures of Tradition](https://pluralism.org/the-textures-of-tradition) · [UNESCO · Rigveda manuscripts in Pune](https://media.unesco.org/sites/default/files/webform/mow001/india_rigveda.pdf) · [UNESCO · Tradition of Vedic chanting](https://ich.unesco.org/en/RL/tradition-of-vedic-chanting-00062)
 
   - c. 1000–600 BCE · Early Upanishads · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism)
 
@@ -1407,13 +1417,13 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 2008 · Heritage recognition · [UNESCO · Tradition of Vedic chanting](https://ich.unesco.org/en/RL/tradition-of-vedic-chanting-00062)
 
-**[Shang divination](https://babel.tokens4humanity.com/religions/shang)** · c. 1300–1050 BCE · [Smithsonian National Museum of Asian Art · Inscribed tortoiseshell S2012.9.445](https://asia.si.edu/wp-content/uploads/2020/06/O2-S2012.9.445-Inscribed-tortoiseshell-FA.pdf) · [Smithsonian National Museum of Asian Art · Shang dynasty](https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/explore-by-dynasty/shang-dynasty-2/)
+**[Shang divination](https://babel.tokens4humanity.com/bible/religions/shang)** · c. 1300–1050 BCE · [Smithsonian National Museum of Asian Art · Inscribed tortoiseshell S2012.9.445](https://asia.si.edu/wp-content/uploads/2020/06/O2-S2012.9.445-Inscribed-tortoiseshell-FA.pdf) · [Smithsonian National Museum of Asian Art · Shang dynasty](https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/explore-by-dynasty/shang-dynasty-2/)
 
   - 1928 · Excavations at Anyang · [Academia Sinica · Yinxu excavations and the inscribed deer skull](https://museum.sinica.edu.tw/en/exhibitions/205/)
 
   - 2017 · Inscription archive · [UNESCO · Chinese Oracle-Bone Inscriptions](https://www.unesco.org/en/memory-world/chinese-oracle-bone-inscriptions)
 
-**[Jainism](https://babel.tokens4humanity.com/religions/jainism)** · 6th c. BCE · tradition · [Harvard Pluralism Project · Tirthankaras](https://pluralism.org/tirthankaras-%E2%80%9Cford-makers%E2%80%9D) · [Harvard Pluralism Project · Jain Renouncers](https://pluralism.org/jain-renouncers-sky-clad-and-white-clad) · [Stanford Encyclopedia of Philosophy · Jaina Philosophy](https://plato.stanford.edu/entries/jaina-philosophy/) · [Harvard Pluralism Project · Ahimsa in Daily Life](https://pluralism.org/ahimsa-in-daily-life)
+**[Jainism](https://babel.tokens4humanity.com/bible/religions/jainism)** · 6th c. BCE · tradition · [Harvard Pluralism Project · Tirthankaras](https://pluralism.org/tirthankaras-%E2%80%9Cford-makers%E2%80%9D) · [Harvard Pluralism Project · Jain Renouncers](https://pluralism.org/jain-renouncers-sky-clad-and-white-clad) · [Stanford Encyclopedia of Philosophy · Jaina Philosophy](https://plato.stanford.edu/entries/jaina-philosophy/) · [Harvard Pluralism Project · Ahimsa in Daily Life](https://pluralism.org/ahimsa-in-daily-life)
 
   - From 4th c. BCE · Monastic traditions · [Harvard Pluralism Project · Jain Renouncers](https://pluralism.org/jain-renouncers-sky-clad-and-white-clad)
 
@@ -1421,7 +1431,7 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 1981 · North American federation · [JAINA · Federation of Jain Associations in North America](https://www.jaina.org/)
 
-**[Hindu traditions](https://babel.tokens4humanity.com/religions/hinduism)** · 500 BCE–500 CE · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism) · [Harvard Pluralism Project · The Textures of Tradition](https://pluralism.org/the-textures-of-tradition) · [Harvard Pluralism Project · Hinduism overview](https://pluralism.org/hinduism-0) · [Harvard Pluralism Project · Home Altar](https://pluralism.org/home-altar)
+**[Hindu traditions](https://babel.tokens4humanity.com/bible/religions/hinduism)** · 500 BCE–500 CE · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism) · [Harvard Pluralism Project · The Textures of Tradition](https://pluralism.org/the-textures-of-tradition) · [Harvard Pluralism Project · Hinduism overview](https://pluralism.org/hinduism-0) · [Harvard Pluralism Project · Home Altar](https://pluralism.org/home-altar)
 
   - 3rd–1st c. BCE · Early temples · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism)
 
@@ -1433,7 +1443,7 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 1893 · Chicago parliament · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism)
 
-**[Confucian traditions](https://babel.tokens4humanity.com/religions/confucianism)** · 6th–5th c. BCE · [Stanford Encyclopedia of Philosophy · Confucius](https://plato.stanford.edu/entries/confucius/index.html) · [Stanford Encyclopedia of Philosophy · Chinese Ethics](https://plato.stanford.edu/entries/ethics-chinese/) · [UNESCO · Royal ancestral ritual in the Jongmyo shrine](https://ich.unesco.org/en/RL/royal-ancestral-ritual-in-the-jongmyo-shrine-and-its-music-00016?RL=00016)
+**[Confucian traditions](https://babel.tokens4humanity.com/bible/religions/confucianism)** · 6th–5th c. BCE · [Stanford Encyclopedia of Philosophy · Confucius](https://plato.stanford.edu/entries/confucius/index.html) · [Stanford Encyclopedia of Philosophy · Chinese Ethics](https://plato.stanford.edu/entries/ethics-chinese/) · [UNESCO · Royal ancestral ritual in the Jongmyo shrine](https://ich.unesco.org/en/RL/royal-ancestral-ritual-in-the-jongmyo-shrine-and-its-music-00016?RL=00016)
 
   - 478 BCE · Temple at Qufu · [UNESCO · Temple of Confucius at Qufu](https://whc.unesco.org/en/list/704)
 
@@ -1443,7 +1453,7 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 2008 · Ritual in Korea · [UNESCO · Royal ancestral ritual in the Jongmyo shrine](https://ich.unesco.org/en/RL/royal-ancestral-ritual-in-the-jongmyo-shrine-and-its-music-00016?RL=00016)
 
-**[Buddhism](https://babel.tokens4humanity.com/religions/buddhism)** · 5th c. BCE · [Harvard Pluralism Project · The Path of Awakening](https://pluralism.org/the-path-of-awakening) · [Stanford Encyclopedia of Philosophy · Buddha](https://plato.stanford.edu/entries/buddha/) · [United Nations · Vesak Day](https://www.un.org/en/observances/vesak-day)
+**[Buddhism](https://babel.tokens4humanity.com/bible/religions/buddhism)** · 5th c. BCE · [Harvard Pluralism Project · The Path of Awakening](https://pluralism.org/the-path-of-awakening) · [Stanford Encyclopedia of Philosophy · Buddha](https://plato.stanford.edu/entries/buddha/) · [United Nations · Vesak Day](https://www.un.org/en/observances/vesak-day)
 
   - After the Buddha’s death · First council · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism)
 
@@ -1453,17 +1463,17 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 1999 · Vesak · [United Nations · Vesak Day](https://www.un.org/en/observances/vesak-day)
 
-**[Digambara and Shvetambara](https://babel.tokens4humanity.com/religions/jain-orders)** · From 4th c. BCE · [Harvard Pluralism Project · Jain Renouncers](https://pluralism.org/jain-renouncers-sky-clad-and-white-clad)
+**[Digambara and Shvetambara](https://babel.tokens4humanity.com/bible/religions/jain-orders)** · From 4th c. BCE · [Harvard Pluralism Project · Jain Renouncers](https://pluralism.org/jain-renouncers-sky-clad-and-white-clad)
 
   - 5th c. CE · Shvetambara scriptures · [Jainpedia · Śvetāmbara canon](https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/)
 
-**[Early Daoist texts](https://babel.tokens4humanity.com/religions/daoism)** · Late 4th c. BCE · [Stanford Encyclopedia of Philosophy · Religious Daoism](https://plato.stanford.edu/entries/daoism-religion/) · [University of Georgia · The Guodian Lao-tzu texts](https://religion.uga.edu/sites/default/files/inline-files/guodian.pdf) · [Stanford Encyclopedia of Philosophy · Laozi](https://plato.stanford.edu/archives/spr2004/entries/laozi/)
+**[Early Daoist texts](https://babel.tokens4humanity.com/bible/religions/daoism)** · Late 4th c. BCE · [Stanford Encyclopedia of Philosophy · Religious Daoism](https://plato.stanford.edu/entries/daoism-religion/) · [University of Georgia · The Guodian Lao-tzu texts](https://religion.uga.edu/sites/default/files/inline-files/guodian.pdf) · [Stanford Encyclopedia of Philosophy · Laozi](https://plato.stanford.edu/archives/spr2004/entries/laozi/)
 
   - 168 BCE · Silk manuscripts · [Stanford Encyclopedia of Philosophy · Laozi](https://plato.stanford.edu/archives/spr2004/entries/laozi/)
 
   - 1993 · Guodian discovery · [Stanford Encyclopedia of Philosophy · Religious Daoism](https://plato.stanford.edu/entries/daoism-religion/) · [University of Georgia · The Guodian Lao-tzu texts](https://religion.uga.edu/sites/default/files/inline-files/guodian.pdf)
 
-**[Theravada](https://babel.tokens4humanity.com/religions/theravada)** · 3rd c. BCE–5th c. CE · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism) · [Harvard Pluralism Project · The Expansion of Buddhism](https://pluralism.org/the-expansion-of-buddhism) · [Pali Text Society · About the society](https://palitextsociety.org/about-the-pali-text-society/)
+**[Theravada](https://babel.tokens4humanity.com/bible/religions/theravada)** · 3rd c. BCE–5th c. CE · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism) · [Harvard Pluralism Project · The Expansion of Buddhism](https://pluralism.org/the-expansion-of-buddhism) · [Pali Text Society · About the society](https://palitextsociety.org/about-the-pali-text-society/)
 
   - 1st c. BCE · From memory to palm leaves · [Vipassana Research Institute · Theravada account of the councils](https://www.tipitaka.org/chattha)
 
@@ -1471,25 +1481,25 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 1881 · Pali Text Society · [Pali Text Society · About the society](https://palitextsociety.org/about-the-pali-text-society/)
 
-**[Mahayana](https://babel.tokens4humanity.com/religions/mahayana)** · Early centuries CE · [Harvard Pluralism Project · Mahayana](https://pluralism.org/mahayana-the-great-vehicle) · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism) · [Harvard Pluralism Project · Bodhisattva](https://pluralism.org/bodhisattva)
+**[Mahayana](https://babel.tokens4humanity.com/bible/religions/mahayana)** · Early centuries CE · [Harvard Pluralism Project · Mahayana](https://pluralism.org/mahayana-the-great-vehicle) · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism) · [Harvard Pluralism Project · Bodhisattva](https://pluralism.org/bodhisattva)
 
   - 406 · Lotus Sutra · [Columbia University Press · The Essential Lotus](https://cup.columbia.edu/book/the-essential-lotus/9780231125079/) · [Stanford Encyclopedia of Philosophy · Chan Buddhism](https://plato.stanford.edu/entries/buddhism-chan/)
 
   - 1253 · Lotus devotion in Japan · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism)
 
-**[Buddhism in China](https://babel.tokens4humanity.com/religions/chinese-buddhism)** · c. 65 CE · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism) · [Harvard Pluralism Project · The Expansion of Buddhism](https://pluralism.org/the-expansion-of-buddhism) · [Stanford Encyclopedia of Philosophy · Chan Buddhism](https://plato.stanford.edu/entries/buddhism-chan/) · [CBETA · About us](https://cbeta.org/en/about)
+**[Buddhism in China](https://babel.tokens4humanity.com/bible/religions/chinese-buddhism)** · c. 65 CE · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism) · [Harvard Pluralism Project · The Expansion of Buddhism](https://pluralism.org/the-expansion-of-buddhism) · [Stanford Encyclopedia of Philosophy · Chan Buddhism](https://plato.stanford.edu/entries/buddhism-chan/) · [CBETA · About us](https://cbeta.org/en/about)
 
   - 406 · Translation at Chang’an · [Columbia University Press · The Essential Lotus](https://cup.columbia.edu/book/the-essential-lotus/9780231125079/) · [Stanford Encyclopedia of Philosophy · Chan Buddhism](https://plato.stanford.edu/entries/buddhism-chan/)
 
   - 1998 · Digital canon · [CBETA · About us](https://cbeta.org/en/about)
 
-**[Celestial Masters](https://babel.tokens4humanity.com/religions/celestial-masters)** · 142 · traditional · [Stanford Encyclopedia of Philosophy · Religious Daoism](https://plato.stanford.edu/entries/daoism-religion/)
+**[Celestial Masters](https://babel.tokens4humanity.com/bible/religions/celestial-masters)** · 142 · traditional · [Stanford Encyclopedia of Philosophy · Religious Daoism](https://plato.stanford.edu/entries/daoism-religion/)
 
   - 10th–13th c. · Ordination at Mount Longhu · [Stanford Encyclopedia of Philosophy · Religious Daoism](https://plato.stanford.edu/entries/daoism-religion/)
 
   - Ming era · 1368–1644 · Imperial patronage · [Stanford Encyclopedia of Philosophy · Religious Daoism](https://plato.stanford.edu/entries/daoism-religion/)
 
-**[Buddhism in Korea](https://babel.tokens4humanity.com/religions/korean-buddhism)** · 372 · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism) · [UNESCO · Haeinsa Temple and the Tripitaka Koreana](https://whc.unesco.org/en/list/737)
+**[Buddhism in Korea](https://babel.tokens4humanity.com/bible/religions/korean-buddhism)** · 372 · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism) · [UNESCO · Haeinsa Temple and the Tripitaka Koreana](https://whc.unesco.org/en/list/737)
 
   - 668 · Unified Silla · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism)
 
@@ -1497,37 +1507,37 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 15th c. · Haeinsa · [UNESCO · Haeinsa Temple and the Tripitaka Koreana](https://whc.unesco.org/en/list/737)
 
-**[Vaishnavism](https://babel.tokens4humanity.com/religions/vaishnavism)** · c. 400 CE · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism) · [Harvard Pluralism Project · Vishnu](https://pluralism.org/vishnu)
+**[Vaishnavism](https://babel.tokens4humanity.com/bible/religions/vaishnavism)** · c. 400 CE · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism) · [Harvard Pluralism Project · Vishnu](https://pluralism.org/vishnu)
 
   - 8th–9th c. · Alvar hymns · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism)
 
   - 11th–12th c. · Ramanuja · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism)
 
-**[Shaivism](https://babel.tokens4humanity.com/religions/shaivism)** · c. 400 CE · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism) · [Harvard Pluralism Project · The Great Night of Shiva](https://pluralism.org/the-great-night-of-shiva)
+**[Shaivism](https://babel.tokens4humanity.com/bible/religions/shaivism)** · c. 400 CE · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism) · [Harvard Pluralism Project · The Great Night of Shiva](https://pluralism.org/the-great-night-of-shiva)
 
   - 6th–8th c. · Nayanar poets · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism)
 
   - Late 11th c. · Shiva in bronze · [The Met · Shiva as Lord of Dance, 39328](https://www.metmuseum.org/art/collection/search/39328)
 
-**[Shaktism](https://babel.tokens4humanity.com/religions/shaktism)** · c. 400 CE · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism) · [Harvard Pluralism Project · Shakta](https://pluralism.org/shakta) · [UNESCO · Durga Puja in Kolkata](https://ich.unesco.org/en/RL/durga-puja-in-kolkata-00703?RL=00703)
+**[Shaktism](https://babel.tokens4humanity.com/bible/religions/shaktism)** · c. 400 CE · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism) · [Harvard Pluralism Project · Shakta](https://pluralism.org/shakta) · [UNESCO · Durga Puja in Kolkata](https://ich.unesco.org/en/RL/durga-puja-in-kolkata-00703?RL=00703)
 
   - 5th–7th c. · Devi Mahatmya · [The Met · South Asia, North, 500–1000](https://artistproject.metmuseum.org/toah/ht/06/ssn.html)
 
   - 2021 · Durga Puja in Kolkata · [UNESCO · Durga Puja in Kolkata](https://ich.unesco.org/en/RL/durga-puja-in-kolkata-00703?RL=00703)
 
-**[Buddhism in Japan](https://babel.tokens4humanity.com/religions/japanese-buddhism)** · 6th c. · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism) · [Harvard Pluralism Project · The Expansion of Buddhism](https://pluralism.org/the-expansion-of-buddhism) · [Tōdai-ji · History](https://www.todaiji.or.jp/en/history/)
+**[Buddhism in Japan](https://babel.tokens4humanity.com/bible/religions/japanese-buddhism)** · 6th c. · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism) · [Harvard Pluralism Project · The Expansion of Buddhism](https://pluralism.org/the-expansion-of-buddhism) · [Tōdai-ji · History](https://www.todaiji.or.jp/en/history/)
 
   - 752 · Nara’s Great Buddha · [Tōdai-ji · History](https://www.todaiji.or.jp/en/history/)
 
   - 1868 · Meiji policy · [Kokugakuin University · Shinbutsu bunri](https://d-museum.kokugakuin.ac.jp/bts/detail/?id=3940)
 
-**[Chan Buddhism](https://babel.tokens4humanity.com/religions/chan)** · From 6th c. · [Stanford Encyclopedia of Philosophy · Chan Buddhism](https://plato.stanford.edu/entries/buddhism-chan/) · [Columbia University Press · The Platform Sutra](https://cup.columbia.edu/book/the-platform-sutra-of-the-sixth-patriarch/9780231501347/)
+**[Chan Buddhism](https://babel.tokens4humanity.com/bible/religions/chan)** · From 6th c. · [Stanford Encyclopedia of Philosophy · Chan Buddhism](https://plato.stanford.edu/entries/buddhism-chan/) · [Columbia University Press · The Platform Sutra](https://cup.columbia.edu/book/the-platform-sutra-of-the-sixth-patriarch/9780231501347/)
 
   - 8th c. · Platform Sutra · [Columbia University Press · The Platform Sutra](https://cup.columbia.edu/book/the-platform-sutra-of-the-sixth-patriarch/9780231501347/)
 
   - 12th c. · Transmission to Japan · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism)
 
-**[Vajrayana](https://babel.tokens4humanity.com/religions/vajrayana)** · 7th–8th c. · [Harvard Pluralism Project · The Expansion of Buddhism](https://pluralism.org/the-expansion-of-buddhism) · [Harvard Pluralism Project · The Path of Awakening](https://pluralism.org/the-path-of-awakening) · [Harvard Pluralism Project · Vajrayana Buddhism](https://pluralism.org/vajrayana-buddhism) · [84000 · Translating the Words of the Buddha](https://www.84000.co/news/a-one-hundred-year-vision-clearly-within-reach) · [84000 · The Kangyur and Tengyur](https://scholar.84000.co/article/facts-and-figures-about-the-kangyur-and-tengyur)
+**[Vajrayana](https://babel.tokens4humanity.com/bible/religions/vajrayana)** · 7th–8th c. · [Harvard Pluralism Project · The Expansion of Buddhism](https://pluralism.org/the-expansion-of-buddhism) · [Harvard Pluralism Project · The Path of Awakening](https://pluralism.org/the-path-of-awakening) · [Harvard Pluralism Project · Vajrayana Buddhism](https://pluralism.org/vajrayana-buddhism) · [84000 · Translating the Words of the Buddha](https://www.84000.co/news/a-one-hundred-year-vision-clearly-within-reach) · [84000 · The Kangyur and Tengyur](https://scholar.84000.co/article/facts-and-figures-about-the-kangyur-and-tengyur)
 
   - 8th c. · Tibetan monastic life · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism)
 
@@ -1535,49 +1545,49 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 2010 · 84000 · [84000 · Translating the Words of the Buddha](https://www.84000.co/news/a-one-hundred-year-vision-clearly-within-reach)
 
-**[Shinto · the Kojiki](https://babel.tokens4humanity.com/religions/shinto)** · 712 · text · [Kokugakuin University · Kojiki](https://d-museum.kokugakuin.ac.jp/bts/detail/?id=3809) · [Kokugakuin University · Shinbutsu bunri](https://d-museum.kokugakuin.ac.jp/bts/detail/?id=3940) · [Jinja Honcho · Paying Your Respects](https://www.jinjahoncho.or.jp/en/assets/pdf/pamphlet/jinja_EN.pdf)
+**[Shinto · the Kojiki](https://babel.tokens4humanity.com/bible/religions/shinto)** · 712 · text · [Kokugakuin University · Kojiki](https://d-museum.kokugakuin.ac.jp/bts/detail/?id=3809) · [Kokugakuin University · Shinbutsu bunri](https://d-museum.kokugakuin.ac.jp/bts/detail/?id=3940) · [Jinja Honcho · Paying Your Respects](https://www.jinjahoncho.or.jp/en/assets/pdf/pamphlet/jinja_EN.pdf)
 
   - 1868 · Meiji policy · [Kokugakuin University · Shinbutsu bunri](https://d-museum.kokugakuin.ac.jp/bts/detail/?id=3940)
 
   - 1946 · Jinja Honcho · [Jinja Honcho · History of the association](https://www.jinjahoncho.or.jp/en/honcho/)
 
-**[Theravada in Southeast Asia](https://babel.tokens4humanity.com/religions/theravada-sea)** · 11th–14th c. · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism) · [Harvard Pluralism Project · The Expansion of Buddhism](https://pluralism.org/the-expansion-of-buddhism) · [Harvard Pluralism Project · Kathina](https://pluralism.org/kathina)
+**[Theravada in Southeast Asia](https://babel.tokens4humanity.com/bible/religions/theravada-sea)** · 11th–14th c. · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism) · [Harvard Pluralism Project · The Expansion of Buddhism](https://pluralism.org/the-expansion-of-buddhism) · [Harvard Pluralism Project · Kathina](https://pluralism.org/kathina)
 
   - Late 13th c. · Sukhothai · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism)
 
   - 1954–1956 · Council in Yangon · [Vipassana Research Institute · The Six Dhamma Councils](https://www.tipitaka.org/chattha.html)
 
-**[Zhu Xi and the Four Books](https://babel.tokens4humanity.com/religions/neo-confucianism)** · 12th c. · [Stanford Encyclopedia of Philosophy · Song-Ming Confucianism](https://plato.stanford.edu/entries/song-ming-confucianism/) · [Stanford Encyclopedia of Philosophy · Zhu Xi](https://plato.stanford.edu/entries/zhu-xi/) · [UNESCO · Seowon, Korean Neo-Confucian Academies](https://whc.unesco.org/en/list/1498/)
+**[Zhu Xi and the Four Books](https://babel.tokens4humanity.com/bible/religions/neo-confucianism)** · 12th c. · [Stanford Encyclopedia of Philosophy · Song-Ming Confucianism](https://plato.stanford.edu/entries/song-ming-confucianism/) · [Stanford Encyclopedia of Philosophy · Zhu Xi](https://plato.stanford.edu/entries/zhu-xi/) · [UNESCO · Seowon, Korean Neo-Confucian Academies](https://whc.unesco.org/en/list/1498/)
 
   - 14th c. · Imperial examinations · [Stanford Encyclopedia of Philosophy · Zhu Xi](https://plato.stanford.edu/entries/zhu-xi/)
 
   - 16th–17th c. · Seowon in Korea · [UNESCO · Seowon, Korean Neo-Confucian Academies](https://whc.unesco.org/en/list/1498/)
 
-**[Quanzhen](https://babel.tokens4humanity.com/religions/quanzhen)** · Late 1160s · [Stanford Encyclopedia of Philosophy · Religious Daoism](https://plato.stanford.edu/entries/daoism-religion/)
+**[Quanzhen](https://babel.tokens4humanity.com/bible/religions/quanzhen)** · Late 1160s · [Stanford Encyclopedia of Philosophy · Religious Daoism](https://plato.stanford.edu/entries/daoism-religion/)
 
   - Late 13th c. · Suppression · [Stanford Encyclopedia of Philosophy · Religious Daoism](https://plato.stanford.edu/entries/daoism-religion/)
 
   - 17th c. · Qing patronage · [Stanford Encyclopedia of Philosophy · Religious Daoism](https://plato.stanford.edu/entries/daoism-religion/)
 
-**[Pure Land in Japan](https://babel.tokens4humanity.com/religions/pure-land-japan)** · 12th–13th c. · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism) · [Buddhist Churches of America · Just Say the Nembutsu](https://www.buddhistchurchesofamerica.org/post/just-say-the-nembutsu)
+**[Pure Land in Japan](https://babel.tokens4humanity.com/bible/religions/pure-land-japan)** · 12th–13th c. · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism) · [Buddhist Churches of America · Just Say the Nembutsu](https://www.buddhistchurchesofamerica.org/post/just-say-the-nembutsu)
 
   - 13th c. · Jōdo Shinshū · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism)
 
   - 1899 · North American mission · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism)
 
-**[Zen in Japan](https://babel.tokens4humanity.com/religions/zen)** · 12th–13th c. · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism) · [Stanford Encyclopedia of Philosophy · Chan Buddhism](https://plato.stanford.edu/entries/buddhism-chan/) · [Sōtō Zen · Head temples](https://www.sotozen.com/eng/about/HeadTemples/index.html)
+**[Zen in Japan](https://babel.tokens4humanity.com/bible/religions/zen)** · 12th–13th c. · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism) · [Stanford Encyclopedia of Philosophy · Chan Buddhism](https://plato.stanford.edu/entries/buddhism-chan/) · [Sōtō Zen · Head temples](https://www.sotozen.com/eng/about/HeadTemples/index.html)
 
   - 1244 · Eiheiji · [Sōtō Zen · Head temples](https://www.sotozen.com/eng/about/HeadTemples/index.html)
 
-**[Nichiren Buddhism](https://babel.tokens4humanity.com/religions/nichiren)** · 1253 · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism) · [Nichiren Shū · Our Practice](https://www.nichiren.or.jp/english/buddhism/page03.php)
+**[Nichiren Buddhism](https://babel.tokens4humanity.com/bible/religions/nichiren)** · 1253 · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism) · [Nichiren Shū · Our Practice](https://www.nichiren.or.jp/english/buddhism/page03.php)
 
   - 1274 · Mount Minobu · [Nichiren Shū · Minobusan Kuonji](https://www.nichiren.or.jp/english/temples/)
 
-**[Gaudiya Vaishnavism](https://babel.tokens4humanity.com/religions/gaudiya)** · Early 1500s · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism) · [ISKCON · What is ISKCON?](https://iskcon.org/what-is-iskcon/) · [ISKCON · Hare Krishna meditation](https://iskcon.org/meditation/)
+**[Gaudiya Vaishnavism](https://babel.tokens4humanity.com/bible/religions/gaudiya)** · Early 1500s · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism) · [ISKCON · What is ISKCON?](https://iskcon.org/what-is-iskcon/) · [ISKCON · Hare Krishna meditation](https://iskcon.org/meditation/)
 
   - 1966 · New York · [ISKCON · History](https://iskcon.org/history/)
 
-**[Sikhism](https://babel.tokens4humanity.com/religions/sikhism)** · c. 1500 · [Harvard Pluralism Project · Guru Nanak](https://pluralism.org/guru-nanak) · [Harvard Pluralism Project · Guru Gobind Singh](https://pluralism.org/guru-gobind-singh) · [Harvard Pluralism Project · The Guru Granth Sahib](https://pluralism.org/the-guru-granth-sahib) · [Harvard Pluralism Project · The Sikh Scripture](https://pluralism.org/the-sikh-scripture)
+**[Sikhism](https://babel.tokens4humanity.com/bible/religions/sikhism)** · c. 1500 · [Harvard Pluralism Project · Guru Nanak](https://pluralism.org/guru-nanak) · [Harvard Pluralism Project · Guru Gobind Singh](https://pluralism.org/guru-gobind-singh) · [Harvard Pluralism Project · The Guru Granth Sahib](https://pluralism.org/the-guru-granth-sahib) · [Harvard Pluralism Project · The Sikh Scripture](https://pluralism.org/the-sikh-scripture)
 
   - 1604 · Adi Granth · [Harvard Pluralism Project · The Sikh Scripture](https://pluralism.org/the-sikh-scripture)
 
@@ -1587,33 +1597,33 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 1945 · Code of conduct · [SGPC · Sikh Rehat Maryada](https://sgpc.net/storage/2025/06/Sikh-Rehat-Maryada-English-n.pdf)
 
-**[Khalsa](https://babel.tokens4humanity.com/religions/khalsa)** · 1699 · [Harvard Pluralism Project · Guru Gobind Singh](https://pluralism.org/guru-gobind-singh) · [Harvard Pluralism Project · The Five K’s](https://pluralism.org/sites/g/files/omnuum10836/files/pluralism/files/the_five_ks.pdf)
+**[Khalsa](https://babel.tokens4humanity.com/bible/religions/khalsa)** · 1699 · [Harvard Pluralism Project · Guru Gobind Singh](https://pluralism.org/guru-gobind-singh) · [Harvard Pluralism Project · The Five K’s](https://pluralism.org/sites/g/files/omnuum10836/files/pluralism/files/the_five_ks.pdf)
 
   - 1708 · Succession · [Harvard Pluralism Project · The Sikh Scripture](https://pluralism.org/the-sikh-scripture) · [Harvard Pluralism Project · Guru Gobind Singh](https://pluralism.org/guru-gobind-singh)
 
   - 1945 · Code of conduct · [SGPC · Sikh Rehat Maryada](https://sgpc.net/storage/2025/06/Sikh-Rehat-Maryada-English-n.pdf)
 
-**[Shrines and temples separated](https://babel.tokens4humanity.com/religions/meiji-separation)** · 1868 · [Kokugakuin University · Shinbutsu bunri](https://d-museum.kokugakuin.ac.jp/bts/detail/?id=3940) · [Jinja Honcho · History of the association](https://www.jinjahoncho.or.jp/en/honcho/)
+**[Shrines and temples separated](https://babel.tokens4humanity.com/bible/religions/meiji-separation)** · 1868 · [Kokugakuin University · Shinbutsu bunri](https://d-museum.kokugakuin.ac.jp/bts/detail/?id=3940) · [Jinja Honcho · History of the association](https://www.jinjahoncho.or.jp/en/honcho/)
 
   - 1946 · Postwar reorganization · [Jinja Honcho · History of the association](https://www.jinjahoncho.or.jp/en/honcho/)
 
-**[Cao Đài](https://babel.tokens4humanity.com/religions/caodai)** · 1926 · [University of Nebraska–Lincoln · Religion in Vietnam](https://archives-spec.unl.edu/keever/religion-in-vietnam) · [Stanford University · Janet Hoskins on Cao Dai](https://aparc.fsi.stanford.edu/southeastasia/multimedia/jesus-lenin-and-victor-hugo-%E2%80%9Coutrageous%E2%80%9D-syncretism-caodai-religion-vietnam-and) · [Vietnam National Authority of Tourism · Tây Ninh](https://vietnam.travel/place-to-go/southeastern-vietnam/tay-ninh/)
+**[Cao Đài](https://babel.tokens4humanity.com/bible/religions/caodai)** · 1926 · [University of Nebraska–Lincoln · Religion in Vietnam](https://archives-spec.unl.edu/keever/religion-in-vietnam) · [Stanford University · Janet Hoskins on Cao Dai](https://aparc.fsi.stanford.edu/southeastasia/multimedia/jesus-lenin-and-victor-hugo-%E2%80%9Coutrageous%E2%80%9D-syncretism-caodai-religion-vietnam-and) · [Vietnam National Authority of Tourism · Tây Ninh](https://vietnam.travel/place-to-go/southeastern-vietnam/tay-ninh/)
 
   - 1927 · Tây Ninh · [University of Nebraska–Lincoln · Religion in Vietnam](https://archives-spec.unl.edu/keever/religion-in-vietnam)
 
   - 1986 · New Orleans · [Harvard Pluralism Project Archive · Cao Dai Temple of New Orleans](https://pluralismarchive.hsites.harvard.edu/cao-dai-temple-new-orleans)
 
-**[Soka Gakkai](https://babel.tokens4humanity.com/religions/soka-gakkai)** · 1930 · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism) · [Soka Gakkai · Our history](https://www.sokaglobal.org/about-the-soka-gakkai/our-history.html) · [Soka Gakkai · At a Glance](https://www.sokaglobal.org/about-the-soka-gakkai/at-a-glance.html)
+**[Soka Gakkai](https://babel.tokens4humanity.com/bible/religions/soka-gakkai)** · 1930 · [Harvard Pluralism Project · Buddhism timeline](https://pluralism.org/buddhism) · [Soka Gakkai · Our history](https://www.sokaglobal.org/about-the-soka-gakkai/our-history.html) · [Soka Gakkai · At a Glance](https://www.sokaglobal.org/about-the-soka-gakkai/at-a-glance.html)
 
   - 1975 · Soka Gakkai International · [Soka Gakkai · Our history](https://www.sokaglobal.org/about-the-soka-gakkai/our-history.html)
 
   - 1991 · Institutional split · [Soka Gakkai · Our history](https://www.sokaglobal.org/about-the-soka-gakkai/our-history.html)
 
-**[Wat Pah Pong](https://babel.tokens4humanity.com/religions/wat-pah-pong)** · 1954 · [Forest Sangha · Ajahn Chah](https://www.forestsangha.org/ajahn-chah-biography) · [Forest Sangha · Wat Pah Pong branch monasteries](https://www.forestsangha.org/)
+**[Wat Pah Pong](https://babel.tokens4humanity.com/bible/religions/wat-pah-pong)** · 1954 · [Forest Sangha · Ajahn Chah](https://www.forestsangha.org/ajahn-chah-biography) · [Forest Sangha · Wat Pah Pong branch monasteries](https://www.forestsangha.org/)
 
   - 1975 · Wat Pah Nanachat · [Forest Sangha · Ajahn Chah](https://www.forestsangha.org/ajahn-chah-biography)
 
-**[Hare Krishna · ISKCON](https://babel.tokens4humanity.com/religions/iskcon)** · 1966 · [ISKCON · What is ISKCON?](https://iskcon.org/what-is-iskcon/) · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism) · [ISKCON · Hare Krishna meditation](https://iskcon.org/meditation/)
+**[Hare Krishna · ISKCON](https://babel.tokens4humanity.com/bible/religions/iskcon)** · 1966 · [ISKCON · What is ISKCON?](https://iskcon.org/what-is-iskcon/) · [Harvard Pluralism Project · Hinduism timeline](https://pluralism.org/hinduism) · [ISKCON · Hare Krishna meditation](https://iskcon.org/meditation/)
 
   - 1969–1973 · New temples · [ISKCON · History](https://iskcon.org/history/)
 
@@ -1627,7 +1637,7 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
 [Directory sources and methods](docs/CHURCH.md#parish-coverage) · [Country queue](scripts/parish_countries.py) · [Preserve evidence](scripts/parish_archive.py) · [Incremental refresh](scripts/refresh_parishes.py) · [Scheduled runs](https://github.com/Tokens4Humanity/babel/actions/workflows/refresh-parishes.yml)
 
-[Public tracker](https://babel.tokens4humanity.com/church/coverage) · [Local record sources and assignments](public/parish-pack.js) · [Current data](https://babel.tokens4humanity.com/api/church/parishes) · [Evidence and limitations](docs/CHURCH.md#parish-coverage) · [Display](public/coverage.js) · [Import and reconciliation](scripts/parish_pack.py)
+[Public tracker](https://babel.tokens4humanity.com/bible/church/coverage) · [Local record sources and assignments](public/parish-pack.js) · [Current data](https://babel.tokens4humanity.com/api/church/parishes) · [Evidence and limitations](docs/CHURCH.md#parish-coverage) · [Display](public/coverage.js) · [Import and reconciliation](scripts/parish_pack.py)
 
 ### Personnel directory and careers
 
@@ -3475,7 +3485,7 @@ E · jer.31.31 / heb.9.15 · [Bible Gateway · Jeremiah 31:31 · Hebrews 9:15 (K
 
 E · ps.23.1 / john.10.11 · [Bible Gateway · Psalm 23:1 · John 10:11 (KJV)](https://www.biblegateway.com/passage/?search=Psalm+23%3A1%2CJohn+10%3A11&version=KJV)
 
-[Interactive map](https://babel.tokens4humanity.com/connections) · [Method and credits](docs/CONNECTIONS.md) · [Full-resolution chart](public/assets/connections.png)
+[Interactive map](https://babel.tokens4humanity.com/bible/connections) · [Method and credits](docs/CONNECTIONS.md) · [Full-resolution chart](public/assets/connections.png)
 
 [OpenBible.info](https://www.openbible.info/labs/cross-references/) · [Original download](https://a.openbible.info/data/cross-references.zip) · [Archived ZIP](research/connections/openbible.zip) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Babel counts 314,921 distinct links from the 344,799 directed records in the 21 December 2026 snapshot. Exact reverse pairs count once. The [Harrison and Römhild graphic](https://www.chrisharrison.net/index.php/Visualizations/BibleViz) uses a separate list of 63,779 references.
 
@@ -3688,6 +3698,8 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [data/church-roster.json](data/church-roster.json)
 - [data/citations.json](data/citations.json)
 - [data/collections.json](data/collections.json)
+- [data/constitutional-codes.json](data/constitutional-codes.json)
+- [data/constitutional-series.json](data/constitutional-series.json)
 - [data/curia.json](data/curia.json)
 - [data/dialogue-times.json](data/dialogue-times.json)
 - [data/east.json](data/east.json)
@@ -3737,6 +3749,10 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [scripts/cardinals.py](scripts/cardinals.py)
 - [scripts/catalog.py](scripts/catalog.py)
 - [scripts/connections.py](scripts/connections.py)
+- [scripts/constitutional_changes.py](scripts/constitutional_changes.py)
+- [scripts/constitutional_indicators.py](scripts/constitutional_indicators.py)
+- [scripts/constitutional_scores.py](scripts/constitutional_scores.py)
+- [scripts/constitutions.py](scripts/constitutions.py)
 - [scripts/dialogue.py](scripts/dialogue.py)
 - [scripts/extract.py](scripts/extract.py)
 - [scripts/fetch.py](scripts/fetch.py)
@@ -3790,6 +3806,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [tests/church.cjs](tests/church.cjs)
 - [tests/connections.cjs](tests/connections.cjs)
 - [tests/contrast.cjs](tests/contrast.cjs)
+- [tests/correlation.cjs](tests/correlation.cjs)
 - [tests/coverage.cjs](tests/coverage.cjs)
 - [tests/explore.cjs](tests/explore.cjs)
 - [tests/images.cjs](tests/images.cjs)
@@ -3860,8 +3877,8 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [Tokens4Humanity](https://tokens4humanity.com/)
 - [Geowatch](https://geo.tokens4humanity.com/)
 - [wordmark](https://geo.tokens4humanity.com/tokens.webp)
-- [Books](https://babel.tokens4humanity.com/books)
-- [Evidence](https://babel.tokens4humanity.com/evidence)
+- [Books](https://babel.tokens4humanity.com/bible/books)
+- [Evidence](https://babel.tokens4humanity.com/bible/evidence)
 - [Psalms PDF](https://upload.wikimedia.org/wikipedia/commons/e/e0/Aleppo-HighRes3-Ketuvim2-Psalms.pdf)
 - [scan n354](https://archive.org/download/per_the-ancient-biblical-manuscripts_codex-sinaiticus-the-ol_helen-and-kirsopp-lake/page/n354.jpg?scale=6)
 
@@ -3880,26 +3897,26 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 
 [docs/RECEPTION.md](docs/RECEPTION.md)
 
-- [Authors](https://babel.tokens4humanity.com/authors)
-- [Search](https://babel.tokens4humanity.com/interpret)
+- [Authors](https://babel.tokens4humanity.com/bible/authors)
+- [Search](https://babel.tokens4humanity.com/bible/interpret)
 - [Stack Exchange API](https://api.stackexchange.com/docs/answers-on-questions)
 - [answer](https://api.stackexchange.com/docs/types/answer)
 - [the five questions](https://api.stackexchange.com/2.3/questions/165;63937;81512;13375;8331/answers?site=hermeneutics&sort=votes&order=desc&pagesize=100)
 - [Stack Exchange licensing](https://stackoverflow.com/help/licensing)
-- [Spoken Mass](https://babel.tokens4humanity.com/homily)
-- [Before and after](https://babel.tokens4humanity.com/homily/history)
-- [The homily](https://babel.tokens4humanity.com/homily/preaching)
+- [Spoken Mass](https://babel.tokens4humanity.com/bible/homily)
+- [Before and after](https://babel.tokens4humanity.com/bible/homily/history)
+- [The homily](https://babel.tokens4humanity.com/bible/homily/preaching)
 - [scan](https://archive.org/details/CompleteManualOfCatholicPiety/page/n5)
 - [OpenRouter Realtime](https://openrouter.ai/docs/guides/overview/multimodal/realtime)
 - [Rate limits](https://developers.cloudflare.com/workers/runtime-apis/bindings/rate-limit/)
 
 [docs/CHURCH.md](docs/CHURCH.md)
 
-- [organization chart](https://babel.tokens4humanity.com/church)
-- [career changes](https://babel.tokens4humanity.com/church/changes)
+- [organization chart](https://babel.tokens4humanity.com/bible/church)
+- [career changes](https://babel.tokens4humanity.com/bible/church/changes)
 - [Holy See's English appointment bulletins](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12.html)
 - [current jurisdiction index maintained by David M. Cheney](https://www.catholic-hierarchy.org/diocese/lc.html)
-- [geographic index](https://babel.tokens4humanity.com/church/world)
+- [geographic index](https://babel.tokens4humanity.com/bible/church/world)
 - [CEI parish directory](https://www.chiesacattolica.it/annuario-cei/ricerca-parrocchie/)
 - [Toronto](https://www.archtoronto.org/en/contact-us/find-a-parish/)
 - [Baltimore](https://www.archbalt.org/clergy-2/directory-of-priests-serving-in-the-archdiocese-of-baltimore/)
@@ -3960,23 +3977,23 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [Latin canon 926](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann879-958_en.html)
 - [Eastern liturgical instruction, section 67](https://www.byzcath.org/index.php?id=296&option=com_content&task=view)
 - [Atlanta’s directory](https://archatl.com/places/rite-parishes/)
-- [History](https://babel.tokens4humanity.com/church/history)
-- [Papal authority](https://babel.tokens4humanity.com/church/history/pope)
-- [Participation](https://babel.tokens4humanity.com/church/history/participation)
-- [Rome and Evangelization appointments](https://babel.tokens4humanity.com/church/person/bprevost)
+- [History](https://babel.tokens4humanity.com/bible/church/history)
+- [Papal authority](https://babel.tokens4humanity.com/bible/church/history/pope)
+- [Participation](https://babel.tokens4humanity.com/bible/church/history/participation)
+- [Rome and Evangelization appointments](https://babel.tokens4humanity.com/bible/church/person/bprevost)
 - [individual reference](https://www.catholic-hierarchy.org/bishop/baba.html)
 - [Saint Mary Major](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2025/07/04/0475/00872.html)
 - [papal preacher](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2024/11/09/241109c.html)
 - [Bombay](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2025/01/25/250125f.pdf#page=2)
-- [São João da Boa Vista](https://babel.tokens4humanity.com/church/see/1534)
+- [São João da Boa Vista](https://babel.tokens4humanity.com/bible/church/see/1534)
 - [archdiocese lists the diocese in the province of Ribeirão Preto](https://arquidioceserp.org.br/provincia-elesiastica/)
-- [João Paulo Ferreira Ielo](https://babel.tokens4humanity.com/church/person/local-joao_paulo_ferreira_ielo)
+- [João Paulo Ferreira Ielo](https://babel.tokens4humanity.com/bible/church/person/local-joao_paulo_ferreira_ielo)
 
 [docs/RELIGIONS.md](docs/RELIGIONS.md)
 
-- [Latter-day Saints path](https://babel.tokens4humanity.com/religions/latter-day-saints?family=all)
-- [world tree for Rome and Catholicism](https://babel.tokens4humanity.com/religions/catholic?family=all)
-- [Eastern Catholic directory](https://babel.tokens4humanity.com/church/chart/east)
+- [Latter-day Saints path](https://babel.tokens4humanity.com/bible/religions/latter-day-saints?family=all)
+- [world tree for Rome and Catholicism](https://babel.tokens4humanity.com/bible/religions/catholic?family=all)
+- [Eastern Catholic directory](https://babel.tokens4humanity.com/bible/church/chart/east)
 
 [film/README.md](film/README.md)
 
