@@ -2891,6 +2891,8 @@ October 2018 · A month of prayer for the Church · [Holy See Press Office · Co
 
 ### [Photographs](data/church-photos.json)
 
+[Photo archive and checksums](data/church-images.json) · [Local copies](public/assets/church/) · [Import tool](scripts/church-images.cjs)
+
 [leo](https://archatl.com/about/our-pope/) · [Image](https://archatl.com/wp-content/uploads/2026/02/pope-leo-white.webp)
 
 [atl](https://archatl.com/about/archbishop-and-bishops/) · [Image](https://archatl.com/wp-content/uploads/2025/10/ABH_Headshot_WebSquare_2025.png)
@@ -3668,6 +3670,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [data/church-changes.json](data/church-changes.json)
 - [data/church-history.json](data/church-history.json)
 - [data/church-identity.json](data/church-identity.json)
+- [data/church-images.json](data/church-images.json)
 - [data/church-ordinations.json](data/church-ordinations.json)
 - [data/church-parishes.json](data/church-parishes.json)
 - [data/church-photos.json](data/church-photos.json)
@@ -3742,6 +3745,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [tests/connections.cjs](tests/connections.cjs)
 - [tests/contrast.cjs](tests/contrast.cjs)
 - [tests/explore.cjs](tests/explore.cjs)
+- [tests/images.cjs](tests/images.cjs)
 - [tests/indexing.cjs](tests/indexing.cjs)
 - [tests/live.py](tests/live.py)
 - [tests/new.cjs](tests/new.cjs)
@@ -3862,6 +3866,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 [docs/RELIGIONS.md](docs/RELIGIONS.md)
 
 - [Latter-day Saints path](https://babel.tokens4humanity.com/religions/latter-day-saints?family=all)
+- [world tree for Rome and Catholicism](https://babel.tokens4humanity.com/religions/catholic?family=all)
 - [Eastern Catholic directory](https://babel.tokens4humanity.com/church/chart/east)
 
 [film/README.md](film/README.md)

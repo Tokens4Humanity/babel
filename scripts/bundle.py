@@ -1,7 +1,22 @@
 """Validate the evidence and package JSON for offline use, including file://."""
-import json,csv,re
+import json,csv,re,hashlib
 from pathlib import Path
 def read(name):return json.loads(Path(name+'.json').read_text())
+
+def local_photos(records):
+    # Publisher URLs stay in the research records. Only local asset paths ship.
+    images = read("data/church-images")
+    for record in records:
+        source = record["image"]
+        assert source in images, f"Import this image with scripts/church-images.cjs: {source}"
+        item = images[source]
+        asset = item["asset"]
+        assert re.fullmatch(r"assets/church/[0-9a-f]{24}\.webp", asset), asset
+        body = (Path("public") / asset).read_bytes()
+        assert body[:4] == b"RIFF" and body[8:12] == b"WEBP", asset
+        assert hashlib.sha256(body).hexdigest() == item["sha256"], asset
+        record["image"] = asset
+
 def build():
     db={k:read(k) for k in ('history','lexicon','witnesses')}
     for k in ('passages','analysis','editions','audit','folios','glosses','usage','series','evidence','books-ot','books-nt','collections','openings','psalm','book-dates','book-evidence','authors','interpretations','rites','mass-comparisons'):db[k]=read('data/'+k)
@@ -17,6 +32,7 @@ def build():
                 for field in item.values():
                     if isinstance(field,dict):
                         assert all(field[lang].strip() for lang in ('en','pt')),key
+    local_photos(db['church-photos'].values())
     db['lineages'] = []
     for group in ('world','west','christian','asia'):
         db['lineages'].extend(read('data/lineages-'+group))
@@ -172,6 +188,7 @@ def personnel():
     for r in changes:
         datetime.date.fromisoformat(r['date'])
         assert r["person"] and r["url"].startswith("https://") and r["note"]["en"] and r["note"]["pt"]
+    local_photos(cardinals)
     content=dict(**roster,cardinals=cardinals,changes=changes)
     return 'window.PERSONNEL='+json.dumps(content,ensure_ascii=False,separators=(',',':'))+';\n'
 

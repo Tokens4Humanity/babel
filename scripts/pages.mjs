@@ -268,6 +268,26 @@ const save = (file, data) => {
   mkdirSync(dirname(file), { recursive: true });
   writeFileSync(file, data);
 };
+// Source citations may point to other sites. Page images must work offline.
+const imagePaths = new Set();
+assert.match(read("public/_headers"), /\bimg-src 'self';/);
+function checkImage(src) {
+  const local = src.replace(/^\//, "");
+  if (imagePaths.has(local)) return;
+  assert(
+    /^assets\/[a-zA-Z0-9_/-]+\.(?:jpg|jpeg|png|svg|webp|avif|gif)$/.test(
+      local,
+    ) && existsSync("public/" + local),
+    "Missing or external image " + src,
+  );
+  imagePaths.add(local);
+}
+for (const [, file] of template.matchAll(/<link[^>]+href="\/([^"]+\.css)"/g)) {
+  for (const [, src] of read("public/" + file).matchAll(
+    /url\(\s*["']?([^"')\s]+)["']?\s*\)/gi,
+  ))
+    if (!/\.(?:woff2?|ttf|otf)$/i.test(src)) checkImage(src);
+}
 const links = new Set();
 for (const [path, info] of pages) {
   location.pathname = path;
@@ -282,6 +302,13 @@ for (const [path, info] of pages) {
       !html.includes('href="#/'),
     path,
   );
+  for (const [img] of html.matchAll(/<(?:img|image|source)\b[^>]*>/gi)) {
+    for (const [, src] of img.matchAll(
+      /\b(?:src|href|srcset)=["']([^"']+)["']/gi,
+    ))
+      for (const entry of src.split(","))
+        checkImage(entry.trim().split(/\s+/)[0]);
+  }
   for (const [, anchor] of html.matchAll(/href="#([^"]+)"/g))
     assert(
       html.includes('id="' + anchor + '"'),

@@ -23,6 +23,10 @@ Lead each history view with a question and two concise, dated readings. Use **Be
 
 Use the [shared timeline](public/history.js) and put the full passage, source links and alternative readings under **Evidence and sources**. The [comparisons](data/history-pairs.json) point to the source records by ID. Keep the pairs in order of the later record and check both sort directions, both themes and narrow screens with [the history tests](tests/timelines.cjs).
 
+## Keep images available
+
+Serve every displayed image from `public/assets/`, including manuscripts, maps and portraits. Preserve the publisher page and original URL in the research record for attribution. Check the reuse terms before publishing. See [image preservation](docs/CHURCH.md#image-preservation) for the Church import process.
+
 ## Keep pages discoverable
 
 Use a permanent path for each research page. Reserve fragments for destinations within a page. Describe the specific subject and evidence in the title and description. Follow the [Babel indexing skill](.agents/skills/babel-indexing/SKILL.md) and [release notes](docs/DEPLOYMENT.md#page-indexing).

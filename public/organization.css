@@ -329,7 +329,7 @@ main:has(.org-page) {
   margin-top: 5px;
   min-height: 56px;
 }
-.likeness img[src*="fr-francois-beyrouti"] {
+.likeness img[data-photo="bbeyrouti"] {
   object-position: right center;
 }
 .org-card .likeness,

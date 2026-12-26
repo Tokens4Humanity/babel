@@ -180,7 +180,7 @@ fs.mkdirSync("raw/review", { recursive: true });
       assert.equal(await count('[data-person="bshevchuk"]'), 1);
       assert.equal(
         await count(
-          '[data-person="bshevchuk"] img[src^="https://ugcc.ua/"][referrerpolicy="no-referrer"]',
+          '[data-person="bshevchuk"] img[src^="/assets/church/"][data-photo="bshevchuk"]',
         ),
         1,
       );

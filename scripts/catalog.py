@@ -30,6 +30,8 @@ def checksum_list():
     files.update(ROOT / p for p in ("lexicon.json", "history.json", "witnesses.json", "film/mark.jpg"))
     files.update((ROOT / "public/assets").glob("*.jpg"))
     files.update((ROOT / "public/assets").glob("*.png"))
+    files.update((ROOT / "public/assets").rglob("*.webp"))
+    files.update((ROOT / "public/assets").glob("*.svg"))
     return "".join(f"{sha256(p)}  {p.relative_to(ROOT)}\n" for p in sorted(files))
 
 
@@ -270,6 +272,7 @@ def catalog():
     for office in local["offices"]:
         add(link(office["name"]["en"],office["url"]))
     add("### "+link("Photographs","data/church-photos.json"))
+    add("[Photo archive and checksums](data/church-images.json) · [Local copies](public/assets/church/) · [Import tool](scripts/church-images.cjs)")
     for name,pic in read("data/church-photos.json").items():
         add(link(name,pic["source"])+" · "+link("Image",pic["image"]))
     add("## Homily and Mass")

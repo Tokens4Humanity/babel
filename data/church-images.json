@@ -1,0 +1,3352 @@
+{
+  "https://archatl.com/wp-content/uploads/2025/10/ABH_Headshot_WebSquare_2025.png": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:05:59Z",
+    "original": "33187da5b9ee24f9abbb32f3de2834271a3de17ee69aac56e3facf607b166878.png",
+    "bytes": 928898,
+    "width": 886,
+    "height": 886,
+    "asset": "assets/church/d23bea2d2723fc45c5922fbd.webp",
+    "sha256": "d23bea2d2723fc45c5922fbdf296bc42e7bf06158f2ab752906bc1367e06657a"
+  },
+  "https://archatl.com/wp-content/uploads/2025/10/BJK_Headshot_WebSquare_2025-e1761251444627.png": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:05:59Z",
+    "original": "aa55a0f1a2b2789af878449b6a33b75e8d3f309bf3433805d6594f5605f2c663.png",
+    "bytes": 347584,
+    "width": 1000,
+    "height": 1000,
+    "asset": "assets/church/cdc47a6feec4e1318cb9802d.webp",
+    "sha256": "cdc47a6feec4e1318cb9802dd4a4c9198ce9d1a86b3b8b2ebb92e9cfecb91688"
+  },
+  "https://archatl.com/wp-content/uploads/2025/10/BJT_Headshot_WebSquare_2025.png": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:05:59Z",
+    "original": "c150328a32b64b367ec4fee247b3d0c8e212493da4d37d33993827b4e13ec6f0.png",
+    "bytes": 915799,
+    "width": 894,
+    "height": 894,
+    "asset": "assets/church/a061070526be594432ad59b5.webp",
+    "sha256": "a061070526be594432ad59b5177b0dd8267873457b0d0d5ba82f379f19c5f566"
+  },
+  "https://archatl.com/wp-content/uploads/2025/10/BNS_Headshot_WebSquare_2025-e1761251004459.png": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:05:59Z",
+    "original": "56d18f5e01a7083018e9d210dc58e1426bd94480e7a49ea1b4681330b8d56a41.png",
+    "bytes": 354402,
+    "width": 1000,
+    "height": 1000,
+    "asset": "assets/church/29992c5bbd338d17034b2451.webp",
+    "sha256": "29992c5bbd338d17034b245159369c39af83d16411eeefaf477cef085fd979c1"
+  },
+  "https://archatl.com/wp-content/uploads/2026/02/pope-leo-white.webp": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:00Z",
+    "original": "b687d185f8998a9d83c4602d40d549068d2abb8d76934e3a963f5d75c46315b6.webp",
+    "bytes": 18260,
+    "width": 500,
+    "height": 700,
+    "asset": "assets/church/cf5dbc6740d128fb5b455e72.webp",
+    "sha256": "cf5dbc6740d128fb5b455e72ed70cee571a07450064cab690e8d35bf17288f70"
+  },
+  "https://bisericaromanaunita.ro/wp-content/uploads/2026/07/Intru-multi-si-binecuvantati-ani-Preafericite-Parinte-Claudiu.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:00Z",
+    "original": "139c9eafccf2c887f33e026cfb2c3f04cbd16dc0f407b0add286bb91c64f6819.jpg",
+    "bytes": 65060,
+    "width": 718,
+    "height": 404,
+    "asset": "assets/church/74f5f3e57360a8e4c8ee6672.webp",
+    "sha256": "74f5f3e57360a8e4c8ee66720ff7a4da36b402631b56def14d0ee560b5a6bad2"
+  },
+  "https://console.syromalabarchurch.in/uploads/bishops/mar-raphael-thattil-1764660247.jpeg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:00Z",
+    "original": "e2f3b6052a9ae5330cf11b32684a771c483f7e745bcdcb532a24a41f71dec784.png",
+    "bytes": 289922,
+    "width": 500,
+    "height": 495,
+    "asset": "assets/church/7747f77313e70908d4b7b118.webp",
+    "sha256": "7747f77313e70908d4b7b118ea1d70631777e8c88baca335dd954798a00b838d"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Divino-Espirito-Santo-e-N-S-das-Dores.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:21Z",
+    "original": "6266c4720ed4ecd3874ccc32e9257718278126d174679f0e29a214c62476855c.jpg",
+    "bytes": 44477,
+    "width": 411,
+    "height": 480,
+    "asset": "assets/church/e5f7098f803980697a681262.webp",
+    "sha256": "e5f7098f803980697a681262a6060b883a31b770187b04d25753c29cb6c26fc7"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/N-S-Aparecida-e-Sao-Roque-1024x597.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:21Z",
+    "original": "c4387eee7a376af7f11c531e340b3a3855a7fe0f4a7f5a51826f8ee95c60edd7.jpg",
+    "bytes": 79915,
+    "width": 1024,
+    "height": 597,
+    "asset": "assets/church/cdf152991bcf2ea3a75029fc.webp",
+    "sha256": "cdf152991bcf2ea3a75029fc56e3908e52a15bfea20d1fe717dac50e60fb258e"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/N-S-de-Lourdes-1.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:21Z",
+    "original": "be117e4d9914796938da63967f450c5c865c33ddb96b373ee3fba899c655e55d.jpg",
+    "bytes": 164154,
+    "width": 1024,
+    "height": 680,
+    "asset": "assets/church/295d993e288f54b5e71f640a.webp",
+    "sha256": "295d993e288f54b5e71f640a5e82014b514b2aae901aed85480378595d39dbb0"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Paroquia-Nossa-Senhora-de-Fatima-.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:21Z",
+    "original": "e65a482d89db3cfcc61b6063d78f93d1c1a93c2a4624854452ac3af3864badeb.jpg",
+    "bytes": 98179,
+    "width": 668,
+    "height": 734,
+    "asset": "assets/church/4804e808cd7caa6659723207.webp",
+    "sha256": "4804e808cd7caa6659723207a9e2dbc93ad7463210589a100d0bba489fc2ecde"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Paroquia-Sagrado-Coracao-de-Jesus-.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:22Z",
+    "original": "519c5cd80573a912bcfd316d58114b6d74f90d744555a9baedcda0caf90da57c.jpg",
+    "bytes": 55796,
+    "width": 760,
+    "height": 598,
+    "asset": "assets/church/2629be2c2c493b373a885328.webp",
+    "sha256": "2629be2c2c493b373a885328ae393c380b7d2b4e21826e0589dde6c7a9bb73a5"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Paroquia-Santa-Cruz-e-Nossa-Senhora-Aparecida.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:21Z",
+    "original": "f84be1fbac3edf6254f5900083edfcf89c7e1b2eb7ac0ffd025ab012021670b3.jpg",
+    "bytes": 10375,
+    "width": 374,
+    "height": 235,
+    "asset": "assets/church/c236364f6160c57c4e48a8c2.webp",
+    "sha256": "c236364f6160c57c4e48a8c28191c518af411619de3db0be6d8d080ae6010b97"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Paroquia-Santo-Antonio.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:22Z",
+    "original": "52d187c5269987b2739bf7879ab1c197193f39b771409693c185ddb9c9c7e908.jpg",
+    "bytes": 98048,
+    "width": 600,
+    "height": 532,
+    "asset": "assets/church/46fac8c6698d36900dbdcc17.webp",
+    "sha256": "46fac8c6698d36900dbdcc17367c1f806f516e9a1756c122331b4ef685d52422"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Paroquia-Santuario-Nossa-Senhora-do-Perpetuo-Socorro-.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:22Z",
+    "original": "5ae332efed0d4a0aa0f05797153c22c97198f3c15b54c5c76759527ecfd8369c.jpg",
+    "bytes": 125930,
+    "width": 563,
+    "height": 634,
+    "asset": "assets/church/1f76d53f40aacb1985deb789.webp",
+    "sha256": "1f76d53f40aacb1985deb7890ba2e8109b0b517736b28f19b2f71eb72bb61216"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Paroquia-Santuario-Sao-Roque.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:23Z",
+    "original": "0439f1a7c2a4280a65069915d1a7c42c9ba99de13460c1a98ce7c0383c7b44fd.jpg",
+    "bytes": 80982,
+    "width": 672,
+    "height": 786,
+    "asset": "assets/church/8a84e5beca63dc29777c7dfa.webp",
+    "sha256": "8a84e5beca63dc29777c7dfaa6f1c5831ea91dfcf3f1732802fbc56f21d71d07"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Paroquia-Sao-Joao-Batista-Catedral.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:23Z",
+    "original": "0bfc1c1f0ed2db8fea79d50bbd0f2263900bbd788fa6af2f818d8c751c2d5dce.jpg",
+    "bytes": 131289,
+    "width": 657,
+    "height": 856,
+    "asset": "assets/church/fcc0d3da75d427f02f5e2615.webp",
+    "sha256": "fcc0d3da75d427f02f5e2615f4da64d81c54b11a029adc7e8e05d0c2e5d14e75"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Paroquia-Sao-Jose.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:23Z",
+    "original": "07586e35bbeebbae38d8173b043828c5b069fd85e02dbb1979a012fa27ffc25c.jpg",
+    "bytes": 44052,
+    "width": 656,
+    "height": 693,
+    "asset": "assets/church/74c1badf22d55f431fd61672.webp",
+    "sha256": "74c1badf22d55f431fd61672d516bca1c085c44b59a3f8c856f19ff54f17b22f"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Paroquia-Sao-Sebastiao.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:23Z",
+    "original": "4084ad83c3d5e6b30f884229d6896580c8a7342f55767f47d39bef9079db9971.jpg",
+    "bytes": 147148,
+    "width": 1004,
+    "height": 672,
+    "asset": "assets/church/d62f1d69238d7e8c1b5f587a.webp",
+    "sha256": "d62f1d69238d7e8c1b5f587a4c76892ebbae3fa00c4eda7e3c24fcbf93d93136"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/Paroquia-dos-Santos-Martires-Sao-Sebastiao-Sao-Pantaleao-e-Santa-Luzia.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:24Z",
+    "original": "9406dbd9bac034d3d262ca989ab7e22e576302a8b9d06d6d8a865ae4df8273f7.jpg",
+    "bytes": 56083,
+    "width": 652,
+    "height": 648,
+    "asset": "assets/church/68921a2290700f3dd66f3970.webp",
+    "sha256": "68921a2290700f3dd66f39700a4f14ce0cfccde182f938a210d08b2a2405125d"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/S-P-pescador.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:24Z",
+    "original": "5e96367f5704248cd0d7ec3c7b66b3df099c872d7db31009295f741ce98f16e0.jpg",
+    "bytes": 42723,
+    "width": 818,
+    "height": 634,
+    "asset": "assets/church/6bfd95e052789a6c0c63cb53.webp",
+    "sha256": "6bfd95e052789a6c0c63cb537907465e20720cdf95dabe13db41ca97140a26f0"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/St-Rita-de-Cassia-St-Cruz-das-Palmeiras-1-1024x694.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:24Z",
+    "original": "a6083c9d147599f3ba709c011a085a4a0d9bf114e87642523253a091d2053daf.jpg",
+    "bytes": 95047,
+    "width": 1024,
+    "height": 694,
+    "asset": "assets/church/5ceff34e913e47196df8846b.webp",
+    "sha256": "5ceff34e913e47196df8846b15c8d54cc623b283067ff9efd37dc9331d3cad06"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/bispo_diocesano_4401.webp": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:00Z",
+    "original": "b9a26c856b276b842f5bcde80a60323ae636ef3e34846c1a2f1c444b7df03d82.webp",
+    "bytes": 119918,
+    "width": 1280,
+    "height": 1600,
+    "asset": "assets/church/d7650dd1da7f6ae83c865ae7.webp",
+    "sha256": "d7650dd1da7f6ae83c865ae7edb04beef5b936742b576c82dfec5cf7265c843e"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/caconde.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:24Z",
+    "original": "9982c44d09f6fc339dd57e9ef6783497ab65d1648ea74dc143e23b0d8d825898.jpg",
+    "bytes": 55534,
+    "width": 512,
+    "height": 738,
+    "asset": "assets/church/d5f8e06c03751f61ce37e026.webp",
+    "sha256": "d5f8e06c03751f61ce37e0260571340fbb527767b59b92fbd7aa8c1d8eba0c64"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/campestrinho.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:25Z",
+    "original": "4ec72c15b256e5c1b8e0a731f274ac1ad1915161cea9c3090c90b272bb64e187.jpg",
+    "bytes": 37895,
+    "width": 760,
+    "height": 673,
+    "asset": "assets/church/b9fa199cb568221f48da6504.webp",
+    "sha256": "b9fa199cb568221f48da6504c83d1c6b756f8059356d9039c18606b29ae948d5"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/comunidade.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:25Z",
+    "original": "8c98aa1ad8f9fa2852b27c4c3bf68578c087709ae454f491a52350e37b4923ea.jpg",
+    "bytes": 105210,
+    "width": 611,
+    "height": 372,
+    "asset": "assets/church/6c2ed674f3a12b0c6d543f23.webp",
+    "sha256": "6c2ed674f3a12b0c6d543f23eb4123748424860f06073250e51786929f4a3414"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/conceicao-aparecida.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:25Z",
+    "original": "03220170b3aca68739e48e8ff1855949d93079d2f5aa17a9428b4e4600c20444.jpg",
+    "bytes": 45859,
+    "width": 488,
+    "height": 327,
+    "asset": "assets/church/64ab279010761732c4490e00.webp",
+    "sha256": "64ab279010761732c4490e0042e1a40d24b7099fc56ccc3eb62f16090896298c"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/cristo-redentor.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:25Z",
+    "original": "fb34a16dbf5a9003c52bf029e333c00ca915cb5384c370204dd47d5e3676c1f9.jpg",
+    "bytes": 48695,
+    "width": 675,
+    "height": 748,
+    "asset": "assets/church/7c7dbd6ec7549260580fbf64.webp",
+    "sha256": "7c7dbd6ec7549260580fbf64be78f6eb34010a2cbd7d041d92e8a9dd194bb703"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/desterro-casa-branca.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:26Z",
+    "original": "26216ab33259e0dfa5503387ed261c973a12702aea01bbb4a596a026bb5e7fb4.jpg",
+    "bytes": 131933,
+    "width": 627,
+    "height": 510,
+    "asset": "assets/church/35b25a9ba18c4c56bd23192a.webp",
+    "sha256": "35b25a9ba18c4c56bd23192a192f5d996a62515de980634f3e54ba0f1b9deb20"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/divino-esp.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:26Z",
+    "original": "ea99738a5ddb5b21a6c2a51e5706a941feb099ac8ad56cfda6a4f5615db295c8.jpg",
+    "bytes": 97661,
+    "width": 663,
+    "height": 830,
+    "asset": "assets/church/217796cb5fca841ee3fa5ca8.webp",
+    "sha256": "217796cb5fca841ee3fa5ca87cd3647d59666a20d28e387d5df432e27bc5fdb8"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/imaculada-conceicao-sao-joao-da-boa-vista-1024x538.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:26Z",
+    "original": "a828abae9ff73d1c8e0aadf1ed861e4115a473097e4b8846ed43e2f3c9e30461.jpg",
+    "bytes": 53665,
+    "width": 1024,
+    "height": 538,
+    "asset": "assets/church/f7a4c3dde864548c21f4c95d.webp",
+    "sha256": "f7a4c3dde864548c21f4c95df45426cf682cd4073128abdaafbaf6d03b408a07"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/imaculada-conceicao.jpeg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:26Z",
+    "original": "6236a78503ca1a671008756bfaadcffcd0c697182008fe92b223062f2a8a6221.jpg",
+    "bytes": 142617,
+    "width": 715,
+    "height": 953,
+    "asset": "assets/church/f183013d0ba74e70baea15f2.webp",
+    "sha256": "f183013d0ba74e70baea15f29f34a79f19d6bca765d3298048daef796554602e"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/n-s-dores-casa-branca.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:27Z",
+    "original": "aede25c0fc16b1f1d23b2c3e6a17859cf70d7031a26864ced3409b8e5a7a343c.jpg",
+    "bytes": 103050,
+    "width": 680,
+    "height": 382,
+    "asset": "assets/church/d2ab400654263898aade827e.webp",
+    "sha256": "d2ab400654263898aade827e7bbe5b299576f44c0375ca95fad4e02567a928eb"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/nossa-senhora-aparecida.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:27Z",
+    "original": "17f7c992b89beaf4ce3a5fce04ddfe9f9d5b808f5332eb2e197dd78550c3d5b3.jpg",
+    "bytes": 46672,
+    "width": 393,
+    "height": 280,
+    "asset": "assets/church/3573b5c17924ea7f979f679b.webp",
+    "sha256": "3573b5c17924ea7f979f679bedd227de4c44644ab4cac0c4a45c447a1f0b485b"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/nossa-senhora-da-luz-1024x808.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:27Z",
+    "original": "dedc329e0b1d9234cb5d9b3c68901a3fae8395071da2ba52d8e5727dc9b2c831.jpg",
+    "bytes": 116336,
+    "width": 1024,
+    "height": 808,
+    "asset": "assets/church/da16fb049a417082be0e79a9.webp",
+    "sha256": "da16fb049a417082be0e79a951049da012e68ceba49bccc5b17ff467deeb0cbe"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/nossa-senhora-de-fatima.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:28Z",
+    "original": "2c8379fe6e05b47cb30f6263407baa416ef77509b634792982e3ef4a581f92a6.jpg",
+    "bytes": 68207,
+    "width": 561,
+    "height": 508,
+    "asset": "assets/church/9729f1291ed860075d95bbca.webp",
+    "sha256": "9729f1291ed860075d95bbcae6edef845997c6ba83a5f7fe5ee539cfadae9abd"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/nossa-senhora-do-rosario.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:28Z",
+    "original": "7ca1105361c3a0d8faabb6c99e44a6538644f5c74ba21f1f51f9d247af882733.jpg",
+    "bytes": 136722,
+    "width": 751,
+    "height": 590,
+    "asset": "assets/church/f2b9157394048c2036009200.webp",
+    "sha256": "f2b9157394048c20360092005cb1adec089cf483f6c9928a0611a598906fd8fd"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/paroquia-santo-antonio-1.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:28Z",
+    "original": "af2e9e47019e660ba68023ac94951ecb7ce07dacf4ae9978977a7814c920ef94.jpg",
+    "bytes": 37420,
+    "width": 687,
+    "height": 719,
+    "asset": "assets/church/9f0730afcd2b947881919d93.webp",
+    "sha256": "9f0730afcd2b947881919d938aa04aa11fa561f937a0787bf693981513ee85f6"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/paroquiasantaana.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:28Z",
+    "original": "3503f05f4c5956ae471ab58c2949413622d3cd0289878b32885485fb0b8d263a.jpg",
+    "bytes": 92339,
+    "width": 805,
+    "height": 688,
+    "asset": "assets/church/250bf9882f25d298a23a74f2.webp",
+    "sha256": "250bf9882f25d298a23a74f298e9be2d788daadb19a5494b14666e37fbd69d7a"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/rosario-pompeia.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:28Z",
+    "original": "abab0dad42e90170291c20196f2fb58d3c8f787caad6faa853823a300e48cfa6.jpg",
+    "bytes": 34751,
+    "width": 651,
+    "height": 365,
+    "asset": "assets/church/edbd68357179470e4fdfd6bd.webp",
+    "sha256": "edbd68357179470e4fdfd6bdc55aa43659dae9ce36947afca43e007394ed3bd3"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/sagrada-familia-mococa.jpeg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:29Z",
+    "original": "d828f8cf0b9a11a0df9424974e730e2641569b33daf6b537f4feb46be3afed79.jpg",
+    "bytes": 22780,
+    "width": 500,
+    "height": 384,
+    "asset": "assets/church/0f594a74cda091d5e9b091c9.webp",
+    "sha256": "0f594a74cda091d5e9b091c948c35dea5ae7c2043a3707fb2d3233dabfb96694"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/santa-luzia.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:29Z",
+    "original": "a82546e6c745217ad49d2d73792780f35f79ecebdd3ef8e026718f12a6881f9c.jpg",
+    "bytes": 155922,
+    "width": 927,
+    "height": 758,
+    "asset": "assets/church/6129bd73aba296ac83593992.webp",
+    "sha256": "6129bd73aba296ac835939929e199efbe7f8d29629a02cb6ab4ab0a6175a567e"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/santa-teresa-davila.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:29Z",
+    "original": "92447e15e688a45ee94d9f1beee386fb0cc0e57bb1bd5c1b8419f82243a5a82c.jpg",
+    "bytes": 81289,
+    "width": 887,
+    "height": 591,
+    "asset": "assets/church/af5cc477474520148682fad3.webp",
+    "sha256": "af5cc477474520148682fad3d812c7b4e2aeea2b4f519d39759ffabf3e1a9dba"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/santo-andre.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:29Z",
+    "original": "8d0fc8f6320519ed3c55d18397e671a7a27ed211b10fe645721ac3438c3138a8.jpg",
+    "bytes": 46636,
+    "width": 860,
+    "height": 826,
+    "asset": "assets/church/cfa68720c16b22b9bfc10134.webp",
+    "sha256": "cfa68720c16b22b9bfc10134b3bdab10037654627917bd66d3e6e551e9825791"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/santo-antonio-1.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:30Z",
+    "original": "9201b09c328ddd34b767f5fd4a7b4c4a1c5f451d5bdee75e2b6f3cb0e7cd24c2.jpg",
+    "bytes": 34893,
+    "width": 577,
+    "height": 418,
+    "asset": "assets/church/7443bd33cec010d86e0f3908.webp",
+    "sha256": "7443bd33cec010d86e0f39088ee9cdff28e6b44bfe3e83230a1a61b073d8972a"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/santo-antonio.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:30Z",
+    "original": "4a7775ce9c70cdb5bc12e19bade45bd38f398dbf59b7337207b1f941b89fe6e2.jpg",
+    "bytes": 141705,
+    "width": 910,
+    "height": 696,
+    "asset": "assets/church/d99c75fab43074923bf56b4d.webp",
+    "sha256": "d99c75fab43074923bf56b4d075081c527c3510fca37db51e76b2a33ad57be4f"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/santo-expedito-1024x629.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:30Z",
+    "original": "047075a43ad49a247d276bc75b49017085985af5ee65857e18cb9da9f6ee7829.jpg",
+    "bytes": 61944,
+    "width": 1024,
+    "height": 629,
+    "asset": "assets/church/0d6c17a118529ffe439232e6.webp",
+    "sha256": "0d6c17a118529ffe439232e694a518ec8728e68d4882ea202bdf715df3851c5d"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/sao-cristovao-1024x621.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:31Z",
+    "original": "e1afc725dbb29ff26ab7cda413e52de94d6f36c3705e14681fbd2f7cb2bb8f12.jpg",
+    "bytes": 87744,
+    "width": 1024,
+    "height": 621,
+    "asset": "assets/church/32ce076891001b67b21e0be5.webp",
+    "sha256": "32ce076891001b67b21e0be5a1e098635db5f45e6a987edb7b92cc806ab14516"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/sao-francisco-1024x558.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:31Z",
+    "original": "593dde12a6537326fc750d74b0478e1cec8bc45a02b73d0c325a7c3e672d8d83.jpg",
+    "bytes": 96450,
+    "width": 1024,
+    "height": 558,
+    "asset": "assets/church/45a6a153d279b44959d01772.webp",
+    "sha256": "45a6a153d279b44959d0177294f09d0926a306e18e1aa520646ae63f317a0916"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/sao-joao-batista-casa-branca.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:32Z",
+    "original": "838cc698a8fa222ae59efbda6438349c8058fb193a21f2bbfa54201698b6aef4.jpg",
+    "bytes": 107180,
+    "width": 1001,
+    "height": 593,
+    "asset": "assets/church/9e6d510d4b969da1905ba1c4.webp",
+    "sha256": "9e6d510d4b969da1905ba1c4fa7f4de9234793950aea6d34c6dd4043ca659adc"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/sao-joaquim.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:31Z",
+    "original": "99173b134942619439d1e20e0c492a122a0804f4c54ae5bc65f307da50919b6f.jpg",
+    "bytes": 34459,
+    "width": 666,
+    "height": 531,
+    "asset": "assets/church/6c7733ed04e68ee9cd903571.webp",
+    "sha256": "6c7733ed04e68ee9cd90357126d22a3331c2a934b342a01b3cf27d0110dafd6e"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/sao-jose.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:32Z",
+    "original": "596dd2c0a1d425726f8c142097cbd780c538520e14fa419c97bda0adb3a5fa1e.jpg",
+    "bytes": 55489,
+    "width": 656,
+    "height": 414,
+    "asset": "assets/church/46eb714a4c07e48c5e3fec7a.webp",
+    "sha256": "46eb714a4c07e48c5e3fec7af9f372c288b21935dbf8f541793c7687132ca31a"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/sao-judas-tadeu-1024x551.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:32Z",
+    "original": "e9fe9c180cfe734d894456d2790025d4fcd3ac81a8f32f53865088e139aa8e59.jpg",
+    "bytes": 76435,
+    "width": 1024,
+    "height": 551,
+    "asset": "assets/church/2f95434a868d2ebef209e849.webp",
+    "sha256": "2f95434a868d2ebef209e849035d035842427bb7fddf0b0e27cc5ddecce86a47"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/sao-pedro-apostolo-casa-branca.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:33Z",
+    "original": "bdf76331f35ec268faedf0ce4afca88f5424ae337bb39cd783969cc31643d173.jpg",
+    "bytes": 93718,
+    "width": 960,
+    "height": 685,
+    "asset": "assets/church/7b5430e6be982af10f822e1b.webp",
+    "sha256": "7b5430e6be982af10f822e1b5e4f333fde2febb07df0daa701a83f923d97867c"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/sao-sebastiao.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:33Z",
+    "original": "4cc90a05a22d7d28c007216304f801a8573b4a7e0f4fa506cb9f2caf10338100.jpg",
+    "bytes": 76490,
+    "width": 740,
+    "height": 838,
+    "asset": "assets/church/6be481177b17ddb8fe91e1bf.webp",
+    "sha256": "6be481177b17ddb8fe91e1bf580e4ac0de36bc632645a532a33b5b02b90f32d6"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/st-ant.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:33Z",
+    "original": "8a89eb13084d94cbd7740a184e7bc5f83f9c771e19f7d8abf039db823474ac5d.jpg",
+    "bytes": 55932,
+    "width": 667,
+    "height": 735,
+    "asset": "assets/church/ebcee1f27e9dd76f4101dd99.webp",
+    "sha256": "ebcee1f27e9dd76f4101dd9960329c93d4df1da497cc56c9a03510b03e3abe40"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/st-cruz-st-cruz-das-palmeiras-1024x546.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:33Z",
+    "original": "912ac70a1bca934cc82845b5fe78d694d4f9c03c82b52670d4b800eb350ff39f.jpg",
+    "bytes": 129577,
+    "width": 1024,
+    "height": 546,
+    "asset": "assets/church/28844094f1fee3731a391f87.webp",
+    "sha256": "28844094f1fee3731a391f8786e63db46de0027ef6be1f853ebbf4a8221a4baf"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/st-expedito-sao-sao-joao-1024x453.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:34Z",
+    "original": "2d52fee3f2adbd77143f21b7f628a9255d1caaa0721e770d6f3652e29d5933ed.jpg",
+    "bytes": 80982,
+    "width": 1024,
+    "height": 453,
+    "asset": "assets/church/a33f7daac027cfc2ed37e77a.webp",
+    "sha256": "a33f7daac027cfc2ed37e77a3fb745b80be6e34465a08b65ccc42584276511c5"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/07/tapiratiba.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:34Z",
+    "original": "28e8ea59362f1199966619b9a99df3b60436f252766a06897b5aaa06b8a0c485.jpg",
+    "bytes": 51661,
+    "width": 372,
+    "height": 573,
+    "asset": "assets/church/6b44586ae60df3ca6afaa4ce.webp",
+    "sha256": "6b44586ae60df3ca6afaa4cec82dbdd55ee174cf0bf5bc2bdfd2258b3dd2bcca"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/731068118_18366649393237778_1940941716200837472_n-819x1024.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:34Z",
+    "original": "1d642a820b2e54ddb82bace31115fec4da050261871b596ce971e48b387b82b9.jpg",
+    "bytes": 209897,
+    "width": 819,
+    "height": 1024,
+    "asset": "assets/church/e8b0a20713c38db7a4bfe82f.webp",
+    "sha256": "e8b0a20713c38db7a4bfe82fcd0ad733a04f6bf7bedf28df3c67da80d0f98daf"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Capturar-1-1024x576.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:34Z",
+    "original": "77e0d58da90fa075f141528818ca41ec67806ca4e75f31bda98db88b9c908981.jpg",
+    "bytes": 96521,
+    "width": 1024,
+    "height": 576,
+    "asset": "assets/church/67785171578fc8ad52d0bbf4.webp",
+    "sha256": "67785171578fc8ad52d0bbf4e676d89948a60e77acbb0dbcc002665ac6105f17"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Capturar-1024x576.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:35Z",
+    "original": "3902d0a8c427d39bc0113c40ff88e7a72619b77826e71736651295f37dbf4ae3.jpg",
+    "bytes": 131485,
+    "width": 1024,
+    "height": 576,
+    "asset": "assets/church/00e7121723141512d3734845.webp",
+    "sha256": "00e7121723141512d3734845a8366bfc23f500bb54bd93b4ef2a7bde3162937a"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Igreja_da_Matriz_em_Mococa-1024x766.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:35Z",
+    "original": "ad1c0656ebfaadf37bae8a38b716699c99ad68f69bd5d61eb9a36ec837d34f4b.jpg",
+    "bytes": 158914,
+    "width": 1024,
+    "height": 766,
+    "asset": "assets/church/dfc37d68b7237a6ed3529f43.webp",
+    "sha256": "dfc37d68b7237a6ed3529f4321de004f6a53800ac41505bbd600991292c16acb"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Imagem-21-08-2026-as-23.37-1024x576.jpeg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:35Z",
+    "original": "fa8abfc3cf45dfbacd3c901253ef3aea276fd41906d5f78a2521b32cd482cf97.jpg",
+    "bytes": 53980,
+    "width": 1024,
+    "height": 576,
+    "asset": "assets/church/9f578b00b7996e5b9f96eac9.webp",
+    "sha256": "9f578b00b7996e5b9f96eac91f2e6f2ab3369d369d991a259e7e001c0694916a"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Imagem-21-08-2026-as-23.58-1024x576.jpeg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:36Z",
+    "original": "a2702e857fb5ba0f7b37442aac9738c1813aa1157e997ed4e4f01ab4e3cd78cd.jpg",
+    "bytes": 97744,
+    "width": 1024,
+    "height": 576,
+    "asset": "assets/church/569fe6155ae56c1b74a984f5.webp",
+    "sha256": "569fe6155ae56c1b74a984f59e5246a1fe4aaf62e4a6a6e64e58735eb23e043c"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Imagem-22-08-2026-as-00.01-1024x576.jpeg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:36Z",
+    "original": "10301aedd291812cb67bbb4855ecea1970db43457c27d493069b705279f86612.jpg",
+    "bytes": 125862,
+    "width": 1024,
+    "height": 576,
+    "asset": "assets/church/5a0127c9ad7ee92980af1aae.webp",
+    "sha256": "5a0127c9ad7ee92980af1aaeca38e4f6087df1b6ac78b677d9a2086e63eda7bb"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Imagem-22-08-2026-as-00.03-1024x576.jpeg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:36Z",
+    "original": "c969d4aab188390c2804c553ed648c63511d716820815bb8455faa935a827e43.jpg",
+    "bytes": 127857,
+    "width": 1024,
+    "height": 576,
+    "asset": "assets/church/5ee4454f7549c2f1f3a2a957.webp",
+    "sha256": "5ee4454f7549c2f1f3a2a957f6adebe0c30504b1decd2361602649d7450a4a08"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Imagem-22-08-2026-as-00.06-1024x576.jpeg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:36Z",
+    "original": "5122c94ec4cb45ef160b4e06cfcbdd35d8a6e53fe9601ca9316d2975af5ce36e.jpg",
+    "bytes": 76609,
+    "width": 1024,
+    "height": 576,
+    "asset": "assets/church/39e2e945a3e9973eec2b52a2.webp",
+    "sha256": "39e2e945a3e9973eec2b52a2203a331b72784979bf1f40fbfbee64e06a73418d"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Imagem-23-08-2026-as-14.17-1024x576.jpeg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:37Z",
+    "original": "7e764c6270d5016cfcd91eac011f67491654cf70aa85eea6196d02807e5f90bc.jpg",
+    "bytes": 64900,
+    "width": 1024,
+    "height": 576,
+    "asset": "assets/church/8d4e1a00c6551e5a9fda72b1.webp",
+    "sha256": "8d4e1a00c6551e5a9fda72b161a8d820ae12ea02b0bba254b430c0ea30b6e9f9"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Imagem-23-08-2026-as-14.31-1024x576.jpeg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:37Z",
+    "original": "7272e16adbeabfcedcd2d14cc858da87626b11df8bb13393958c5590976a3bd7.jpg",
+    "bytes": 97198,
+    "width": 1024,
+    "height": 576,
+    "asset": "assets/church/72d927422ecaaf1684a195d1.webp",
+    "sha256": "72d927422ecaaf1684a195d185483e926835ed9e092c8bcb8284debbec123a65"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Imagem-23-08-2026-as-14.37-1024x576.jpeg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:37Z",
+    "original": "44a8ec1fc95965ebdf08634b687a5843640251b2784d66732631d4b73e5c6a35.jpg",
+    "bytes": 66628,
+    "width": 1024,
+    "height": 576,
+    "asset": "assets/church/2eeafdd84e1c0e214b38c1cd.webp",
+    "sha256": "2eeafdd84e1c0e214b38c1cd9c97fadc9947616071e472a7537d36bf1eeced0c"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Imagem-23-08-2026-as-14.42-1024x576.jpeg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:37Z",
+    "original": "3b4330076d66fe97cdeff53b32f764e6ac42310a0d1d92a66bb637844c357c87.jpg",
+    "bytes": 93213,
+    "width": 1024,
+    "height": 576,
+    "asset": "assets/church/2cd79b8b0be17daa182a265c.webp",
+    "sha256": "2cd79b8b0be17daa182a265cf0b87a2d1fb8f4290ca5cd6c7facdec08981e69d"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/Imagem-23-08-2026-as-14.46-1024x576.jpeg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:38Z",
+    "original": "4bdd54ce6a14d2f7160c9a6f998041daa412719f27670864af2507b786b54d39.jpg",
+    "bytes": 89466,
+    "width": 1024,
+    "height": 576,
+    "asset": "assets/church/8e75ef279930250ccb5e6a48.webp",
+    "sha256": "8e75ef279930250ccb5e6a48c358797038cca933aed480cc8f505a2a09cbb1a9"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/nossa-senhora-das-gracas.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:38Z",
+    "original": "5e0dda7a1a8140639e97175269c19b63717dfa0d3ad4747dfa0523b95fe70a30.jpg",
+    "bytes": 60223,
+    "width": 805,
+    "height": 480,
+    "asset": "assets/church/3c8c3bf144085077585b06c2.webp",
+    "sha256": "3c8c3bf144085077585b06c2513c96d5673d0af44263e6d399468ca9b42833da"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/paroquia-sao-benedito.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:39Z",
+    "original": "c41fabf623473fa5432291fe0b6751eff205cfde1901a924ddab3db9b65cbbc7.jpg",
+    "bytes": 90402,
+    "width": 968,
+    "height": 681,
+    "asset": "assets/church/831aef61a1af5a789dc19d85.webp",
+    "sha256": "831aef61a1af5a789dc19d854f574cfbf238475f698ad07ce05b063ff3ad633c"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/rosario-sao-joao-707x1024.jpeg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:39Z",
+    "original": "ae598aa2dd2f28ac0e8da952ea2e570d83bdc7bc1588af8cf32206c1ca5bf34f.jpg",
+    "bytes": 95712,
+    "width": 707,
+    "height": 1024,
+    "asset": "assets/church/8ef6136e93d5f14bbb4d33f9.webp",
+    "sha256": "8ef6136e93d5f14bbb4d33f9511d5439b24b262876459dd7ac9ec4b8d72a6017"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/s-benedito-1024x576.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:39Z",
+    "original": "910ff09e585b8c5b57cd964c7f62c91b6d5268217524756b7c8c4038311ca22c.jpg",
+    "bytes": 199695,
+    "width": 1024,
+    "height": 576,
+    "asset": "assets/church/3844eefb32c12420c4c52d26.webp",
+    "sha256": "3844eefb32c12420c4c52d264372bcc2288cf26b5d426243510cb96cf8f1566a"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/santa-terezinha.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:40Z",
+    "original": "29897dab6a77ffe8707505f34eb7402c912f8ddedc1cb7f253ac29d21a2c3d8c.jpg",
+    "bytes": 74246,
+    "width": 703,
+    "height": 568,
+    "asset": "assets/church/c6f568d494db85d920f844ef.webp",
+    "sha256": "c6f568d494db85d920f844efe910902f051abca489af97ea23b27ee68bae4552"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/senhor-bom-jesus.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:40Z",
+    "original": "f7b4baefa2509cdd5e2afa470a5918a34c8661e6c4d0b72fcb38b3c14d52e799.jpg",
+    "bytes": 138611,
+    "width": 920,
+    "height": 825,
+    "asset": "assets/church/1740e3a5d8c49f89fcef5b32.webp",
+    "sha256": "1740e3a5d8c49f89fcef5b323b580e846fd52656659e34e0e99528c23d01380c"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/08/st-edwiges-mogi-gaucu-1024x576.jpeg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:40Z",
+    "original": "b7d86dcf92f159a9f2b128fb25cac79f695aaeaf33fc1c278321dbca0c13c4be.jpg",
+    "bytes": 107089,
+    "width": 1024,
+    "height": 576,
+    "asset": "assets/church/4c31da1941f12a6d0bf6ba1e.webp",
+    "sha256": "4c31da1941f12a6d0bf6ba1eadc19c9ae1c842d5e1d839c3050fe6fcb42297c5"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/09/2fe2bebe-1ae6-45c3-8e1b-6109c7c4d147-820x1024.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:40Z",
+    "original": "c79e3264039da7725ad509460a95d1189d930b2576ddc36ee48a0fc3be0a03a7.jpg",
+    "bytes": 103352,
+    "width": 820,
+    "height": 1024,
+    "asset": "assets/church/55c9581984f8fdf00c58a8a6.webp",
+    "sha256": "55c9581984f8fdf00c58a8a6aa4385a832c161067caf5d51f652948a2e94e0be"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/09/5a53c76e-8813-4a99-9029-87cb0de3a4fd-683x1024.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:41Z",
+    "original": "91b739943256c16b22ef2f73bfe359a54a9414bbedad3f896ba7afacf480b59f.jpg",
+    "bytes": 54703,
+    "width": 683,
+    "height": 1024,
+    "asset": "assets/church/4be8da126133377483eeb8ea.webp",
+    "sha256": "4be8da126133377483eeb8ea694b12841e3f99350fee644d6db8485907ddf3bd"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/09/sao-jose-1024x576.jpg": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:41Z",
+    "original": "844dff96452e0a7661c9740a6e60dcab04f210193f95245d3eaa6d6ab546ba5a.jpg",
+    "bytes": 142707,
+    "width": 1024,
+    "height": 576,
+    "asset": "assets/church/6892313f02f755fd881c5106.webp",
+    "sha256": "6892313f02f755fd881c510660e3c166b4f06d5f6135afb1e54a2530c772cb5b"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/10/senhor-bom-jesus-aguai-768x1024.webp": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:41Z",
+    "original": "bd55c6aea8023487c960b79517ec2b56089e48033d960ae6d7b6a05855e6a21c.webp",
+    "bytes": 68110,
+    "width": 768,
+    "height": 1024,
+    "asset": "assets/church/e76838a09564c0b2b24c233c.webp",
+    "sha256": "e76838a09564c0b2b24c233ce3bc35faad6f2dccae2eb5d4d9b0da87f03986d9"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/11/sao-benedito-aguai.png": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:42Z",
+    "original": "5843ca8e9107dc41ddff2eb7a186eab163ef89bfff1e11394938001ed84dcd77.png",
+    "bytes": 725853,
+    "width": 696,
+    "height": 696,
+    "asset": "assets/church/0e3fe9d2dc668bff49d7e010.webp",
+    "sha256": "0e3fe9d2dc668bff49d7e010c37deb7c8429f3761a47f5cb9489ce97287ef2b8"
+  },
+  "https://diocesesaojoao.org.br/wp-content/uploads/2026/11/st-cruz-aguai.png": {
+    "type": "parish",
+    "retrieved": "2026-12-26T01:07:42Z",
+    "original": "c90741a1291bd21424fd0358af9e428775b73ef1236fbf269bbdd73bf6730c0d.png",
+    "bytes": 768049,
+    "width": 786,
+    "height": 629,
+    "asset": "assets/church/319051675abcc6779f663678.webp",
+    "sha256": "319051675abcc6779f663678e065a7bfbd999ec1649d59a0701709594ff5616c"
+  },
+  "https://files.ecatholic.com/5644/pictures-people-thumb/2026/10/Dignified%20Clergy%20Portrait%20in%20Grayscale%201.png?t=1792523344000": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:00Z",
+    "original": "6aab9f053ab71b812d56dc64e526f895b4fef6e3042912716c1cc4ed202a2c8f.png",
+    "bytes": 69098,
+    "width": 262,
+    "height": 262,
+    "asset": "assets/church/45f7b80491699e79c79d846e.webp",
+    "sha256": "45f7b80491699e79c79d846e6d7cda4a19b3df999ec748de2e876fbef2c64f11"
+  },
+  "https://files.ecatholic.com/5644/pictures-people-thumb/2026/10/Martin%201.png?t=1792523388000": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:00Z",
+    "original": "eac538bb4eb39e39550b163bc3879b43a599a7b13da5c9c30d727d03a3bc2560.png",
+    "bytes": 68695,
+    "width": 262,
+    "height": 262,
+    "asset": "assets/church/97956fd600ffaba518bc6ca2.webp",
+    "sha256": "97956fd600ffaba518bc6ca26ea0f5cb1fb99ccb0910f52055dc6779afdf6455"
+  },
+  "https://files.ecatholic.com/5644/pictures/2024/7/fr%20carlos-2.jpeg?t=1719948868000": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:00Z",
+    "original": "8320942099cca744bc66170fa36cdde17f12890884639150b10fbb4bfab5bda6.jpg",
+    "bytes": 16185,
+    "width": 399,
+    "height": 400,
+    "asset": "assets/church/00209d22b08f57f788397295.webp",
+    "sha256": "00209d22b08f57f788397295b58e11d26a57265ee2ae30303f2810e13b03d55a"
+  },
+  "https://files.ecatholic.com/5644/pictures/2024/7/fr%20david-3.jpeg?t=1719949972000": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:01Z",
+    "original": "dc80928b22e0c34b80973a6ec691ca903190bcff5ee2af9f2d02f0159fcc6e85.jpg",
+    "bytes": 7905,
+    "width": 225,
+    "height": 300,
+    "asset": "assets/church/e104ac43373026b5f373938f.webp",
+    "sha256": "e104ac43373026b5f373938f94d43967ae51f968620e6b55ed3e33a01ae0cf38"
+  },
+  "https://files.ecatholic.com/5644/pictures/2026/10/Dcn.%20Bob%20Hauert%201.png?t=1792523410000": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:01Z",
+    "original": "d910313236fd0306962f337ce2ebc014f12a52e678a6a8fa89ce2c9f36dc4456.png",
+    "bytes": 137262,
+    "width": 381,
+    "height": 383,
+    "asset": "assets/church/f93f4f446a9aeec780ae6c02.webp",
+    "sha256": "f93f4f446a9aeec780ae6c02e4bc7b892372574312c2d8195f641c97106c54c1"
+  },
+  "https://files.ecatholic.com/5644/pictures/2026/10/E.%20Wilkinson%201.png?t=1792523374000": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:01Z",
+    "original": "6cb107f73835173831ce1db7a4bc85e2564856afdc218667991e6b7f40d4a7cd.png",
+    "bytes": 147902,
+    "width": 398,
+    "height": 400,
+    "asset": "assets/church/8094aabfcd04c1f1d8a933c0.webp",
+    "sha256": "8094aabfcd04c1f1d8a933c090b2a8e40e29ccf04796ae2eb111b270f8479fdb"
+  },
+  "https://melkite.org/wp-content/uploads/2022/08/fr-francois-beyrouti.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:01Z",
+    "original": "84fe826be566b597d5a5babf9329619afed60b0c90ddcdbe40754a8eef781fd9.jpg",
+    "bytes": 63505,
+    "width": 439,
+    "height": 339,
+    "asset": "assets/church/0b7f93eb788fca99adc9596f.webp",
+    "sha256": "0b7f93eb788fca99adc9596f91f250f1b0cc60d393809317de8653377bc4c7d8"
+  },
+  "https://melkite.org/wp-content/uploads/2023/04/Archbishop-Joseph-Absi-e1682506874668.jpeg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:01Z",
+    "original": "99700c46c7fe520d0d08a9e3a21e988b7a0b776891e07b4c531903a4a4b71386.jpg",
+    "bytes": 21797,
+    "width": 437,
+    "height": 316,
+    "asset": "assets/church/53de0dabc339d4c420d00d02.webp",
+    "sha256": "53de0dabc339d4c420d00d02291ce306b025766a33fcfdc09b66d93d8e4f3f7a"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_abril-y-castello_s/_jcr_content/parsys/textimage/image.img.jpg/1782376619006.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:01Z",
+    "original": "ff7c7aeadc58f26796966ee97c2d82cf2b5f507b83fb84b4db990ec4cbdf5941.jpg",
+    "bytes": 17067,
+    "width": 208,
+    "height": 312,
+    "asset": "assets/church/7ee5c0c5339c96db8340e403.webp",
+    "sha256": "7ee5c0c5339c96db8340e403c014d359b4f164f8e1a3cff43732b732b7749bd3"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_acerbi_a/_jcr_content/parsys/textimage/image.img.jpg/1739976228065.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:01Z",
+    "original": "29d971e9b476b04818b2a8b83033435784efe7e85fdf878504fc77c7af385e2a.jpg",
+    "bytes": 63051,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/4e1f34a6155bf7b4178bca91.webp",
+    "sha256": "4e1f34a6155bf7b4178bca91307ca61b9c4241681dce2a774d5b4416dc17e271"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_advincula_jf/_jcr_content/parsys/textimage/image.img.jpg/1783320552327.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:02Z",
+    "original": "b833a79cf27ac235bfc15b3dd07563732864ac29a908e58d4dbd5b373920a2a5.jpg",
+    "bytes": 59439,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/ee6c67b07e9d6978adf2397c.webp",
+    "sha256": "ee6c67b07e9d6978adf2397cb8d424d46bbf102ca516829d1ca0e2c8c00c29a1"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_aguiar-alves_am/_jcr_content/parsys/textimage/image.img.jpg/1789288548763.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:02Z",
+    "original": "74263e0f05f3f0825fe656446f01f10ffba91f88830fc7b1a01edc94b0273e18.jpg",
+    "bytes": 50933,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/8b8ea9bf62c2800765fe423c.webp",
+    "sha256": "8b8ea9bf62c2800765fe423c6afc5b2c22d8ef1b97e5f1c396aa494001f28871"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_aguiar-retes_c/_jcr_content/parsys/textimage/image.img.jpg/1748335659748.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:02Z",
+    "original": "c7ad8d5d7c5a9ff6dd8f53aaa1c363f6623e468d88f684174764e735c8ef5024.jpg",
+    "bytes": 40075,
+    "width": 216,
+    "height": 290,
+    "asset": "assets/church/4257be5405b70da7d09e719d.webp",
+    "sha256": "4257be5405b70da7d09e719d4eededd8dd7a0995e51d284d80ef660684ed24b7"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_alencherry_g/_jcr_content/parsys/textimage/image.img.jpg/1713528584710.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:02Z",
+    "original": "526c92756bfb466dfd03d4fe0ef1f811e39463110ad06c0918041d9069ab3ef3.jpg",
+    "bytes": 20778,
+    "width": 208,
+    "height": 312,
+    "asset": "assets/church/265c58f7391eb3941a2cae45.webp",
+    "sha256": "265c58f7391eb3941a2cae4550b7c4cde22dda44d53710944bb97d5b37bccc64"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_ambongo/_jcr_content/parsys/textimage/image.img.jpg/1784103307684.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:02Z",
+    "original": "53226bfba99951ee8f86053d61eb60f0d34606a35f4c9031ed7e547d03203c08.jpg",
+    "bytes": 43818,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/4f5a1a826aee2afcf964339f.webp",
+    "sha256": "4f5a1a826aee2afcf964339f574b1630b5a2c36d57a9d2de1d5cd9b8f6e7d660"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_antonelli_e/_jcr_content/parsys/textimage/image.img.jpg/1646913134505.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:02Z",
+    "original": "263d3e2bf8d66060f7ef5668c1618ca2bde0279ffdf18e3e3cf9889201c59870.jpg",
+    "bytes": 22711,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/e0f94ec9074ce75b2fdadf3c.webp",
+    "sha256": "e0f94ec9074ce75b2fdadf3caa131732808bde8a68dd811dca47b9faa5e1f1e5"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_aosbraco_c/_jcr_content/parsys/textimage/image.img.jpg/1783928940173.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:03Z",
+    "original": "f910bf797a72444cc562a65a1a42491e2ef6a4809cdd053e929636bccbc46140.jpg",
+    "bytes": 56088,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/f669700e5ce88d7080c92815.webp",
+    "sha256": "f669700e5ce88d7080c9281554117d7772525a9d15f1f8fff338af83b4aca0b2"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_arborelius_a/_jcr_content/parsys/textimage/image.img.jpg/1784102202852.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:03Z",
+    "original": "c9b8054ba4a87b768e657674c891335fd982ba7b6985adb06231771d3bdbe439.jpg",
+    "bytes": 50841,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/a3cc6bf14b909fb73be7effb.webp",
+    "sha256": "a3cc6bf14b909fb73be7effb0ae564c75fbf802c3652e3aa6d3a3449a5077839"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_arinze_f/_jcr_content/parsys/textimage/image.img.jpg/1424272958084.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:03Z",
+    "original": "59b9bc7122e1d11fd063e7279e16ee444516f321b99342f241025ca8004a8018.jpg",
+    "bytes": 23383,
+    "width": 232,
+    "height": 350,
+    "asset": "assets/church/20a1a788d5e7ba856ac35df1.webp",
+    "sha256": "20a1a788d5e7ba856ac35df17b1508cfeb7bd3677ab5a2c6684e0aaa4be340e3"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_arizmendiesquivel_f/_jcr_content/parsys/textimage/image.img.jpg/1606753169053.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:03Z",
+    "original": "ad4872bd63c215a0948a943fca8422ccb4e458e098cd73386d95b80583322133.jpg",
+    "bytes": 52777,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/3ec9b1d2369232a0c5f882fd.webp",
+    "sha256": "3ec9b1d2369232a0c5f882fd55e254a281b3a461bbd3a499462edbd8235cc109"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_assis-damasceno_r/_jcr_content/parsys/textimage/image.img.jpg/1531394773364.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:03Z",
+    "original": "14196311a4768b11853035dd92199e7f534009a7546227623d281dce180b25ad.jpg",
+    "bytes": 21080,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/a5ea0ca9abbd15a74698aafa.webp",
+    "sha256": "a5ea0ca9abbd15a74698aafad34b58701eff49ecc0b00fa8f1e956301287282c"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_aveline_jm/_jcr_content/parsys/textimage/image.img.jpg/1784102291951.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:03Z",
+    "original": "3f5b3fdff555c95f2c67d1a0b8abfc5f0085454e8bc281eaf29c62d4cb377847.jpg",
+    "bytes": 49214,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/ded2d2246714f9b154e5240a.webp",
+    "sha256": "ded2d2246714f9b154e5240aeb94abb05ec80a7345509b5363151ae45fd0c4c3"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_aviz-braz-de_j/_jcr_content/parsys/textimage/image.img.jpg/1784101951151.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:04Z",
+    "original": "8d8d89d41ac5c0cebaeef125071ded37cc5873353b249ddf3d4670ec6d206e38.jpg",
+    "bytes": 45029,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/99db3863a883023061584e09.webp",
+    "sha256": "99db3863a883023061584e093ba72c2cdd4cad3ab899a8c3f9dc202129f3a7a4"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_backis_aj/_jcr_content/parsys/textimage/image.img.jpg/1531398374167.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:04Z",
+    "original": "aa8730d1e33bd32ff0bdedf851076b96c2a5135c1614fcf375be14bc7fba57c9.jpg",
+    "bytes": 19144,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/35e864907cac3cc163389611.webp",
+    "sha256": "35e864907cac3cc1633896113476e4e9fc8115a649560ceb697aaee22dab79ca"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_baggio_f/_jcr_content/parsys/textimage/image.img.jpg/1784103651269.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:04Z",
+    "original": "b9cae89ee800410cbcb7c54cdbec8f764dbfedf796a15ca43221c5d54d181e79.jpg",
+    "bytes": 48304,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/699ceb54e202547fa92195e9.webp",
+    "sha256": "699ceb54e202547fa92195e92ce944e38fb15627db793fe2338f3cfa71d952ba"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_bagnasco_a/_jcr_content/parsys/textimage/image.img.jpg/1713531740334.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:04Z",
+    "original": "4ba3ae8563af8d2b8cfffa83eb65931fceea044e869d51ca405796cbed8c0a32.jpg",
+    "bytes": 14058,
+    "width": 235,
+    "height": 350,
+    "asset": "assets/church/f3d408b626a3ebe957946dbd.webp",
+    "sha256": "f3d408b626a3ebe957946dbd31c5fa203d316e009ffc98ab09edeac2e565dec7"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_baldisseri_l/_jcr_content/parsys/textimage/image.img.jpg/1719997294799.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:04Z",
+    "original": "b0446002755d290895bb17eda806aacfa153c9f8581689129854fc393f3193ad.jpg",
+    "bytes": 13508,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/6b13fe50af1669a7a8cd9f92.webp",
+    "sha256": "6b13fe50af1669a7a8cd9f92f2dcbcf9638f988cfa2e478142924aeed2b015ee"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_barbarin_p/_jcr_content/parsys/textimage/image.img.jpg/1783324527500.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:04Z",
+    "original": "65ba88d45fab054d58e80af347410d02660bf45930c5bbb74ecdc4202fe5215b.jpg",
+    "bytes": 17712,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/c08cb25126ef9b00fbd1db55.webp",
+    "sha256": "c08cb25126ef9b00fbd1db55442a0eb760c9ae3c2c7e9b6eef226a105401f877"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_barreto_p/_jcr_content/parsys/textimage/image.img.jpg/1783929066025.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:04Z",
+    "original": "818c71196dc6994f72fb562e846ba087a92323c49bd07a1e28199eb7fcf8cf30.jpg",
+    "bytes": 45158,
+    "width": 200,
+    "height": 299,
+    "asset": "assets/church/e509ee90d48105c7ed4b183a.webp",
+    "sha256": "e509ee90d48105c7ed4b183aab8a8c1d774b97bcc5cd674bc26e7ef3e01875ca"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_baselios_c/_jcr_content/parsys/textimage/image.img.jpg/1783326331100.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:04Z",
+    "original": "770c974ab14a408d1b3db00ebdd3b3bacbd2a3a6eca37c7c2644184a76a1ee67.jpg",
+    "bytes": 21185,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/1ac1f48eb21a2941b43528f4.webp",
+    "sha256": "1ac1f48eb21a2941b43528f49a7a07f496df9735c2ab72a650395bc8d35ccca3"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_bassetti_g/_jcr_content/parsys/textimage/image.img.jpg/1679395143167.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:05Z",
+    "original": "2c4af6a023379861d9009c124a7e540e2db251450609505b97094d94b35eec03.jpg",
+    "bytes": 13022,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/1fa0a2e945346be3c2db9985.webp",
+    "sha256": "1fa0a2e945346be3c2db998573506fd95fb91d694ac717e5938bd24578e8b35f"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_battaglia_d/_jcr_content/parsys/textimage/image.img.jpg/1783324893968.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:05Z",
+    "original": "a15dc3a71dbfddb393c3fa268a7c90c871db1205f3bbd79cf192746c9f690c52.jpg",
+    "bytes": 48787,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/fbda99683c0e529bfa08c9c5.webp",
+    "sha256": "fbda99683c0e529bfa08c9c56e34fcbf453900521c4146335172fc1c1f879916"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_becciu_ga/_jcr_content/parsys/textimage/image.img.jpg/1646473991310.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:05Z",
+    "original": "c8be3a3a5b433e87e7ed7145754ff9bfea33f9790e65c15bc6f1d4ba214f96c1.jpg",
+    "bytes": 51456,
+    "width": 220,
+    "height": 320,
+    "asset": "assets/church/811da46d473ad2b54ba8f403.webp",
+    "sha256": "811da46d473ad2b54ba8f403b93418b2706184fdd6ff937d3a2024e093060c55"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_bertello_g/_jcr_content/parsys/textimage/image.img.jpg/1783929134139.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:05Z",
+    "original": "acff11b36bfac06d8b8122cefbb482a5461c1bf45680356a7aca4a1e4d8e8a28.jpg",
+    "bytes": 18620,
+    "width": 250,
+    "height": 375,
+    "asset": "assets/church/22f659b194913c9ed69d3f5d.webp",
+    "sha256": "22f659b194913c9ed69d3f5de02254526daec5f55b961422fa4fa763838b6f0e"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_bertone_t/_jcr_content/parsys/textimage/image.img.jpg/1659099406974.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:05Z",
+    "original": "28ad5fb048b55ae9447c6c4f1efd26b24bfc3439f4122d03fa4f8e972d9e862d.jpg",
+    "bytes": 21085,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/60c1f3c036cceaa206047eba.webp",
+    "sha256": "60c1f3c036cceaa206047ebaf76e67b977963b0dc0617d1ff924b6d4c0b2cc48"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_bessi_i/_jcr_content/parsys/textimage/image.img.jpg/1783325033507.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:05Z",
+    "original": "1fd8975b893d0fd7c0bcf9cc2282b1a71c166fa9a2f0423a0201ae473c7354b0.jpg",
+    "bytes": 47834,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/6a14b5a13b56d6a5a5efaf94.webp",
+    "sha256": "6a14b5a13b56d6a5a5efaf94be9abccd46a0510c86f8707e5405aec3eefdb293"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_betori_g/_jcr_content/parsys/textimage/image.img.jpg/1783325199949.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:06Z",
+    "original": "e7afe316930db930bec47edfd48508a67fa17eb36ed5114bafce052356886196.jpg",
+    "bytes": 15379,
+    "width": 208,
+    "height": 312,
+    "asset": "assets/church/269b9007373aae47ee15f6cd.webp",
+    "sha256": "269b9007373aae47ee15f6cd93058ca5e4082c9c13d88ceff26bafc0c502a897"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_blazquez-perez_r/_jcr_content/parsys/textimage/image.img.jpg/1679395417648.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:06Z",
+    "original": "e54b28d862390d528e314ab7daff2c4f1fcc70d990bc7d25f86ac1d039251936.jpg",
+    "bytes": 41310,
+    "width": 208,
+    "height": 312,
+    "asset": "assets/church/534d1b2a77dfc51eaa07010f.webp",
+    "sha256": "534d1b2a77dfc51eaa07010f4a658a7cf521fcc1871e3270b78c50b09d27409a"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_bo_cm_c/_jcr_content/parsys/textimage/image.img.jpg/1789288601588.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:06Z",
+    "original": "8dbad89e8c628a186ebf574e13675fff531684b78d7f107dc6d81f50432be636.jpg",
+    "bytes": 39230,
+    "width": 208,
+    "height": 312,
+    "asset": "assets/church/a8725f7e9e91b53571f7ffd8.webp",
+    "sha256": "a8725f7e9e91b53571f7ffd83f50f91f11755869fb48a5f91a5c3288c6b77b5a"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_bocosmerino_a/_jcr_content/parsys/textimage/image.img.jpg/1646474153573.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:06Z",
+    "original": "d28f99aaba6737251f1993c0b05ea9603edd86200f150b1792ae37094d5e414d.jpg",
+    "bytes": 60370,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/1318becc2dd70d5d57bcd9a7.webp",
+    "sha256": "1318becc2dd70d5d57bcd9a744facb63c075953ae6bafba92e64d76d12e89705"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_bokalic_v/_jcr_content/parsys/textimage/image.img.jpg/1748336515372.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:06Z",
+    "original": "faf1efcce219b8353cadb7717371e5bfdea002dced94dcd98cf36f2ecbc6191d.jpg",
+    "bytes": 50550,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/b3973bed0c59af0c728b1e7f.webp",
+    "sha256": "b3973bed0c59af0c728b1e7f4aeaed338cd0fbfd2698cea1b9a4287885b29df1"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_bozanic_j/_jcr_content/parsys/textimage/image.img.jpg/1783325579380.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:06Z",
+    "original": "7a84c3122e056106d9e2cba1941e9c3c33282db2dafce5f3d4d4e6f89e6732a3.jpg",
+    "bytes": 17092,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/9661ca5892abfa1e627da290.webp",
+    "sha256": "9661ca5892abfa1e627da290ebcbbfe8c80a978b960e4246d27fc90a4a098737"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_brady_sb/_jcr_content/parsys/textimage/image.img.jpg/1618822347054.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:07Z",
+    "original": "189a0544024efe0fbb5ee318335cbc1d972ea0027dda1d4b9c74f15e57815184.jpg",
+    "bytes": 18347,
+    "width": 235,
+    "height": 350,
+    "asset": "assets/church/50939287961d83e74e24baae.webp",
+    "sha256": "50939287961d83e74e24baae7e3641f2758004892d64ec44eaaf91e8ab72df7f"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_brandmuller_w/_jcr_content/parsys/textimage/image.img.jpg/1646913342779.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:07Z",
+    "original": "172a26e1f702cf1ba921d2cf23464fc4fb1c7fde36d003fd52f2fe1926b0aa94.jpg",
+    "bytes": 14285,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/e7c0b28b7877c05ccf787a52.webp",
+    "sha256": "e7c0b28b7877c05ccf787a521b38ae5f26a9e643b0e63768062a1934ec48919c"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_brenes-solorzano_lj/_jcr_content/parsys/textimage/image.img.jpg/1748336590072.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:07Z",
+    "original": "bf011b461cdefd262331c10b0ef100696c24691d06738b7737e457904c0d1fbb.jpg",
+    "bytes": 15390,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/823da525e30276aeff27e6b1.webp",
+    "sha256": "823da525e30276aeff27e6b189ea9372f28b3124ec9a4fa2af303feb653da603"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_brislin_s/_jcr_content/parsys/textimage/image.img.jpg/1783325714464.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:07Z",
+    "original": "9c4d8b34b9ad69bc928e62643f50de0393f7a01746e4f59626530e13b4d93101.jpg",
+    "bytes": 50808,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/64913f123f69ca6e6bac7b61.webp",
+    "sha256": "64913f123f69ca6e6bac7b6100fa80b4c738f78d1ea8895979e67611aaae4380"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_burke_rl/_jcr_content/parsys/textimage/image.img.jpg/1748336776821.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:07Z",
+    "original": "b1ab2f4c03fc9a5c9124c68532b4de6d3b5be496b028da5f69a7da04804c2fef.jpg",
+    "bytes": 19515,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/64d8ae50557e31ebd9186a6c.webp",
+    "sha256": "64d8ae50557e31ebd9186a6c7d590aba63caaa9727e128b416ba361eb4a49bb6"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_bustillo_fx/_jcr_content/parsys/textimage/image.img.jpg/1748336806360.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:07Z",
+    "original": "ac20582c8d1277ccaa04dbf6fc27875fbbd18d67c1ecde8bc9478ef26375a1c1.jpg",
+    "bytes": 46922,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/78f406e6f2f5e357ae27dc7c.webp",
+    "sha256": "78f406e6f2f5e357ae27dc7c978caa82c352b153abf54338e821ab4fe2f3a3fe"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_bychok_m/_jcr_content/parsys/textimage/image.img.jpg/1748336829092.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:07Z",
+    "original": "f74e1eb66656e959ab9e4c4fb671d9b62af82c78979beb30c9f2b037bff4834b.jpg",
+    "bytes": 66062,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/23237c98d98faf8109046c4f.webp",
+    "sha256": "23237c98d98faf8109046c4ff52e81ba9532fb470af944d9ae9a223d88aafd6f"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_cabrera_g/_jcr_content/parsys/textimage/image.img.jpg/1748344036967.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:07Z",
+    "original": "ebf3d95dbf97ddbb1fab74533a22b34dbbb89ae2c0694f0f45b3e8ac4d529a94.jpg",
+    "bytes": 54851,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/fd0cc2d748ab30daa6ea2e6a.webp",
+    "sha256": "fd0cc2d748ab30daa6ea2e6a29bcc9a4c698d8f5763c79e0e406d78764bd325f"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_calcagno_d/_jcr_content/parsys/textimage/image.img.jpg/1713532875308.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:08Z",
+    "original": "5f185e180f40a982f778eac3ce67d24446e69f1f1062fc2fcf280f17fa8791aa.jpg",
+    "bytes": 14805,
+    "width": 208,
+    "height": 312,
+    "asset": "assets/church/742e4d72c6851da2775116e1.webp",
+    "sha256": "742e4d72c6851da2775116e14eed20f3bc1e9d2db947b5c3dd990aa30f8d8e2c"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_canizares-llovera_a/_jcr_content/parsys/textimage/image.img.jpg/1748344065248.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:08Z",
+    "original": "5631f002a8e478112d11fd2189122b38afb13429f5b60a5f4e0d6e2d3b8b916f.jpg",
+    "bytes": 16348,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/fe67018531d7aac9483e0491.webp",
+    "sha256": "fe67018531d7aac9483e0491be3456a0cb365c48ccdad035ee14373f8a449d8c"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_cantalamessa_r/_jcr_content/parsys/textimage/image.img.jpg/1606753228795.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:08Z",
+    "original": "9687c6723c6688827e87f1bdfd3c07b63c841a6a43619f91f2c8f5d39ea3373d.jpg",
+    "bytes": 50843,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/7d84ac0f0139aede23f11c49.webp",
+    "sha256": "7d84ac0f0139aede23f11c4947621a2b2bdd9efb7d915262e711ac3e364a5362"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_cantoni_o/_jcr_content/parsys/textimage/image.img.jpg/1784102323055.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:08Z",
+    "original": "a93c3b83d031a2961acbb060f10dc01343b625f8b942a44b3bfafe502ce3d89e.jpg",
+    "bytes": 44820,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/d30ffb07d5067cd02483aae0.webp",
+    "sha256": "d30ffb07d5067cd02483aae04e529d628feab4e913ca564d29fd307ad092ecbc"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_castillo_cg/_jcr_content/parsys/textimage/image.img.jpg/1748344129598.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:08Z",
+    "original": "d5dcd49dc062d05b7cf89675ecab3e64dd4ea925ab59e6864817cf63fb8bcaf6.jpg",
+    "bytes": 51463,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/a71748e5a623df9a3da8f95e.webp",
+    "sha256": "a71748e5a623df9a3da8f95eeabd4524dfb4ec08e4e693054694d074932ac640"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_chomali_fn/_jcr_content/parsys/textimage/image.img.jpg/1748344153050.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:08Z",
+    "original": "3b4c5ea285e3eb42a887ebc2ef29e4455b9e17c237b78362def9aa45573de13d.jpg",
+    "bytes": 53152,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/ad03b52579646fbec9cc8c56.webp",
+    "sha256": "ad03b52579646fbec9cc8c561d73b6b1ffb483ab1e737869e7409aa81138d26f"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_chowsauyan_s/_jcr_content/parsys/textimage/image.img.jpg/1748344176266.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:08Z",
+    "original": "9c81321854d51835160ff728ecb8a27f3f5897bcdf5bf4d0b0f850bb16bcba3c.jpg",
+    "bytes": 48595,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/99f2a6d8eb0684cba8d08ca5.webp",
+    "sha256": "99f2a6d8eb0684cba8d08ca5044e653feca8f16b5ef5cc84f2f4701db641d85d"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_cipriani-thorne_jl/_jcr_content/parsys/textimage/image.img.jpg/1713598046206.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:08Z",
+    "original": "b291407f6761e5a6f99ba3b9688794368a63deccec4a54da72f0c2f7963d5ec4.jpg",
+    "bytes": 19444,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/88a03ceb394b2a3e171a614d.webp",
+    "sha256": "88a03ceb394b2a3e171a614d078481efbe6c00fc74be706c876bd34c8ea03920"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_clemente_m/_jcr_content/parsys/textimage/image.img.jpg/1748344203996.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:09Z",
+    "original": "d7c1b7803f76e5778b07d3d440ff67aa00f13d46ab440a43173e1508536ce691.jpg",
+    "bytes": 41384,
+    "width": 208,
+    "height": 312,
+    "asset": "assets/church/aabf5d3322d6f65ba2c81b34.webp",
+    "sha256": "aabf5d3322d6f65ba2c81b341b20a29158e65f409f258be8622bf23224551b3c"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_cobocano_j/_jcr_content/parsys/textimage/image.img.jpg/1784102381780.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:09Z",
+    "original": "e674142e9eb0bf522c6de671ad5f1b84f232257ac93c2fc7562c51d3a5f7888d.jpg",
+    "bytes": 54675,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/e7b4e19873dd20cf4835cfa8.webp",
+    "sha256": "e7b4e19873dd20cf4835cfa8cbc68e6c50fc937df35419cbacb2dbb4f3e50d35"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_coccopalmerio_f/_jcr_content/parsys/textimage/image.img.jpg/1646482635848.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:09Z",
+    "original": "45dcc71de021db391dfe4630229b75aa2a8c4e5f8a16f13fc6fee566e33c7c95.jpg",
+    "bytes": 15712,
+    "width": 208,
+    "height": 312,
+    "asset": "assets/church/8f0b6fe23b12c431dcc7f9f7.webp",
+    "sha256": "8f0b6fe23b12c431dcc7f9f7c2b7f6e4fb0f57cd92a448be19d157d0e104840b"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_collins_tc/_jcr_content/parsys/textimage/image.img.jpg/1783406427643.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:09Z",
+    "original": "01481c65a7ad2947c102ea49e2189abd13d14907646d5e08146fe0f0f5eb95c8.jpg",
+    "bytes": 15912,
+    "width": 208,
+    "height": 312,
+    "asset": "assets/church/88c9fdf0a9f57bf8c29925f5.webp",
+    "sha256": "88c9fdf0a9f57bf8c29925f5209ea5085ab43bb555f3d033e4cfea69de9278ee"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_comastri_a/_jcr_content/parsys/textimage/image.img.jpg/1713599053095.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:09Z",
+    "original": "5aeeccdf2bdb7bf7cb47cc396a9dd0288ca4e19838ab02b8292e8f45740eccde.jpg",
+    "bytes": 14658,
+    "width": 235,
+    "height": 350,
+    "asset": "assets/church/75a9d038be07f801b6bfb80f.webp",
+    "sha256": "75a9d038be07f801b6bfb80f7ce9d2c8fae0ef53bf01ec9bf57712a55f66fe9a"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_costa_pc/_jcr_content/parsys/textimage/image.img.jpg/1783406517000.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:10Z",
+    "original": "2e4401526fc81a95abc3570751d5df396130a82b8cc9bd0098af21ef0085d928.jpg",
+    "bytes": 48137,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/b2df85352b774c373f5e2a97.webp",
+    "sha256": "b2df85352b774c373f5e2a978b934b23a5fe688691a0ea245d5b6cef76a5bcf9"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_coutts_j/_jcr_content/parsys/textimage/image.img.jpg/1748344329976.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:10Z",
+    "original": "05fdcbb66c1d078088ec4e9b90d5e410b7935d9ca07f18e1418aeab82433d104.jpg",
+    "bytes": 54154,
+    "width": 215,
+    "height": 330,
+    "asset": "assets/church/45c3af19e90aaf3cbbbf4323.webp",
+    "sha256": "45c3af19e90aaf3cbbbf4323c0177c701e56403e1d88385720d07667323e5d4b"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_cupich_b/_jcr_content/parsys/textimage/image.img.jpg/1784102039678.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:10Z",
+    "original": "f9e15553ef42632ee692cb458f3f3c375b07400804e25c8b23c00f957f47b5fe.jpg",
+    "bytes": 49507,
+    "width": 216,
+    "height": 315,
+    "asset": "assets/church/386e247f9c6b97d31d57179d.webp",
+    "sha256": "386e247f9c6b97d31d57179d92b4de56db28b28e96577f57d64ed25df19d92ed"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_czeny_m/_jcr_content/parsys/textimage/image.img.jpg/1788862705478.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:10Z",
+    "original": "bcf0c1fb3618e7103d48d735641d70450d1c57fa07802b4359e670990b602714.jpg",
+    "bytes": 41684,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/6f36be5ad54a5ba6f47d27c7.webp",
+    "sha256": "6f36be5ad54a5ba6f47d27c7e4ba61a1c392eefdd9ca316b475223157e73cbac"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_d-rozario_p/_jcr_content/parsys/textimage/image.img.jpg/1679581680886.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:10Z",
+    "original": "eb942db132c04ff0d2e1322e22d6b720d0fdd4086ec153477f76cf6f23df5424.jpg",
+    "bytes": 47071,
+    "width": 216,
+    "height": 300,
+    "asset": "assets/church/3bf521e457137969d691c4fa.webp",
+    "sha256": "3bf521e457137969d691c4fa14f9a3412db65e7629e27b9603285b06bda5410c"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_darmaatmadja_jr/_jcr_content/parsys/textimage/image.img.jpg/1556101033176.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:10Z",
+    "original": "9c79dcddb299798b04223609cebf049d5cdb8544aa3327389b3d68c723628678.jpg",
+    "bytes": 9615,
+    "width": 222,
+    "height": 283,
+    "asset": "assets/church/7a60db57e30436ba93c34b60.webp",
+    "sha256": "7a60db57e30436ba93c34b60261c688d66483ebda26f9d93beba71f2b9a226bf"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_david_s/_jcr_content/parsys/textimage/image.img.jpg/1748344430085.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:10Z",
+    "original": "ef97ff37ccdced53cdab3bf24f9ca47ae76b945cae5e1bd9c3fc6d28250a6174.jpg",
+    "bytes": 50341,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/7ad388530869452da05290fa.webp",
+    "sha256": "7ad388530869452da05290fa921cfafb3779dda3f80afac5a3651e3a793a0cbf"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_de-donatis_a/_jcr_content/parsys/textimage/image.img.jpg/1783407206289.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:11Z",
+    "original": "cabb628abda240ff5ca9cac912545cac7a8c3398ea75a7243dd70b6d0bd819a7.jpg",
+    "bytes": 53784,
+    "width": 220,
+    "height": 320,
+    "asset": "assets/church/cfce197914b5c3c775976bfb.webp",
+    "sha256": "cfce197914b5c3c775976bfb24a214d8de2800d5faa20930916078b929300c6d"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_de-giorgi_s/_jcr_content/parsys/textimage/image.img.jpg/1462788673112.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:11Z",
+    "original": "c67564d324e835ebc79432f1cf30a52255cfe7c98316be7ad0f4ec208c2fd064.jpg",
+    "bytes": 19843,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/3d74f8ba4fe9306cb44595a7.webp",
+    "sha256": "3d74f8ba4fe9306cb44595a7f0aef43e01e65e38128cf220711c4652e05b2c56"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_de-kesel_j/_jcr_content/parsys/textimage/image.img.jpg/1748344548100.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:11Z",
+    "original": "fb11252d34b93e06cda931081a579f191a6062826c50aa6f2678d850c077f967.jpg",
+    "bytes": 42582,
+    "width": 216,
+    "height": 315,
+    "asset": "assets/church/5309003a3bf72d812a6a66a8.webp",
+    "sha256": "5309003a3bf72d812a6a66a8022a314804ff28aa4245b693265bbcc63826d0ee"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_dew_ja/_jcr_content/parsys/textimage/image.img.jpg/1783407407729.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:11Z",
+    "original": "20602e7469e42262d312e2653f638ebd9ab1181d58d59a6fc64bc636f9e3788f.jpg",
+    "bytes": 38780,
+    "width": 208,
+    "height": 312,
+    "asset": "assets/church/24d2fb386e80f0b5649932ae.webp",
+    "sha256": "24d2fb386e80f0b5649932ae91532fd46043eeb4d93a2dc96dd66d500ed67786"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_dinardo_dn/_jcr_content/parsys/textimage/image.img.jpg/1748344614768.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:11Z",
+    "original": "cdf60b295daf2234d59084b890ff1b23fd4cdba14913b75a09497e449ed66034.jpg",
+    "bytes": 18497,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/666128644bdc4ba2cd7cbc8a.webp",
+    "sha256": "666128644bdc4ba2cd7cbc8ab3a6b858155e7fc8849755ed884a6f8112034a13"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_docarmodasilva_v/_jcr_content/parsys/textimage/image.img.jpg/1783407564030.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:11Z",
+    "original": "b4ef93b939300e72e790204d14629764c6ab179dca6a4d4514f00d9a2198973e.jpg",
+    "bytes": 46577,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/ac42d5d3a9e9c18d73928d5e.webp",
+    "sha256": "ac42d5d3a9e9c18d73928d5e555756ae1d0a43d7d788118d161d40f17bca8d21"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_dolan_tm/_jcr_content/parsys/textimage/image.img.jpg/1783407752863.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:11Z",
+    "original": "03172807ebabd13c52823e96d3ffed8039827e043a5670258f6cd624032656b2.jpg",
+    "bytes": 15051,
+    "width": 208,
+    "height": 312,
+    "asset": "assets/church/92d4f9e66a00856eb65eabf6.webp",
+    "sha256": "92d4f9e66a00856eb65eabf62d1ef7e9407000f7f43b5343b10cf96aa0352464"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_dziwisz_s/_jcr_content/parsys/textimage/image.img.jpg/1491476098500.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:12Z",
+    "original": "5fb4228a19220e132851a2f9b87d022e88389ce43a24df24adf539fa15cf6d52.jpg",
+    "bytes": 20646,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/13ca117213abf372ef2e8042.webp",
+    "sha256": "13ca117213abf372ef2e8042b548f22b7f3df3bb6a320cf5986c77770c197675"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_eijk_wj/_jcr_content/parsys/textimage/image.img.jpg/1748344688016.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:12Z",
+    "original": "fba4f776a6c11da794c70e757d6dc9cc71cbfd83a8b098bb44c43ac9102a09e6.jpg",
+    "bytes": 15715,
+    "width": 208,
+    "height": 312,
+    "asset": "assets/church/de55a74686276c99fc803238.webp",
+    "sha256": "de55a74686276c99fc8032382c8749745fa6fa5d45bcc324fe113c6ead5233f1"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_erdo_p/_jcr_content/parsys/textimage/image.img.jpg/1783408122525.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:12Z",
+    "original": "0344ef36edaf9b0858407956ddb8231b03b5ee9afd2a0bcae208d1dd05eccf4c.jpg",
+    "bytes": 19596,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/ee0c95e744ccb68b870c8d13.webp",
+    "sha256": "ee0c95e744ccb68b870c8d136178b675ad151d91298d885f05a8402f2e18141b"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_errazuriz-ossa_fj/_jcr_content/parsys/textimage/image.img.jpg/1491476343626.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:12Z",
+    "original": "75b35f02e789680d41263e2d1ce626713f710fa0534229bdffe64913293d9bc9.jpg",
+    "bytes": 18821,
+    "width": 250,
+    "height": 300,
+    "asset": "assets/church/59ac5cae537b492c54e85b31.webp",
+    "sha256": "59ac5cae537b492c54e85b312f8098943cd6eb5c37571d697544655c6be42096"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_ezzati-andrello_r/_jcr_content/parsys/textimage/image.img.jpg/1680010128895.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:12Z",
+    "original": "1a0d126dbce1871f6059c797f288bd2d47b568d6ae972c7251cd01112e4fa006.jpg",
+    "bytes": 12657,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/923c37d018cb739f756303b0.webp",
+    "sha256": "923c37d018cb739f756303b0272edc72ff42b03a62714b1e830fe0971a507ac8"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_farina_r/_jcr_content/parsys/textimage/image.img.jpg/1646639960540.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:12Z",
+    "original": "2a4b72c181c8d3de5d0b96a303fd88d3c6059fed341ffbfe1fd54b79bcd40369.jpg",
+    "bytes": 18792,
+    "width": 235,
+    "height": 350,
+    "asset": "assets/church/4f2c635d7eb35b86b02d9087.webp",
+    "sha256": "4f2c635d7eb35b86b02d9087d357d8fb16fb70c437ba7e390bfbecd529f846b9"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_farrell_k/_jcr_content/parsys/textimage/image.img.jpg/1783409342372.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:13Z",
+    "original": "36d294f60f36b441bcb24b48ba689b7fdde1f49708c03a3efed5a632a2691967.jpg",
+    "bytes": 43845,
+    "width": 220,
+    "height": 300,
+    "asset": "assets/church/ccb266e70d4b0799f8bc67cb.webp",
+    "sha256": "ccb266e70d4b0799f8bc67cb7f929c598a9af2d9e3c0b80b48f0546f2b9e5eab"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_fernandez_vm/_jcr_content/parsys/textimage/image.img.jpg/1783409641493.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:13Z",
+    "original": "ef42079a5a0bd51579b647311103b186a38ab7df519e2e8b97058f464b1eaad3.jpg",
+    "bytes": 47373,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/6e1811a32bab154b5c374386.webp",
+    "sha256": "6e1811a32bab154b5c3743862ece4233f513cadb2f9f0d889134ed57c1629084"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_fernandezartime_a/_jcr_content/parsys/textimage/image.img.jpg/1783409977862.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:13Z",
+    "original": "473042266defe7f6a492b9a734102d8d5e549e234f274f3b4006974199bc73d3.jpg",
+    "bytes": 49607,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/f14ce43593ec57d0d2ec4a25.webp",
+    "sha256": "f14ce43593ec57d0d2ec4a2526138b6a5dd13105cd0713c0bad4256eb2eea615"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_feroci_e/_jcr_content/parsys/textimage/image.img.jpg/1606753290567.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:13Z",
+    "original": "a140c6dfba92a8b37eb49a50377b6826e71476a9eff866395e8915b26980fb6e.jpg",
+    "bytes": 54898,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/5f291ad315c6a25cf8e3a49c.webp",
+    "sha256": "5f291ad315c6a25cf8e3a49c6912172385d0e1dc5313b15ddeb2fed46edf080b"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_ferrao_f/_jcr_content/parsys/textimage/image.img.jpg/1784103428307.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:13Z",
+    "original": "a52629d3d2a3228ce04ada15092fe2229d75ede7be7379afd6a9a6867a583cf3.jpg",
+    "bytes": 52935,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/256e544de4077f491efef3cf.webp",
+    "sha256": "256e544de4077f491efef3cf21cf25bda346fce059e118f781e0776173289c9e"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_filoni_f/_jcr_content/parsys/textimage/image.img.jpg/1783929863277.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:13Z",
+    "original": "6780fa0235060e68972722090ea50e834d4d1ee87993e8e99f6d5f513ec1b5f3.jpg",
+    "bytes": 20507,
+    "width": 208,
+    "height": 312,
+    "asset": "assets/church/0d44905acd80f6952f7da7be.webp",
+    "sha256": "0d44905acd80f6952f7da7be9db9f4acd5f81b8e7eec0f355405dd68a4fae1d6"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_fitzgerald_ml/_jcr_content/parsys/textimage/image.img.jpg/1595576803097.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:13Z",
+    "original": "c360e26ab2c7283c1da0c781705450dfe432c625bbb12f211bd9d5f56a534254.jpg",
+    "bytes": 43031,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/90896dfc3514181bdfb3dea7.webp",
+    "sha256": "90896dfc3514181bdfb3dea7e231e049b21b19ef19c69ef4ee127dc3f88a2627"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_francis_s/_jcr_content/parsys/textimage/image.img.jpg/1748344916800.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:14Z",
+    "original": "010b50e366bd7a05cca4c00c068709e84ebea8e8d0bd32e8f094e052833e0c91.jpg",
+    "bytes": 50214,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/3d3686888b0d40fa7d89db7a.webp",
+    "sha256": "3d3686888b0d40fa7d89db7a298c028cbcf85161e93f1297c0f854d30496a101"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_frezza_f/_jcr_content/parsys/textimage/image.img.jpg/1714035348585.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:14Z",
+    "original": "3c8089381e2b29d95f39f1af2c1947e322bdcf921c12c58cff6875177704a0e3.jpg",
+    "bytes": 45818,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/478e934394fd5836da1d3d15.webp",
+    "sha256": "478e934394fd5836da1d3d15150967d60e436435c2aaa607f75c16fbbedd191c"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_furtado-gomes_a/_jcr_content/parsys/textimage/image.img.jpg/1784101869604.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:14Z",
+    "original": "11c451ba7b38faece6abab2405fb12d57db067abd6779b5d86fa513a8201e0b7.jpg",
+    "bytes": 44767,
+    "width": 208,
+    "height": 312,
+    "asset": "assets/church/29a1cf583a20b327468932ef.webp",
+    "sha256": "29a1cf583a20b327468932ef37c5aaf7e557b9104c58cfa4fded01df7dbdd75c"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_gambetti_m/_jcr_content/parsys/textimage/image.img.jpg/1791542255757.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:14Z",
+    "original": "9714c963826110a08a22f68f99a8c8d19e23d57ff2407193f8c1fb677f1dcdc5.jpg",
+    "bytes": 55353,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/db3a54034602cd1e9d1df98d.webp",
+    "sha256": "db3a54034602cd1e9d1df98d25a27732d478f8d342abb4d68ddf900cc3da65f7"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_garciarodriguez_j/_jcr_content/parsys/textimage/image.img.jpg/1748345013302.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:14Z",
+    "original": "7282a0c00847633f4bd70cffcdb39039df7fdd7ba5b4c89d3b531adeb7dd7326.jpg",
+    "bytes": 42162,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/89a82e1dfe89d4ff39c99363.webp",
+    "sha256": "89a82e1dfe89d4ff39c9936386c77bf34598fb02805591be85ec9fbe028bb7b3"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_ghirlanda_g/_jcr_content/parsys/textimage/image.img.jpg/1783930003715.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:14Z",
+    "original": "0a610024f07ce44b83580f2d69bafd04a829be1c4f3e93a2dcc28dd1de443451.jpg",
+    "bytes": 43252,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/d0e506c485764cab9fcc6f2d.webp",
+    "sha256": "d0e506c485764cab9fcc6f2df4007e6219fb721c7317c9c3f9373b6aa27c3306"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_goh_w/_jcr_content/parsys/textimage/image.img.jpg/1748345044683.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:14Z",
+    "original": "66391d9a0ca2e305b6a9a741c7f7a639e8f3ef70281920b47c1c6a80f1b38012.jpg",
+    "bytes": 47077,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/529b16c38ae1e5ecf93ae833.webp",
+    "sha256": "529b16c38ae1e5ecf93ae8331256d105f58dfdc559566f215d60c240f7e0af33"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_gracias_o/_jcr_content/parsys/textimage/image.img.jpg/1783930083591.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:15Z",
+    "original": "703babd5e6a00e4a6f30782a9808d4c91c44ff6b6a0d4008f37a5c4b83f19e5f.jpg",
+    "bytes": 3683,
+    "width": 115,
+    "height": 115,
+    "asset": "assets/church/9b5ec0c11f4a272c65469fd2.webp",
+    "sha256": "9b5ec0c11f4a272c65469fd229217aa876f120550120043669e08d93236c2ec7"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_grech_m/_jcr_content/parsys/textimage/image.img.jpg/1783410612203.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:15Z",
+    "original": "b7033dc36b09948647949ed1efc056a11e611d0171a82267c3464c56b8f51cc6.jpg",
+    "bytes": 41894,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/7b7b2570bfcd5993c6d29387.webp",
+    "sha256": "7b7b2570bfcd5993c6d29387b65eed6e40025a5610cb64f6b4922e31c8c7071b"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_gregory_wd/_jcr_content/parsys/textimage/image.img.jpg/1783410660528.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:15Z",
+    "original": "48d0ecbbf1178fd3fe9c78fdc868e5c608afb38726925c7c9ac1349a0f364936.jpg",
+    "bytes": 55713,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/5acd2d66ebae225a3559f25a.webp",
+    "sha256": "5acd2d66ebae225a3559f25ab5d9ab532cee334fe4aac62709c2ea8288fcb1a8"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_gugerotti_c/_jcr_content/parsys/textimage/image.img.jpg/1783410883101.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:15Z",
+    "original": "75982d34a0dd07300bebd277fb1a1cc1df5ecb0c1a32598257608b3b1f413423.jpg",
+    "bytes": 48957,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/c96e2b68fba13baebdfaf686.webp",
+    "sha256": "c96e2b68fba13baebdfaf68618800ce746af154c80327a3e28fc968eec6cf642"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_harvey_jm/_jcr_content/parsys/textimage/image.img.jpg/1783411076939.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:15Z",
+    "original": "875e7224d2f5ea286d7900ce3b9448b4e561e36673f9c6e0d1ca240562c0de5e.jpg",
+    "bytes": 12855,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/92ede9c2f580bc542d05b51d.webp",
+    "sha256": "92ede9c2f580bc542d05b51d1d2f26b4d999a4a19a1944afe78628a32a628a02"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_herranz_j/_jcr_content/parsys/textimage/image.img.jpg/1459620080179.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:15Z",
+    "original": "ec26ed87b59ce88484ea307d7bfbd9323784d47e8a6ee77862424fa89cdc52a1.jpg",
+    "bytes": 20682,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/6602a76e63221f545d80e04f.webp",
+    "sha256": "6602a76e63221f545d80e04faf355599b259e6fbd68146c85b6871e899c8289a"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_hollerich_jc/_jcr_content/parsys/textimage/image.img.jpg/1783411218684.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:16Z",
+    "original": "6b908f1a14dd6588bc839ba7687b0bccf921aed665ca92bbd5f3af5a4bd78431.jpg",
+    "bytes": 45880,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/33127e9c07548bbbdd080bc0.webp",
+    "sha256": "33127e9c07548bbbdd080bc0213b0dc28da19b34d150584256e30d5a268cae9d"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_jimenezcarvajal_jr/_jcr_content/parsys/textimage/image.img.jpg/1661625637323.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:16Z",
+    "original": "5c1e9e781616469d7744d3f7c3f10388df81f57b879e8be73cfed3377e384fee.jpg",
+    "bytes": 48737,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/ffaf0ad4f0921d9e37802694.webp",
+    "sha256": "ffaf0ad4f0921d9e3780269431a3fb780ef39ac243a1da88288c2e42227f0346"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_kambanda_a/_jcr_content/parsys/textimage/image.img.jpg/1783414670162.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:16Z",
+    "original": "9472204e16249394a0d13953aa9eaa68797f8fa544749815c7eb46def3737b00.jpg",
+    "bytes": 53128,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/8ba3c3bcabca2f33a6975065.webp",
+    "sha256": "8ba3c3bcabca2f33a69750652e16a3c16ff67b051a543c07d439cc93287cd01e"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_kasper_w/_jcr_content/parsys/textimage/image.img.jpg/1462874365630.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:16Z",
+    "original": "da808675b5e01d28ae98650845588f6b4ef9d34e39fbd111863f1316da29e636.jpg",
+    "bytes": 18966,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/9865abb3d71aa7ea75d3ffb3.webp",
+    "sha256": "9865abb3d71aa7ea75d3ffb3391a3165891186681ed83aec755151050d7a3e26"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_kikuchi_i/_jcr_content/parsys/textimage/image.img.jpg/1783414805046.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:16Z",
+    "original": "ae1820415a93f8669069e42f083c4279a8112821c77f4c3020d021d4568e471d.jpg",
+    "bytes": 50822,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/026705d406b44b58a140412d.webp",
+    "sha256": "026705d406b44b58a140412d33c85cdb3c3e2c629b5904e9a51a98ecf47b3a62"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_kitbunchu_mm/_jcr_content/parsys/textimage/image.img.jpg/1462875025764.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:16Z",
+    "original": "7e7a55cffd0dd3823431291e2470e82829456f809b31dacd028960bde0496970.jpg",
+    "bytes": 19115,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/3ac2295b85af38c50fd51b13.webp",
+    "sha256": "3ac2295b85af38c50fd51b13fc689cfdac49ff715650ae5e40ffe52ed8a77bda"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_koch_k/_jcr_content/parsys/textimage/image.img.jpg/1783414923617.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:16Z",
+    "original": "c7e5e31f7e844d29cd5fd2779c2a50cc794bda04d489b938a85fefd730ac0e80.jpg",
+    "bytes": 17800,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/28128eabec1814600d90697b.webp",
+    "sha256": "28128eabec1814600d90697b0cf04ecfae74462bc40bc77777f2dca7ff964461"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_koovakad_g/_jcr_content/parsys/textimage/image.img.jpg/1783415026335.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:17Z",
+    "original": "1ce1f019ee9aa02813d7766b10ccfc09e63e20366e7f2046081f93d0c354cbb8.jpg",
+    "bytes": 46566,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/d5f0c1e7214daa77d7c2219e.webp",
+    "sha256": "d5f0c1e7214daa77d7c2219e73013cc68cb20a9d894ce39fb4a4f6076cd03f7b"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_kovithavanij_fxk/_jcr_content/parsys/textimage/image.img.jpg/1748345313387.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:17Z",
+    "original": "b68acfc18e0d51c4548c7e34ba61a6597a50e571411b61112b294a9fd7518c76.jpg",
+    "bytes": 39555,
+    "width": 200,
+    "height": 300,
+    "asset": "assets/church/4c9fc979a41711c8f697ca1a.webp",
+    "sha256": "4c9fc979a41711c8f697ca1a6c64e3247c9b03d377c45308df524f2dfa581158"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_krajewski_k/_jcr_content/parsys/textimage/image.img.jpg/1784103145291.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:17Z",
+    "original": "a71668b0bfa6ca46a68261bb2f47709bcdd2226bcfdcf8523390c194e91748c7.jpg",
+    "bytes": 49517,
+    "width": 220,
+    "height": 300,
+    "asset": "assets/church/a0a356ccd6e898a4158bcbb5.webp",
+    "sha256": "a0a356ccd6e898a4158bcbb5d241ae474db2422b9d637059ebbcda252ecaaef7"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_kutwa_jp/_jcr_content/parsys/textimage/image.img.jpg/1783930299580.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:17Z",
+    "original": "434d6bffe6bc04db83d9f645824f98602cc04e08a91155806ab5daea7235273e.jpg",
+    "bytes": 18817,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/e9954d5c76c47b4df1ee3a9f.webp",
+    "sha256": "e9954d5c76c47b4df1ee3a9f6832a829cd75feae39ea0936d4e8df0e336bbdbf"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_lacroix_gc/_jcr_content/parsys/textimage/image.img.jpg/1783580109808.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:17Z",
+    "original": "1e5afec51a82172571b8e97aa7b58482caac82ae6c813d7189b1d0c9b337d6a7.jpg",
+    "bytes": 15313,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/ee72dfffe1f8b32b113b00bb.webp",
+    "sha256": "ee72dfffe1f8b32b113b00bb613bd21288d71897fdea7cca2ec3edb9ed2c0154"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_lacunza-maestrojuan_jl/_jcr_content/parsys/textimage/image.img.jpg/1783930423995.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:17Z",
+    "original": "79cba7110f48dbb4ccc2ec24162e7c5c16f1bd3143bf3fcaa04bb1102a889005.jpg",
+    "bytes": 40989,
+    "width": 208,
+    "height": 312,
+    "asset": "assets/church/97e1c0d657b889875d3861ab.webp",
+    "sha256": "97e1c0d657b889875d3861ab49ad1b4ddd1803fd813bce9e749b9153161b581d"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_ladaria_l/_jcr_content/parsys/textimage/image.img.jpg/1783930451160.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:17Z",
+    "original": "2d6f4529ef289da073506f07cfecbe544a7eb0bb97624a86cebf75c8ee884bda.jpg",
+    "bytes": 62621,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/0a24495d4d949b8ed016da30.webp",
+    "sha256": "0a24495d4d949b8ed016da300fff4bdc78406391692056900c43ea9f852d0e2c"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_lajolo_g/_jcr_content/parsys/textimage/image.img.jpg/1646648018213.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:17Z",
+    "original": "30123f5d0ac1df42e715a2ecb315e3fa354b44f417d73402650e2c2cd7bf0284.jpg",
+    "bytes": 20419,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/e29819c8307aa510bc99e74a.webp",
+    "sha256": "e29819c8307aa510bc99e74af0bcd3bd074bf34c344b15699a3c552384437fd6"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_langlois_c/_jcr_content/parsys/textimage/image.img.jpg/1748345461634.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:18Z",
+    "original": "f847baea138772232c81e904d79b0d328a3fbe0c21a695fa8703b71bd4c715a2.jpg",
+    "bytes": 13682,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/e7d6edb3d185b93ddfa84ca2.webp",
+    "sha256": "e7d6edb3d185b93ddfa84ca207c0a11e32e879692cdc96ff92598ad4136d3419"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_leo_f/_jcr_content/parsys/textimage/image.img.jpg/1784103884754.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:18Z",
+    "original": "b9e3de72e667d074f640e82e6ba44cf0b93e63cc275fb1f9f68982b251c27ca0.jpg",
+    "bytes": 53619,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/4a1ded5912fe3aaaa3f0f1f4.webp",
+    "sha256": "4a1ded5912fe3aaaa3f0f1f4708b7ea846428bcf316b9047fc0fe46573f5d1ff"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_lojudice_ap/_jcr_content/parsys/textimage/image.img.jpg/1748345505321.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:18Z",
+    "original": "3c84d19eb1f5e21b3c9d221e98b45452c51908abd13995ec7516ddf91fb5ffc2.jpg",
+    "bytes": 56797,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/ce9baa03d92acfc7939ef992.webp",
+    "sha256": "ce9baa03d92acfc7939ef99261b270ca870f88e44183ef781775075d4193db24"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_lopez-rodriguez_ndj/_jcr_content/parsys/textimage/image.img.jpg/1646648413126.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:18Z",
+    "original": "e82b6f250db804fc416d1ac591537b375f198bbfb06da6456d3d0f3e526ac213.jpg",
+    "bytes": 15754,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/ad1775c0cbeeac4cc1965c2b.webp",
+    "sha256": "ad1775c0cbeeac4cc1965c2b2993a129839e3465a0eb635241c0a5bc596a1ca8"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_lopezromero_c/_jcr_content/parsys/textimage/image.img.jpg/1784103360007.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:18Z",
+    "original": "94998d4cb4115080a692207f2400fe969a3e2b5b07643f393a0c8736d7f7c36f.jpg",
+    "bytes": 40884,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/319add62d07e6ed962c360fe.webp",
+    "sha256": "319add62d07e6ed962c360fe81cd32f8fdfb9b5d4126faca7aa7e9da54aac4b0"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_maeda_tam/_jcr_content/parsys/textimage/image.img.jpg/1789288687127.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:18Z",
+    "original": "a966bc59677a08dc002a8001cb628296b38805c920f9e2685b7bfadc9b7653be.jpg",
+    "bytes": 58074,
+    "width": 220,
+    "height": 320,
+    "asset": "assets/church/c1bcd482ceffbe2ab49b1b97.webp",
+    "sha256": "c1bcd482ceffbe2ab49b1b9702e12061f0077e652ced7dd3510e4d53bf61f550"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_mafi_spp/_jcr_content/parsys/textimage/image.img.jpg/1748348144747.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:18Z",
+    "original": "6f429f982a5663b386a1ad9d0fdfbb6ce483056e0cc04909a1cc3955fa793e0f.jpg",
+    "bytes": 43816,
+    "width": 208,
+    "height": 312,
+    "asset": "assets/church/b0076145c03853d760a5151f.webp",
+    "sha256": "b0076145c03853d760a5151fa10e128f358e45faa8fc455f7e0c8ff2ab486dea"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_mahony_rm/_jcr_content/parsys/textimage/image.img.jpg/1493381726324.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:19Z",
+    "original": "73f608dd93ff2992be10b229cbba62eba27847e4bd0dc9262c1e61eeabda0cd4.jpg",
+    "bytes": 19894,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/8a9193a7151c8aade61ef683.webp",
+    "sha256": "8a9193a7151c8aade61ef683ceda58a62dec0a1b72aaab3a646ba8a33830d10a"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_maida_aj/_jcr_content/parsys/textimage/image.img.jpg/1462878946894.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:19Z",
+    "original": "b9ed01af9d814920c1dcb2f77d9afde69889b38850a9ea5d9c5e9d44fbf33408.jpg",
+    "bytes": 22119,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/dc9da7fd77d347bbd9bf283d.webp",
+    "sha256": "dc9da7fd77d347bbd9bf283df1563bca22f303f8db07d2d7e10c5ca3d32504e5"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_makrickas_r/_jcr_content/parsys/textimage/image.img.jpg/1748348165863.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:19Z",
+    "original": "0de20f84385a3f078de510a16780b2d9ce44a9ea904d6424a50f7e44e9f29bca.jpg",
+    "bytes": 52421,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/98cd3c10f635e06f9f9c8c88.webp",
+    "sha256": "98cd3c10f635e06f9f9c8c88d07c06138b230b92839fbfba3fa6754d21a9f7ed"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_mamberti_d/_jcr_content/parsys/textimage/image.img.jpg/1783581055408.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:19Z",
+    "original": "e153afc773ab5a0187553452b085427a6e984ca83c33126fa9fedbb470fe5ae8.jpg",
+    "bytes": 41267,
+    "width": 208,
+    "height": 312,
+    "asset": "assets/church/3b3508f24de2526977363e66.webp",
+    "sha256": "3b3508f24de2526977363e666b1071575d541c3c63f570ac5b40d23e0a070ccf"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_mangkhanekhoun_lml/_jcr_content/parsys/textimage/image.img.jpg/1783930581195.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:19Z",
+    "original": "3531b723a210bddcfcc2a95a14db66819d1e283b8189bfabe62ba8d2d4db798f.jpg",
+    "bytes": 52355,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/8a01d1a7fb154bba71c3af04.webp",
+    "sha256": "8a01d1a7fb154bba71c3af04f1b3447eadcffde785c0ec923eb4a0acd96423f0"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_marchetto_a/_jcr_content/parsys/textimage/image.img.jpg/1696087322289.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:20Z",
+    "original": "54ba64b265d5f5bf03f3aee714ae4a7d41785d6704ea231fad9c33524b2dd937.jpg",
+    "bytes": 47728,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/3c1c98d46b7c469cf8f73f65.webp",
+    "sha256": "3c1c98d46b7c469cf8f73f65ceba940a18c96f96a716c232b95326b9b7923ade"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_marengo_g/_jcr_content/parsys/textimage/image.img.jpg/1783581260078.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:20Z",
+    "original": "ad7aec1b8b0a47ebcc4c18fed79e3941c2ceb18b130851029c9fb7b552160113.jpg",
+    "bytes": 44967,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/7a36e37f2b1060293084566d.webp",
+    "sha256": "7a36e37f2b1060293084566de5e08b9d2137bf6224d5022d1c1ed70966f86fcd"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_martinez-sistach_l/_jcr_content/parsys/textimage/image.img.jpg/1717749840577.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:20Z",
+    "original": "dcfbf58e70449eb70e7565e9e3a964a899cd1eae72e9a1fc728c521108c39ec4.jpg",
+    "bytes": 17970,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/9d5e3fc31c9922c4dcf2b4d7.webp",
+    "sha256": "9d5e3fc31c9922c4dcf2b4d700c3ac53db55684bd76a3caf4f52eaa7d65d0d7f"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_martinezflores_a/_jcr_content/parsys/textimage/image.img.jpg/1748348227664.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:20Z",
+    "original": "475808851e5afd90fb17c800896d8b8389ac02aa2feaeab536311d73267b49c2.jpg",
+    "bytes": 46912,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/3d754ef1b7aa0f3a18a507cf.webp",
+    "sha256": "3d754ef1b7aa0f3a18a507cf2bd4520cd1eedc7611d7c239fa8e67b4055260f8"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_marto_aa/_jcr_content/parsys/textimage/image.img.jpg/1748348246915.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:20Z",
+    "original": "4c80abb8e2de0e256396bdb935ac8646fa73252595ca0d6754290c393069d21c.jpg",
+    "bytes": 50075,
+    "width": 220,
+    "height": 320,
+    "asset": "assets/church/3af6f166b2c88d44f5e012ff.webp",
+    "sha256": "3af6f166b2c88d44f5e012ff4505d64a0a7d5a2c82132df88c2c61df8cb09273"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_marx_r/_jcr_content/parsys/textimage/image.img.jpg/1748348267175.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:20Z",
+    "original": "7b1825971c4855740520c18cda175ab79da95e572e744b147705e1e6c1a0ed18.jpg",
+    "bytes": 49213,
+    "width": 220,
+    "height": 320,
+    "asset": "assets/church/3c88457a31f405e8afa6e76d.webp",
+    "sha256": "3c88457a31f405e8afa6e76dff37f40a8ef662d8aaef7fdee4efe79f220b2918"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_mathieu_j/_jcr_content/parsys/textimage/image.img.jpg/1783581530619.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:20Z",
+    "original": "878240eb3600d93eb3e02780a2a1d18a56fce7838385670c967cda7f719e2ccf.jpg",
+    "bytes": 47836,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/46eb6d20134c5167f97a2063.webp",
+    "sha256": "46eb6d20134c5167f97a20637db9a647b58827ced7b91cc6be671e6b5d768270"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_mcelroy_rw/_jcr_content/parsys/textimage/image.img.jpg/1783581620310.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:20Z",
+    "original": "fa7daade29aec1e9d8f94a467c179a38a891666445483d3a22966c5f9d52f335.jpg",
+    "bytes": 44618,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/2e61514fad4585fcaca7e746.webp",
+    "sha256": "2e61514fad4585fcaca7e74696cda59771f60b34b66906abef2b3306fe85f7cc"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_mendoncacalacade_jt/_jcr_content/parsys/textimage/image.img.jpg/1784103487273.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:21Z",
+    "original": "0373f5cc07b59c4190b92307e6c98c28be909e96af28cec5b7bcf5de33a0b47e.jpg",
+    "bytes": 44056,
+    "width": 220,
+    "height": 320,
+    "asset": "assets/church/32165c9c76ba604fa7bc0ea1.webp",
+    "sha256": "32165c9c76ba604fa7bc0ea13a6c4a9a1ee26d0e326934b25864cc0c27a64a88"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_miglio_a/_jcr_content/parsys/textimage/image.img.jpg/1661625694597.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:21Z",
+    "original": "06b94a231eda5c66ee19fff86899007ffb69686f6e761e5569c38561661c4d34.jpg",
+    "bytes": 48415,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/4f2533dcc5e75755a8cdb14c.webp",
+    "sha256": "4f2533dcc5e75755a8cdb14c72c201e5810620d1aa2f3b435110fe9891e29747"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_monteiro-de-castro_m/_jcr_content/parsys/textimage/image.img.jpg/1646733442760.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:21Z",
+    "original": "fa830ac84022de04e5570e6c4e777afee1028861607235e15901aa3ba1a502d3.jpg",
+    "bytes": 40043,
+    "width": 220,
+    "height": 320,
+    "asset": "assets/church/8e5bcfbab9aa396d78e5b4da.webp",
+    "sha256": "8e5bcfbab9aa396d78e5b4da64347a7375eae32fa377b979e395de7cb2d4ed6b"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_montenegro_f/_jcr_content/parsys/textimage/image.img.jpg/1783930721989.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:21Z",
+    "original": "a10b3cd6aeedeed641a5005a433d23cd90daee1c9dd2efc65e995d71bc5b76e1.jpg",
+    "bytes": 41507,
+    "width": 208,
+    "height": 312,
+    "asset": "assets/church/3239343b5d4fd8528f8b7eed.webp",
+    "sha256": "3239343b5d4fd8528f8b7eed7b9328205332d5b7baacccb768bff59aca462a7d"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_monterisi_f/_jcr_content/parsys/textimage/image.img.jpg/1646918236592.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:21Z",
+    "original": "e436d3867da06094689b21364d80d5f1e029bf5e013e10c24588e80d9c6feb9c.jpg",
+    "bytes": 12771,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/e2bb8a50034c6df3bc105322.webp",
+    "sha256": "e2bb8a50034c6df3bc105322856cbe69c65bddece8892192df91c7b10efb9bf2"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_mulla_sam/_jcr_content/parsys/textimage/image.img.jpg/1748348390661.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:21Z",
+    "original": "8a4e290d26690cf4d501245680ceef4e08af171b7aa173a35f2681cf12858854.jpg",
+    "bytes": 45729,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/2d128c17c4f63e6a6febfeff.webp",
+    "sha256": "2d128c17c4f63e6a6febfeff9bacf8976169556bcfdcadf00d8854c1781a39fa"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_muller_gl/_jcr_content/parsys/textimage/image.img.jpg/1748348417521.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:21Z",
+    "original": "5c9d756d15b570176178901863ee383809093fa4d4e99bd112838d361b27eff6.jpg",
+    "bytes": 12874,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/4b67f045ca9c5fe6f02cd71f.webp",
+    "sha256": "4b67f045ca9c5fe6f02cd71f19e92f181458264913e45d6d1e94cd31977e5203"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_napier_wf/_jcr_content/parsys/textimage/image.img.jpg/1646735678805.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:21Z",
+    "original": "d3cd6f2537d34b82fc6c0af371720d48846c4e990a4414c88b2777006c4548a2.jpg",
+    "bytes": 17691,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/fb351f505513651e3a313559.webp",
+    "sha256": "fb351f505513651e3a31355918673e3f27d52019767bb094660d35fdde6b83e9"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_nemet_l/_jcr_content/parsys/textimage/image.img.jpg/1786443889329.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:22Z",
+    "original": "10615df6319d82cec325612d9038127be5f59718601cd12fc74ec860155190a9.jpg",
+    "bytes": 52353,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/2aa1e71a2c9147b6acce0868.webp",
+    "sha256": "2aa1e71a2c9147b6acce0868c5ad03151a751d6ae9b56b7a97927a9c45e29605"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_nguyen-van-nohn_p/_jcr_content/parsys/textimage/image.img.jpg/1646735986224.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:22Z",
+    "original": "393f4fc8e69cb6e6be4f291fa90af80e44b55a944aedffe4157b52184defaa40.jpg",
+    "bytes": 43193,
+    "width": 208,
+    "height": 312,
+    "asset": "assets/church/9c2359cdb22f82d534f7ba16.webp",
+    "sha256": "9c2359cdb22f82d534f7ba167831b426e1b0b5b689349a0f8106bab800758dc7"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_nichols_gv/_jcr_content/parsys/textimage/image.img.jpg/1783930850520.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:22Z",
+    "original": "fe9af3875305cb951d9520532b2a33930a72c788dbbe99a96538924388709fad.jpg",
+    "bytes": 13115,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/e8408b54415dc269f956a79a.webp",
+    "sha256": "e8408b54415dc269f956a79a6b8abaa4c384f7d7a0be15b460d65d7dc7e9b1ce"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_njue_j/_jcr_content/parsys/textimage/image.img.jpg/1748348485677.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:22Z",
+    "original": "c25a3468fc3a432f460f3c6ce4c76e7903202f9a454edee0cabf711fecfc932b.jpg",
+    "bytes": 20353,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/21def715c42a1b1fdd6ed82a.webp",
+    "sha256": "21def715c42a1b1fdd6ed82a024466fa59b106def8b90fffcc168a7de0bef8c3"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_nycz_k/_jcr_content/parsys/textimage/image.img.jpg/1783583521698.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:22Z",
+    "original": "a02d977a970413c61a7d9ff3d62eabf49f56cf73485ce427b539caf3ce7cbec4.jpg",
+    "bytes": 18481,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/9829929891929c27d14e1ebc.webp",
+    "sha256": "9829929891929c27d14e1ebc2457332e40827cb12af04a00c34ee8b6ed97837c"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_nzapalainga_d/_jcr_content/parsys/textimage/image.img.jpg/1783583611870.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:23Z",
+    "original": "ab0a3e79d4803d2245368eb5cccab788d1a0277041db105377c936cc04017c22.jpg",
+    "bytes": 51215,
+    "width": 230,
+    "height": 350,
+    "asset": "assets/church/35c8511a737050d9f3756282.webp",
+    "sha256": "35c8511a737050d9f37562827d54707bb114fbea8ac680e0a0e2f44fea454530"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_obrien_ef/_jcr_content/parsys/textimage/image.img.jpg/1718966720343.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:23Z",
+    "original": "4892bf1c0c3dd1bf0d08f2de37c1a6f85efcc715c3ba33d3ce84d3d954fa84cf.jpg",
+    "bytes": 16842,
+    "width": 208,
+    "height": 312,
+    "asset": "assets/church/cfae29dc3b2bfa0c1284d447.webp",
+    "sha256": "cfae29dc3b2bfa0c1284d447d2be8b90ff8ab8cb025a606c150a7dfcbd46a482"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_okogie_ao/_jcr_content/parsys/textimage/image.img.jpg/1460540098843.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:23Z",
+    "original": "b2a2eb92170f0786c48bcf7f6c413210a6262f4c6be68e0ba82e69157ded1a52.jpg",
+    "bytes": 20475,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/d74b3d88824aaae70bb0ea3f.webp",
+    "sha256": "d74b3d88824aaae70bb0ea3fe5b575461395f561a714f1117da397e8d7b7e9dd"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_okpaleke_p/_jcr_content/parsys/textimage/image.img.jpg/1783583658888.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:23Z",
+    "original": "cf9ed39c187ae6a01d3c9231d405515552bf9dda0b1c816e6187e8948b89258d.jpg",
+    "bytes": 51674,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/e9875391b0ada8cd40619ebe.webp",
+    "sha256": "e9875391b0ada8cd40619ebed65fd5bb440856a7f7d3455779cdb004f34b3ea8"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_omalley_sp/_jcr_content/parsys/textimage/image.img.jpg/1783931012018.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:23Z",
+    "original": "d87af6b620e5b42c99193a0f936a2cc4a4abe447c48089dad4ca94dc3608c947.jpg",
+    "bytes": 14744,
+    "width": 200,
+    "height": 250,
+    "asset": "assets/church/3cad46a370f623bcc3a81f40.webp",
+    "sha256": "3cad46a370f623bcc3a81f40dd5b79c175ceeb45119a958cdc7099423e4ba45c"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_omella_jj/_jcr_content/parsys/textimage/image.img.jpg/1783931076033.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:23Z",
+    "original": "2941ed12b4dc2f20d0fb43d663a0aaa0d72b3c74d9b504cb7262d149b49c7284.jpg",
+    "bytes": 45539,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/c3ca8074d2e3c4f1c5121d5c.webp",
+    "sha256": "c3ca8074d2e3c4f1c5121d5c185fd7775c38a396f6281356cee6734787df1fd7"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_onaiyekan_jo/_jcr_content/parsys/textimage/image.img.jpg/1783931129762.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:23Z",
+    "original": "2f1c25dbfb8f7137b7bab9cd73612acc63619f3065a3b6858f9f2411b63cc6d4.jpg",
+    "bytes": 13010,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/bfd5759511136bbff5412024.webp",
+    "sha256": "bfd5759511136bbff5412024b150e5b8a1e5b1d1c3044e089dd56c3389687cc1"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_osoro_sierra_c/_jcr_content/parsys/textimage/image.img.jpg/1783931183978.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:24Z",
+    "original": "e768f5c54f3bf1ffb950b6d484f3c77565e586d25ba50bd3dff7d7c9c0ee4e68.jpg",
+    "bytes": 43018,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/d8625e8d572a324d8eb7cab4.webp",
+    "sha256": "d8625e8d572a324d8eb7cab40c56b9439845ca4e3ffdeb4a107db4f785a764ab"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_ouedraogo_pn/_jcr_content/parsys/textimage/image.img.jpg/1783931256929.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:24Z",
+    "original": "0635f72135048e58d1b595cee630fc63d00eaaaa210aaf41ec767425ff4dc4d2.jpg",
+    "bytes": 14317,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/d4c38204a6c5dc3692327080.webp",
+    "sha256": "d4c38204a6c5dc3692327080c6568d49fc4d4a6bf27fcfe1b4e38eef2af53073"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_ouellet_m/_jcr_content/parsys/textimage/image.img.jpg/1783931299117.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:24Z",
+    "original": "9bec52e8b886871ccd1beb54ff2157328d51d5861739d150410eea30b15adca1.jpg",
+    "bytes": 19765,
+    "width": 140,
+    "height": 210,
+    "asset": "assets/church/ae32494f487b98eace40b7f8.webp",
+    "sha256": "ae32494f487b98eace40b7f8a14f2e6606d52c0deebc7d22df3f325ed7d2577d"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_padronsanchez_dr/_jcr_content/parsys/textimage/image.img.jpg/1696087449126.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:24Z",
+    "original": "21928db8f9de24259a9fa5ed1445c0f0d202bc90296250ecdca01f16e1b6149c.jpg",
+    "bytes": 51039,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/29451dfdefaa11936143a27b.webp",
+    "sha256": "29451dfdefaa11936143a27bb6721ad7a4234a0b55aaf9609fb7701679aacef4"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_parolin_p/_jcr_content/parsys/textimage/image.img.jpg/1783583859544.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:24Z",
+    "original": "efe20bf1d4a525618b1f97445ee85cdea41a6350bb08e484b24d02c6be14ca7d.jpg",
+    "bytes": 15478,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/ed6f857b3e9ee3a71070e137.webp",
+    "sha256": "ed6f857b3e9ee3a71070e137c579cce91bb119ce7b259cf660c4446a424cfbc9"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_patabendige-don_amr/_jcr_content/parsys/textimage/image.img.jpg/1783583971933.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:24Z",
+    "original": "0b2154cc725b6d5dd80943d63d599788dc0bcfcaf298fc3e0dd0cdf9d695877f.jpg",
+    "bytes": 18496,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/b79eee674a8f5a4577aa57f9.webp",
+    "sha256": "b79eee674a8f5a4577aa57f954c93fbd1242f8d663ee51ff439940e747d1c15c"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_petrocchi_g/_jcr_content/parsys/textimage/image.img.jpg/1783584065437.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:24Z",
+    "original": "8a72daa7fb1150c64700cf5bab6d70f3b758b1a37ddd816d596ff1562c65094c.jpg",
+    "bytes": 49165,
+    "width": 200,
+    "height": 299,
+    "asset": "assets/church/d5c3d1fd7e9f43181c964ce6.webp",
+    "sha256": "d5c3d1fd7e9f43181c964ce62f4b5d8615635e01bacf982232914c1f6fbdc20d"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_piacenza_m/_jcr_content/parsys/textimage/image.img.jpg/1783931373583.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:24Z",
+    "original": "73234a2e58ce160a68e849dcafeddd9b129ae4ad6b5295c34bdc5885a65c6ab7.jpg",
+    "bytes": 15492,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/a7b6769cf086e6fcd9310347.webp",
+    "sha256": "a7b6769cf086e6fcd9310347160a854f2dd9efb365d17ccd8a199905c08af0ea"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_piat_m/_jcr_content/parsys/textimage/image.img.jpg/1684490462799.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:25Z",
+    "original": "759495607bb87089358fd1539263afe76a71b6d12b834c4b49ab1da06c529d70.jpg",
+    "bytes": 47805,
+    "width": 216,
+    "height": 300,
+    "asset": "assets/church/7a89651c8d310574a996e843.webp",
+    "sha256": "7a89651c8d310574a996e843d99ec2494e5ec309ba57506a92d54e8ba570c409"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_pierre_clyg/_jcr_content/parsys/textimage/image.img.jpg/1784103078129.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:25Z",
+    "original": "6c3cd27ff46ca22c58a81afcfaae78a78cb9e4235c9ba781f693c50eb071f1ae.jpg",
+    "bytes": 53208,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/c42fe85ad7934a744597d71a.webp",
+    "sha256": "c42fe85ad7934a744597d71a0285bcd0e449d5503ebe0e1359721900f7ce6638"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_pizzaballa_p/_jcr_content/parsys/textimage/image.img.jpg/1783584318228.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:25Z",
+    "original": "4306507794e1f5e3a2150cd5692909e9147102c42b66625db8af7d81e5b8f816.jpg",
+    "bytes": 51635,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/b69fcd7e9900750762e2a052.webp",
+    "sha256": "b69fcd7e9900750762e2a0525a3e61932e77eebce067d3544e1689b127bf0a8d"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_poli_ma/_jcr_content/parsys/textimage/image.img.jpg/1748348785281.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:25Z",
+    "original": "c3efb0dbe596b690aa5cce96d70c90378f13b8c03f8157c38c3d4dc3bf57b38d.jpg",
+    "bytes": 14975,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/5429bbfa87876ccb9fb8ea7f.webp",
+    "sha256": "5429bbfa87876ccb9fb8ea7f79a521dcfe3db71e679d2e0e92674a0565e49061"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_poola_a/_jcr_content/parsys/textimage/image.img.jpg/1748348803883.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:25Z",
+    "original": "68001141751c2e6d9c3860b6cff418848dee876202ed7efbd7b63f534ff52616.jpg",
+    "bytes": 47039,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/3f71e93da417901e3a1bb83e.webp",
+    "sha256": "3f71e93da417901e3a1bb83ec7e81639b4c76133509609e3e4748a9e87fa130f"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_porcoticona_t/_jcr_content/parsys/textimage/image.img.jpg/1646905312062.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:25Z",
+    "original": "21ae632c346a78d5a8214c3de856be67eccc37c2b6839d56e1851e99e47d4adc.jpg",
+    "bytes": 52991,
+    "width": 220,
+    "height": 320,
+    "asset": "assets/church/69bc9da0a9fa0f7df490fadc.webp",
+    "sha256": "69bc9da0a9fa0f7df490fadc5f52e0e1011071ab8c4188a7cbe22c8b62f88257"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_porras-cardozo_b/_jcr_content/parsys/textimage/image.img.jpg/1783931599232.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:25Z",
+    "original": "2adc0aec6f32cb97378b7f56b9613bc7fa8981fbdf158954daeb4f2059f07b0b.jpg",
+    "bytes": 47923,
+    "width": 216,
+    "height": 320,
+    "asset": "assets/church/476d1d30437904b4d107e2ad.webp",
+    "sha256": "476d1d30437904b4d107e2ad3c825589da94fdc5325cb8b2d5ec5743a0d44ba2"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_poupard_p/_jcr_content/parsys/textimage/image.img.jpg/1646818108671.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:25Z",
+    "original": "3d4bdaa7454ece25459132a51b309d28deba26ce84281556811089cea97fc38c.jpg",
+    "bytes": 18123,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/996d6f555ff9fdea49a62ec6.webp",
+    "sha256": "996d6f555ff9fdea49a62ec60f97ec2c92bd20a81c3515503dbfb81fd435462f"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_pujats_j/_jcr_content/parsys/textimage/image.img.jpg/1646818226112.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:26Z",
+    "original": "8ac80b50adce3fcf40d683bc05fa2a9f1b0eac3d55cca393474d828a48862066.jpg",
+    "bytes": 49112,
+    "width": 220,
+    "height": 320,
+    "asset": "assets/church/71b1ab35544a139fab6f38ae.webp",
+    "sha256": "71b1ab35544a139fab6f38aecedae6bac635e4e81e2edb797c98df859c232a34"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_puljic_v/_jcr_content/parsys/textimage/image.img.jpg/1748348836161.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:26Z",
+    "original": "b62a5d0dd20937688f58296c8bbba79759ee2e7d76b038ab1c7c24619d5d8494.jpg",
+    "bytes": 21970,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/13dcc6dc836215568f9a72b5.webp",
+    "sha256": "13dcc6dc836215568f9a72b55ecd0434c7273ee269700b4732bdfc517959ac47"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_quevedo_ob/_jcr_content/parsys/textimage/image.img.jpg/1719047180818.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:26Z",
+    "original": "d540f3548099ef21ae0593367593446e0f1fae1ea2ca1128cc5a9a76961395aa.jpg",
+    "bytes": 15928,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/b96f94d6516c4b8f9c078e7d.webp",
+    "sha256": "b96f94d6516c4b8f9c078e7d23aca78e2cf3c30d99c59afe727217f71e3c40f3"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_radcliffe_t/_jcr_content/parsys/textimage/image.img.jpg/1748429288496.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:26Z",
+    "original": "36cd6cc28a2407c47fcef26a600a415e0c898e3e140cef4344feec3c5e3d0343.jpg",
+    "bytes": 46093,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/a388ee777f1d28c7b74b9d77.webp",
+    "sha256": "a388ee777f1d28c7b74b9d776bad259c4b3525f1c844176f015cbfb47c7536b5"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_rai_bb/_jcr_content/parsys/textimage/image.img.jpg/1783931812422.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:26Z",
+    "original": "76495febe6533f138ac94f3d3ec878a1f999621e01539783bfaf918e63ddeb37.jpg",
+    "bytes": 14382,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/a2d79af8b75430a5094d4ea7.webp",
+    "sha256": "a2d79af8b75430a5094d4ea70ff0c990bab6ccc99f4d576d892438c2ac89c8b1"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_ramazziniimeri_al/_jcr_content/parsys/textimage/image.img.jpg/1783584569748.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:27Z",
+    "original": "5b0b994793ef5ee72f787c9781eccb913942d18997a8f39dbae3f583c6d10fc1.jpg",
+    "bytes": 44437,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/043f13416445a79a8b9e8a3f.webp",
+    "sha256": "043f13416445a79a8b9e8a3fc0c5f6eafff93d333ac6987c7f3057c742379ed4"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_ravasi_g/_jcr_content/parsys/textimage/image.img.jpg/1719047514983.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:26Z",
+    "original": "ee9172cd58ca75fa367b2dc4c95d8ab1717c93f91609b506c731c0d5a8d008b0.jpg",
+    "bytes": 16062,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/cd41114e3ac8a127b128b2d2.webp",
+    "sha256": "cd41114e3ac8a127b128b2d2cbb1754ac1eac1e237c60103e19e087e62beaf12"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_re_gb/_jcr_content/parsys/textimage/image.img.jpg/1792395936779.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:27Z",
+    "original": "88969d716dcf53debc7fe89bb70a69b486caf4f413550224d4aed158411295ab.jpg",
+    "bytes": 19942,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/39d8126ad1d220e768a3054c.webp",
+    "sha256": "39d8126ad1d220e768a3054c1582ee91a88d9e4767553a62fb3b51565dd21e95"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_reina_b/_jcr_content/parsys/textimage/image.img.jpg/1783584777926.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:27Z",
+    "original": "0fc3d624752bd209ed5fbaadfa24c394a0d3047d23c614bf44592d066f6ef849.jpg",
+    "bytes": 46621,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/8f7167d30f76efab0a800b39.webp",
+    "sha256": "8f7167d30f76efab0a800b3991ed740fed5d3d2381e4fc91b79d8386a9dd6f2a"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_repole_r/_jcr_content/parsys/textimage/image.img.jpg/1786443961644.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:27Z",
+    "original": "1b4ea74b2ef4ace5700f89fa8e7e77fa3cb516d7502fbabc97e8ea67ad8afde6.jpg",
+    "bytes": 49637,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/9da65136dcaa69675c6f6f22.webp",
+    "sha256": "9da65136dcaa69675c6f6f22746f839b8e449ad3c62ec026ca8c0548c0a0fb8e"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_ribat_j/_jcr_content/parsys/textimage/image.img.jpg/1748429388444.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:27Z",
+    "original": "6521a86a3b6c75523d40c418145af668121713e539c9dcb8bb1f9091facafc36.jpg",
+    "bytes": 45682,
+    "width": 216,
+    "height": 320,
+    "asset": "assets/church/e125fb9a790e1c07034208c2.webp",
+    "sha256": "e125fb9a790e1c07034208c2783bdada3279b5664d40d6e666cd6ac024bad5a2"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_ricard_jp/_jcr_content/parsys/textimage/image.img.jpg/1783931977957.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:27Z",
+    "original": "314e7e27436aafe91541411d845b2875d262e282b0c11fe0f34edce310c9c93f.jpg",
+    "bytes": 19298,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/2a4667ae470d858c8e672607.webp",
+    "sha256": "2a4667ae470d858c8e67260707e6199558ed56869418731c8a69e6f3010e7c69"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_rigali_jf/_jcr_content/parsys/textimage/image.img.jpg/1463397202535.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:28Z",
+    "original": "fe37a0b79e926f5157b684c53df8bda9a19560f4ab026b5f46eca1478e3611f1.jpg",
+    "bytes": 42329,
+    "width": 208,
+    "height": 313,
+    "asset": "assets/church/7800c8dc37c97645478dc3af.webp",
+    "sha256": "7800c8dc37c97645478dc3afddacedc997e3149a77471901cb8233aaaf759f65"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_rivera-carrera_n/_jcr_content/parsys/textimage/image.img.jpg/1719048565293.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:28Z",
+    "original": "41dc834d9dec243e1598ef3b7602915fef26588c2c5514aa02f1493c2650d511.jpg",
+    "bytes": 21709,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/f8567d7f9d0a665e544ef86c.webp",
+    "sha256": "f8567d7f9d0a665e544ef86c0bd8f8a37b9dd0b7d1eccaf5715847d84a6c9387"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_robles-ortega_f/_jcr_content/parsys/textimage/image.img.jpg/1783585166964.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:28Z",
+    "original": "719a069d5d77b5d281465c98d9fc1ecf6a05a220a3c2f04b79bfa6631b41a3d5.jpg",
+    "bytes": 15892,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/1811e41920ac00feab96df23.webp",
+    "sha256": "1811e41920ac00feab96df231decee1d3fb02a6b7f069081ceadb2bafb9a37d1"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_rocha-da_s/_jcr_content/parsys/textimage/image.img.jpg/1783585292048.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:28Z",
+    "original": "219e3efcb938a9d55b6b97a97420478685a6c18387e9a56320d5a6f2086e8d90.jpg",
+    "bytes": 45358,
+    "width": 210,
+    "height": 320,
+    "asset": "assets/church/cacb5e7cbb985f5fa21b16c4.webp",
+    "sha256": "cacb5e7cbb985f5fa21b16c4d68b32666fa813df482c0eea6f4e53f1b02eb6ed"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_roche_a/_jcr_content/parsys/textimage/image.img.jpg/1783585511823.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:28Z",
+    "original": "70952c5177d0335dcc88cbe8fda403532f3c6a89b94034253f9128e2b8d6d8f0.jpg",
+    "bytes": 46302,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/c1023990b0aa8a2080dc449c.webp",
+    "sha256": "c1023990b0aa8a2080dc449c3f3cf4f3cc672da736cad315b99e734b51439042"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_rode_f/_jcr_content/parsys/textimage/image.img.jpg/1646831823643.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:28Z",
+    "original": "541640c9d7bef8f24d4927b009c86b1baf3a553d6de983f80dca586498f0db40.jpg",
+    "bytes": 20845,
+    "width": 232,
+    "height": 350,
+    "asset": "assets/church/8f52a5a55907be117f172f35.webp",
+    "sha256": "8f52a5a55907be117f172f35fba70fd8ea1372c1cb40cd38d2fcf59e1837a0f7"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_rodriguez-mardiaga_oa/_jcr_content/parsys/textimage/image.img.jpg/1719048916069.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:28Z",
+    "original": "8453c188a3c9bd7b7158f5ee2e9e67e130a9777b1aba69854d109990c92c1316.jpg",
+    "bytes": 15431,
+    "width": 232,
+    "height": 350,
+    "asset": "assets/church/6962662d0d43bd8526f51472.webp",
+    "sha256": "6962662d0d43bd8526f514722431e11f2eaa960e7ef2933e43473e92dbee1098"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_rosachavez_g/_jcr_content/parsys/textimage/image.img.jpg/1719049155256.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:28Z",
+    "original": "0b78ca5ca64c9c3188cf4a1d919ef76f74d45c409f96c524a41a356612ca1309.jpg",
+    "bytes": 46019,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/37344674a560aa9e58ca1b79.webp",
+    "sha256": "37344674a560aa9e58ca1b79619fafac383e79053d030a40d52710c25077d7c5"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_rosales_gb/_jcr_content/parsys/textimage/image.img.jpg/1646834677439.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:29Z",
+    "original": "d58a32d95923b1d44e43051db3859a59dbed101b7174c26ce9d6ba48af8d5657.jpg",
+    "bytes": 8739,
+    "width": 134,
+    "height": 200,
+    "asset": "assets/church/86aca558e356616c4a32c353.webp",
+    "sha256": "86aca558e356616c4a32c3534477acc6f40a4a5d8b5398529010cfe8bf7c21f0"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_rossi_as/_jcr_content/parsys/textimage/image.img.jpg/1783588073055.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:29Z",
+    "original": "555d98cb0dcef2e9111a5641118f54fb653e24a169a7b180149dfdf5d2a03db0.jpg",
+    "bytes": 55256,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/ce6f7531969ac0aabf3a5c63.webp",
+    "sha256": "ce6f7531969ac0aabf3a5c6333517c34d298a7061dfa9fea88ef847f03bfd079"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_rouco-varela_am/_jcr_content/parsys/textimage/image.img.jpg/1493804179141.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:29Z",
+    "original": "0d240849a0d33169c45987ddaaaac11931e20ae540b9f9b166141bab50477ae7.jpg",
+    "bytes": 19022,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/853faa1807be23495f3e60e1.webp",
+    "sha256": "853faa1807be23495f3e60e1b8e42bfda1029ef5883e8e30a78e2e05f745ac00"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_ruedaaparicio_lj/_jcr_content/parsys/textimage/image.img.jpg/1748429555460.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:29Z",
+    "original": "7172afe944598bede8d0af68f5dd4d9ea4b3e0f87c7850b4a50604315bba27bc.jpg",
+    "bytes": 51622,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/29686fb73a3237653c768b6f.webp",
+    "sha256": "29686fb73a3237653c768b6fced59c8c9744b2ac551e3a44db3873db25b63d31"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_rugambwa_p/_jcr_content/parsys/textimage/image.img.jpg/1783588344608.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:29Z",
+    "original": "2384eb5ed6dceb084fd74f04160b32f5597c870a03c78a8d1d34e0de0540413f.jpg",
+    "bytes": 47498,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/c148520d62bc8a34cda04aa0.webp",
+    "sha256": "c148520d62bc8a34cda04aa0bddf2fc205d31cea19f78a9ed647d1324716cd89"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_rylko_s/_jcr_content/parsys/textimage/image.img.jpg/1783932277262.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:29Z",
+    "original": "5a22099b370e922bf05bb6b0a0c9638420caadf8315ee316154594d8e87c545a.jpg",
+    "bytes": 17989,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/d70241f5496ac37a9c538589.webp",
+    "sha256": "d70241f5496ac37a9c538589a71fb6d33269e55521d14037af6530219a33cb94"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_rys_g/_jcr_content/parsys/textimage/image.img.jpg/1786444034751.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:29Z",
+    "original": "826a474f49fa0d98897db39629cc718ae6312083ba2f75d7a03f8c3e392ef0db.jpg",
+    "bytes": 45282,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/2f067900685371da590b37d6.webp",
+    "sha256": "2f067900685371da590b37d66cc8b86163f050d1ec0f18b85e6c603c0a0c97ca"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_sako_l/_jcr_content/parsys/textimage/image.img.jpg/1783589625075.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:30Z",
+    "original": "5773cd4816cce6672326f66220a84a0e7a48bdbb589b9a9ffa171be28958fa6a.jpg",
+    "bytes": 48050,
+    "width": 220,
+    "height": 320,
+    "asset": "assets/church/ca14aa1c780e384deebe8682.webp",
+    "sha256": "ca14aa1c780e384deebe86823b22269530095dd5e6acaf6e427c572b3ea9ef94"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_salazar-gomez_r/_jcr_content/parsys/textimage/image.img.jpg/1719052921724.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:30Z",
+    "original": "3555831e6790360dde640fd32297499967a68e380cfa2d3aecf32b3ae590dc9e.jpg",
+    "bytes": 11848,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/24390286301db7fadfa7cf75.webp",
+    "sha256": "24390286301db7fadfa7cf754bcf237b637250cfec96e48e75d21b12d0fd7b57"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_sandoval-iniguez_j/_jcr_content/parsys/textimage/image.img.jpg/1493804514260.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:30Z",
+    "original": "6a7b29ffd3b0d562e673bdfdc1add34bef3cac2a945494aa0b9f5e8302c00d04.jpg",
+    "bytes": 15018,
+    "width": 235,
+    "height": 350,
+    "asset": "assets/church/f9ade3d81e86f4de678ab495.webp",
+    "sha256": "f9ade3d81e86f4de678ab4958881893b6a542da862ef3521e2167b2c894d6c17"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_sandri_l/_jcr_content/parsys/textimage/image.img.jpg/1783932460463.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:30Z",
+    "original": "50f40440377b174c9c3c96148cd1080b3aac75fcb2eea60d380a566d1b8401e4.jpg",
+    "bytes": 16399,
+    "width": 235,
+    "height": 350,
+    "asset": "assets/church/63164ff5dda4586402d1e764.webp",
+    "sha256": "63164ff5dda4586402d1e764ad387a290441910b41d2512ca34344bc54300361"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_sarah_r/_jcr_content/parsys/textimage/image.img.jpg/1783932645298.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:30Z",
+    "original": "97c389ad234be6cde2caf1ef6edd98f357b1b15cae10434368d99777c60672d9.jpg",
+    "bytes": 18438,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/a37d9a28f09b9650fbe80166.webp",
+    "sha256": "a37d9a28f09b9650fbe801667dbf0cd04896519a0686af199afc26389f88bec4"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_saraiva-martins_j/_jcr_content/parsys/textimage/image.img.jpg/1463484052296.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:30Z",
+    "original": "a2fffa45c73c2eeba81444d2d13ecee7ae62ba1523ac24b2f9bba0252a552cb2.jpg",
+    "bytes": 28000,
+    "width": 232,
+    "height": 350,
+    "asset": "assets/church/04e9bde874b6ad751cea42da.webp",
+    "sha256": "04e9bde874b6ad751cea42da7e618d7f6331acda6b4f2e8a652ffc88def9c27a"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_sarr_ta/_jcr_content/parsys/textimage/image.img.jpg/1493811279993.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:31Z",
+    "original": "6a8fc4aad9c12ae1ef6c5a49667e6a57f09442db0d3f64e7c34ff5727742bdda.jpg",
+    "bytes": 13746,
+    "width": 235,
+    "height": 350,
+    "asset": "assets/church/3f40eeb8fb0ea8d2349ccba5.webp",
+    "sha256": "3f40eeb8fb0ea8d2349ccba5acccab5f01bb27511362b7ad87dd3125c5871988"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_scherer_op/_jcr_content/parsys/textimage/image.img.jpg/1783589922707.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:31Z",
+    "original": "0ad15eb0528ca32b073a26b2ca4cedc740c012a81f6348d476854702966c84c1.jpg",
+    "bytes": 15736,
+    "width": 235,
+    "height": 350,
+    "asset": "assets/church/a4628d0466247e6aca12f073.webp",
+    "sha256": "a4628d0466247e6aca12f073256038c22d6631af760cb292304df360fb1e9655"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_schonborn_c/_jcr_content/parsys/textimage/image.img.jpg/1783932762446.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:31Z",
+    "original": "9afe55378d9141eef0726d339ab0e9def3cd16406ecc7222f4bd337bf8878b85.jpg",
+    "bytes": 25191,
+    "width": 232,
+    "height": 350,
+    "asset": "assets/church/f2f0251ba418475e81a30062.webp",
+    "sha256": "f2f0251ba418475e81a300626aa6364734810a4ef66e2dadbed6788da45a39f1"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_scola_a/_jcr_content/parsys/textimage/image.img.jpg/1719057254202.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:31Z",
+    "original": "2563da301450c696744fd249643d0cb179979ec38dee3b78f421ca91eb8a6a7f.jpg",
+    "bytes": 25399,
+    "width": 150,
+    "height": 250,
+    "asset": "assets/church/8d92d5b3892e44c96a6d1384.webp",
+    "sha256": "8d92d5b3892e44c96a6d1384a61d1c76e020772d32e0ef8d7ba6e73eda5177cf"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_semeraro_m/_jcr_content/parsys/textimage/image.img.jpg/1783925655577.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:31Z",
+    "original": "73f09b83fc1a65769600795a40a7b3eb9e786988fd99dd7f5d880ccf87f12f2c.jpg",
+    "bytes": 57052,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/8e9a59f69af2835bdf1afd56.webp",
+    "sha256": "8e9a59f69af2835bdf1afd564e223ac3c6613bb1e2c9647b36a22ec60c708dd9"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_sepe_c/_jcr_content/parsys/textimage/image.img.jpg/1719387217261.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:31Z",
+    "original": "1fa11b20eebc6fa7d1d81c84c86ee2ae4820280d7deeff6027ebe01112b22d41.jpg",
+    "bytes": 21273,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/656ae3ac841dac9eacf40122.webp",
+    "sha256": "656ae3ac841dac9eacf401227088fa0567982791ad9bcea41b9e36561b3f3324"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_simoni_e/_jcr_content/parsys/textimage/image.img.jpg/1481018395424.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:31Z",
+    "original": "f21bba0fda35882a839c83dc13212f39cfe6793444e5edc7bd3060cc6ef380e4.jpg",
+    "bytes": 47484,
+    "width": 216,
+    "height": 320,
+    "asset": "assets/church/8aef9813bcf71be901bae67c.webp",
+    "sha256": "8aef9813bcf71be901bae67c59a7135b42982129cb0479762fbcd5533620b84a"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_souraphiel_bd/_jcr_content/parsys/textimage/image.img.jpg/1783926063584.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:32Z",
+    "original": "a19fbe69392eef8946f694f7fd59180edd9824f369eaef36c4a7fd415b8b7ef1.jpg",
+    "bytes": 43345,
+    "width": 208,
+    "height": 312,
+    "asset": "assets/church/f0d4c8ee09ba87e1d35fea0a.webp",
+    "sha256": "f0d4c8ee09ba87e1d35fea0a7aec497b9da4356a9afdae7fee31dff5dafe1511"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_spengler_j/_jcr_content/parsys/textimage/image.img.jpg/1783926255234.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:32Z",
+    "original": "c329167aa6db4fabd6056313514288d6c2ffa410e71d8090c1ef0e0bdf5d927b.jpg",
+    "bytes": 54491,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/bc875a4ea3f9b047b9b1e037.webp",
+    "sha256": "bc875a4ea3f9b047b9b1e037a9e05cc7a840b2096b62303ab43a02ac19971148"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_stafford_jf/_jcr_content/parsys/textimage/image.img.jpg/1783933010786.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:32Z",
+    "original": "f08ea226247d63fe24e25ee58e82bdc53fe670d56ae54ca00e9a84471dfe87d7.jpg",
+    "bytes": 10728,
+    "width": 232,
+    "height": 350,
+    "asset": "assets/church/199637aac83a6bb4d70e46f7.webp",
+    "sha256": "199637aac83a6bb4d70e46f75c81813676ed204b85caf4ab7f9a53527928aff1"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_steiner_l/_jcr_content/parsys/textimage/image.img.jpg/1748429893161.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:32Z",
+    "original": "f4ddd99e0a208985c36177b6102b79a26136ae464cfed4a3d9ae57785f6afc6b.jpg",
+    "bytes": 46715,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/dc44140f1587b3217e1ea514.webp",
+    "sha256": "dc44140f1587b3217e1ea514cd255f73e5fe1e74ad900bb9baabfb0dba979a66"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_stella_b/_jcr_content/parsys/textimage/image.img.jpg/1646835130690.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:32Z",
+    "original": "9fb1001d2f4528eaf4dbc355c47fc54dc24daf12d4d4521d7b4d155a07a81af5.jpg",
+    "bytes": 15576,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/83a6d84f12f3bd24ca1ed464.webp",
+    "sha256": "83a6d84f12f3bd24ca1ed4644630d24f4370687e3db1c037946cdde2a2a574c0"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_sturla-berhouet_df/_jcr_content/parsys/textimage/image.img.jpg/1784102942646.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:32Z",
+    "original": "7e83ace2d1ea7dc66b8fafde9b89fa25b3b5398d03693e91ed45d037e7b453db.jpg",
+    "bytes": 39766,
+    "width": 208,
+    "height": 312,
+    "asset": "assets/church/f87af27bca91500963539ceb.webp",
+    "sha256": "f87af27bca91500963539ceb03c8b5a63245bf63e1e50b23ee2eaf17990a79c3"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_suarez-inda_a/_jcr_content/parsys/textimage/image.img.jpg/1646835176682.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:32Z",
+    "original": "b4bd13e6c4fb1c87f70a00fff977037d1385adaa8cdc58df2c95f96341e03dc9.jpg",
+    "bytes": 39781,
+    "width": 208,
+    "height": 312,
+    "asset": "assets/church/587b48ddedff2716c36dcd23.webp",
+    "sha256": "587b48ddedff2716c36dcd233207f2bc310ed368a657c3c6b8dacd2b7028c0e2"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_suharyohardjomatmodjo_i/_jcr_content/parsys/textimage/image.img.jpg/1783926490127.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:33Z",
+    "original": "0b268fc7f0c6deb7f2465df1632edcd531b8ce309a15a7f626fc67d1ef7240fd.jpg",
+    "bytes": 39431,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/437b32a642161bd314f685ca.webp",
+    "sha256": "437b32a642161bd314f685cac9596309620b47dcfe3524d8d0c7fd7431afdb19"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_tagle_la/_jcr_content/parsys/textimage/image.img.jpg/1797233394520.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:33Z",
+    "original": "583b93ff2ebf8ab64d78a7188a2693be685320f6d8b7304f78fb61bc9c1d69f5.jpg",
+    "bytes": 13546,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/f946445c6a28a6a4d76de0ad.webp",
+    "sha256": "f946445c6a28a6a4d76de0ad7419eb31917d892607f933e4a5d4fd626bd6aa74"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_tamkevicius_s0/_jcr_content/parsys/textimage/image.img.jpg/1595576679046.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:33Z",
+    "original": "b713e183ea9cc4735699cbe31907b4fbd39b9a508f51efb67c581b832b3db39f.jpg",
+    "bytes": 39305,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/f18564135a64bcf03fa1ecaf.webp",
+    "sha256": "f18564135a64bcf03fa1ecaf12e5cb6132f43c7653846ee727f6798f7839f05b"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_tempesta_oj/_jcr_content/parsys/textimage/image.img.jpg/1783926867758.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:33Z",
+    "original": "5f2c803e10e892f4e8861af734a03aeee0b72bce0f5105f6bbaf681098e1a4e2.jpg",
+    "bytes": 14847,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/00eba9f7b1170f467191c4e2.webp",
+    "sha256": "00eba9f7b1170f467191c4e29f63fc6b4c6801c971fb2265d302cf494f4fbed8"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_tobin_j/_jcr_content/parsys/textimage/image.img.jpg/1784102095770.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:33Z",
+    "original": "105a1cae281ed0ec1b2b82410ea02c33e5bebc3ca4df57700e912a910a41aa08.jpg",
+    "bytes": 53517,
+    "width": 230,
+    "height": 350,
+    "asset": "assets/church/43c75c7c71dfc5deeeadb6b2.webp",
+    "sha256": "43c75c7c71dfc5deeeadb6b273c1051691a6f24b9614f90a4b3c6eb5392de639"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_tomasi_sm/_jcr_content/parsys/textimage/image.img.jpg/1606753662640.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:33Z",
+    "original": "1ed85c31728039cd6b11dae3d13cd251634f7c9b1029842adc502565078155c0.jpg",
+    "bytes": 55990,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/625c306b93dfc60882ccf0f9.webp",
+    "sha256": "625c306b93dfc60882ccf0f9c99bbfa95acd7af5d5f874eb5892570a857db82c"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_tong-hon_j/_jcr_content/parsys/textimage/image.img.jpg/1646905491895.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:33Z",
+    "original": "63072e3def9cf8895480dfd70465f73e77f2bb98dcff57b0d1aee6814edbf511.jpg",
+    "bytes": 16143,
+    "width": 208,
+    "height": 312,
+    "asset": "assets/church/1934100253e32fd3e09618cc.webp",
+    "sha256": "1934100253e32fd3e09618ccacfb1ef670069c484f4d6fb8aa4d89175c542bdb"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_tsarahazana_d/_jcr_content/parsys/textimage/image.img.jpg/1748430072768.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:33Z",
+    "original": "a441491bb01a5a823d855bb229be32c6c2207abf5a5b060a8070544f1ecbf87e.jpg",
+    "bytes": 60008,
+    "width": 220,
+    "height": 320,
+    "asset": "assets/church/5cbd0eca93aadf853e5f9922.webp",
+    "sha256": "5cbd0eca93aadf853e5f99226b6a58a4c2ad48515a61d1dff9999ce95e629f49"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_turkson_pka/_jcr_content/parsys/textimage/image.img.jpg/1783927131752.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:34Z",
+    "original": "46f7c15e56107bc273763232d5773f6c52ae17328df0f3e16d586086e4d2bd04.jpg",
+    "bytes": 35193,
+    "width": 190,
+    "height": 270,
+    "asset": "assets/church/44777c4efe62b5d73682dc06.webp",
+    "sha256": "44777c4efe62b5d73682dc067a01d9078173e593bcf347fe19547e6fdd80aab3"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_vallini_a/_jcr_content/parsys/textimage/image.img.jpg/1646920225915.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:34Z",
+    "original": "d16ce235240798b7f2ae547e3ed7109318aa229ecc4a7b93edcd5584e2e12891.jpg",
+    "bytes": 20067,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/fcf8a4c4420cb63e080dd7ff.webp",
+    "sha256": "fcf8a4c4420cb63e080dd7ff5689715d98aa83c70d3374384e5a5c0e32c6e03d"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_veglio_am/_jcr_content/parsys/textimage/image.img.jpg/1646920290669.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:34Z",
+    "original": "9636fa20e3e23c832095389f8de19419205f94a0e24e3ee9d747aae13bf2235f.jpg",
+    "bytes": 13859,
+    "width": 208,
+    "height": 312,
+    "asset": "assets/church/bdac9f1b0a6164dbc78a1215.webp",
+    "sha256": "bdac9f1b0a6164dbc78a1215f7c26f1b88d74cd9e677f0213e78f7136ca4e72e"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_vergezalzaga_/_jcr_content/parsys/textimage/image.img.jpg/1783933276111.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:34Z",
+    "original": "d6765a5c7d75e88f239fa09532ea72bdb4113367563b60ab94cdccfb1696b2f3.jpg",
+    "bytes": 47108,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/9d4ecf0e95b07f0ee428ba62.webp",
+    "sha256": "9d4ecf0e95b07f0ee428ba62574b7bcd74f8bedd59f7a33a9232d08706365bb6"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_versaldi_g/_jcr_content/parsys/textimage/image.img.jpg/1783933313782.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:34Z",
+    "original": "df65e1d14886fdc2593a537094580ed0c4be91e9ed83742a3305b24f0db0e88d.jpg",
+    "bytes": 14906,
+    "width": 208,
+    "height": 312,
+    "asset": "assets/church/91bbb20833b40a9e7cd82323.webp",
+    "sha256": "91bbb20833b40a9e7cd823237016d9bf6f78cd75e3bc96263e8a99a344357881"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_vesco_j/_jcr_content/parsys/textimage/image.img.jpg/1786444106249.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:35Z",
+    "original": "84b9f69891e311dd5ba6ddab5641a346ef35daf4b60e63940495a762efd69688.jpg",
+    "bytes": 45300,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/8357c2ee3c93aab202959004.webp",
+    "sha256": "8357c2ee3c93aab202959004233347052a7a33ef1b68d275e038c8890aee0d26"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_villalba_lh/_jcr_content/parsys/textimage/image.img.jpg/1425389830974.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:35Z",
+    "original": "f5c9f73c84753c44f1e61326382c06781e8af7b575969c8c220e39245c8598d4.jpg",
+    "bytes": 40742,
+    "width": 208,
+    "height": 312,
+    "asset": "assets/church/a1e8d37a2ee28f8db0f5fa47.webp",
+    "sha256": "a1e8d37a2ee28f8db0f5fa47189213ad5b24e5e34e9b4847e61e2b3580464ad2"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_wamala_e/_jcr_content/parsys/textimage/image.img.jpg/1463655035212.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:34Z",
+    "original": "aa82ec3b6c91481685fd6d701d5902dbf354ae550ad8842a9e657caed19d1728.jpg",
+    "bytes": 25889,
+    "width": 232,
+    "height": 350,
+    "asset": "assets/church/ac78057fe0ee41efaac8c532.webp",
+    "sha256": "ac78057fe0ee41efaac8c5325f316840a69ad2f2f233ac8cd58a0d69c1f21ca9"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_wetter_f/_jcr_content/parsys/textimage/image.img.jpg/1463655133238.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:35Z",
+    "original": "e8a34e47e43fa21ac7f599798369842fb11e4aa0345480d6ca9d6fff5867cdcc.jpg",
+    "bytes": 17412,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/a035c0312e92830a55a9068c.webp",
+    "sha256": "a035c0312e92830a55a9068c20a2827041f8ea10de2ce9fd7c69f8c6b51ccabb"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_woelki_rm/_jcr_content/parsys/textimage/image.img.jpg/1783927484907.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:35Z",
+    "original": "a78892ea8203c27f89c5032fc047338d90de43c43d778b46d434b8868bce5285.jpg",
+    "bytes": 15696,
+    "width": 208,
+    "height": 312,
+    "asset": "assets/church/d83bcae357fee09c85019e7b.webp",
+    "sha256": "d83bcae357fee09c85019e7b6a9576fd695dde43159275678de4f3bfef216878"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_wuerl_dw/_jcr_content/parsys/textimage/image.img.jpg/1605081425367.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:35Z",
+    "original": "2acdc0fd5a2a80d3996deb096eff951783a4f2e21e1e5e13becd8cad1a74fce6.jpg",
+    "bytes": 19319,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/5064ddd00f4120ca9b8383dd.webp",
+    "sha256": "5064ddd00f4120ca9b8383dd3b46f4556565250a7327faf966a8fc8c9e6cd96c"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_yeom-soo-jung_a/_jcr_content/parsys/textimage/image.img.jpg/1719392197445.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:35Z",
+    "original": "96ddd8ffa3a64ab3bfc3b87f1c31e839372a7a02c420cd3ee8df68d5c540dedd.jpg",
+    "bytes": 14838,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/0a24b1138c67d768b5a97e4c.webp",
+    "sha256": "0a24b1138c67d768b5a97e4caf4cba0cc86befa7920b68f3231b882af086cb7b"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_youheung-sik_l/_jcr_content/parsys/textimage/image.img.jpg/1784102506689.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:35Z",
+    "original": "9296e48d65668400dab5b61042bcc4a889ec61684ec1cbe54cdc296a10f6d4b5.jpg",
+    "bytes": 47743,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/92249502301f9215c4a609ce.webp",
+    "sha256": "92249502301f9215c4a609ce47fe37e491acc0bb594d618322251299277523e8"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_zen-se-kiun_j/_jcr_content/parsys/textimage/image.img.jpg/1563611959624.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:36Z",
+    "original": "8a3e56970dd8cddb40333e0f05d02b8ab63ba557c91de97e1cf13c5d27d3702e.jpg",
+    "bytes": 19183,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/a2f509b13182bec3b1163ecb.webp",
+    "sha256": "a2f509b13182bec3b1163ecbab7df87580aec2e43ee1875d944eb74066b35750"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_zenari_m/_jcr_content/parsys/textimage/image.img.jpg/1784102735990.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:36Z",
+    "original": "aa8a9e5ca959cc943260928cc5a031be9cdc6a305cc9afffe85c84a485ea20ab.jpg",
+    "bytes": 42088,
+    "width": 216,
+    "height": 300,
+    "asset": "assets/church/c9340195e771a379b5c1d041.webp",
+    "sha256": "c9340195e771a379b5c1d041dab7f8154fa0f1c473d54d0a3991c89ca636e5f6"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_zerbo_j/_jcr_content/parsys/textimage/image.img.jpg/1721901914856.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:36Z",
+    "original": "e466b3e41e3a8796c0c513e20d5d329dbad21871025739f756672e9e079ceae9.jpg",
+    "bytes": 48043,
+    "width": 210,
+    "height": 300,
+    "asset": "assets/church/04250ad3b05c074f6ed6e142.webp",
+    "sha256": "04250ad3b05c074f6ed6e14221d3cacdb8f829edf880f147e0bab11ae99161f5"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_zubeir-wako_g/_jcr_content/parsys/textimage/image.img.jpg/1493904337163.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:36Z",
+    "original": "e02b71589e06c8046a6bba85314729083b3b3d15b33b405ea3af56ec9a4a2d8a.jpg",
+    "bytes": 20750,
+    "width": 233,
+    "height": 350,
+    "asset": "assets/church/9a81c00a86d1985a81becbd7.webp",
+    "sha256": "9a81c00a86d1985a81becbd7e570f680b086fd635afaaacc5942a6609a54d158"
+  },
+  "https://press.vatican.va/content/salastampa/en/documentation/cardinali_biografie/cardinali_bio_zuppi_mm/_jcr_content/parsys/textimage/image.img.jpg/1783927767995.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:36Z",
+    "original": "aed46880e4aea0611f00125265770e6a724398ae386e3013d35c87ca180ee076.jpg",
+    "bytes": 45209,
+    "width": 210,
+    "height": 330,
+    "asset": "assets/church/97b7a2398d418f1275072d98.webp",
+    "sha256": "97b7a2398d418f1275072d983f13df3494e120fb7e68021f1f43e8fce90662e3"
+  },
+  "https://stjosaphateparchy.com/wp-content/uploads/2015/09/bishop-danylo.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:36Z",
+    "original": "0b68727c63ae272bbd1d5e5c14944f8e0fb3d852a7046dfcbc3285b747867871.jpg",
+    "bytes": 113533,
+    "width": 400,
+    "height": 599,
+    "asset": "assets/church/ba7aa2ad60ff3892e66dad90.webp",
+    "sha256": "ba7aa2ad60ff3892e66dad9087ac07963e357f928b9f09ec0d64ddefc5dd3f1c"
+  },
+  "https://ugcc.ua/pub/images/a56527cedf8dd340.jpg": {
+    "type": "portrait",
+    "retrieved": "2026-12-26T01:06:36Z",
+    "original": "352b442c3b2bd42287e122c236f51f453a6596f203f7e27471b5f20a467e738f.jpg",
+    "bytes": 199209,
+    "width": 1093,
+    "height": 1640,
+    "asset": "assets/church/39469db329d1229973a44c3c.webp",
+    "sha256": "39469db329d1229973a44c3cd71117a55bd455819a22f8b3d9cd0c898dfa7306"
+  }
+}

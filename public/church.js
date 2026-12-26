@@ -37,7 +37,7 @@ const Church = (() => {
         .filter(Boolean)
         .slice(0, 2)
         .join(""),
-    )}${url ? `<img loading="lazy" alt="" referrerpolicy="no-referrer" src="${url}">` : ""}</span>`;
+    )}${url ? `<img loading="lazy" alt="" data-photo="${safe(key)}" src="${Site.asset(url)}">` : ""}</span>`;
   }
   const credits = (r, keys) =>
     citations({

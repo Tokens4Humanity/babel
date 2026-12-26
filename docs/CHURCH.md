@@ -82,7 +82,13 @@ The [local records](../data/church-parishes.json) include source pages for each 
 
 When sources disagree, record the effective date. At [Immaculate Heart of Mary](https://ihmatlanta.org/parish-clergy) the [December appointment notice](https://georgiabulletin.org/news/2026/12/archbishop-hartmayer-makes-appointment-announcements/) takes effect on 1 January 2027. For [Mogi Guaçu](https://diocesesaojoao.org.br/mogi-guacu-sp/) compare the pastor’s name with the [diocesan curia](https://diocesesaojoao.org.br/curia-diocesana/). Directory entries can change between checks.
 
-[Image references](../data/church-photos.json) pair a remote image with its publication page. The host can change or withdraw a picture. Images remain subject to their own rights and are loaded directly from the publisher. Initials remain available offline. Please supply an identifiable institutional source before attaching a person’s photograph. Do not include private contact details.
+## Image preservation
+
+The [cardinal register](../data/church-cardinals.json) and [other image references](../data/church-photos.json) identify the publishers and source pages. Join their image URLs to the [image manifest](../data/church-images.json) to find the retrieval time in UTC, source dimensions, original filename based on its SHA-256, and the path and checksum of each [display copy](../public/assets/church/). The December 2026 import preserved 257 distinct portrait files and 78 parish photographs. The number of images differs from the number of people. Several offices can share a portrait.
+
+The browser loads only local images. Original files stay in the importing machine’s ignored `private/church-images/` folder. This folder has no copy on GitHub. The public WebP files preserve aspect ratio and use up to 320 pixels on the longest side for portraits or 768 for parish buildings. They provide a visual reference for the directory. Copyright remains with the respective rights holders. Inclusion does not grant a reuse license.
+
+For a new image, check its source, identity and terms, and register it in the appropriate source file. With Node and Sharp 0.35.6 available, run `node scripts/church-images.cjs private/import.json` on a JSON array of records with `url`, `file` (relative to that JSON file) and `retrieved` (an ISO timestamp in UTC ending in Z). Keep the original file and input list private. Run `python3 scripts/bundle.py`, `python3 scripts/catalog.py` and `node scripts/pages.mjs`. Inspect the results and run `node tests/images.cjs` against a preview. Review obsolete display files when replacing an image.
 
 ## Prayer histories
 

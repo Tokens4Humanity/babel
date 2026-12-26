@@ -2732,7 +2732,7 @@ nav a{height:33px;font-size:12px}
 .likeness.facade{width:100%}
 }
 
-.likeness img[src*="pope-leo-white"] {
+.likeness img:is([data-photo="leo"],[data-photo="office1"]) {
   object-position: center top;
 }
 .church-lines .local-see{

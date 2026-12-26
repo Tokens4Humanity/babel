@@ -400,7 +400,7 @@ const Organization = (() => {
   }
   function portrait(p) {
     if (!p.card) return Church.photo(p.pic, p.name);
-    return `<span class="likeness" aria-hidden="true">${esc(p.name[0])}<img src="${esc(p.card.image)}" alt="" referrerpolicy="no-referrer" loading="lazy"></span>`;
+    return `<span class="likeness" aria-hidden="true">${esc(p.name[0])}<img src="${esc(Site.asset(p.card.image))}" alt="" loading="lazy"></span>`;
   }
   const personName = (p) =>
     p.key === "bprevost"
