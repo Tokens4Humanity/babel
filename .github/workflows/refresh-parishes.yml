@@ -1,7 +1,7 @@
 name: Refresh parish coverage
 on:
   schedule:
-    - cron: '43 */3 * * *'
+    - cron: '43 */2 * * *'
   workflow_dispatch:
 permissions:
   contents: read
@@ -22,6 +22,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m pip install beautifulsoup4==4.13.4 lxml==5.4.0
+      - run: python tests/parish-queue.py
       - name: Run six country workers and checkpoint each batch in R2
         env:
           BABEL_REFRESH_KEY: ${{ secrets.BABEL_REFRESH_KEY }}

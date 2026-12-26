@@ -73,6 +73,14 @@ def role(t):
         "wikariusz": "Parochial Vicar",
         "wikariusze": "Parochial Vicar",
         "rezydent": "Priest in Residence",
+        "parochialvicar": "Parochial Vicar",
+        "rector": "Rector",
+        "copastor": "Co-Pastor",
+        "guestpriest": "Guest Priest",
+        "residentpriest": "Priest in Residence",
+        "pomocduszpasterska": "Assisting Priest",
+        "kapelan": "Chaplain",
+        "misjonarz": "Missionary",
         "ksiadzwparafii": "Priest",
         "proboszczparafii": "Pastor",
         "zupnik": "Pastor",
@@ -139,6 +147,19 @@ def pack():
     urls = {}
 
     parish_pages = {}
+    local_keys = set()
+
+    def name_keys(title, city):
+        # Directory indexes often append or prepend a town to a parish name.
+        # Compare only within the same jurisdiction AND the same explicit town.
+        out = set()
+        label = normal(title)
+        town = normal(city)
+        for t in (label, label.removeprefix(town), label.removesuffix(town)):
+            name = re.sub(r"^parafia(pw)?", "", t)
+            if len(name) > 5:
+                out.add(name)
+        return out
 
     def add(r, src):
         k = r["see"]
@@ -147,6 +168,12 @@ def pack():
             return
         title = tidy(r.get("name"))
         city = tidy(r.get("city"))
+        if re.search(
+            r"polityka prywatności|cookies|ustawienia plików|prawa autorskie|ochrona danych|województwo",
+            city,
+            re.I,
+        ):
+            city = ""
         if r.get("status") == "failed":
             if (k, u) not in seen:
                 failures.append(
@@ -168,6 +195,36 @@ def pack():
             or re.search(r"@|<|>|https?:|www\.|\d{6}", title + city)
         ):
             return
+        # These labels are menu controls and placeholders on directory pages.
+        if re.fullmatch(
+            r"(?:następny|poprzedni|wyszukiwarka|zobacz|zobacz więcej|strona główna|read more|next|previous)",
+            title,
+            re.I,
+        ):
+            return
+        if src == "ph" and re.search(
+            r"^(?:rev\b|fr\.|msgr\.)|parish priest|parochial vicar", title, re.I
+        ):
+            return
+        # A local search may also list a parish belonging to another Church.
+        if k == "dparm" and "maronite" in title.casefold():
+            return
+        if src in ("review", "detail"):
+            if city and any(
+                (k, normal(city), key) in local_keys for key in name_keys(title, city)
+            ):
+                return
+            if (k, u) in parish_pages and (
+                src == "detail" or normal(title) in parish_pages[k, u]
+            ):
+                return
+            # This Adilabad page lists priests and their postings, not a parish index.
+            if (
+                k == "dadsm"
+                and r.get("proof")
+                == "41caf86c319d99f60b9f81ce6d8a805e11a2c9672690068322e6b14038e0fc98"
+            ):
+                return
         if src != "base" and k in ("dsajb", "datla"):
             return
         if k == "dpozn" and src != "poznan" and k in structured:
@@ -208,6 +265,11 @@ def pack():
         staff = []
         for item in r["staff"]:
             a, b = role(tidy(item[0])), tidy(item[1])
+            if src in ("pl_a", "pl_b", "pl_c"):
+                from parish_pl_cards import PREFIX
+
+                b = PREFIX.sub("", b)
+
             if (
                 not 3 <= len(b) <= 105
                 or not 1 <= len(a) <= 60
@@ -218,6 +280,21 @@ def pack():
                 r"(?:^|\b)(?:vacant|vacante|vacância|none|pending|vacante|vacanza|to be appointed|not available)(?:$|\b)",
                 b,
                 re.I,
+            ):
+                continue
+            if src in ("pl_a", "pl_b", "pl_c") and (
+                len(b.split()) < 2
+                or not b[0].isupper()
+                or normal(a) == "emeryt"
+                or re.search(
+                    r"\b(?:wikariusz|proboszcz|emeryt|parafii|rezydent|księża)\b|@|:|;|\bks\.",
+                    b,
+                    re.I,
+                )
+            ):
+                continue
+            if re.search(
+                r"\b(?:misa en esta|horario de misas|mass times|contact us)\b", b, re.I
             ):
                 continue
             if src in ["review", "detail"] and a not in [
@@ -251,8 +328,23 @@ def pack():
             id = ident(k, "cei", str(r["source_id"]))
         elif src in ("review", "detail") and k in structured:
             id = matches[0]
-        if src in ("poznan", "pl_a", "pl_b", "pl_c", "ie", "es", "au"):
+        if src in (
+            "poznan",
+            "pl_a",
+            "pl_b",
+            "pl_c",
+            "ie",
+            "es",
+            "au",
+            "ph",
+            "jp",
+            "de",
+        ):
             parish_pages.setdefault((k, u), set()).add(normal(title))
+            if city:
+                local_keys.update(
+                    (k, normal(city), key) for key in name_keys(title, city)
+                )
         if (
             id in data
             and len(data[id][5]) >= len(staff)
@@ -292,6 +384,9 @@ def pack():
         "ie",
         "es",
         "au",
+        "ph",
+        "jp",
+        "de",
         "review",
         "detail",
         "countries",
@@ -301,9 +396,37 @@ def pack():
         "global",
         "wikidata",
     ]:
+        # Country readers can be developed concurrently. A source must have
+        # its reproducible importer in this edition before it can enter the pack.
+        if (
+            src in ("ie", "jp", "de")
+            and not Path(__file__).with_name("parish_" + src + ".py").is_file()
+        ):
+            continue
         for r in rows(src + "/results"):
             if (
-                src in ["it", "na", "br", "extra", "poznan"]
+                (
+                    src in ["it", "na", "br", "extra", "poznan"]
+                    or (src == "au" and r["see"] in ("dcair", "dmait", "dmelb"))
+                    or (src == "ph" and r["see"] in ("dmalo", "dtugu", "dpasi"))
+                    or (
+                        src in ("pl_a", "pl_c")
+                        and r["see"]
+                        in (
+                            "dbial",
+                            "dlegn",
+                            "dswid",
+                            "dgdan",
+                            "dkato",
+                            "ddroh",
+                            "dpelp",
+                            "dwroc",
+                            "dtarn",
+                            "dwloc",
+                            "dzalu",
+                        )
+                    )
+                )
                 and r["see"]
                 and r.get("status") != "failed"
             ):
@@ -358,6 +481,11 @@ def pack():
 
 if __name__ == "__main__":
     data = pack()
+    if "--retain-online" in sys.argv:
+        from parish_checkpoint import combine
+
+        offset = sys.argv.index("--retain-online")
+        data = combine(data, read(sys.argv[offset + 1]), read(sys.argv[offset + 2]))
     encoded = json.dumps(data, ensure_ascii=False, separators=(",", ":")).encode()
     file = ROOT / "parishes.json"
     file.write_bytes(encoded)

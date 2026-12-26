@@ -69,7 +69,7 @@ def by_country(items, country, run):
         save(
             tmp,
             dict(
-                phase="directory" if run == read_site else "extract",
+                phase="extract" if run.__name__ == "inspect" else "directory",
                 active=list(active.values()),
             ),
         )
@@ -83,6 +83,8 @@ def by_country(items, country, run):
         output = []
         try:
             for item in group:
+                if (JOB / "stop").exists():
+                    break
                 output.append(run(item))
                 with lock:
                     active[name]["done"] += 1
@@ -97,8 +99,8 @@ def by_country(items, country, run):
         return [v for chunk in pool.map(group, queues.values()) for v in chunk]
 
 
-def collect():
-    if (world.ROOT / "index.json").exists() or any(discovery.CACHE.glob("*.html")):
+def baseline():
+    if (world.ROOT / "index.json").exists():
         raise RuntimeError("Run in a clean checkout to protect research captures")
     JOB.mkdir(parents=True, exist_ok=True)
     subprocess.run(
@@ -160,7 +162,39 @@ def collect():
             partial.add(u["country"])
         else:
             groups[u["country"]].append(u)
-    if not groups:
+    return prior, index, groups, partial, cutoff
+
+
+def stream():
+    # A single credential-free producer keeps six independent country queues
+    # alive across R2 publication boundaries. Each completed capture has one
+    # atomic marker. Readers never see a partially written document.
+    prior, index, groups, partial, _ = baseline()
+    ready = JOB / "ready"
+    ready.mkdir()
+
+    def capture(item):
+        pair = read_site(item)
+        temp = ready / (item["see"] + ".tmp")
+        save(temp, pair)
+        temp.replace(temp.with_suffix(".json"))
+
+    order = sorted(groups, key=lambda c: (c not in partial, -len(groups[c]), c))
+    selected = [index[u["id"]] for country in order for u in groups[country]]
+    print(
+        "Eligible",
+        len(selected),
+        "jurisdictions in",
+        len(groups),
+        "country groups",
+        flush=True,
+    )
+    by_country(selected, lambda u: u["country"], capture)
+
+
+def collect():
+    prior, index, groups, partial, cutoff = baseline()
+    if not groups and not (JOB / "prepared.json").exists():
         (JOB / "caught-up").touch()
         return
     selected = []
@@ -175,8 +209,13 @@ def collect():
         )
         if len(selected) >= 48:
             break
-    print("Selected", list(dict.fromkeys(u["country"] for u in selected)), flush=True)
-    pairs = by_country(selected, lambda u: u["country"], read_site)
+    if (JOB / "prepared.json").exists():
+        pairs = read(JOB / "prepared.json")
+        assert 1 <= len(pairs) <= 48
+        assert all(p["see"] == s["see"] and p["see"] in index for p, s in pairs)
+    else:
+        pairs = by_country(selected, lambda u: u["country"], read_site)
+    print("Selected", list(dict.fromkeys(p["country"] for p, s in pairs)), flush=True)
     write("world", "details", [p for p, s in pairs])
     write("discovery", "sources", [s for p, s in pairs])
     # Retry a rotating sample of individual parish failures. Require the parish
@@ -436,4 +475,4 @@ def reconcile():
 
 
 if __name__ == "__main__":
-    {"collect": collect, "reconcile": reconcile}[sys.argv[1]]()
+    {"collect": collect, "reconcile": reconcile, "stream": stream}[sys.argv[1]]()

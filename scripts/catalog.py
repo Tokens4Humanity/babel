@@ -223,6 +223,7 @@ def catalog():
     add("## Church and prayers")
     add("[Coverage, dated appointments and rights](docs/CHURCH.md) · [Worldwide index](data/church-atlas.json) · [Extraction](scripts/atlas.py) · [Wikipedia contributors, adapted under CC BY-SA 4.0]("+read("data/church-atlas.json")["source"]+")")
     add("### Parish coverage")
+    add("[Capture register and SHA-256 digests](docs/PARISH-CAPTURES.md) · [Country-by-country review](scripts/parish_audit.py) · [Reconcile releases](scripts/parish_checkpoint.py)")
     add("[Directory sources and methods](docs/CHURCH.md#parish-coverage) · [Country queue](scripts/parish_countries.py) · [Preserve evidence](scripts/parish_archive.py) · [Incremental refresh](scripts/refresh_parishes.py) · [Scheduled runs](https://github.com/Tokens4Humanity/babel/actions/workflows/refresh-parishes.yml)")
     add("[Public tracker](https://babel.tokens4humanity.com/church/coverage) · [Local record sources and assignments](public/parish-pack.js) · [Current data](https://babel.tokens4humanity.com/api/church/parishes) · [Evidence and limitations](docs/CHURCH.md#parish-coverage) · [Display](public/coverage.js) · [Import and reconciliation](scripts/parish_pack.py)")
     add("### Personnel directory and careers")

@@ -168,7 +168,7 @@ export async function queue(request, env) {
           Number.isSafeInteger(total) &&
           done >= 0 &&
           total >= done &&
-          total <= 48,
+          total <= 10000,
       ) ||
       new Set(active.map((a) => a.country)).size !== active.length
     )

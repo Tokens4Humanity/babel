@@ -36,14 +36,17 @@ def parse(body):
                     break
                 bits.append(item.get_text(" ", strip=True) if item.name else str(item))
             person = " ".join(" ".join(bits).split()).strip(" :")
-            person = re.sub(r"^ks\.\s*", "", person)
-            pair = [ROLES[label], person]
-            if (
-                2 <= len(person.split()) <= 9
-                and not re.search(r"[@\d<>:;/]|wak(at|ans)|nieobsadz", person, re.I)
-                and pair not in staff
-            ):
-                staff.append(pair)
+            for entry in re.split(r"[,;]\s*(?=ks\.)", person, flags=re.I):
+                name = re.sub(r"^ks\.\s*", "", entry.strip(), flags=re.I)
+                pair = [ROLES[label], name]
+                if (
+                    2 <= len(name.split()) <= 8
+                    and not re.search(
+                        r"[@\d<>:;/]|wak(at|ans)|nieobsadz|\bks\.", name, re.I
+                    )
+                    and pair not in staff
+                ):
+                    staff.append(pair)
         if re.search(
             r"zarządza proboszcz (?:z|parafii)", field.get_text(" ", strip=True), re.I
         ):

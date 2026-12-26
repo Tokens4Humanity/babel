@@ -59,7 +59,11 @@ def robot_ok(url: str) -> bool:
     with global_lock:
         if host not in robots:
             rp = urllib.robotparser.RobotFileParser()
-            rp.set_url(urllib.parse.urlunsplit((urllib.parse.urlsplit(url).scheme, host, "/robots.txt", "", "")))
+            rp.set_url(
+                urllib.parse.urlunsplit(
+                    (urllib.parse.urlsplit(url).scheme, host, "/robots.txt", "", "")
+                )
+            )
             try:
                 req = urllib.request.Request(rp.url, headers={"User-Agent": UA})
                 with urllib.request.urlopen(req, timeout=10) as r:
@@ -84,12 +88,13 @@ def fetch(url: str) -> bytes:
         if delay > 0:
             time.sleep(delay)
         last_request[host] = time.monotonic()
-        req = urllib.request.Request(url, headers={"User-Agent": UA})
-        with urllib.request.urlopen(req, timeout=20) as r:
-            data = r.read()
-        CACHE.mkdir(parents=True, exist_ok=True)
-        path.write_bytes(data)
-        return data
+    # Keep the host lock only for pacing; let network responses overlap.
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        data = r.read()
+    CACHE.mkdir(parents=True, exist_ok=True)
+    path.write_bytes(data)
+    return data
 
 
 def source_entries(see: str, source: dict) -> list[dict]:
@@ -103,7 +108,15 @@ def source_entries(see: str, source: dict) -> list[dict]:
             if not (city_el and name_el and a):
                 continue
             city, name = clean(city_el.get_text()), clean(name_el.get_text())
-            entries.append(dict(see=see, name=name, city=city, url=urllib.parse.urljoin(source["url"], a["href"]), index_url=source["url"]))
+            entries.append(
+                dict(
+                    see=see,
+                    name=name,
+                    city=city,
+                    url=urllib.parse.urljoin(source["url"], a["href"]),
+                    index_url=source["url"],
+                )
+            )
     elif see in {"dwroc", "dwloc"}:
         for row in soup.select("tr"):
             cells = row.select("td")
@@ -113,7 +126,15 @@ def source_entries(see: str, source: dict) -> list[dict]:
             city, name = clean(cells[0].get_text()), clean(cells[1].get_text())
             if not city or not name:
                 continue
-            entries.append(dict(see=see, name=name, city=city, url=urllib.parse.urljoin(source["url"], a["href"]), index_url=source["url"]))
+            entries.append(
+                dict(
+                    see=see,
+                    name=name,
+                    city=city,
+                    url=urllib.parse.urljoin(source["url"], a["href"]),
+                    index_url=source["url"],
+                )
+            )
     elif see == "dzalu":
         for a in soup.select('a[href*="/parafie/parafia-"]'):
             n = a.select_one(".name")
@@ -121,7 +142,15 @@ def source_entries(see: str, source: dict) -> list[dict]:
             if not n:
                 continue
             name, city = clean(n.get_text()), clean(c.get_text()) if c else ""
-            entries.append(dict(see=see, name=name, city=city, url=urllib.parse.urljoin(source["url"], a["href"]), index_url=source["url"]))
+            entries.append(
+                dict(
+                    see=see,
+                    name=name,
+                    city=city,
+                    url=urllib.parse.urljoin(source["url"], a["href"]),
+                    index_url=source["url"],
+                )
+            )
     elif see == "dwarm":
         for card in soup.select("article.parish"):
             a = card.select_one('a[href*="/parafie/"]')
@@ -132,20 +161,37 @@ def source_entries(see: str, source: dict) -> list[dict]:
             city, sep, name = full.partition(". ")
             if not sep:
                 city, name = "", full
-            entries.append(dict(see=see, name=name, city=city, url=urllib.parse.urljoin(source["url"], a["href"]), index_url=source["url"]))
+            entries.append(
+                dict(
+                    see=see,
+                    name=name,
+                    city=city,
+                    url=urllib.parse.urljoin(source["url"], a["href"]),
+                    index_url=source["url"],
+                )
+            )
     return entries
 
 
-ROLE_RE = re.compile(r"(?i)\b(prob[oó]szcz(?:owie)?|administrator(?: parafii)?|wikariusz(?: zakonny)?|rezydent)\b")
-NAME_PREFIX = re.compile(r"(?i)^\s*(?:ks\.?|x\.?|o\.?|ojciec|br\.?|mgr|dr|lic\.?|ks\.\s*dr)\s*")
+ROLE_RE = re.compile(
+    r"(?i)\b(prob[oó]szcz(?:owie)?|administrator(?: parafii)?|wikariusz(?: zakonny)?|rezydent)\b"
+)
+NAME_PREFIX = re.compile(
+    r"(?i)^\s*(?:ks\.?|x\.?|o\.?|ojciec|br\.?|mgr|dr|lic\.?|ks\.\s*dr)\s*"
+)
 
 
 def person_name(raw: str) -> str:
     s = clean(raw)
-    s = re.sub(r"(?i)^\s*(?:ks\.?|x\.?|o\.?|ojciec|br\.?)\s*", "", s)
-    s = re.sub(r"(?i)\b(?:mgr|dr|lic\.?|prof\.?|ks\.)\b\s*", "", s)
-    s = re.split(r"\s+-\s+|\s+(?:OFM|OFMConv|SDS|SDB|CSsR|MIC|CM|SAC|SJ|OP)\b", s, maxsplit=1, flags=re.I)[0]
-    s = clean(s)
+    s = re.sub(r"(?i)^\s*(?:ksiądz|ks\.?|x\.?|ojciec|o\.?|br\.?)\s*", "", s)
+    s = re.sub(r"(?i)\b(?:kanonik|mgr|dr|lic\.?|prof\.?|ks\.)\b\s*", "", s)
+    s = re.split(
+        r"\s+-\s+|\s+(?:OFM|OFMConv|SDS|SDB|CSsR|MIC|CM|SAC|SJ|OP)\b",
+        s,
+        maxsplit=1,
+        flags=re.I,
+    )[0]
+    s = clean(s).strip(" .,:;–-")
     if len(s) < 5 or len(s) > 85 or not re.search(r"[A-ZĄĆĘŁŃÓŚŹŻ][a-ząćęłńóśźż]+", s):
         return ""
     return s
@@ -156,15 +202,23 @@ def extract_staff(body: bytes, entry: dict) -> list[list[str]]:
     lines = [clean(x) for x in soup.get_text("\n", strip=True).splitlines() if clean(x)]
     # Keep the current clergy section and discard historical clergy after the
     # next content heading. This avoids treating past appointments as current.
-    starts = [i + 1 for i, line in enumerate(lines)
-              if re.fullmatch(r"(?i)(księża(?: w parafii| pracujący w parafii)?|kapłani pracujący w parafii|duchowni)", line)]
+    starts = [
+        i + 1
+        for i, line in enumerate(lines)
+        if re.fullmatch(
+            r"(?i)(księża(?: w parafii| pracujący w parafii)?|kapłani pracujący w parafii|duchowni)",
+            line,
+        )
+    ]
     if not starts:
         return []
     # Menus repeat this label near the top; the last exact heading is the
     # parish's own clergy section on these official sites.
     start = max(starts)
-    section = lines[start:start + 45]
-    stop_re = re.compile(r"(?i)^(kościoły|kościoły i kaplice|historia parafii|kapłani, którzy pracowali|proboszczowie|wikariusze|msze święte|kontakt|adres|dekanat)\b")
+    section = lines[start : start + 45]
+    stop_re = re.compile(
+        r"(?i)^(kościoły|kościoły i kaplice|historia parafii|kapłani, którzy pracowali|proboszczowie|wikariusze|msze święte|kontakt|adres|dekanat)\b"
+    )
     clipped = []
     for line in section:
         if stop_re.search(line):
@@ -186,7 +240,7 @@ def extract_staff(body: bytes, entry: dict) -> list[list[str]]:
             continue
         # Current diocesan layouts place the name immediately before or after
         # the role; retain only a bounded local line and require a name marker.
-        candidates = [line[:m.start()], line[m.end():]]
+        candidates = [line[: m.start()], line[m.end() :]]
         if i:
             candidates.append(clipped[i - 1])
         if i + 1 < len(clipped):
@@ -195,8 +249,14 @@ def extract_staff(body: bytes, entry: dict) -> list[list[str]]:
         for candidate in candidates:
             if re.search(r"(?i)\b(?:od\s+\d{4}|\d{4}\s*[-–])", candidate):
                 continue
+            # Require the explicit Polish clerical prefix present in these
+            # sources; nearby menu text must never become a person's name.
+            if not re.match(
+                r"(?i)^\s*(?:ksiądz\b|ks\.?\s|x\.?\s|ojciec\b|o\.\s|br\.?\s)", candidate
+            ):
+                continue
             n = person_name(candidate)
-            if n and re.search(r"(?i)(?:ks\.?|x\.?|o\.?|ojciec|[A-ZĄĆĘŁŃÓŚŹŻ]{2,})", candidate):
+            if n:
                 name = n
                 break
         if name and [role, name] not in out:
@@ -205,7 +265,13 @@ def extract_staff(body: bytes, entry: dict) -> list[list[str]]:
 
 
 def process(entry: dict) -> dict:
-    row = {**entry, "staff": [], "status": "partial", "reason": "Official directory entry does not list a named current parish appointment", "date": TODAY}
+    row = {
+        **entry,
+        "staff": [],
+        "status": "partial",
+        "reason": "Official directory entry does not list a named current parish appointment",
+        "date": TODAY,
+    }
     # Tarnów parish pages state no current named incumbent; their official index
     # still confirms parish and municipality.
     if entry["see"] == "dtarn":
@@ -217,7 +283,9 @@ def process(entry: dict) -> dict:
             row["status"] = "verified"
             row["reason"] = ""
         else:
-            row["reason"] = "Official parish detail page does not clearly name a current parish priest"
+            row["reason"] = (
+                "Official parish detail page does not clearly name a current parish priest"
+            )
     except Exception as e:
         row["reason"] = "Official parish detail unavailable: " + type(e).__name__
     return row
@@ -248,6 +316,7 @@ def main() -> None:
         for row in rows:
             f.write(json.dumps(row, ensure_ascii=False, separators=(",", ":")) + "\n")
     import os
+
     os.replace(WORK, OUT)
     counts = {}
     for row in rows:
