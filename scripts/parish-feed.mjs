@@ -36,7 +36,10 @@ async function read(request, env) {
         Authorization: "Bearer " + env.OPENROUTER_API_KEY,
       },
       body: JSON.stringify({
-        model,
+        // Keep a second reader available if the primary provider is at capacity.
+        ...(model === "google/gemini-2.5-flash-lite"
+          ? { models: [model, "openai/gpt-4.1-mini"] }
+          : { model }),
         max_tokens,
         temperature: 0,
         response_format: { type: "json_object" },
@@ -132,4 +135,56 @@ export async function parishJob(request, env) {
     },
   });
   return written ? answer(info) : empty(409);
+}
+
+export async function queue(request, env) {
+  const key = "parishes/queue.json";
+  if (request.method === "GET") {
+    const state = await env.CHURCH.get(key);
+    if (!state) return empty(204);
+    const data = await state.json();
+    if (Date.now() - data.updated > 60000) return empty(204);
+    return answer(data);
+  }
+  if (request.method !== "POST") return empty(405);
+  if (
+    !env.BABEL_REFRESH_KEY ||
+    request.headers.get("authorization") !== "Bearer " + env.BABEL_REFRESH_KEY
+  )
+    return empty(403);
+  const size = Number(request.headers.get("content-length"));
+  if (!size || size > 4096) return empty(413);
+  try {
+    const { phase, active } = await request.json();
+    if (
+      !["directory", "extract", "idle"].includes(phase) ||
+      !Array.isArray(active) ||
+      active.length > 6 ||
+      !active.every(
+        ({ country, done, total }) =>
+          typeof country === "string" &&
+          country.length <= 100 &&
+          Number.isSafeInteger(done) &&
+          Number.isSafeInteger(total) &&
+          done >= 0 &&
+          total >= done &&
+          total <= 48,
+      ) ||
+      new Set(active.map((a) => a.country)).size !== active.length
+    )
+      return empty(422);
+    const data = {
+      phase,
+      active: active.map(({ country, done, total }) => ({
+        country,
+        done,
+        total,
+      })),
+      updated: Date.now(),
+    };
+    await env.CHURCH.put(key, JSON.stringify(data));
+    return empty(204);
+  } catch {
+    return empty(422);
+  }
 }

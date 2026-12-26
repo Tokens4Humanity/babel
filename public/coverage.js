@@ -49,12 +49,12 @@ const Coverage = (() => {
       return window.PARISH_PACK;
     })());
   }
-  function countryPass(data) {
+  function countryPass(data, queue) {
     const paging =
       data.pagePass?.active?.length && !data.countryPass?.active?.length;
     const run = paging ? data.pagePass : data.countryPass;
     if (!run) return "";
-    const active = run.active || [],
+    const active = queue?.active?.length ? queue.active : run.active || [],
       finished = (run.finished || []).map((c) => c || "Other jurisdictions");
     const stale = Date.now() - Date.parse(run.updated) > 180000;
     const label = active.length
@@ -63,9 +63,12 @@ const Coverage = (() => {
         : paging
           ? T("Checking parish pages", "Verificando páginas paroquiais")
           : T("Checking directories", "Verificando diretórios")
-      : T("Country pass finished", "Rodada concluída");
-    const heading =
-      active.length && !stale && run.passType === "conference"
+      : T("Country coverage", "Cobertura por país");
+    const heading = queue?.active?.length
+      ? queue.phase === "extract"
+        ? T("Checking clergy assignments", "Verificando nomeações")
+        : T("Checking directories", "Verificando diretórios")
+      : active.length && !stale && run.passType === "conference"
         ? T(
             "Checking bishops’ conferences",
             "Verificando conferências episcopais",
@@ -74,7 +77,14 @@ const Coverage = (() => {
           ? T("Checking diocesan websites", "Verificando sites diocesanos")
           : label;
     const batches = data.latestBatch || [];
-    return `<div class="coverage-countries"><div><b>${heading}</b> <span>${num(finished.length)} / ${num(run.total)} ${paging ? T("country groups in this pass", "grupos nesta rodada") : T("country groups checked", "grupos verificados")}</span></div>
+    const recent = data.units.filter(
+      (u) => u.attempted && Date.now() - Date.parse(u.attempted) < 86400000,
+    ).length;
+    const runLabel =
+      queue?.active?.length || recent
+        ? `${num(recent)} / ${num(data.units.length)} ${T("jurisdictions rechecked in 24 hours", "jurisdições revistas em 24 horas")}`
+        : `${num(finished.length)} / ${num(run.total)} ${paging ? T("country groups in this pass", "grupos nesta rodada") : T("country groups checked", "grupos verificados")}`;
+    return `<div class="coverage-countries"><div><b>${heading}</b> <span>${runLabel}</span></div>
     ${active.length ? `<div class="country-checks">${active.map(({ country, done, total }) => `<button data-country="${esc(country)}"><strong>${esc(country)}</strong><small>${num(done)} / ${num(total)}</small></button>`).join("")}</div>` : ""}
     ${!active.length && batches.length ? `<details><summary>${T("Latest checks", "Últimas consultas")}</summary><div class="country-checks">${batches.map((c) => `<button data-country="${esc(c)}">${esc(c)}</button>`).join("")}</div></details>` : ""}
     <details><summary>${T("Country results", "Resultados por país")}</summary><p>${T("A pass checks each jurisdiction for another public source. A finished pass can still have missing parishes and unknown clergy.", "A busca verifica outras fontes para cada jurisdição. Uma rodada concluída ainda pode ter paróquias e padres sem identificação.")}</p><div class="country-checks">${finished
@@ -355,10 +365,36 @@ const Coverage = (() => {
     };
     draw();
     // Refresh on the coverage page only. Keep the current search and filters.
-    if (
-      (data.countryPass?.active?.length || data.pagePass?.active?.length) &&
-      !Site.local
-    ) {
+    if (!Site.local) {
+      let stopped = false;
+      const progress = async () => {
+        if (stopped || !holder.isConnected) return;
+        const panel = holder.querySelector(".coverage-countries");
+        if (
+          panel &&
+          !document.hidden &&
+          !panel.querySelector("details[open]") &&
+          !panel.contains(document.activeElement)
+        ) {
+          let queue;
+          try {
+            const response = await fetch("/api/church/parish-queue", {
+              cache: "no-store",
+              signal: AbortSignal.timeout(6000),
+            });
+            if (response.status === 200) queue = await response.json();
+          } catch {}
+          if (
+            !stopped &&
+            panel.isConnected &&
+            !panel.querySelector("details[open]") &&
+            !panel.contains(document.activeElement)
+          )
+            panel.outerHTML = countryPass(data, queue);
+        }
+        if (!stopped && holder.isConnected) setTimeout(progress, 15000);
+      };
+      progress();
       const refresh = async () => {
         if (!holder.isConnected) return;
         if (
@@ -383,6 +419,7 @@ const Coverage = (() => {
             ) {
               window.PARISH_PACK = next;
               loading = Promise.resolve(next);
+              stopped = true;
               await bind();
               return;
             }

@@ -166,3 +166,30 @@ assert.deepEqual(store.get(key).bytes, new Uint8Array(compressed));
 console.log(
   "Parish publication, stale updates and restricted endpoints passed",
 );
+const queueUrl = "/api/church/parish-queue";
+assert.equal((await request(queueUrl)).status, 204);
+assert.equal((await request(queueUrl, { method: "POST" })).status, 403);
+const reportQueue = async (active) => {
+  const body = JSON.stringify({ phase: "directory", active });
+  return request(queueUrl, {
+    method: "POST",
+    body,
+    headers: {
+      "content-length": String(Buffer.byteLength(body)),
+      authorization: "Bearer " + env.BABEL_REFRESH_KEY,
+    },
+  });
+};
+const slots = Array.from({ length: 6 }, (_, i) => ({
+  country: "Group " + i,
+  done: 1,
+  total: 8,
+}));
+assert.equal((await reportQueue(slots)).status, 204);
+assert.deepEqual((await (await request(queueUrl)).json()).active, slots);
+assert.equal((await reportQueue([...slots, slots[0]])).status, 422);
+assert.equal((await reportQueue([slots[0], slots[0]])).status, 422);
+const state = store.get("parishes/queue.json");
+state.bytes = JSON.stringify({ updated: Date.now() - 62000, active: slots });
+assert.equal((await request(queueUrl)).status, 204);
+console.log("Live queue authorization, uniqueness and heartbeat expiry passed");

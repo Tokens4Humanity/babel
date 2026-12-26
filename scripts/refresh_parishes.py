@@ -6,7 +6,7 @@ from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from collections import defaultdict
 from datetime import datetime, timezone, timedelta
-import gzip, hashlib, json, os, re, sys, subprocess
+import gzip, hashlib, json, os, re, sys, subprocess, threading
 from parish_pack import ROOT, pack, rows, valid, read, normal
 from parish_archive import archive
 import parish_discover as discovery
@@ -35,7 +35,22 @@ def write(folder, name, data):
 
 def read_site(item):
     profile = world.details(item)
-    return profile, discovery.discover(profile)
+    result = discovery.discover(profile)
+    if result["state"] != "directory" and item.get("priorDirectory"):
+        try:
+            url = item["priorDirectory"]
+            final, body = discovery.fetch(url)
+            result.update(
+                state="directory",
+                url=final,
+                cache=discovery.key(url),
+                sha256=hashlib.sha256(body).hexdigest(),
+                label=item["name"],
+                reason="",
+            )
+        except Exception:
+            pass
+    return profile, result
 
 
 def by_country(items, country, run):
@@ -45,8 +60,38 @@ def by_country(items, country, run):
     for item in items:
         queues[country(item)].append(item)
 
+    lock = threading.Lock()
+    active = {}
+
+    def report():
+        path = JOB / "workers.json"
+        tmp = path.with_suffix(".tmp")
+        save(
+            tmp,
+            dict(
+                phase="directory" if run == read_site else "extract",
+                active=list(active.values()),
+            ),
+        )
+        tmp.replace(path)
+
     def group(group):
-        return [run(item) for item in group]
+        name = country(group[0])
+        with lock:
+            active[name] = dict(country=name, done=0, total=len(group))
+            report()
+        output = []
+        try:
+            for item in group:
+                output.append(run(item))
+                with lock:
+                    active[name]["done"] += 1
+                    report()
+        finally:
+            with lock:
+                del active[name]
+                report()
+        return output
 
     with ThreadPoolExecutor(6) as pool:
         return [v for chunk in pool.map(group, queues.values()) for v in chunk]
@@ -76,7 +121,13 @@ def collect():
     prior = read(JOB / "prior.json")
     assert len(prior["units"]) >= 3206 and len(prior["rows"]) >= 25000
     index = {
-        u["id"]: dict(see=u["id"], name=u["name"], country=u["country"], kind=u["kind"])
+        u["id"]: dict(
+            see=u["id"],
+            name=u["name"],
+            country=u["country"],
+            kind=u["kind"],
+            priorDirectory=u["url"] if u["stage"] == "directory" else "",
+        )
         for u in prior["units"]
     }
     assert all(re.fullmatch(r"d[\w-]+", i) for i in index)
@@ -113,9 +164,14 @@ def collect():
         (JOB / "caught-up").touch()
         return
     selected = []
-    for country in sorted(groups, key=lambda c: (c not in partial, -len(groups[c]), c)):
+    # Include more groups than workers so that the next country can start as
+    # soon as a slot frees up. Continue long queues in the next checkpoint.
+    order = sorted(groups, key=lambda c: (c not in partial, -len(groups[c]), c))
+    per_country = 4 if len(order) > 6 else 8
+    for country in order:
         selected.extend(
-            index[u["id"]] for u in groups[country][: min(8, 48 - len(selected))]
+            index[u["id"]]
+            for u in groups[country][: min(per_country, 48 - len(selected))]
         )
         if len(selected) >= 48:
             break
@@ -146,8 +202,30 @@ def collect():
             r["reason"] = str(e)[:70] if type(e) is ValueError else type(e).__name__
         return r
 
-    with ThreadPoolExecutor(4) as pool:
-        attempts = list(pool.map(retry, failures[:12]))
+    # Check previously unnamed parishes as well as requests that failed.
+    # A unique page can be rechecked directly. A shared directory belongs
+    # to the directory readers so its first pastor cannot be assigned to all.
+    from collections import Counter
+
+    counts = Counter(r[4] for r in prior["rows"])
+    sites = {row["id"]: row for row in prior["units"]}
+    tried = prior.get("pageChecks", {})
+    candidates = [
+        r
+        for r in prior["rows"]
+        if not r[5]
+        and r[7] in ("detail", "na", "review", "pl_a", "pl_c", "ie", "es", "au")
+        and counts[r[4]] == 1
+        and prior["urls"][r[4]] != sites[r[0]]["url"]
+        and tried.get(r[1], "") < cutoff
+    ]
+    candidates.sort(key=lambda r: (tried.get(r[1], ""), r[1]))
+    pages = [
+        dict(see=r[0], name=r[2], city=r[3], url=prior["urls"][r[4]], id=r[1])
+        for r in candidates[:24]
+    ]
+    with ThreadPoolExecutor(6) as pool:
+        attempts = list(pool.map(retry, failures[:12] + pages))
     save(JOB / "attempts.json", attempts)
     # CEI supplies a paged, structured national directory.
     mapping = italy.see_map()
@@ -190,7 +268,7 @@ def readers(prior):
             if candidates:
                 review.review((s["see"], candidates, s))
         except Exception as e:
-            print("Reader", s["see"], type(e).__name__)
+            print("Reader", s["see"], type(e).__name__, getattr(e, "code", ""))
 
     direct = []
     for attempt in read(JOB / "attempts.json"):
@@ -266,7 +344,21 @@ def merge(prior, incoming, attempts):
         entries[r[1]] = r
     updates = {(f["see"], f["url"]): f for f in attempts}
     remaining = []
-    for f in prior["failures"]:
+    checks = prior.get("pageChecks", {})
+    failures = {(f["see"], f["url"]): f for f in prior["failures"]}
+    for item in attempts:
+        if not item.get("id"):
+            continue
+        checks[item["id"]] = NOW
+        if not item.get("cache"):
+            failures.setdefault(
+                (item["see"], item["url"]),
+                {
+                    key: item.get(key, "")
+                    for key in ("see", "name", "city", "reason", "url")
+                },
+            )
+    for f in failures.values():
         key = (f["see"], f["url"])
         if key in solved:
             continue
@@ -285,6 +377,7 @@ def merge(prior, incoming, attempts):
         raise ValueError("No directory could be read. Keeping previous snapshot.")
     return dict(
         checkedAt=NOW,
+        pageChecks=checks,
         countryPass=prior.get("countryPass"),
         pagePass=prior.get("pagePass"),
         passes=prior.get("passes", []),

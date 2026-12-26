@@ -1,3 +1,4 @@
+import { queue } from "./parish-feed.mjs";
 import { parishJob } from "./parish-feed.mjs";
 // One immutable release per capture. The only mutable object is the pointer.
 // Serve only known public members, never the source archive or arbitrary R2 keys.
@@ -139,6 +140,7 @@ async function publish(request, env) {
 export async function church(request, env) {
   const path = new URL(request.url).pathname;
   const api = path.startsWith("/api/church/");
+  if (path === "/api/church/parish-queue") return queue(request, env);
   if (
     path === "/api/church/read-directory" ||
     path === "/api/church/publish-parishes"

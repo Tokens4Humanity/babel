@@ -21,6 +21,7 @@ def complete(payload, token, timeout):
         endpoint,
         data=json.dumps(payload).encode(),
         headers={
+            "User-Agent": "Babel-Research/1.0 (+https://babel.tokens4humanity.com)",
             "Content-Type": "application/json",
             "Authorization": "Bearer " + token,
         },
