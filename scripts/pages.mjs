@@ -52,6 +52,10 @@ const {
 } = run(
   "({db,Site,sections,Organization,Interpret,headerHTML,pageHTML,applyRoute,metadata})",
 );
+const refresh = process.argv[2] === "--refresh" && process.argv[3];
+if (refresh) {
+  env.window.PERSONNEL = JSON.parse(read(refresh + "/records.json"));
+}
 const model = Organization.build();
 const esc = (s) =>
   String(s)
@@ -197,15 +201,19 @@ function content(path, info) {
   let body = pageHTML();
   if (section === "church") {
     if (body.includes('id="organization"')) {
-      body = body
-        .replace(
-          '<span id="num-names">…</span>',
-          `<span id="num-names">${model.people.size.toLocaleString("en-US")}</span>`,
-        )
-        .replace(
-          /<div id="organization"[^>]*>[^<]*<\/div>/,
-          () => `<div id="organization">${organization(view, id)}</div>`,
-        );
+      // Keep the live total on the overview. Repeating it on every profile
+      // would invalidate thousands of unchanged pages on a single appointment.
+      body = (
+        path === "/church"
+          ? body.replace(
+              '<b id="num-names">…</b>',
+              `<b id="num-names">${model.people.size.toLocaleString("en-US")}</b>`,
+            )
+          : body.replace(/<span><b id="num-names">…<\/b>[^<]+<\/span>/, "")
+      ).replace(
+        /<div id="organization"[^>]*>[^<]*<\/div>/,
+        () => `<div id="organization">${organization(view, id)}</div>`,
+      );
     } else if (view === "history" && id) {
       body = body.replace(
         /<div data-topic="([^"]+)">[\s\S]*?<\/article><\/div>/g,
@@ -259,6 +267,15 @@ const fileFor = (path) =>
   path === "/" ? "public/index.html" : "public" + path + ".html";
 const save = (file, data) => {
   if (existsSync(file) && read(file) === data) return;
+  if (refresh) {
+    if (
+      !/^public\/(church(?:\/[-\w]+)*\.html|pages\.html|sitemap\.xml)$/.test(
+        file,
+      )
+    )
+      throw new Error("Unexpected refresh output " + file);
+    file = refresh + "/rendered/" + file.slice(7);
+  }
   if (check)
     throw new Error(
       "Stale " +
@@ -350,7 +367,7 @@ const sitemap =
   "</urlset>\n";
 assert(pages.size <= 50000 && Buffer.byteLength(sitemap) < 52428800);
 const sitemapPath = "public/sitemap.xml";
-if (!check && existsSync(sitemapPath)) {
+if (!check && !refresh && existsSync(sitemapPath)) {
   for (const [, path] of read(sitemapPath).matchAll(
     /<loc>https:\/\/babel\.tokens4humanity\.com(\/[\w/-]+)<\/loc>/g,
   )) {

@@ -223,6 +223,7 @@ def catalog():
     add("## Church and prayers")
     add("[Coverage, dated appointments and rights](docs/CHURCH.md) · [Worldwide index](data/church-atlas.json) · [Extraction](scripts/atlas.py) · [Wikipedia contributors, adapted under CC BY-SA 4.0]("+read("data/church-atlas.json")["source"]+")")
     add("### Personnel directory and careers")
+    add("[Daily records and sources](docs/CHURCH.md#daily-records) · [Last successful check](https://babel.tokens4humanity.com/api/church/status) · [Current data](https://babel.tokens4humanity.com/api/church/records) · [Import](scripts/refresh_church.py) · [Publication](scripts/church-feed.mjs) · [Schedule](.github/workflows/refresh-church.yml)")
     add("[Personnel snapshot](data/church-roster.json) · [Directory extractor](scripts/roster.py) · [Identity mapping](data/church-identity.json) · [2024 global pastoral workforce and clergy totals](https://www.vaticannews.va/en/vatican-city/news/2026-03/new-data-from-annuario-pontificio-2026-shows-catholics-growing.html)")
     roster = read("data/church-roster.json")
     hierarchy = "https://www.catholic-hierarchy.org/"

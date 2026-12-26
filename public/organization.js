@@ -41,7 +41,8 @@ const Organization = (() => {
   const figures =
     () => `<details class="org-facts"><summary><span><b>${num(4464622)}</b> ${T("pastoral workers worldwide", "agentes pastorais no mundo")}</span> <span><b>${num(465048)}</b> ${T("clergy", "clérigos")}</span> <span><b id="num-names">…</b> ${T("people indexed", "pessoas no índice")}</span> <span>${T("How counted", "Contagem")} ↓</span></summary>
  <p>${T("At the end of 2024 the Vatican counted 5,525 bishops, 407,421 priests and 52,102 permanent deacons. These clergy are included in the broader pastoral workforce alongside religious and lay workers. This is a ministry count, not a payroll.", "No fim de 2024 o Vaticano registrou 5.525 bispos, 407.421 padres e 52.102 diáconos permanentes. Esses clérigos estão incluídos no total dos agentes pastorais, junto com religiosos e leigos. São funções pastorais, não uma folha de pagamento.")} ${out(source, T("Vatican statistics", "Estatísticas do Vaticano"))}</p>
- <p>${T("Babel’s December 2026 index counts each directory ID once, plus distinct local names. It includes retired people, bishops-elect and other officeholders. A person can appear in several branches. Group totals overlap. Geographic groups organize the chart and confer no authority. The index covers only a fraction of the global workforce.", "O índice de dezembro de 2026 conta cada identificador do diretório uma vez e acrescenta os nomes locais distintos. Inclui eméritos, bispos eleitos e outros titulares. A mesma pessoa pode aparecer em vários ramos. Os totais se sobrepõem. A geografia organiza o gráfico e não confere autoridade. O índice cobre apenas parte do total mundial.")} ${out(ch + "bishop/ll.html", "Catholic-Hierarchy")} · ${out("https://github.com/Tokens4Humanity/babel/blob/main/docs/CHURCH.md", T("Sources and coverage", "Fontes e cobertura"))}</p></details>`;
+ <p id="org-date" hidden></p>
+ <p>${T("Babel’s index counts each directory ID once, plus distinct local names. It includes retired people, bishops-elect and other officeholders. A person can appear in several branches. Group totals overlap. Geographic groups organize the chart and confer no authority. The index covers only a fraction of the global workforce.", "O índice do Babel conta cada identificador do diretório uma vez e acrescenta os nomes locais distintos. Inclui eméritos, bispos eleitos e outros titulares. A mesma pessoa pode aparecer em vários ramos. Os totais se sobrepõem. A geografia organiza o gráfico e não confere autoridade. O índice cobre apenas parte do total mundial.")} ${out(ch + "bishop/ll.html", "Catholic-Hierarchy")} · ${out("https://github.com/Tokens4Humanity/babel/blob/main/docs/CHURCH.md", T("Sources and coverage", "Fontes e cobertura"))}</p></details>`;
   function html() {
     return `${figures()}<div id="organization" aria-busy="true">${T("Loading personnel records…", "Carregando registros…")}</div>`;
   }
@@ -91,6 +92,7 @@ const Organization = (() => {
       g.leads = g.people.filter(
         (p) =>
           !p.old &&
+          !p.missing &&
           (/^(?:Major )?(?:Archbishop|Bishop) of /.test(p.role) ||
             g.appointment === p),
       );
@@ -98,6 +100,7 @@ const Organization = (() => {
       g.team = g.people.filter(
         (p) =>
           !p.old &&
+          !p.missing &&
           /^(?:Auxiliary Bishop|Coadjutor (?:Archbishop|Bishop)) of /.test(
             p.role,
           ),
@@ -201,10 +204,14 @@ const Organization = (() => {
       [name, role, unit, place, country, r, old, page, ci],
     ] of Object.entries(P.people)) {
       const card = P.cardinals[ci];
+      const missing = P.missing?.[key];
       const p = {
         key,
         name,
-        role,
+        missing,
+        role: missing
+          ? T("Last listed role", "Último cargo listado") + " · " + role
+          : role,
         place,
         country,
         old,
@@ -342,7 +349,7 @@ const Organization = (() => {
                 : 3;
     for (const g of [...groups.values()].reverse()) {
       linkTeam(g);
-      g.live = [...g.members].filter((p) => !p.old).length;
+      g.live = [...g.members].filter((p) => !p.old && !p.missing).length;
       if (!g.parish)
         g.people.sort(
           (a, b) => priority(a) - priority(b) || a.name.localeCompare(b.name),
@@ -442,6 +449,7 @@ const Organization = (() => {
     const direct = p.groups.filter((x) => x.parish);
     const photoSource = db["church-photos"][p.pic]?.source;
     return `<div class="person-detail"><div class="person-intro">${portrait(p)}<div><h2>${esc(p.name)}</h2>${p.card ? `<span>${T("Cardinal", "Cardeal")} · ${p.card.elector ? T("Elector", "Eleitor") : T("Non-elector", "Não eleitor")}</span>` : ""}<p>${esc(p.role)}</p></div></div>
+ ${p.missing ? `<p>${T("Absent from the directory since", "Ausente do diretório desde")} ${esc(p.missing)}. ${T("Reason unknown.", "Motivo desconhecido.")}</p>` : ""}
  <div class="role-paths">${p.groups.map((g) => `<a href="${g.parish ? "/church/parish/" + g.parish.id : chartUrl(g)}">${esc(g.name)} →</a>`).join("")}</div>
  <div class="refs">${p.local ? direct.map((g) => out(g.parish.sources[0].url, esc(g.parish.city))).join("") : out(ch + "bishop/" + p.key + ".html", "Catholic-Hierarchy") + out(ch + "bishop/" + p.page + ".html", T("Roster", "Diretório"))}
  ${p.card ? out(p.card.url, T("Vatican biography & portrait", "Biografia e foto do Vaticano")) : photoSource ? out(photoSource, T("Photo", "Foto")) : ""}</div>
@@ -456,7 +464,7 @@ const Organization = (() => {
  ${p.changes.length ? `<h3>${T("Personnel notices", "Comunicados")}</h3>${p.changes.map(movement).join("")}` : ""}
  ${
    history.length
-     ? `<h3>${T("Career records", "Trajetória")}</h3><small>${T("2015–2026 · A notice above can describe the same event.", "2015–2026 · Um comunicado acima pode descrever o mesmo evento.")}</small>${history
+     ? `<h3>${T("Career records", "Trajetória")}</h3><small>${T("Since 2015 · A notice above can describe the same event.", "Desde 2015 · Um comunicado acima pode descrever o mesmo evento.")}</small>${history
          .slice()
          .reverse()
          .map(
@@ -666,7 +674,7 @@ const Organization = (() => {
                     ? compactRole(p)
                     : p.place || compactRole(p);
       const retired = p.old && !/\bemeritus\b|emérito/i.test(context);
-      const body = `<button class="org-card" data-person="${p.key}" title="${esc(p.name + " · " + p.role)}">${portrait(p)}<span><b>${esc(personName(p))}</b><small>${esc(context)}${retired ? " · " + T("emeritus", "emérito") : ""}</small></span></button>`;
+      const body = `<button class="org-card" data-person="${p.key}" title="${esc(p.name + " · " + p.role)}">${portrait(p)}<span><b>${esc(personName(p))}</b><small>${esc(p.missing ? compactRole(p) : context)}${retired ? " · " + T("emeritus", "emérito") : ""}</small></span></button>`;
       return result ? body : entry(p, body);
     }
     function sample(g, n) {
@@ -1106,16 +1114,41 @@ const Organization = (() => {
     draw();
   }
   let loading;
+  async function loadPersonnel() {
+    if (!Site.local) {
+      try {
+        const response = await fetch("/api/church/records", {
+          signal: AbortSignal.timeout(8000),
+          cache: "no-cache",
+        });
+        if (response.status === 200) {
+          const data = await response.json();
+          if (
+            data.people?.bprevost &&
+            data.events &&
+            Array.isArray(data.changes) &&
+            data.cardinals.every((c) => c.image.startsWith("assets/church/"))
+          ) {
+            window.PERSONNEL = data;
+            return;
+          }
+        }
+      } catch {
+        // The bundled directory also works offline and during storage outages.
+      }
+    }
+    return new Promise((resolve, reject) => {
+      const s = document.createElement("script");
+      s.src = Site.asset("personnel.js");
+      s.onload = resolve;
+      s.onerror = reject;
+      document.head.append(s);
+    });
+  }
   async function bind() {
     const el = $("#organization");
     if (!window.PERSONNEL) {
-      loading ??= new Promise((resolve, reject) => {
-        const s = document.createElement("script");
-        s.src = Site.asset("personnel.js");
-        s.onload = resolve;
-        s.onerror = reject;
-        document.head.append(s);
-      });
+      loading ??= loadPersonnel();
       try {
         await loading;
       } catch {
@@ -1130,6 +1163,19 @@ const Organization = (() => {
     if (!el.isConnected) return;
     const m = build();
     updateMetadata(m);
+    const date = $("#org-date");
+    const { checkedAt, asOf } = window.PERSONNEL;
+    date.textContent = checkedAt
+      ? T("Directory dated ", "Diretório de ") +
+        asOf +
+        T(" · Checked ", " · Verificado em ") +
+        checkedAt.slice(0, 16).replace("T", " ") +
+        " UTC"
+      : T(
+          "Offline edition · Directory dated 2026-12-23",
+          "Edição offline · Diretório de 2026-12-23",
+        );
+    date.hidden = false;
     $("#num-names").textContent = num(m.people.size);
     if (Site.parts()[1] === "changes") changes(el, m);
     else chart(el, m);

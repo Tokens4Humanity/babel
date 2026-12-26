@@ -3,7 +3,10 @@
   "compatibility_date": "2026-09-01",
   "workers_dev": false,
   "preview_urls": false,
-  "build": { "command": "node scripts/pages.mjs", "watch_dir": "scripts" },
+  "build": {
+    "command": "node scripts/pages.mjs",
+    "watch_dir": "scripts"
+  },
   "assets": {
     "html_handling": "drop-trailing-slash",
     "directory": "./public",
@@ -12,7 +15,12 @@
     "run_worker_first": [
       "/Babel.mp4",
       "/Church.mp4",
-      "/api/speech/*"
+      "/api/speech/*",
+      "/api/church/*",
+      "/church",
+      "/church/*",
+      "/pages",
+      "/sitemap.xml"
     ]
   },
   "routes": [
@@ -42,6 +50,12 @@
         "limit": 100,
         "period": 60
       }
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "CHURCH",
+      "bucket_name": "babel-church"
     }
   ]
 }

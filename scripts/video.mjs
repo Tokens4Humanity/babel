@@ -1,3 +1,4 @@
+import { church } from "./church-feed.mjs";
 import { speech } from "./speech.mjs";
 // Some static asset responses ignore Range, so browsers cannot seek in an MP4.
 // Support a single byte range without buffering the video in Worker memory.
@@ -43,6 +44,13 @@ export default {
   async fetch(request, env) {
     const path = new URL(request.url).pathname;
     if (path.startsWith("/api/speech/")) return speech(request, env);
+    if (
+      env.CHURCH &&
+      (path.startsWith("/api/church/") ||
+        path.startsWith("/church/") ||
+        ["/church", "/pages", "/sitemap.xml"].includes(path))
+    )
+      return church(request, env);
     const asset = await env.ASSETS.fetch(request);
     if (!["/Babel.mp4", "/Church.mp4"].includes(path) || asset.status !== 200)
       return asset;

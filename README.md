@@ -45,7 +45,7 @@ Anyone can [suggest a manuscript, question a translation or share a source](http
 
 ## Explore the Bible research
 
-**[Open Babel](https://babel.tokens4humanity.com/)** or [download the repository](https://github.com/Tokens4Humanity/babel/archive/refs/heads/main.zip), unzip it and open **public/index.html** in a browser. Babel runs offline. The [source register](docs/SOURCES.md) documents the editions and evidence behind it.
+**[Open Babel](https://babel.tokens4humanity.com/)** or [download the repository](https://github.com/Tokens4Humanity/babel/archive/refs/heads/main.zip), unzip it and open **public/index.html** in a browser. Babel runs offline. The [online Church directory](docs/CHURCH.md#daily-records) also checks for new appointments daily. The [source register](docs/SOURCES.md) documents the editions and evidence behind it.
 
 ![Babel compares three terms across Geneva, the King James Version and the World English Bible](docs/preview.png)
 

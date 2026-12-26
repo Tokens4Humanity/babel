@@ -2,13 +2,21 @@
 
 ## Reading the chart
 
-Babel’s [organization chart](https://babel.tokens4humanity.com/church) brings together public personnel directories and dated appointments as of 25 December 2026. A person may appear in several branches. A cardinal can also govern a diocese or lead a Vatican office. An emeritus listing identifies a former post. It gives no authority over the present officeholder.
+Babel’s [organization chart](https://babel.tokens4humanity.com/church) brings together public personnel directories and dated appointments. A person may appear in several branches. A cardinal can also govern a diocese or lead a Vatican office. An emeritus listing identifies a former post. It gives no authority over the present officeholder.
 
 The chart groups people by location and ministry to help readers find them. A region, a country and an episcopal conference can each contain many dioceses. These groupings do not establish who appoints or supervises a particular person. A diocesan bishop has ordinary authority in the diocese and entrusts parish ministry locally. The pope and the college of bishops, the Synod, the Curia and the cardinals exercise different functions. The [roles and primary sources](../data/church-roles.json) include the relevant canons. Canon 838 helps explain who approves translations of liturgical books.
 
 The [Curia selection](../data/curia.json) covers the Secretariat of State, 16 dicasteries, three bodies for justice, four economic bodies and two other offices. The named person holds the role printed beside the name. The [Eastern Churches](../data/east.json) have distinct traditions and arrangements for self-government. The conventional 23 entries include complicated cases, especially the Ruthenian jurisdictions and Croatia and Serbia. Latin rules cannot simply be projected onto them. The [historical timeline](../data/church-history.json) selects examples of institutional change. A later legal text cannot by itself establish practice in an earlier century.
 
 The chart search includes geographic index entries alongside named officeholders. A result in the geographic index links to its own record. Eastern Catholic Churches form a separate branch by liturgical tradition, without assigning people by country. Select a branch to see its people. Where a branch title has an information icon, select the title to read about responsibilities and sources. Close the dialog to return to the same place in the chart. The previous directory, Curia, advisory and Eastern Church links remain available.
+
+## Daily records
+
+[Check the latest successful import](https://babel.tokens4humanity.com/api/church/status). The [online chart](https://babel.tokens4humanity.com/church) and [career changes](https://babel.tokens4humanity.com/church/changes) read a shared snapshot from Babel. Under **How counted**, the directory date is the earliest date printed on the alphabetical pages. The check time records when the import began. The downloadable edition keeps the reviewed December 2026 baseline described below.
+
+The [daily importer](../scripts/refresh_church.py) follows the [alphabetical directory](https://www.catholic-hierarchy.org/bishop/ll.html), the [monthly event indexes](https://www.catholic-hierarchy.org/events/b2026l.html) and the [Holy See's English appointment bulletins](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12.html). It rechecks the previous month and all later months through the current day. It retains earlier events and merges repeated records by identity. The [release archive](DEPLOYMENT.md#daily-church-refresh) preserves the source pages alongside each refresh. Public profiles link to the original sources.
+
+A directory change updates the listed office. Announcements have their own dates, and a future appointment alone does not move someone in the chart. When a person disappears from the directory, Babel labels the last known role and keeps the profile. A missing entry cannot establish a death, removal or resignation. Large changes, incomplete downloads, invalid records or older source dates interrupt publication. Unrecognized wording stays in the source archive. Parish assignments, Curia roles, identification of cardinals, photographs and sensitive classifications such as dismissal still require editorial review.
 
 ## Eastern Catholic Churches
 

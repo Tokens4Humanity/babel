@@ -209,7 +209,7 @@ fs.mkdirSync("raw/review", { recursive: true });
             .evaluateAll(
               (list) => new Set(list.map((b) => b.dataset.person)).size,
             ),
-          6173,
+          await p.evaluate(() => Organization.build().people.size),
         );
         await shot("expandedpope");
         console.log(

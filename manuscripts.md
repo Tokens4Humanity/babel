@@ -1623,6 +1623,8 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
 ### Personnel directory and careers
 
+[Daily records and sources](docs/CHURCH.md#daily-records) · [Last successful check](https://babel.tokens4humanity.com/api/church/status) · [Current data](https://babel.tokens4humanity.com/api/church/records) · [Import](scripts/refresh_church.py) · [Publication](scripts/church-feed.mjs) · [Schedule](.github/workflows/refresh-church.yml)
+
 [Personnel snapshot](data/church-roster.json) · [Directory extractor](scripts/roster.py) · [Identity mapping](data/church-identity.json) · [2024 global pastoral workforce and clergy totals](https://www.vaticannews.va/en/vatican-city/news/2026-03/new-data-from-annuario-pontificio-2026-shows-catholics-growing.html)
 
 [David M. Cheney · Catholic-Hierarchy · Living directory](https://www.catholic-hierarchy.org/bishop/ll.html) · 5,901 directory identifiers. The source page key and data date are preserved in the snapshot.
@@ -3734,6 +3736,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [scripts/mix.py](scripts/mix.py)
 - [scripts/openings.py](scripts/openings.py)
 - [scripts/ordinations.py](scripts/ordinations.py)
+- [scripts/refresh_church.py](scripts/refresh_church.py)
 - [scripts/review_queue.py](scripts/review_queue.py)
 - [scripts/roster.py](scripts/roster.py)
 - [scripts/voice.py](scripts/voice.py)
@@ -3741,6 +3744,8 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [tests/branches.cjs](tests/branches.cjs)
 - [tests/browser.cjs](tests/browser.cjs)
 - [tests/check.py](tests/check.py)
+- [tests/church-feed.cjs](tests/church-feed.cjs)
+- [tests/church-feed.mjs](tests/church-feed.mjs)
 - [tests/church.cjs](tests/church.cjs)
 - [tests/connections.cjs](tests/connections.cjs)
 - [tests/contrast.cjs](tests/contrast.cjs)
@@ -3848,6 +3853,8 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 [docs/CHURCH.md](docs/CHURCH.md)
 
 - [organization chart](https://babel.tokens4humanity.com/church)
+- [career changes](https://babel.tokens4humanity.com/church/changes)
+- [Holy See's English appointment bulletins](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12.html)
 - [Latin canon 926](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann879-958_en.html)
 - [Eastern liturgical instruction, section 67](https://www.byzcath.org/index.php?id=296&option=com_content&task=view)
 - [Atlanta’s directory](https://archatl.com/places/rite-parishes/)

@@ -5,7 +5,7 @@ import json, re, sys, unicodedata, collections
 from pathlib import Path
 from bs4 import BeautifulSoup
 root=Path(__file__).resolve().parents[1]
-src=Path(sys.argv[1])
+
 def read(k):return json.loads((root/'data'/('church-'+k+'.json')).read_text())
 def write(k,d):(root/'data'/('church-'+k+'.json')).write_text(json.dumps(d,ensure_ascii=False,separators=(',',':'))+'\n')
 def fold(s):
@@ -25,7 +25,7 @@ def location(tag,unit):
     aliases={'United States of America, Military':'USA','Korea, Military':'Korea (South)','Panamá':'Panama','Santiago de Cabo Verde':'Cape Verde','Hyderabad in Pakistan':'Pakistan','Saint-Louis du Sénégal':'Senegal','Mississauga (Syro-Malabar)':'Canada','Holy Family of London (Ukrainian)':'Great Britain','Cartagena (en España)':'Spain','Saint Vladimir-Le-Grand de Paris (Ukrainian)':'France','Tripoli del Libano {Tarabulus} (Maronite)':'Lebanon'}
     if unit in aliases:return aliases[unit]
     return next((c for c in area if unit==c or unit.endswith(' '+c) or unit.startswith((c+', Military',c+' ('))),'')
-def parse():
+def parse(src):
     index={}
     pages={}
     for f in sorted(src.glob('ll?*')):
@@ -49,7 +49,7 @@ def parse():
     assert len(index)>5600
     return pages,index
 
-def events(index):
+def events(index, src):
     counts=collections.Counter()
     events={}
     for f in sorted(src.glob('b20*')):
@@ -83,8 +83,9 @@ def join_cardinals(index):
     return index
 
 if __name__=='__main__':
-    pages,index=parse()
+    src=Path(sys.argv[1])
+    pages,index=parse(src)
     print(len(index),sum(1 for v in index.values() if v[5]<6))
-    log=events(index)
+    log=events(index, src)
     print(len(log),sum(map(len,log.values())))
     write('roster',dict(pages=pages,people=join_cardinals(index),events=log))

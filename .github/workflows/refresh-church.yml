@@ -1,0 +1,44 @@
+name: Refresh Church records
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: church-production
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'Tokens4Humanity/babel' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install beautifulsoup4==4.13.4 lxml==5.4.0
+      - name: Verify the offline edition
+        run: |
+          node scripts/pages.mjs
+          node scripts/pages.mjs --check
+      - name: Capture sources and validate refreshed pages
+        run: python -u scripts/refresh_church.py
+      - name: Publish and verify the active release
+        env:
+          BABEL_REFRESH_KEY: ${{ secrets.BABEL_REFRESH_KEY }}
+        run: |
+          curl --silent --show-error --fail-with-body --max-time 120 \
+            -H "Authorization: Bearer $BABEL_REFRESH_KEY" \
+            -H "Content-Type: application/octet-stream" \
+            --data-binary @raw/church-refresh/release.bin \
+            https://babel.tokens4humanity.com/api/church/publish
+          curl -fsS --max-time 60 --retry 2 https://babel.tokens4humanity.com/api/church/records \
+            | cmp - raw/church-refresh/*/records.json

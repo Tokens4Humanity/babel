@@ -71,7 +71,13 @@ const home =
       assert.equal(await p.locator(".org-head").count(), 8);
       assert.equal(
         await p.locator("#num-names").textContent(),
-        lang === "pt" ? "6.173" : "6,173",
+        await p.evaluate(
+          (language) =>
+            Organization.build().people.size.toLocaleString(
+              language === "pt" ? "pt-BR" : "en-US",
+            ),
+          lang,
+        ),
       );
       await shot("tree");
       const tabLayout = () =>

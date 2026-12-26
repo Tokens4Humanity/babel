@@ -12,7 +12,16 @@ def check(name, path=None):
     head, body = raw.split(b"\r\n\r\n", 1)
     status = int(head.split()[1])
     if path:
-        assert status == 200 and body == path.read_bytes(), name
+        assert status == 200, name
+        if b"x-babel-snapshot:" in head.lower():
+            assert name in ("pages","sitemap.xml","church") or name.startswith("church/"), name
+            if name == "sitemap.xml":
+                assert b"<urlset " in body and b"/church</loc>" in body, name
+            else:
+                assert ('rel="canonical" href="'+host+name+'"').encode() in body, name
+                assert b"<title>" in body and b'name="description"' in body, name
+        else:
+            assert body == path.read_bytes(), name
         assert b"x-content-type-options: nosniff" in head.lower(), name
     else:
         assert status == 404, name
@@ -28,7 +37,8 @@ for name in ("religions", "religions/orthodox", "religions/restoration", "church
     assets[name] = root/(name+".html")
 for name in ("README.md","manuscripts.md","research/editions/61-Mt.txt","data/passages.json",
              "docs/METHOD.md","scripts/bundle.py","private/README.md","raw/review/phone.png",
-             "wrangler.jsonc","_headers","_redirects","books/not-a-book","church/person/unknown"):
+             "wrangler.jsonc","_headers","_redirects","books/not-a-book","church/person/unknown",
+             "api/church/current.json","api/church/sources.zip","api/church/publish"):
     assets[name] = None
 with ThreadPoolExecutor(4) as pool:
     list(pool.map(check, assets.keys(), assets.values()))
