@@ -9,7 +9,7 @@ from urllib.parse import urljoin
 from bs4 import BeautifulSoup
 from pathlib import Path
 import concurrent.futures, json, time, re, threading, hashlib, sys, os, subprocess
-from urllib.request import Request, urlopen
+from parish_model import complete
 
 DIR = ROOT / "detail"
 DIR.mkdir(exist_ok=True, parents=True)
@@ -43,16 +43,7 @@ def extract(r, body):
             dict(role="user", content=r["name"] + "\n" + excerpt),
         ],
     )
-    req = Request(
-        "https://openrouter.ai/api/v1/chat/completions",
-        data=json.dumps(payload).encode(),
-        headers={
-            "Content-Type": "application/json",
-            "Authorization": "Bearer " + token,
-        },
-    )
-    with urlopen(req, timeout=45) as res:
-        result = json.load(res)
+    result = complete(payload, token, 45)
     response = json.loads(result["choices"][0]["message"]["content"])
     if not isinstance(response, dict):
         return []

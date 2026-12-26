@@ -63,6 +63,12 @@ def role(t):
         "vicarioparoquial": "Parochial Vicar",
         "vicarioparrocchiale": "Parochial Vicar",
         "diacono": "Deacon",
+        "administratorparohial": "Administrator",
+        "cureinsolidum": "Pastor in solidum",
+        "priest": "Priest",
+        "vicar": "Vicar",
+        "parocos": "Pastor",
+        "pastor": "Pastor",
     }.get(normal(t), t)
 
 
@@ -81,7 +87,11 @@ def pack():
         d = dirs.get(k, {})
         state = s.get("state", "pending")
         u = s.get("url") or d.get("website") or ""
-        country = j["country"] or (existing[k][4] if k in existing else "")
+        country = (
+            j["country"]
+            or (existing[k][4] if k in existing else "")
+            or "Other jurisdictions"
+        )
         inventory.append(
             dict(
                 id=k,
@@ -157,6 +167,12 @@ def pack():
             re.I,
         ):
             return
+        if src in ["review", "detail"] and not city:
+            matches = aliases.get(group_key, [])
+            if len(matches) == 1 and data[matches[0]][3]:
+                if not r.get("staff") or data[matches[0]][5]:
+                    return
+                city = data[matches[0]][3]
         if not normal(title):
             return
         staff = []
@@ -205,33 +221,48 @@ def pack():
         if id not in data:
             aliases[group_key].append(id)
         ui = urls.setdefault(u, len(urls))
-        data[id] = [k, id, title, city, ui, staff, r["date"], src]
+        data[id] = [
+            k,
+            id,
+            title,
+            city,
+            ui,
+            staff,
+            r["date"],
+            "review" if src in ["extra", "br"] and r.get("source_proof") else src,
+        ]
 
     legacy = read("data/church-parishes.json")
     structured = set()
     for r in legacy:
         k = {"atl": "datla", "sj": "dsajb"}.get(r["see"], r["see"])
         add(dict(r, see=k, date="2026-12-25", url=r["sources"][0]["url"]), "base")
-    for src in ["it", "na", "br", "review", "detail"]:
+    for src in ["it", "na", "br", "extra", "review", "detail", "countries"]:
         for r in rows(src + "/results"):
             if (
-                src not in ["review", "detail"]
+                src not in ["review", "detail", "countries"]
                 and r["see"]
                 and r.get("status") != "failed"
             ):
                 structured.add(r["see"])
-            add(r, src)
+            add(r, "review" if src == "countries" else src)
     if (
         len(inventory) < 3000
         or len(data) < 189
         or sum(1 for r in data.values() if r[-1] == "base") != 189
     ):
         raise ValueError("incomplete snapshot")
+    tracker = ROOT / "countries/status.json"
+    audits = {r["see"]: r for r in rows("countries/audit")}
+    for u in inventory:
+        if u["id"] in audits:
+            u["secondary"] = audits[u["id"]]["state"]
     # The number of jurisdictions with a record does not count parishes worldwide.
     return dict(
         checkedAt=datetime.datetime.now(datetime.timezone.utc)
         .isoformat(timespec="seconds")
         .replace("+00:00", "Z"),
+        countryPass=read(tracker) if tracker.exists() else None,
         units=inventory,
         urls=list(urls),
         rows=list(data.values()),

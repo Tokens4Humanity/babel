@@ -23,7 +23,11 @@ const env = {
           range,
           body: row.bytes.slice(range.offset, range.offset + range.length),
         };
-      return { etag: row.rev, json: () => JSON.parse(row.bytes) };
+      return {
+        etag: row.rev,
+        httpEtag: JSON.stringify(String(row.rev)),
+        json: () => JSON.parse(row.bytes),
+      };
     },
     async put(key, bytes, { onlyIf } = {}) {
       if (
@@ -108,4 +112,57 @@ assert.equal(
 );
 console.log(
   "Church publication, stale writes, private evidence and fallback checks passed",
+);
+const parishPath = "/api/church/publish-parishes";
+assert.equal((await request(parishPath, { method: "POST" })).status, 403);
+assert.equal(
+  (await request("/api/church/read-directory", { method: "POST" })).status,
+  403,
+);
+assert.equal((await request("/api/church/parishes/evidence")).status, 404);
+const { gzipSync } = await import("node:zlib");
+const data = JSON.parse(
+  readFileSync("public/parish-pack.js", "utf8").slice(
+    "window.PARISH_PACK=".length,
+    -2,
+  ),
+);
+data.checkedAt = new Date(Date.now() - 10000).toISOString().slice(0, 19) + "Z";
+const compressed = gzipSync(JSON.stringify(data));
+const metadata = {
+  checkedAt: data.checkedAt,
+  previous: "2026-01-01T00:00:00Z",
+  total: data.rows.length,
+  named: data.rows.filter((r) => r[5].length).length,
+  attempted: 48,
+  length: compressed.length,
+};
+const key = "parishes/current.json.gz";
+store.set(key, { bytes: compressed, rev: 20 });
+const parishPost = (etag, meta) => {
+  const body = Buffer.concat([
+    Buffer.from(JSON.stringify(meta) + "\n"),
+    compressed,
+    Buffer.from("PK" + "X".repeat(25)),
+  ]);
+  return request(parishPath, {
+    method: "POST",
+    body,
+    headers: {
+      "if-match": etag,
+      authorization: "Bearer " + env.BABEL_REFRESH_KEY,
+      "content-length": String(body.length),
+    },
+  });
+};
+assert.equal((await parishPost('"stale"', metadata)).status, 409);
+assert.equal(
+  (await parishPost('"20"', { ...metadata, total: 12 })).status,
+  422,
+);
+assert.equal((await parishPost('"20"', metadata)).status, 200);
+assert.equal((await parishPost('"20"', metadata)).status, 409);
+assert.deepEqual(store.get(key).bytes, new Uint8Array(compressed));
+console.log(
+  "Parish publication, stale updates and restricted endpoints passed",
 );

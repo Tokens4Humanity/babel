@@ -1080,3 +1080,61 @@ main:has(.org-page) {
     font-size: 14px;
   }
 }
+
+.coverage-heading [data-failure] {
+  margin: 0 18px 4px 0;
+  padding: 5px 0;
+  border-bottom: 2px solid transparent;
+}
+.coverage-heading [data-failure][aria-pressed="true"] {
+  border-color: currentColor;
+  color: var(--ink);
+}
+
+.coverage-countries {
+  margin: 0 0 22px;
+  font-size: 14px;
+}
+.coverage-countries span,
+.country-checks small {
+  color: var(--muted);
+}
+.coverage-countries span {
+  margin-inline-start: 0.5em;
+}
+.country-checks {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 10px 20px;
+  margin-block: 12px;
+}
+.country-checks button {
+  overflow-wrap: anywhere;
+  line-height: 1.35;
+}
+.country-checks small {
+  display: block;
+  font-size: 13px;
+}
+.country-checks button:hover {
+  text-decoration: underline;
+}
+.coverage-countries summary {
+  width: fit-content;
+  color: var(--blue);
+  cursor: pointer;
+}
+@media (max-width: 900px) {
+  .country-checks {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+@media (max-width: 450px) {
+  .country-checks {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .coverage-countries span {
+    display: block;
+    margin: 0;
+  }
+}

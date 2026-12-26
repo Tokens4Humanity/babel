@@ -16,6 +16,10 @@ const Coverage = (() => {
   const chart = (u, id = "") =>
     (u.chart ? "/church/chart/" + u.id : "/church?see=" + u.id) +
     (id ? (u.chart ? "?" : "&") + "parish=" + id : "");
+  const assisted = (provider) =>
+    ["review", "detail", "br-ai"].includes(provider)
+      ? T("AI extraction", "Extração com IA")
+      : "";
   let loading;
   function load() {
     return (loading ??= (async () => {
@@ -45,6 +49,25 @@ const Coverage = (() => {
       return window.PARISH_PACK;
     })());
   }
+  function countryPass(data) {
+    const run = data.countryPass;
+    if (!run) return "";
+    const active = run.active || [],
+      finished = run.finished || [];
+    const stale = Date.now() - Date.parse(run.updated) > 180000;
+    const label = active.length
+      ? stale
+        ? T("Last reported countries", "Últimos países informados")
+        : T("Checking now", "Em análise")
+      : T("Country pass finished", "Rodada concluída");
+    return `<div class="coverage-countries"><div><b>${label}</b> <span>${num(finished.length)} / ${num(run.total)} ${T("country groups checked", "grupos verificados")}</span></div>
+    ${active.length ? `<div class="country-checks">${active.map(({ country, done, total }) => `<button data-country="${esc(country)}"><strong>${esc(country)}</strong><small>${num(done)} / ${num(total)}</small></button>`).join("")}</div>` : ""}
+    <details><summary>${T("Country results", "Resultados por país")}</summary><p>${T("A pass checks each jurisdiction for another public source. A finished pass can still have missing parishes and unknown clergy.", "A busca verifica outras fontes para cada jurisdição. Uma rodada concluída ainda pode ter paróquias e padres sem identificação.")}</p><div class="country-checks">${finished
+      .slice()
+      .sort((a, b) => a.localeCompare(b))
+      .map((c) => `<button data-country="${esc(c)}">${esc(c)}</button>`)
+      .join("")}</div></details></div>`;
+  }
   function html() {
     return `<section class="coverage" id="coverage"><h2>${T("Parish coverage", "Cobertura das paróquias")}</h2><p>${T("Track the search for parish clergy in each jurisdiction. A directory can list a parish without naming its priest.", "Acompanhe a busca por padres e diáconos em cada jurisdição. Uma paróquia pode aparecer no diretório sem o nome do padre.")}</p><div id="coverage-body">${source("https://www.catholic-hierarchy.org/diocese/lc.html", T("Jurisdiction index", "Índice de jurisdições"))}</div></section>`;
   }
@@ -68,11 +91,20 @@ const Coverage = (() => {
       pending: T("Not checked yet", "Ainda não verificada"),
     };
     const why = u.reason || "";
+    if (why === "gaierror" || why === "StopIteration")
+      return T("Website address unavailable", "Endereço do site indisponível");
+    if (why.includes("JSONDecodeError"))
+      return T("Could not parse the result", "Resultado ilegível");
+    if (why.includes("external redirect"))
+      return T(
+        "Redirect to another domain",
+        "Redirecionamento para outro domínio",
+      );
     if (why.includes("robots"))
       return T("Automated access restricted", "Acesso automático restrito");
     if (why.includes("Index detail"))
       return T("Index page unavailable", "Página do índice indisponível");
-    if (why.startsWith("HTTP ")) return why;
+    if (why.startsWith("HTTP ")) return esc(why);
     if (why === "network 28")
       return T("Request timed out", "Tempo de resposta esgotado");
     if (/network (60|35)/.test(why))
@@ -112,12 +144,13 @@ const Coverage = (() => {
       ["failed", "not_found", "no_site"].includes(u.stage),
     );
     const named = data.rows.filter((r) => r[5].length).length;
-    const pending = jurisdictions.filter(
-      (u) => !u.parishes.length && u.stage === "pending",
-    );
+    const pending = jurisdictions.filter((u) => !u.parishes.length);
     const param = Site.params();
     let selection = units.get(param.get("diocese")),
       tab = selection ? "parishes" : param.get("show") || "units";
+    let failureType = ["parish", "directory"].includes(param.get("type"))
+      ? param.get("type")
+      : "all";
     const categories = [
       ["units", T("Jurisdictions", "Jurisdições"), units.size],
       ["named", T("Parishes with clergy", "Paróquias com clero"), named],
@@ -127,7 +160,11 @@ const Coverage = (() => {
         T("Failed lookups", "Falhas na busca"),
         failed.length + data.failures.length,
       ],
-      ["pending", T("Not checked", "Não verificadas"), pending.length],
+      [
+        "pending",
+        T("No local records", "Sem registros locais"),
+        pending.length,
+      ],
     ];
     if (!categories.some((r) => r[0] === tab) && !selection) tab = "units";
     const stamp = data.checkedAt.slice(0, 16).replace("T", " ") + " UTC";
@@ -138,7 +175,7 @@ const Coverage = (() => {
     holder.innerHTML = `<div class="coverage-summary"><span>${T("Parish records in ", "Registros paroquiais em ")}<b>${num(listed.length)} ${T("of", "de")} ${num(units.size)}</b> ${T("jurisdictions", "jurisdições")} · ${num(data.rows.length)} ${T("local records", "registros locais")}</span><small>${T("Last check", "Última consulta")} · ${stamp}</small></div>
  <div class="coverage-meter" aria-hidden="true"><i style="width:${(listed.length / units.size) * 100}%"></i></div>
  <div class="coverage-counts">${categories.map(([id, text, count]) => `<button data-coverage="${id}"><b>${num(count)}</b>${text}</button>`).join("")}</div>
- <div class="coverage-tools"><input id="coverage-search" type="search" placeholder="${T("Parish, person or diocese", "Paróquia, pessoa ou diocese")}" aria-label="${T("Search coverage", "Pesquisar cobertura")}"><select id="coverage-country" aria-label="${T("Country", "País")}"><option value="">${T("All countries", "Todos os países")}</option>${countries.map((c) => `<option>${esc(c)}</option>`).join("")}</select><details><summary>${T("How counted", "Contagem")}</summary><p>${T("Local records include missions and chapels listed alongside parishes. One named priest does not imply a complete roster. A missing name does not establish a vacancy. Failed lookups include individual parish pages and entire directories. A failed directory cannot tell us how many parishes are missing.", "Os registros incluem missões e capelas listadas junto às paróquias. Um nome não indica uma equipe completa. A falta de um nome não comprova vacância. As falhas incluem páginas de paróquias e diretórios inteiros. A falha de um diretório não revela quantas paróquias faltam.")} ${source("https://www.catholic-hierarchy.org/diocese/lc.html", T("Jurisdictions", "Jurisdições"))} · ${source("https://github.com/Tokens4Humanity/babel/blob/main/docs/CHURCH.md#parish-coverage", T("Method", "Método"))}</p></details></div>
+ ${countryPass(data)}<div class="coverage-tools"><input id="coverage-search" type="search" placeholder="${T("Parish, person or diocese", "Paróquia, pessoa ou diocese")}" aria-label="${T("Search coverage", "Pesquisar cobertura")}"><select id="coverage-country" aria-label="${T("Country", "País")}"><option value="">${T("All countries", "Todos os países")}</option>${countries.map((c) => `<option>${esc(c)}</option>`).join("")}</select><details><summary>${T("How counted", "Contagem")}</summary><p>${T("Local records include missions and chapels listed alongside parishes. One named priest does not imply a complete roster. A missing name does not establish a vacancy. Failed lookups include individual parish pages and entire directories. A failed directory cannot tell us how many parishes are missing. AI extractions can misread which priest belongs to a parish. Check the linked source.", "Os registros incluem missões e capelas listadas junto às paróquias. Um nome não indica uma equipe completa. A falta de um nome não comprova vacância. As falhas incluem páginas de paróquias e diretórios inteiros. A falha de um diretório não revela quantas paróquias faltam. A IA pode associar o padre à paróquia errada. Consulte a fonte.")} ${source("https://www.catholic-hierarchy.org/diocese/lc.html", T("Jurisdictions", "Jurisdições"))} · ${source("https://github.com/Tokens4Humanity/babel/blob/main/docs/CHURCH.md#parish-coverage", T("Method", "Método"))}</p></details></div>
  <div class="coverage-heading" aria-live="polite"></div><div class="coverage-list"></div><button id="coverage-more" hidden>${T("Show more", "Mostrar mais")}</button>`;
     const search = $("#coverage-search"),
       country = $("#coverage-country"),
@@ -185,9 +222,30 @@ const Coverage = (() => {
         };
       } else if (tab === "failed") {
         rows = [
-          ...data.failures.map((f) => ({ u: units.get(f.see), f })),
+          ...data.failures
+            .filter((f) => f.name)
+            .map((f) => ({ u: units.get(f.see), f })),
+          ...data.failures
+            .filter((f) => !f.name)
+            .map((f) => ({ u: units.get(f.see), f })),
           ...failed.map((u) => ({ u })),
         ].filter(({ u, f }) => matches(u, f ? f.name + " " + f.city : ""));
+        const count = rows.filter(({ f }) => !!f?.name).length;
+        const counts = [
+          ["all", T("All failures", "Todas as falhas"), rows.length],
+          ["parish", T("Parish pages", "Páginas de paróquias"), count],
+          ["directory", T("Directories", "Diretórios"), rows.length - count],
+        ];
+        if (failureType !== "all")
+          rows = rows.filter(
+            ({ f }) => !!f?.name === (failureType === "parish"),
+          );
+        heading.innerHTML = counts
+          .map(
+            ([key, label, n]) =>
+              `<button data-failure="${key}" aria-pressed="${failureType === key}">${label} · ${num(n)}</button>`,
+          )
+          .join("");
         render = ({ u, f }) =>
           `<article><div><b>${esc(f?.name || u?.name || T("Unidentified entry", "Registro não identificado"))}</b><small>${f?.name ? T("Parish", "Paróquia") : T("Directory", "Diretório")} · ${esc(f && u ? home(u) : u?.country || "")}</small></div><div class="coverage-failed">${f ? esc(reason({ stage: "failed", reason: f.reason })) : reason(u)}</div><div>${source(f?.url || u?.url || (u && index(u)), T("Check source", "Ver fonte"))}</div></article>`;
       } else {
@@ -206,13 +264,14 @@ const Coverage = (() => {
           const path =
             provider === "base" ? "/church/chart/local-" + id : chart(u, id);
           return `<article><div><b><a href="${path}">${esc(name)}</a></b><small>${esc([...new Set([city, u.name, u.country].filter(Boolean))].join(" · "))}</small></div>
-      <div>${staff.length ? staff.map(([role, name]) => `<div>${esc(name)} <small>${esc(Church.ministryName(role))}</small></div>`).join("") : `<span>${T("No named clergy found", "Nenhum nome encontrado")}</span>`}</div><div>${source(data.urls[uid])}<small>${date}</small></div></article>`;
+      <div>${staff.length ? staff.map(([role, name]) => `<div>${esc(name)} <small>${esc(Church.ministryName(role))}</small></div>`).join("") : `<span>${T("No named clergy found", "Nenhum nome encontrado")}</span>`}</div><div>${source(data.urls[uid])}<small>${esc(date)}</small>${assisted(provider) ? `<small>${assisted(provider)}</small>` : ""}</div></article>`;
         };
       }
       const title = selection
         ? home(selection)
         : categories.find((c) => c[0] === tab)[1];
-      heading.innerHTML = `${selection ? `<button data-coverage="units">← ${T("All jurisdictions", "Todas as jurisdições")}</button> ` : ""}<b>${esc(title)}</b> · ${num(rows.length)}`;
+      if (tab !== "failed")
+        heading.innerHTML = `${selection ? `<button data-coverage="units">← ${T("All jurisdictions", "Todas as jurisdições")}</button> ` : ""}<b>${esc(title)}</b> · ${num(rows.length)}`;
       list.innerHTML = rows.length
         ? ""
         : `<p>${T("No matching records.", "Nenhum registro encontrado.")}</p>`;
@@ -235,12 +294,30 @@ const Coverage = (() => {
       const params = new URLSearchParams();
       if (selection) params.set("diocese", selection.id);
       else if (tab !== "units") params.set("show", tab);
+      if (tab === "failed" && failureType !== "all")
+        params.set("type", failureType);
       if (country.value) params.set("country", country.value);
       if (search.value) params.set("q", search.value);
       Site.write("/church/coverage" + (params.size ? "?" + params : ""), true);
       draw();
     }
     holder.onclick = (e) => {
+      const group = e.target.closest("[data-country]");
+      if (group) {
+        country.value = group.dataset.country;
+        selection = undefined;
+        search.value = "";
+        tab = "units";
+        update();
+        heading.scrollIntoView({ block: "center" });
+        return;
+      }
+      const kind = e.target.closest("[data-failure]");
+      if (kind) {
+        failureType = kind.dataset.failure;
+        update();
+        return;
+      }
       const b = e.target.closest("[data-coverage],[data-unit]");
       if (!b) return;
       selection = units.get(b.dataset.unit);
@@ -249,8 +326,50 @@ const Coverage = (() => {
       if (heading.getBoundingClientRect().top < 0)
         holder.querySelector(".coverage-counts").scrollIntoView();
     };
-    search.oninput = country.onchange = update;
+    search.oninput = update;
+    country.onchange = () => {
+      if (selection && country.value && selection.country !== country.value) {
+        selection = undefined;
+        tab = "units";
+      }
+      update();
+    };
     draw();
+    // Refresh on the coverage page only. Keep the current search and filters.
+    if (data.countryPass?.active?.length && !Site.local) {
+      const refresh = async () => {
+        if (!holder.isConnected) return;
+        if (
+          document.hidden ||
+          holder.contains(document.activeElement) ||
+          holder.querySelector("details[open]")
+        ) {
+          setTimeout(refresh, 20000);
+          return;
+        }
+        try {
+          const resp = await fetch("/api/church/parishes", {
+            cache: "no-cache",
+          });
+          if (resp.status === 200) {
+            const next = await resp.json();
+            if (
+              holder.isConnected &&
+              next.checkedAt > data.checkedAt &&
+              next.rows?.length >= 189 &&
+              next.units?.length > 3000
+            ) {
+              window.PARISH_PACK = next;
+              loading = Promise.resolve(next);
+              await bind();
+              return;
+            }
+          }
+        } catch {}
+        if (holder.isConnected) setTimeout(refresh, 60000);
+      };
+      setTimeout(refresh, 60000);
+    }
   }
-  return { html, bind, load, chart, aggregate };
+  return { html, bind, load, chart, aggregate, assisted };
 })();

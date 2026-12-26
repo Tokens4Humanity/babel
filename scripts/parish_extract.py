@@ -7,7 +7,7 @@ from parish_discover import ROOT as DIR, CACHE, MODEL, fold
 from pathlib import Path
 from bs4 import BeautifulSoup
 import hashlib, concurrent.futures, datetime, json, os, re, subprocess, sys, threading, time
-from urllib.request import Request, urlopen
+from parish_model import complete
 
 ROOT = Path("raw/enrich/intl")
 ROOT.mkdir(parents=True, exist_ok=True)
@@ -51,7 +51,7 @@ def chunks(lines):
     while first < len(lines):
         last = first
         n = 0
-        while last < len(lines) and last - first < 175 and n < 6500:
+        while last < len(lines) and last - first < 95 and n < 6500:
             n += len(lines[last]) + 5
             last += 1
         yield first, lines[first:last]
@@ -81,16 +81,7 @@ def infer(block):
             {"role": "user", "content": block},
         ],
     }
-    req = Request(
-        "https://openrouter.ai/api/v1/chat/completions",
-        data=json.dumps(payload).encode(),
-        headers={
-            "Content-Type": "application/json",
-            "Authorization": "Bearer " + token,
-        },
-    )
-    with urlopen(req, timeout=80) as r:
-        res = json.load(r)
+    res = complete(payload, token, 80)
     value = json.loads(res["choices"][0]["message"]["content"])
     if isinstance(value, dict):
         value = value.get("records", [])

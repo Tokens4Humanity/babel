@@ -19,6 +19,7 @@ import argparse
 import concurrent.futures
 import datetime as dt
 import json
+import os
 import re
 import time
 import unicodedata
@@ -32,13 +33,16 @@ ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://www.chiesacattolica.it/annuario-cei/ricerca-parrocchie/"
 CACHE = ROOT / "raw/enrich/it/cache"
 OUT = ROOT / "raw/enrich/it/results.jsonl"
+WORK = ROOT / "raw/enrich/it/results.jsonl.work"
 ROSTER = ROOT / "data/church-roster.json"
 TODAY = dt.date.today().isoformat()
 
 
 def norm(s: str) -> str:
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
-    s = re.sub(r"\{[^}]*\}", "", s)
+    # Keep translated names in braces; CEI sometimes uses the local form while
+    # the roster/index includes both forms (for example Bozen-Brixen).
+    s = re.sub(r"[{}]", "", s)
     s = re.sub(r"^(arcidiocesi|diocesi) di ", "", s)
     return re.sub(r"[^a-z0-9]+", "", s)
 
@@ -52,12 +56,26 @@ def see_map() -> dict[str, str]:
         if len(row) > 3 and isinstance(row[2], str) and row[2].startswith("d"):
             by_label.setdefault(norm(str(row[3])), set()).add(row[2])
     # The world index supplies exact-name IDs for Italian sees whose current
-    # bishop is not represented in the local people roster.
+    # bishop is not represented in the local people roster, including eparchies,
+    # territorial abbeys and prelatures listed as parishes by the CEI.
     world = ROOT / "raw/enrich/world/index.json"
     if world.exists():
         for key, row in json.loads(world.read_text(encoding="utf8")).items():
-            if row.get("country") == "Italy" and row.get("kind") in {"Diocese", "Archdiocese"}:
+            if row.get("country") == "Italy":
                 by_label.setdefault(norm(str(row.get("name", ""))), set()).add(key)
+    # CEI directory labels use short canonical forms in these entries. Each
+    # alias resolves to a roster/world-index see ID with the same official place.
+    aliases = {
+        "Locri - Gerace": "dloge",
+        "Alba": "dalba",
+        "Ostia": "dosti",
+        "Alessandria": "dales",
+        "Lungro": "dlung",
+        "Loreto": "dlori",
+        "Esarcato Apostolico di Esarcato Apostolico per i fedeli cattolici ucraini di rito bizantino residenti in Italia": "ditby",
+    }
+    for label, see in aliases.items():
+        by_label.setdefault(norm(label), set()).add(see)
     return {k: next(iter(v)) for k, v in by_label.items() if len(v) == 1}
 
 
@@ -68,13 +86,18 @@ def get_page(page: int, timeout: int) -> tuple[int, bytes | None, str | None]:
         return page, path.read_bytes(), None
     url = BASE + "?" + urllib.parse.urlencode({"pagina": page})
     req = urllib.request.Request(url, headers={"User-Agent": "Babel parish research/1.0 (public directory; cached)"})
-    try:
-        with urllib.request.urlopen(req, timeout=timeout) as response:
-            data = response.read()
-        path.write_bytes(data)
-        return page, data, None
-    except Exception as e:
-        return page, None, f"{type(e).__name__}: {e}"
+    last_error = None
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as response:
+                data = response.read()
+            path.write_bytes(data)
+            return page, data, None
+        except Exception as e:
+            last_error = f"{type(e).__name__}: {e}"
+            if attempt < 2:
+                time.sleep(2 ** attempt)
+    return page, None, last_error
 
 
 def parse(page: int, data: bytes, mapping: dict[str, str]) -> list[dict]:
@@ -138,7 +161,7 @@ def main() -> None:
     # network start globally; persist normalized output as each page finishes.
     completed = 0
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text("", encoding="utf8")
+    WORK.write_text("", encoding="utf8")
     seen: set[tuple[str, str, str]] = set()
 
     def save_one(item: tuple[int, bytes | None, str | None]) -> None:
@@ -148,7 +171,7 @@ def main() -> None:
                      "staff": [], "status": "failed", "reason": error, "date": TODAY}]
         else:
             rows = parse(page, data or b"", mapping)
-        with OUT.open("a", encoding="utf8") as f:
+        with WORK.open("a", encoding="utf8") as f:
             for row in rows:
                 key = (row["see"], norm(row["name"]), norm(row["city"]))
                 if key in seen:
@@ -187,6 +210,7 @@ def main() -> None:
                     save_one((p, data, error))
                     completed += 1
                     print(f"page {p}: {'error '+error if error else 'fetched'}; {completed}/{len(pages)} pages", flush=True)
+    os.replace(WORK, OUT)
 
 
 if __name__ == "__main__":

@@ -30,7 +30,7 @@ def get(url: str, name: str) -> bytes:
     p = CACHE / f"{name}.html"
     if p.exists():
         return p.read_bytes()
-    req = urllib.request.Request(url, headers={"User-Agent": "Babel parish research/1.0"})
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; Babel parish research/1.0)"})
     with urllib.request.urlopen(req, timeout=30) as resp:
         body = resp.read()
     p.write_bytes(body)
@@ -166,11 +166,24 @@ def parish_page_rows(see: str, source: dict, pattern: str) -> list[dict]:
     out = []
     for ix, (label, url) in enumerate(anchors, 1):
         slug = re.sub(r"[^a-z0-9]+", "-", url.lower()).strip("-")[-100:]
+        marker = CACHE / f"{see}-{slug}.failed"
+        if marker.exists():
+            out.append({"see": see, "name": "", "city": "", "url": url, "staff": [], "status": "failed",
+                        "reason": marker.read_text().strip() or "Cached detail request failed", "date": TODAY})
+            continue
         try:
-            page = BeautifulSoup(get(url, f"{see}-{slug}"), "lxml")
+            raw = get(url, f"{see}-{slug}")
+            if b"/.well-known/sgcaptcha" in raw or len(raw) < 1000:
+                marker.write_text("Official site returned an anti-bot challenge or incomplete page")
+                out.append({"see": see, "name": "", "city": "", "url": url, "staff": [], "status": "failed",
+                            "reason": "Official site returned an anti-bot challenge or incomplete page", "date": TODAY})
+                continue
+            page = BeautifulSoup(raw, "lxml")
             text = clean(page.get_text(" ", strip=True))
         except Exception as exc:
-            out.append({"see": see, "name": label, "city": "", "url": url, "staff": [], "status": "failed", "reason": f"Public page unavailable: {type(exc).__name__}", "date": TODAY})
+            reason = f"Public page unavailable: {type(exc).__name__}"
+            marker.write_text(reason)
+            out.append({"see": see, "name": "", "city": "", "url": url, "staff": [], "status": "failed", "reason": reason, "date": TODAY})
             continue
         name = label
         city = ""
@@ -194,28 +207,107 @@ def parish_page_rows(see: str, source: dict, pattern: str) -> list[dict]:
 def boise() -> list[dict]:
     source = discovery_source("dbois")
     soup = BeautifulSoup(discovery_html(source), "lxml")
-    text = clean(soup.get_text(" ", strip=True))
     out = []
-    # Boise’s official directory uses one repeated structured record per location.
-    pat = re.compile(r"([A-Z][A-Z0-9 .&'’/-]{2,90}?)\s+CITY:\s*(.+?)\s+PRIEST:\s*(.+?)\s+ADDRESS:", re.I)
-    for name, city, priest in pat.findall(text):
-        name, city, priest = clean(name).title(), clean(city), clean(priest)
-        if not name or not city or not priest:
+    # Boise’s official Wix directory has one H4 heading and data card per location.
+    for heading in soup.select("h4"):
+        name = clean(heading.get_text(" ", strip=True)).title()
+        box = heading.parent.parent
+        text = clean(box.get_text(" ", strip=True))
+        m = re.search(r"CITY:\s*(.+?)\s+PRIEST:\s*(.+?)\s+ADDRESS:", text, re.I)
+        if not m:
+            continue
+        city, priest = clean(m.group(1)), clean(m.group(2))
+        if not name or not city or not priest or name.casefold() == city.casefold():
             continue
         out.append({"see": "dbois", "name": name, "city": city, "url": source["url"],
-                    "staff": [["Priest", re.sub(r"^(?:Father|Fr\.?)\s+", "", priest, flags=re.I)]],
+                    "staff": [["Priest", re.sub(r"^(?:Rev\.\s+Fr\.?|Rev\.?|Father|Fr\.?)\s+", "", priest, flags=re.I)]],
                     "status": "verified", "reason": "", "date": TODAY})
     return out
 
 
+def new_ulm() -> list[dict]:
+    source = discovery_source("dnewu")
+    index = BeautifulSoup(discovery_html(source), "lxml")
+    links = []
+    for a in index.select("a[href]"):
+        label = clean(a.get_text(" ", strip=True))
+        href = a.get("href", "")
+        if not re.search(r",\s*MN\s*\d{5}", label) or not href.startswith("/"):
+            continue
+        links.append((label, urljoin(source["home"], href)))
+    out = []
+    seen = set()
+    for label, url in links:
+        if url in seen:
+            continue
+        seen.add(url)
+        city = re.sub(r",\s*MN\s*\d{5}.*$", "", label).strip()
+        slug = re.sub(r"[^a-z0-9]+", "-", url.lower()).strip("-")[-100:]
+        try:
+            page = BeautifulSoup(get(url, f"dnewu-{slug}"), "lxml")
+            h2 = page.select_one("h2")
+            name = clean(h2.get_text(" ", strip=True)) if h2 else label
+            name = re.sub(r"\s*-\s*Deanery\s+\d+.*$", "", name, flags=re.I)
+            out.append({"see": "dnewu", "name": name, "city": city, "url": url, "staff": [], "status": "partial",
+                        "reason": "Official parish location page does not list a named clergy assignment", "date": TODAY})
+        except Exception as exc:
+            out.append({"see": "dnewu", "name": label, "city": city, "url": url, "staff": [], "status": "failed",
+                        "reason": f"Public page unavailable: {type(exc).__name__}", "date": TODAY})
+    print("dnewu indexed", len(out))
+    return out
+
+
+def fall_river() -> list[dict]:
+    source = discovery_source("dfall")
+    soup = BeautifulSoup(discovery_html(source), "lxml")
+    out = []
+    for card in soup.select(".parish-card"):
+        a = card.select_one(".parish-card__title a")
+        loc = card.select_one(".parish-card__location")
+        if not a:
+            continue
+        address = clean(loc.get_text(" ", strip=True)) if loc else ""
+        m = re.search(r"\b(?:Street|St\.?|Road|Rd\.?|Avenue|Ave\.?|Drive|Dr\.?|Boulevard|Blvd\.?|Way|Lane|Place|Court|Highway|Pkwy|Circle)\s+([A-Za-z .'-]+),\s*MA\b", address, re.I)
+        city = clean(m.group(1)) if m else ""
+        out.append({"see": "dfall", "name": clean(a.get_text(" ", strip=True)), "city": city,
+                    "url": source["url"], "staff": [], "status": "partial",
+                    "reason": "Official parish directory lists location but no public clergy assignment", "date": TODAY})
+    return out
+
+
+def oakland() -> list[dict]:
+    source = discovery_source("doakl")
+    pages = [BeautifulSoup(discovery_html(source), "lxml")]
+    for n in range(2, 10):
+        url = f"https://www.oakdiocese.org/parishes/page/{n}/"
+        pages.append(BeautifulSoup(get(url, f"doakl-page-{n}"), "lxml"))
+    out = []
+    seen = set()
+    for page in pages:
+        for card in page.select(".content"):
+            h = card.select_one("h3")
+            place = card.select_one("h4.designation")
+            if not h or not place:
+                continue
+            name, address = clean(h.get_text(" ", strip=True)), clean(place.get_text(" ", strip=True))
+            city = address.rsplit(",", 1)[-1].strip()
+            if name in seen:
+                continue
+            seen.add(name)
+            out.append({"see": "doakl", "name": name, "city": city, "url": source["url"], "staff": [],
+                        "status": "partial", "reason": "Official parish directory lists location but no public clergy assignment", "date": TODAY})
+    return out
+
+
 def main() -> None:
-    rows = toronto() + baltimore() + boise()
+    rows = toronto() + baltimore() + boise() + new_ulm() + fall_river() + oakland()
     rows += parish_page_rows("dalbn", discovery_source("dalbn"), r"/parishes/parish/")
     rows += parish_page_rows("dharr", discovery_source("dharr"), r"/parishes/[^/]+/?$")
     # Keep one stable record per diocesan parish label and city.
     unique = {}
     for row in rows:
-        unique[(row["see"], row["name"], row["city"])] = row
+        key = (row["see"], row["url"]) if row["status"] == "failed" else (row["see"], row["name"], row["city"])
+        unique[key] = row
     rows = sorted(unique.values(), key=lambda x: (x["see"], x["city"], x["name"]))
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text("".join(json.dumps(r, ensure_ascii=False, separators=(",", ":")) + "\n" for r in rows))

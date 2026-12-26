@@ -72,6 +72,11 @@ def details(row):
     row = row.copy()
     try:
         s = get(row["see"])
+        place = re.search(
+            r'<li>Country: <a href="/country/([a-z0-9-]+)\.html">([^<]+)</a>', s
+        )
+        if place and not row.get("country"):
+            row.update(iso=place[1], country=html.unescape(place[2]))
         m = re.search(r'Official Web Site:.*?href="(https?://[^"]+)"', s, re.I)
         if m:
             row["website"] = html.unescape(m[1])

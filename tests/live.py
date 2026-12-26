@@ -31,7 +31,7 @@ assets = {path.relative_to(root).as_posix():path for path in root.rglob("*")
           if path.is_file() and path.suffix != ".html" and path.name not in ("_headers","_redirects")}
 assets[""] = root/"index.html"
 for name in ("religions", "religions/orthodox", "religions/restoration", "church/chart/dtoro",
-             "church/chart/east-ukrainian", "church/person/bbarmar", "church","church/changes","church/history/pope","church/person/local-joao_paulo_ferreira_ielo",
+             "church/chart/east-ukrainian", "church/person/bbarmar", "church","church/coverage","church/changes","church/history/pope","church/person/local-joao_paulo_ferreira_ielo",
              "translations/god","connections/gen","authors/dan","books/catholic/dan","prayers/rosary",
              "manuscripts/psalm-110","homily","interpret/john/1/1","pages"):
     assets[name] = root/(name+".html")

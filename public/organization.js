@@ -540,7 +540,7 @@ const Organization = (() => {
  ${
    p.local
      ? `<h3>${T("Career records", "Trajetória")}</h3>
- ${direct.map((g) => `<article class="move-record"><time>${esc(g.parish.date || "2026-12-25")}</time><div>${T("Directory snapshot", "Registro no diretório")} · ${esc(Church.ministryName(g.parish.staff.find((row) => row[1] === p.name)?.[0] || p.role))}<div>${out(esc(g.parish.sources[0].url), esc(g.parish.name))}</div></div></article>`).join("")}
+ ${direct.map((g) => `<article class="move-record"><time>${esc(g.parish.date || "2026-12-25")}</time><div>${[T("Directory snapshot", "Registro no diretório"), Coverage.assisted(g.parish.provider)].filter(Boolean).join(" · ")} · ${esc(Church.ministryName(g.parish.staff.find((row) => row[1] === p.name)?.[0] || p.role))}<div>${out(esc(g.parish.sources[0].url), esc(g.parish.name))}</div></div></article>`).join("")}
  ${p.ordination ? `<article class="move-record"><time>${p.ordination}</time><div>${out(db["church-ordinations"].url, T("Priestly ordination", "Ordenação presbiteral"))}</div></article>` : ""}`
      : ""
  }

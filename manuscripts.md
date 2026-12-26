@@ -1623,6 +1623,8 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
 ### Parish coverage
 
+[Directory sources and methods](docs/CHURCH.md#parish-coverage) · [Country queue](scripts/parish_countries.py) · [Preserve evidence](scripts/parish_archive.py) · [Incremental refresh](scripts/refresh_parishes.py) · [Scheduled runs](https://github.com/Tokens4Humanity/babel/actions/workflows/refresh-parishes.yml)
+
 [Public tracker](https://babel.tokens4humanity.com/church/coverage) · [Local record sources and assignments](public/parish-pack.js) · [Current data](https://babel.tokens4humanity.com/api/church/parishes) · [Evidence and limitations](docs/CHURCH.md#parish-coverage) · [Display](public/coverage.js) · [Import and reconciliation](scripts/parish_pack.py)
 
 ### Personnel directory and careers
@@ -3740,16 +3742,22 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [scripts/mix.py](scripts/mix.py)
 - [scripts/openings.py](scripts/openings.py)
 - [scripts/ordinations.py](scripts/ordinations.py)
+- [scripts/parish_archive.py](scripts/parish_archive.py)
 - [scripts/parish_br.py](scripts/parish_br.py)
+- [scripts/parish_countries.py](scripts/parish_countries.py)
 - [scripts/parish_detail.py](scripts/parish_detail.py)
 - [scripts/parish_discover.py](scripts/parish_discover.py)
+- [scripts/parish_extra.py](scripts/parish_extra.py)
 - [scripts/parish_extract.py](scripts/parish_extract.py)
 - [scripts/parish_it.py](scripts/parish_it.py)
+- [scripts/parish_model.py](scripts/parish_model.py)
 - [scripts/parish_na.py](scripts/parish_na.py)
 - [scripts/parish_pack.py](scripts/parish_pack.py)
 - [scripts/parish_review.py](scripts/parish_review.py)
+- [scripts/parish_websites.py](scripts/parish_websites.py)
 - [scripts/parish_world.py](scripts/parish_world.py)
 - [scripts/refresh_church.py](scripts/refresh_church.py)
+- [scripts/refresh_parishes.py](scripts/refresh_parishes.py)
 - [scripts/review_queue.py](scripts/review_queue.py)
 - [scripts/roster.py](scripts/roster.py)
 - [scripts/voice.py](scripts/voice.py)
@@ -3874,6 +3882,14 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [CEI parish directory](https://www.chiesacattolica.it/annuario-cei/ricerca-parrocchie/)
 - [Toronto](https://www.archtoronto.org/en/contact-us/find-a-parish/)
 - [Baltimore](https://www.archbalt.org/clergy-2/directory-of-priests-serving-in-the-archdiocese-of-baltimore/)
+- [Paris](https://dioceseparis.fr/-cures-)
+- [Nîmes](https://www.nimes-catholique.fr/annuaire/)
+- [Albany](https://www.rcda.org/parishes/find)
+- [Harrisburg](https://www.hbgdiocese.org/parishes/)
+- [Boise](https://www.dioceseofboise.org/parishes)
+- [New Ulm](https://www.dnu.org/parishes-2)
+- [USCCB](https://www.usccb.org/about/bishops-and-dioceses/all-dioceses)
+- [CBCP](https://cbcp.ph/jurisdictions/)
 - [WayHub](https://www.wayhub.app/dioceses)
 - [report corrections](https://github.com/Tokens4Humanity/babel/issues/new/choose)
 - [Latin canon 926](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann879-958_en.html)

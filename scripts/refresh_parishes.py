@@ -1,0 +1,312 @@
+"""Incrementally research global parish directories in an isolated checkout.
+Collect without credentials. Reconcile only the new local files, then conditionally publish.
+"""
+
+from pathlib import Path
+from concurrent.futures import ThreadPoolExecutor
+from collections import defaultdict
+from datetime import datetime, timezone
+import gzip, hashlib, json, os, re, sys, subprocess
+from parish_pack import ROOT, pack, rows, valid, read, normal
+from parish_archive import archive
+import parish_discover as discovery
+import parish_detail as detail
+import parish_world as world
+import parish_it as italy
+import parish_review as review
+import parish_extract as extract
+import parish_model
+
+JOB = Path("raw/parish-job")
+CURRENT = "https://babel.tokens4humanity.com/api/church/parishes"
+NOW = datetime.now(timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+
+
+def save(path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, ensure_ascii=False))
+
+
+def write(folder, name, data):
+    path = ROOT / folder / (name + ".jsonl")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in data))
+
+
+def read_site(item):
+    profile = world.details(item)
+    return profile, discovery.discover(profile)
+
+
+def by_country(items, country, run):
+    # A worker holds only one country. When the group is exhausted it takes
+    # another from the ordered queue. Maintain the same limit for both stages.
+    queues = defaultdict(list)
+    for item in items:
+        queues[country(item)].append(item)
+
+    def group(group):
+        return [run(item) for item in group]
+
+    with ThreadPoolExecutor(6) as pool:
+        return [v for chunk in pool.map(group, queues.values()) for v in chunk]
+
+
+def collect():
+    if (world.ROOT / "index.json").exists() or any(discovery.CACHE.glob("*.html")):
+        raise RuntimeError("Run in a clean checkout to protect research captures")
+    JOB.mkdir(parents=True, exist_ok=True)
+    subprocess.run(
+        [
+            "curl",
+            "-fsS",
+            "--compressed",
+            "--max-time",
+            "60",
+            "--retry",
+            "2",
+            "-D",
+            str(JOB / "headers"),
+            CURRENT,
+            "-o",
+            str(JOB / "prior.json"),
+        ],
+        check=True,
+    )
+    prior = read(JOB / "prior.json")
+    assert len(prior["units"]) >= 3206 and len(prior["rows"]) >= 25000
+    index = {
+        u["id"]: dict(see=u["id"], name=u["name"], country=u["country"], kind=u["kind"])
+        for u in prior["units"]
+    }
+    assert all(re.fullmatch(r"d[\w-]+", i) for i in index)
+    save(world.ROOT / "index.json", index)
+    # First revisit directories with no local entries, then ones without any names.
+    # Last attempt takes priority, so a difficult site cannot starve the queue.
+    named = set(r[0] for r in prior["rows"] if r[5])
+    known = set(r[0] for r in prior["rows"])
+    us = sorted(
+        prior["units"],
+        key=lambda u: (
+            u.get("attempted", ""),
+            u["id"] in named,
+            u["id"] in known,
+            u["stage"] != "directory",
+            u["id"],
+        ),
+    )
+    slots = defaultdict(int)
+    selected = []
+    for u in us:
+        c = u["country"]
+        if slots[c] >= 8:
+            continue
+        slots[c] += 1
+        selected.append(index[u["id"]])
+        if len(selected) == 48:
+            break
+    pairs = by_country(selected, lambda u: u["country"], read_site)
+    write("world", "details", [p for p, s in pairs])
+    write("discovery", "sources", [s for p, s in pairs])
+    # Retry a rotating sample of individual parish failures. Require the parish
+    # name on the fetched page and a current role next to the named person.
+    failures = sorted(
+        (r for r in prior["failures"] if r["name"] and r["see"] in index),
+        key=lambda r: r.get("attempted", ""),
+    )
+    attempts = []
+
+    def retry(r):
+        r = {**r, "attempted": NOW}
+        try:
+            url, body = discovery.fetch(r["url"])
+            r.update(
+                cache=discovery.key(r["url"]), proof=hashlib.sha256(body).hexdigest()
+            )
+        except Exception as e:
+            r["reason"] = str(e)[:70] if type(e) is ValueError else type(e).__name__
+        return r
+
+    with ThreadPoolExecutor(4) as pool:
+        attempts = list(pool.map(retry, failures[:12]))
+    save(JOB / "attempts.json", attempts)
+    # CEI supplies a paged, structured national directory.
+    mapping = italy.see_map()
+    start = prior.get("nextItaly", 1)
+    captured = []
+    for page in [1 + (start - 1 + i) % 1272 for i in range(12)]:
+        try:
+            _, body = discovery.fetch(italy.BASE + "?pagina=" + str(page))
+            captured.extend(italy.parse(page, body, mapping))
+        except Exception as exc:
+            print("CEI", page, type(exc).__name__)
+    write("it", "results", captured)
+    print(
+        "Jurisdictions",
+        len(pairs),
+        "directories",
+        sum(s["state"] == "directory" for p, s in pairs),
+        "individual retries",
+        len(attempts),
+        "CEI rows",
+        len(captured),
+    )
+
+
+def readers(prior):
+    # This step only reads captured documents. No credentials in the collection step.
+    extract.token = review.token = detail.token = os.environ.get(
+        "OPENROUTER_API_KEY", ""
+    )
+    protected = {
+        r[0] for r in prior["rows"] if r[7] in ("it", "na", "br", "extra", "base")
+    }
+    sources = {
+        s["see"]: s
+        for s in rows("discovery/sources")
+        if s["state"] == "directory" and s["see"] not in protected
+    }
+
+    def inspect(s):
+        try:
+            candidates = extract.rows(s)
+            if candidates:
+                review.review((s["see"], candidates, s))
+        except Exception as e:
+            print("Reader", s["see"], type(e).__name__)
+
+    direct = []
+    for attempt in read(JOB / "attempts.json"):
+        if not attempt.get("cache"):
+            continue
+        try:
+            staff = detail.extract(
+                attempt, (discovery.CACHE / (attempt["cache"] + ".html")).read_bytes()
+            )
+            if staff:
+                direct.append(
+                    dict(attempt, staff=staff, status="verified", date=NOW[:10])
+                )
+        except Exception as e:
+            print("Individual lookup", attempt["see"], type(e).__name__)
+    write("detail", "results", direct)
+    place = {u["id"]: u["country"] for u in prior["units"]}
+    by_country(sources.values(), lambda s: place[s["see"]], inspect)
+    print("Reader calls", parish_model.calls)
+
+
+def merge(prior, incoming, attempts):
+    urls = {url: n for n, url in enumerate(prior["urls"])}
+    entries = {r[1]: r for r in prior["rows"]}
+    alias = defaultdict(list)
+    for r in entries.values():
+        alias[(r[0], normal(r[2]))].append(r)
+    units = {u["id"]: u for u in prior["units"]}
+    successes = 0
+    for u in incoming["units"]:
+        if u["stage"] == "pending":
+            continue
+        current = units[u["id"]]
+        current["attempted"] = NOW
+        if u["stage"] == "directory":
+            successes += 1
+        if current["stage"] == "directory" and u["stage"] == "not_found":
+            continue
+        for key in ["stage", "reason", "url", "year", "reported"]:
+            if u[key] is not None and (key != "url" or u[key]):
+                current[key] = u[key]
+    solved = set()
+    for r in incoming["rows"]:
+        if r[-1] == "base":
+            continue
+        url = incoming["urls"][r[4]]
+        old = entries.get(r[1])
+        if old is None:
+            options = alias.get((r[0], normal(r[2])), [])
+            if options and (not r[3] or any(not item[3] for item in options)):
+                if len(options) != 1:
+                    continue
+                old = options[0]
+                r[1], r[3] = old[1], old[3]
+        if old:
+            if old[-1] == "base" or (old[5] and not r[5]):
+                continue
+            if old[5] and r[7] != old[7]:
+                continue
+        if r[5] and r[7] == "detail":
+            solved.add((r[0], url))
+        r[4] = urls.setdefault(url, len(urls))
+        entries[r[1]] = r
+    updates = {(f["see"], f["url"]): f for f in attempts}
+    remaining = []
+    for f in prior["failures"]:
+        key = (f["see"], f["url"])
+        if key in solved:
+            continue
+        if key in updates:
+            hit = updates[key]
+            f.update(
+                attempted=NOW,
+                reason=(
+                    "No named appointment confirmed"
+                    if hit.get("cache")
+                    else hit["reason"]
+                ),
+            )
+        remaining.append(f)
+    if not successes and not any(r[-1] != "base" for r in incoming["rows"]):
+        raise ValueError("No directory could be read. Keeping previous snapshot.")
+    return dict(
+        checkedAt=NOW,
+        countryPass=prior.get("countryPass"),
+        urls=list(urls),
+        rows=list(entries.values()),
+        units=list(units.values()),
+        failures=remaining,
+        nextItaly=1 + (prior.get("nextItaly", 1) + 11) % 1272,
+    )
+
+
+def reconcile():
+    prior = read(JOB / "prior.json")
+    readers(prior)
+    data = merge(prior, pack(), read(JOB / "attempts.json"))
+    encoded = json.dumps(data, ensure_ascii=False, separators=(",", ":")).encode()
+    compressed = gzip.compress(encoded, compresslevel=7, mtime=0)
+    save(ROOT / "detail/attempts.json", read(JOB / "attempts.json"))
+    docs = archive(JOB / "sources.zip")
+    count = lambda payload: sum(bool(r[5]) for r in payload["rows"])
+    assert (
+        len(data["rows"]) >= len(prior["rows"])
+        and count(data) >= count(prior)
+        and docs > 0
+    )
+    assert len({r[1] for r in data["rows"]}) == len(data["rows"])
+    assert len({u["id"] for u in data["units"]}) == len(data["units"])
+    assert all(valid(url) for url in data["urls"])
+    info = dict(
+        previous=prior["checkedAt"],
+        checkedAt=NOW,
+        total=len(data["rows"]),
+        named=count(data),
+        attempted=sum(1 for _ in rows("discovery/sources")),
+        sources=docs,
+        length=len(compressed),
+    )
+    (JOB / "expected.json").write_bytes(encoded)
+    (JOB / "release.bin").write_bytes(
+        json.dumps(info).encode()
+        + b"\n"
+        + compressed
+        + (JOB / "sources.zip").read_bytes()
+    )
+    match = re.findall(
+        r'(?im)^etag: (?:W/)?("[a-zA-Z0-9-]+")', (JOB / "headers").read_text()
+    )
+    assert match
+    (JOB / "etag").write_text(match[-1])
+    print(info)
+
+
+if __name__ == "__main__":
+    {"collect": collect, "reconcile": reconcile}[sys.argv[1]]()

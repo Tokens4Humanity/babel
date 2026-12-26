@@ -1,3 +1,4 @@
+import { parishJob } from "./parish-feed.mjs";
 // One immutable release per capture. The only mutable object is the pointer.
 // Serve only known public members, never the source archive or arbitrary R2 keys.
 const records = "/api/church/records";
@@ -5,7 +6,7 @@ const status = "/api/church/status";
 const pointer = "current.json";
 const limit = 48 * 1024 * 1024;
 const page =
-  /^\/(?:church(?:\/(?:chart|person)\/[\w-]+|\/changes)?|pages|sitemap\.xml)$/;
+  /^\/(?:church(?:\/(?:chart|person)\/[\w-]+|\/changes|\/coverage)?|pages|sitemap\.xml)$/;
 const noCache = { "cache-control": "no-store" };
 const empty = (code) => new Response(null, { status: code, headers: noCache });
 const json = (value) => Response.json(value, { headers: noCache });
@@ -138,6 +139,11 @@ async function publish(request, env) {
 export async function church(request, env) {
   const path = new URL(request.url).pathname;
   const api = path.startsWith("/api/church/");
+  if (
+    path === "/api/church/read-directory" ||
+    path === "/api/church/publish-parishes"
+  )
+    return parishJob(request, env);
   if (path === "/api/church/parishes") {
     if (!["GET", "HEAD"].includes(request.method)) return empty(405);
     try {

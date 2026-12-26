@@ -6,7 +6,7 @@ from parish_extract import clean
 from parish_discover import ROOT as DIR, CACHE, key
 from pathlib import Path
 import json, sys, os, time, subprocess, concurrent.futures, threading, hashlib
-from urllib.request import Request, urlopen
+from parish_model import complete
 
 ROOT = Path("raw/enrich/review")
 ROOT.mkdir(exist_ok=True, parents=True)
@@ -60,16 +60,7 @@ def review(d):
                         dict(role="user", content=raw),
                     ],
                 )
-                req = Request(
-                    "https://openrouter.ai/api/v1/chat/completions",
-                    data=json.dumps(data).encode(),
-                    headers={
-                        "Content-Type": "application/json",
-                        "Authorization": "Bearer " + token,
-                    },
-                )
-                with urlopen(req, timeout=60) as res:
-                    result = json.load(res)
+                result = complete(data, token, 60)
                 result = {
                     "data": json.loads(result["choices"][0]["message"]["content"]),
                     "cost": result["usage"].get("cost"),
@@ -121,7 +112,7 @@ if __name__ == "__main__":
                 if not line.endswith("}"):
                     continue
                 r = json.loads(line)
-                if r["see"] in completed - seen:
+                if r["see"] in completed and r["see"] not in seen:
                     entries.setdefault(r["see"], []).append(r)
             for k, rows in entries.items():
                 seen.add(k)
