@@ -29,7 +29,15 @@
         "url": "https://humanorigins.si.edu/evidence/behavior/burial",
         "title": "Smithsonian Human Origins · Burial"
       }
-    ]
+    ],
+    "stage": {
+      "en": "People buried their dead in a cave. Archaeologists found red ochre alongside the burials.",
+      "pt": "Pessoas sepultaram seus mortos numa caverna. Arqueólogos encontraram ocre vermelho junto às sepulturas."
+    },
+    "today": {
+      "en": "The graves preserve evidence of care for the dead. No known evidence connects them to a named religion.",
+      "pt": "As sepulturas mostram o cuidado com os mortos. Nenhuma evidência conhecida as liga a uma religião identificada."
+    }
   },
   {
     "id": "gobekli-tepe",
@@ -61,7 +69,15 @@
         "url": "https://www.unesco.org/en/articles/four-sites-added-unescos-world-heritage-list-0",
         "title": "UNESCO · Dating the enclosures"
       }
-    ]
+    ],
+    "stage": {
+      "en": "Hunter-gatherers built enclosures with carved pillars in what is now Türkiye.",
+      "pt": "Grupos de caçadores-coletores ergueram recintos com pilares esculpidos na atual Turquia."
+    },
+    "today": {
+      "en": "The enclosures suggest collective rituals. The builders’ beliefs and any later religious links remain unknown.",
+      "pt": "Os recintos sugerem rituais coletivos. Desconhecemos as crenças dos construtores e possíveis vínculos com religiões posteriores."
+    }
   },
   {
     "id": "budj-bim",
@@ -88,6 +104,37 @@
       {
         "url": "https://whc.unesco.org/en/list/1577/",
         "title": "UNESCO · Budj Bim Cultural Landscape"
+      }
+    ],
+    "stage": {
+      "en": "Gunditjmara people built channels and traps for eels. This date refers to the waterworks.",
+      "pt": "O povo Gunditjmara construiu canais e armadilhas para enguias. A data se refere às obras hidráulicas."
+    },
+    "today": {
+      "en": "Gunditjmara people care for the landscape and tell how an ancestral being became part of the land.",
+      "pt": "O povo Gunditjmara cuida da paisagem e conta como um ser ancestral se tornou parte da terra."
+    },
+    "milestones": [
+      {
+        "year": 2010,
+        "date": {
+          "en": "2010",
+          "pt": "2010"
+        },
+        "name": {
+          "en": "Water returns to Tae Rak",
+          "pt": "A água volta a Tae Rak"
+        },
+        "stage": {
+          "en": "A weir restored water flows to the eel channels after decades of drainage.",
+          "pt": "Uma barragem restabeleceu o fluxo de água nos canais de enguias após décadas de drenagem."
+        },
+        "sources": [
+          {
+            "url": "https://whc.unesco.org/en/list/1577/",
+            "title": "UNESCO · Budj Bim Cultural Landscape"
+          }
+        ]
       }
     ]
   },
@@ -116,8 +163,20 @@
       {
         "url": "https://whc.unesco.org/pg.cfm?cid=31&id_site=330",
         "title": "UNESCO · Chavin (Archaeological Site)"
+      },
+      {
+        "title": "UNESCO · Chavín archaeological site",
+        "url": "https://whc.unesco.org/en/list/330"
       }
-    ]
+    ],
+    "stage": {
+      "en": "Pilgrims traveled to a ceremonial center high in the Peruvian Andes.",
+      "pt": "Peregrinos viajavam até um centro cerimonial nos Andes peruanos."
+    },
+    "today": {
+      "en": "The galleries and carvings survive. A direct line to any one living religion remains unproven.",
+      "pt": "As galerias e esculturas sobreviveram. Não se comprovou uma ligação direta com uma religião atual específica."
+    }
   },
   {
     "id": "greek-rites",
@@ -144,6 +203,37 @@
       {
         "url": "https://www.metmuseum.org/essays/greek-gods-and-religious-practices",
         "title": "The Met · Greek Gods and Religious Practices"
+      }
+    ],
+    "stage": {
+      "en": "The Iliad and the Odyssey spread stories of the gods across Greek-speaking communities.",
+      "pt": "A Ilíada e a Odisseia difundiram narrativas dos deuses entre povos de língua grega."
+    },
+    "today": {
+      "en": "Excavated offerings show how worshippers thanked the gods in local sanctuaries.",
+      "pt": "Oferendas encontradas em escavações revelam como os fiéis agradeciam aos deuses nos santuários locais."
+    },
+    "milestones": [
+      {
+        "year": -447,
+        "date": {
+          "en": "447–432 BCE",
+          "pt": "447–432 a.C."
+        },
+        "name": {
+          "en": "The Parthenon",
+          "pt": "O Partenon"
+        },
+        "stage": {
+          "en": "Athenians built a temple on the Acropolis for Athena, the city’s patron goddess.",
+          "pt": "Os atenienses ergueram na Acrópole um templo para Atena, deusa protetora da cidade."
+        },
+        "sources": [
+          {
+            "title": "The Met · The Art of Ancient Greece, Parthenon",
+            "url": "https://www.metmuseum.org/de/-/media/files/learn/for-educators/publications-for-educators/greek.pdf#page=44"
+          }
+        ]
       }
     ]
   },
@@ -172,6 +262,58 @@
       {
         "url": "https://smarthistory.org/jupiter-optimus/",
         "title": "Smarthistory · Temple of Jupiter Optimus Maximus"
+      }
+    ],
+    "stage": {
+      "en": "Romans dated the dedication of a shared temple for Jupiter, Juno and Minerva to the early Republic.",
+      "pt": "Os romanos datavam do início da República a dedicação do templo de Júpiter, Juno e Minerva."
+    },
+    "today": {
+      "en": "Portions of the temple’s foundations remain visible in Rome’s Capitoline Museums.",
+      "pt": "Ainda se veem trechos das fundações do templo nos Museus Capitolinos de Roma."
+    },
+    "milestones": [
+      {
+        "year": -83,
+        "date": {
+          "en": "83–60s BCE",
+          "pt": "83 à década de 60 a.C."
+        },
+        "name": {
+          "en": "Rededication in Rome",
+          "pt": "Nova dedicação em Roma"
+        },
+        "stage": {
+          "en": "Civil war destroyed the sanctuary. The Romans rebuilt and rededicated it.",
+          "pt": "A guerra civil destruiu o santuário. Os romanos o reconstruíram e voltaram a consagrá-lo."
+        },
+        "sources": [
+          {
+            "url": "https://smarthistory.org/jupiter-optimus/",
+            "title": "Smarthistory · Temple of Jupiter Optimus Maximus"
+          }
+        ]
+      },
+      {
+        "year": 80,
+        "date": {
+          "en": "80 CE",
+          "pt": "80 d.C."
+        },
+        "name": {
+          "en": "Fire on the Capitoline",
+          "pt": "Incêndio no Capitólio"
+        },
+        "stage": {
+          "en": "The sanctuary that Vespasian had rebuilt burned again.",
+          "pt": "O santuário que Vespasiano havia reconstruído voltou a queimar."
+        },
+        "sources": [
+          {
+            "url": "https://smarthistory.org/jupiter-optimus/",
+            "title": "Smarthistory · Temple of Jupiter Optimus Maximus"
+          }
+        ]
       }
     ]
   },
@@ -205,7 +347,15 @@
         "url": "https://maya.nmai.si.edu/calendar/calendar-system",
         "title": "Smithsonian NMAI · The Calendar System"
       }
-    ]
+    ],
+    "stage": {
+      "en": "Maya communities combined 20 day names with 13 numbers in a 260-day sacred cycle.",
+      "pt": "Os maias combinaram 20 nomes de dias com 13 números num ciclo sagrado de 260 dias."
+    },
+    "today": {
+      "en": "In the Guatemalan highlands, Maya daykeepers celebrate each new 260-day cycle.",
+      "pt": "Nas terras altas da Guatemala, guardiões maias do calendário celebram o início de cada ciclo de 260 dias."
+    }
   },
   {
     "id": "pueblo",
@@ -232,6 +382,37 @@
       {
         "url": "https://whc.unesco.org/pg.cfm?cid=31&id_site=27",
         "title": "UNESCO · Mesa Verde National Park"
+      }
+    ],
+    "stage": {
+      "en": "Communities at Mesa Verde built kivas for communal ceremonies.",
+      "pt": "Comunidades de Mesa Verde ergueram kivas para cerimônias coletivas."
+    },
+    "today": {
+      "en": "Pueblo communities maintain ties to this ancestral landscape.",
+      "pt": "Comunidades pueblo mantêm vínculos com essa paisagem ancestral."
+    },
+    "milestones": [
+      {
+        "year": 1300,
+        "date": {
+          "en": "By 1300",
+          "pt": "Até 1300"
+        },
+        "name": {
+          "en": "Leaving Mesa Verde",
+          "pt": "Saída de Mesa Verde"
+        },
+        "stage": {
+          "en": "Families left the cliff dwellings and settled elsewhere.",
+          "pt": "As famílias deixaram as moradias nas escarpas e se estabeleceram em outras regiões."
+        },
+        "sources": [
+          {
+            "title": "National Park Service · Mesa Verde",
+            "url": "https://www.nps.gov/articles/000/mesa-verde-national-park-colorado.htm"
+          }
+        ]
       }
     ]
   },
@@ -264,12 +445,68 @@
       {
         "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/christianity-comes-to-denmark/?force=desktop",
         "title": "National Museum of Denmark · Christianity comes to Denmark"
+      },
+      {
+        "title": "National Museum of Denmark · The old Nordic religion today",
+        "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/the-old-nordic-religion-today/"
       }
     ],
     "links": [
       {
         "id": "christianity",
         "type": "contact"
+      }
+    ],
+    "stage": {
+      "en": "In parts of Denmark, worshippers of the Norse gods lived alongside Christians.",
+      "pt": "Em regiões da Dinamarca, devotos dos deuses nórdicos conviviam com cristãos."
+    },
+    "today": {
+      "en": "Some Danish groups hold blót ceremonies. Their modern associations have a separate, documented history.",
+      "pt": "Grupos dinamarqueses realizam cerimônias de blót. As associações modernas têm sua própria história documentada."
+    },
+    "milestones": [
+      {
+        "year": 965,
+        "date": {
+          "en": "c. 965",
+          "pt": "c. 965"
+        },
+        "name": {
+          "en": "Harald’s conversion claim",
+          "pt": "A declaração de Haroldo"
+        },
+        "stage": {
+          "en": "Harald’s stone at Jelling claims he Christianized the Danes. Local conversions took longer.",
+          "pt": "A pedra de Jelling diz que Haroldo cristianizou os dinamarqueses. A conversão local foi gradual."
+        },
+        "sources": [
+          {
+            "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/christianity-comes-to-denmark/?force=desktop",
+            "title": "National Museum of Denmark · Christianity comes to Denmark"
+          }
+        ]
+      },
+      {
+        "year": 1997,
+        "date": {
+          "en": "1997",
+          "pt": "1997"
+        },
+        "name": {
+          "en": "Forn Sidr",
+          "pt": "Forn Sidr"
+        },
+        "stage": {
+          "en": "Danish practitioners founded a modern society devoted to the old Nordic gods.",
+          "pt": "Praticantes dinamarqueses fundaram uma associação moderna dedicada aos antigos deuses nórdicos."
+        },
+        "sources": [
+          {
+            "title": "National Museum of Denmark · The old Nordic religion today",
+            "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/the-old-nordic-religion-today/"
+          }
+        ]
       }
     ]
   },
@@ -308,6 +545,37 @@
       "Yoruba",
       "Iorubá",
       "Ilé-Ifẹ̀"
+    ],
+    "stage": {
+      "en": "Settlement at Ilé-Ifẹ̀ is documented from this period. The origins of Yoruba religion remain undated.",
+      "pt": "Há registros de povoamento em Ilé-Ifẹ̀ nesse período. A origem da religião iorubá permanece sem data."
+    },
+    "today": {
+      "en": "Ilé-Ifẹ̀ remains a center of sacred kingship. Yoruba rulers trace their ancestry to the city.",
+      "pt": "Ilé-Ifẹ̀ continua a ser um centro da realeza sagrada. Reis iorubás ligam suas origens à cidade."
+    },
+    "milestones": [
+      {
+        "year": 1000,
+        "date": {
+          "en": "1000–1400",
+          "pt": "1000–1400"
+        },
+        "name": {
+          "en": "Terracottas of Ifẹ̀",
+          "pt": "Terracotas de Ifẹ̀"
+        },
+        "stage": {
+          "en": "Artists modeled crowned figures in clay. Some works later became part of shrine rites.",
+          "pt": "Artistas modelaram figuras coroadas em argila. Algumas obras passaram a integrar rituais em santuários."
+        },
+        "sources": [
+          {
+            "title": "The Met · Ife Terracottas",
+            "url": "https://www.metmuseum.org/essays/ife-terracottas-1000-1400-a-d"
+          }
+        ]
+      }
     ]
   },
   {
@@ -340,6 +608,37 @@
         "url": "https://ich.unesco.org/en/RL/ifa-divination-system-00146?lang=en",
         "title": "UNESCO · Ifa divination system"
       }
+    ],
+    "stage": {
+      "en": "A carved divination tray dates to this period. The practice itself may be older.",
+      "pt": "Uma bandeja de adivinhação esculpida data desse período. A prática pode ser mais antiga."
+    },
+    "today": {
+      "en": "In West Africa and the Americas, specialists interpret signs using verses passed down by teachers.",
+      "pt": "Na África Ocidental e nas Américas, especialistas interpretam sinais com versos transmitidos por mestres."
+    },
+    "milestones": [
+      {
+        "year": 2008,
+        "date": {
+          "en": "2008",
+          "pt": "2008"
+        },
+        "name": {
+          "en": "Recognition of oral knowledge",
+          "pt": "Reconhecimento do saber oral"
+        },
+        "stage": {
+          "en": "UNESCO inscribed Ifá divination on its list of intangible cultural heritage.",
+          "pt": "A UNESCO inscreveu o sistema divinatório de Ifá na lista do patrimônio cultural imaterial."
+        },
+        "sources": [
+          {
+            "url": "https://ich.unesco.org/en/RL/ifa-divination-system-00146?lang=en",
+            "title": "UNESCO · Ifa divination system"
+          }
+        ]
+      }
     ]
   },
   {
@@ -371,9 +670,44 @@
       {
         "url": "https://www.gov.br/iphan/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/banco-de-pareceres/tombamento/parecer-terreiro-cachoeira-ba-conselheira-marcia-santanna.pdf#page=4",
         "title": "IPHAN · História dos terreiros na Bahia"
+      },
+      {
+        "title": "Iphan · Proteção do Terreiro Casa Branca em Salvador",
+        "url": "https://www.gov.br/iphan/pt-br/assuntos/noticias/obra-irregular-barrada-pelo-iphan-e-demolida-em-salvador"
       }
     ],
-    "setting": true
+    "setting": true,
+    "stage": {
+      "en": "Casa Branca traces its origins to three African women who founded a community in Salvador.",
+      "pt": "A Casa Branca atribui sua origem a três africanas que fundaram uma comunidade em Salvador."
+    },
+    "today": {
+      "en": "The house in Engenho Velho preserves a Jeje-Nagô tradition within Candomblé.",
+      "pt": "O terreiro do Engenho Velho preserva uma tradição jeje-nagô do candomblé."
+    },
+    "milestones": [
+      {
+        "year": 1984,
+        "date": {
+          "en": "1984",
+          "pt": "1984"
+        },
+        "name": {
+          "en": "Protection for the terreiro",
+          "pt": "Tombamento do terreiro"
+        },
+        "stage": {
+          "en": "Casa Branca became the first Candomblé house in Salvador to receive federal heritage protection.",
+          "pt": "A Casa Branca foi o primeiro terreiro de candomblé de Salvador tombado pelo Iphan."
+        },
+        "sources": [
+          {
+            "title": "Iphan · Proteção do Terreiro Casa Branca em Salvador",
+            "url": "https://www.gov.br/iphan/pt-br/assuntos/noticias/obra-irregular-barrada-pelo-iphan-e-demolida-em-salvador"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "lucumi",
@@ -404,6 +738,10 @@
       {
         "url": "https://pluralism.org/encounter-in-the-courts",
         "title": "Harvard Pluralism Project · Encounter in the Courts"
+      },
+      {
+        "title": "Harvard Pluralism Project · La Regla de Ocha-Ifa and Lukumi",
+        "url": "https://pluralism.org/%E2%80%9Csanter%C3%ADa%E2%80%9D-the-lucumi-way"
       }
     ],
     "links": [
@@ -415,6 +753,37 @@
     "aliases": [
       "Santería",
       "Regla de Ocha"
+    ],
+    "stage": {
+      "en": "Enslaved Yoruba people brought orisha worship to Cuba. Practitioners associated orishas with Catholic saints.",
+      "pt": "Iorubás escravizados levaram o culto aos orixás a Cuba. Praticantes associaram orixás a santos católicos."
+    },
+    "today": {
+      "en": "At ceremonies in Miami, participants recognize individual orishas by their dances and rhythms.",
+      "pt": "Em cerimônias em Miami, os participantes reconhecem cada orixá pelas danças e pelos ritmos."
+    },
+    "milestones": [
+      {
+        "year": 1993,
+        "date": {
+          "en": "1993",
+          "pt": "1993"
+        },
+        "name": {
+          "en": "Public worship in Florida",
+          "pt": "Culto público na Flórida"
+        },
+        "stage": {
+          "en": "The US Supreme Court struck down Hialeah ordinances targeting ritual animal sacrifice.",
+          "pt": "A Suprema Corte dos EUA derrubou normas de Hialeah dirigidas ao sacrifício ritual de animais."
+        },
+        "sources": [
+          {
+            "url": "https://pluralism.org/encounter-in-the-courts",
+            "title": "Harvard Pluralism Project · Encounter in the Courts"
+          }
+        ]
+      }
     ]
   },
   {
@@ -449,6 +818,37 @@
         "id": "latin-catholic",
         "type": "contact"
       }
+    ],
+    "stage": {
+      "en": "Enslaved people in Saint-Domingue brought together spiritual practices from several regions of Africa.",
+      "pt": "Pessoas escravizadas em São Domingos reuniram práticas religiosas de várias regiões da África."
+    },
+    "today": {
+      "en": "In Haiti and North America, practitioners draw vévé designs to call particular spirits, the lwa.",
+      "pt": "No Haiti e na América do Norte, praticantes traçam desenhos chamados vévé para invocar espíritos específicos, os lwa."
+    },
+    "milestones": [
+      {
+        "year": 1804,
+        "date": {
+          "en": "1804",
+          "pt": "1804"
+        },
+        "name": {
+          "en": "Haitian independence",
+          "pt": "Independência do Haiti"
+        },
+        "stage": {
+          "en": "With the end of slave imports, Haitians continued to develop local ways of serving the spirits.",
+          "pt": "Com o fim do tráfico de escravizados para o Haiti, a população continuou a desenvolver formas locais de servir aos espíritos."
+        },
+        "sources": [
+          {
+            "url": "https://pluralism.org/vodou-serving-the-spirits",
+            "title": "Harvard Pluralism Project · Vodou, Serving the Spirits"
+          }
+        ]
+      }
     ]
   },
   {
@@ -480,6 +880,41 @@
       {
         "url": "https://teara.govt.nz/en/history/page-1",
         "title": "Te Ara · First arrivals"
+      },
+      {
+        "title": "Te Ara · Whakapapa",
+        "url": "https://teara.govt.nz/en/whakapapa-genealogy"
+      }
+    ],
+    "stage": {
+      "en": "Polynesian voyagers settled Aotearoa, bringing traditions with older Pacific histories.",
+      "pt": "Navegadores polinésios se estabeleceram em Aotearoa e trouxeram tradições mais antigas do Pacífico."
+    },
+    "today": {
+      "en": "Māori whakapapa connect families with ancestors, other living things, the earth and the sky.",
+      "pt": "As genealogias maori, ou whakapapa, ligam as famílias aos ancestrais, aos demais seres vivos, à terra e ao céu."
+    },
+    "milestones": [
+      {
+        "year": 1814,
+        "date": {
+          "en": "1814",
+          "pt": "1814"
+        },
+        "name": {
+          "en": "Contact with Christian missions",
+          "pt": "Contato com missões cristãs"
+        },
+        "stage": {
+          "en": "Missionaries settled in the Bay of Islands and began learning about Māori beliefs.",
+          "pt": "Missionários se estabeleceram na Baía das Ilhas e começaram a conhecer as crenças maori."
+        },
+        "sources": [
+          {
+            "title": "Te Ara · Cultural go-betweens",
+            "url": "https://teara.govt.nz/en/cultural-go-betweens/print"
+          }
+        ]
       }
     ]
   },
@@ -516,7 +951,38 @@
         "type": "influence"
       }
     ],
-    "setting": true
+    "setting": true,
+    "stage": {
+      "en": "After reporting a vision, T. W. Rātana gathered followers and established a separate church in 1925.",
+      "pt": "Após relatar uma visão, T. W. Rātana reuniu seguidores e fundou uma igreja própria em 1925."
+    },
+    "today": {
+      "en": "The church has communities in New Zealand and Australia.",
+      "pt": "A igreja tem comunidades na Nova Zelândia e na Austrália."
+    },
+    "milestones": [
+      {
+        "year": 1936,
+        "date": {
+          "en": "1936",
+          "pt": "1936"
+        },
+        "name": {
+          "en": "Political alliance",
+          "pt": "Aliança política"
+        },
+        "stage": {
+          "en": "The church allied with Labour to support Māori representation in Parliament.",
+          "pt": "A igreja se aliou ao Partido Trabalhista em apoio à representação maori no Parlamento."
+        },
+        "sources": [
+          {
+            "url": "https://teara.govt.nz/en/ratana-church-te-haahi-ratana",
+            "title": "Te Ara · Rātana Church"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "wicca",
@@ -543,6 +1009,37 @@
       {
         "url": "https://pluralism.org/gardnerian-tradition",
         "title": "Harvard Pluralism Project · Gardnerian tradition"
+      }
+    ],
+    "stage": {
+      "en": "Gerald Gardner published accounts of Wicca in England. His claim of an ancient lineage remains disputed.",
+      "pt": "Gerald Gardner publicou relatos sobre a wicca na Inglaterra. A suposta linhagem antiga é contestada."
+    },
+    "today": {
+      "en": "Some US covens follow rites taught by Gardner or published in his books.",
+      "pt": "Alguns grupos nos EUA seguem os ritos ensinados por Gardner ou publicados em seus livros."
+    },
+    "milestones": [
+      {
+        "year": 1960,
+        "date": {
+          "en": "1960s",
+          "pt": "Década de 1960"
+        },
+        "name": {
+          "en": "Wicca in the United States",
+          "pt": "Wicca nos Estados Unidos"
+        },
+        "stage": {
+          "en": "Wicca reached the US, where some groups developed feminist and ecological traditions.",
+          "pt": "A wicca chegou aos Estados Unidos, onde alguns grupos desenvolveram vertentes feministas e ecológicas."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Traditions, Texts, and Values",
+            "url": "https://pluralism.org/traditions-texts-and-values"
+          }
+        ]
       }
     ]
   }

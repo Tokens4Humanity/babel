@@ -216,6 +216,8 @@ def catalog():
         add("### "+link(title,path))
         for r in sorted(read(path),key=lambda row:row["year"]):
             add("**"+link(r["name"]["en"],"https://babel.tokens4humanity.com/religions/"+r["id"])+"** · "+r["date"]["en"]+" · "+book_citations(r))
+            for step in r.get("milestones", []):
+                add("  - "+step["date"]["en"]+" · "+step["name"]["en"]+" · "+book_citations(step))
     add("## Church and prayers")
     add("[Coverage, dated appointments and rights](docs/CHURCH.md) · [Worldwide index](data/church-atlas.json) · [Extraction](scripts/atlas.py) · [Wikipedia contributors, adapted under CC BY-SA 4.0]("+read("data/church-atlas.json")["source"]+")")
     add("### Personnel directory and careers")

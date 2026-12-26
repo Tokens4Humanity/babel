@@ -31,7 +31,218 @@
         "title": "Harvard Pluralism Project · Birth of the Church"
       }
     ],
-    "setting": true
+    "setting": true,
+    "stage": {
+      "en": "Jesus’ Jewish followers proclaimed his resurrection in Jerusalem.",
+      "pt": "Seguidores judeus de Jesus anunciaram sua ressurreição em Jerusalém."
+    },
+    "today": {
+      "en": "Christians celebrate Pentecost in memory of the disciples’ experience described in Acts 2.",
+      "pt": "No dia de Pentecostes, cristãos recordam a experiência dos discípulos narrada em Atos 2."
+    },
+    "milestones": [
+      {
+        "year": 50,
+        "date": {
+          "en": "c. 50 CE",
+          "pt": "c. 50 d.C."
+        },
+        "name": {
+          "en": "Gentile converts",
+          "pt": "Conversões entre os gentios"
+        },
+        "stage": {
+          "en": "The Jerusalem meeting allowed Gentile men to join without circumcision.",
+          "pt": "A reunião de Jerusalém admitiu homens de origem não judaica sem exigir a circuncisão."
+        },
+        "sources": [
+          {
+            "url": "https://pluralism.org/birth-of-the-church",
+            "title": "Harvard Pluralism Project · Birth of the Church"
+          }
+        ]
+      },
+      {
+        "year": 110,
+        "date": {
+          "en": "Early 2nd century",
+          "pt": "Início do século II"
+        },
+        "name": {
+          "en": "Bishops and the Eucharist",
+          "pt": "Bispos e Eucaristia"
+        },
+        "stage": {
+          "en": "Ignatius told Christians in Smyrna to celebrate the Eucharist under their bishop or his delegate.",
+          "pt": "Inácio orientou os cristãos de Esmirna a celebrar a Eucaristia com o bispo ou um delegado dele."
+        },
+        "sources": [
+          {
+            "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070314.html",
+            "title": "Benedict XVI · Ignatius of Antioch, 14 March 2007"
+          },
+          {
+            "url": "https://www.newadvent.org/fathers/0109.htm",
+            "title": "Ignatius of Antioch · Letter to the Smyrnaeans, §8"
+          }
+        ]
+      },
+      {
+        "year": 313,
+        "date": {
+          "en": "313",
+          "pt": "313"
+        },
+        "name": {
+          "en": "Religious toleration",
+          "pt": "Tolerância religiosa"
+        },
+        "stage": {
+          "en": "The Edict of Milan gave Christians and other groups freedom to worship in the Roman Empire.",
+          "pt": "O Edito de Milão assegurou a cristãos e outros grupos liberdade de culto no Império Romano."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Christianity timeline",
+            "url": "https://pluralism.org/christianity"
+          }
+        ]
+      },
+      {
+        "year": 325,
+        "date": {
+          "en": "325",
+          "pt": "325"
+        },
+        "name": {
+          "en": "Council of Nicaea",
+          "pt": "Concílio de Niceia"
+        },
+        "stage": {
+          "en": "Bishops affirmed that the Son shares the same divine nature as the Father.",
+          "pt": "Os bispos afirmaram que o Filho tem a mesma natureza divina do Pai."
+        },
+        "sources": [
+          {
+            "url": "https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20250403_comunicato-1700-nicea_en.html",
+            "title": "International Theological Commission · Nicaea and Constantinople"
+          },
+          {
+            "url": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_2_the_father.html",
+            "title": "Catechism of the Catholic Church · §242"
+          }
+        ]
+      },
+      {
+        "year": 381,
+        "date": {
+          "en": "381",
+          "pt": "381"
+        },
+        "name": {
+          "en": "Constantinople",
+          "pt": "Constantinopla"
+        },
+        "stage": {
+          "en": "The council expanded the profession of faith associated with Nicaea.",
+          "pt": "O concílio ampliou a profissão de fé associada a Niceia."
+        },
+        "sources": [
+          {
+            "url": "https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20250403_comunicato-1700-nicea_en.html",
+            "title": "International Theological Commission · Nicaea and Constantinople"
+          }
+        ]
+      },
+      {
+        "year": 1054,
+        "date": {
+          "en": "1054",
+          "pt": "1054"
+        },
+        "name": {
+          "en": "Rome and Constantinople",
+          "pt": "Roma e Constantinopla"
+        },
+        "stage": {
+          "en": "Papal envoys and a synod in Constantinople issued censures against particular individuals.",
+          "pt": "Enviados do papa e um sínodo em Constantinopla condenaram pessoas específicas."
+        },
+        "sources": [
+          {
+            "url": "https://www.vatican.va/content/paul-vi/en/speeches/1965/documents/hf_p-vi_spe_19651207_common-declaration.html",
+            "title": "Paul VI and Athenagoras · Common Declaration, 7 December 1965"
+          }
+        ]
+      },
+      {
+        "year": 1450,
+        "date": {
+          "en": "1450s",
+          "pt": "Década de 1450"
+        },
+        "name": {
+          "en": "Printed Bibles",
+          "pt": "Bíblias impressas"
+        },
+        "stage": {
+          "en": "Gutenberg’s press produced copies of the Latin Bible in Mainz.",
+          "pt": "A oficina de Gutenberg produziu exemplares da Bíblia em latim em Mainz."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Christianity timeline",
+            "url": "https://pluralism.org/christianity"
+          }
+        ]
+      },
+      {
+        "year": 1517,
+        "date": {
+          "en": "1517",
+          "pt": "1517"
+        },
+        "name": {
+          "en": "Indulgences challenged",
+          "pt": "Contestação das indulgências"
+        },
+        "stage": {
+          "en": "Luther’s challenge to indulgences helped launch several Western reform movements.",
+          "pt": "A crítica de Lutero às indulgências impulsionou vários movimentos de reforma no Ocidente."
+        },
+        "sources": [
+          {
+            "url": "https://museeprotestant.org/en/notice/martin-luther-1483-1546/",
+            "title": "Musée protestant · Martin Luther and the Diet of Speyer"
+          },
+          {
+            "title": "Harvard Pluralism Project · Christianity timeline",
+            "url": "https://pluralism.org/christianity"
+          }
+        ]
+      },
+      {
+        "year": 1948,
+        "date": {
+          "en": "1948",
+          "pt": "1948"
+        },
+        "name": {
+          "en": "World Council of Churches",
+          "pt": "Conselho Mundial de Igrejas"
+        },
+        "stage": {
+          "en": "Delegates from 147 churches in Amsterdam founded a council for cooperation among churches.",
+          "pt": "Representantes de 147 igrejas fundaram em Amsterdã um conselho para a cooperação entre igrejas."
+        },
+        "sources": [
+          {
+            "title": "World Council of Churches · First Assembly, Amsterdam",
+            "url": "https://www.oikoumene.org/about-the-wcc/organizational-structure/assembly"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "early-churches",
@@ -67,6 +278,196 @@
       {
         "url": "https://bible.usccb.org/bible/romans/0",
         "title": "USCCB · Introduction to Romans"
+      }
+    ],
+    "stage": {
+      "en": "Leaders in Jerusalem accepted converts from outside Judaism without requiring circumcision.",
+      "pt": "Líderes em Jerusalém acolheram convertidos de fora do judaísmo sem exigir a circuncisão."
+    },
+    "today": {
+      "en": "Paul’s letter to Rome preserves a record of congregations collecting aid for believers in Jerusalem.",
+      "pt": "A carta de Paulo aos Romanos registra uma coleta entre comunidades para ajudar os fiéis de Jerusalém."
+    },
+    "milestones": [
+      {
+        "year": 110,
+        "date": {
+          "en": "Early 2nd century",
+          "pt": "Início do século II"
+        },
+        "name": {
+          "en": "Bishops and the Eucharist",
+          "pt": "Bispos e Eucaristia"
+        },
+        "stage": {
+          "en": "Ignatius told Christians in Smyrna to celebrate the Eucharist under their bishop or his delegate.",
+          "pt": "Inácio orientou os cristãos de Esmirna a celebrar a Eucaristia com o bispo ou um delegado dele."
+        },
+        "sources": [
+          {
+            "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070314.html",
+            "title": "Benedict XVI · Ignatius of Antioch, 14 March 2007"
+          },
+          {
+            "url": "https://www.newadvent.org/fathers/0109.htm",
+            "title": "Ignatius of Antioch · Letter to the Smyrnaeans, §8"
+          }
+        ]
+      },
+      {
+        "year": 313,
+        "date": {
+          "en": "313",
+          "pt": "313"
+        },
+        "name": {
+          "en": "Religious toleration",
+          "pt": "Tolerância religiosa"
+        },
+        "stage": {
+          "en": "The Edict of Milan gave Christians and other groups freedom to worship in the Roman Empire.",
+          "pt": "O Edito de Milão assegurou a cristãos e outros grupos liberdade de culto no Império Romano."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Christianity timeline",
+            "url": "https://pluralism.org/christianity"
+          }
+        ]
+      },
+      {
+        "year": 325,
+        "date": {
+          "en": "325",
+          "pt": "325"
+        },
+        "name": {
+          "en": "Council of Nicaea",
+          "pt": "Concílio de Niceia"
+        },
+        "stage": {
+          "en": "Bishops affirmed that the Son shares the same divine nature as the Father.",
+          "pt": "Os bispos afirmaram que o Filho tem a mesma natureza divina do Pai."
+        },
+        "sources": [
+          {
+            "url": "https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20250403_comunicato-1700-nicea_en.html",
+            "title": "International Theological Commission · Nicaea and Constantinople"
+          },
+          {
+            "url": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_2_the_father.html",
+            "title": "Catechism of the Catholic Church · §242"
+          }
+        ]
+      },
+      {
+        "year": 381,
+        "date": {
+          "en": "381",
+          "pt": "381"
+        },
+        "name": {
+          "en": "Constantinople",
+          "pt": "Constantinopla"
+        },
+        "stage": {
+          "en": "The council expanded the profession of faith associated with Nicaea.",
+          "pt": "O concílio ampliou a profissão de fé associada a Niceia."
+        },
+        "sources": [
+          {
+            "url": "https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20250403_comunicato-1700-nicea_en.html",
+            "title": "International Theological Commission · Nicaea and Constantinople"
+          }
+        ]
+      },
+      {
+        "year": 1054,
+        "date": {
+          "en": "1054",
+          "pt": "1054"
+        },
+        "name": {
+          "en": "Rome and Constantinople",
+          "pt": "Roma e Constantinopla"
+        },
+        "stage": {
+          "en": "Papal envoys and a synod in Constantinople issued censures against particular individuals.",
+          "pt": "Enviados do papa e um sínodo em Constantinopla condenaram pessoas específicas."
+        },
+        "sources": [
+          {
+            "url": "https://www.vatican.va/content/paul-vi/en/speeches/1965/documents/hf_p-vi_spe_19651207_common-declaration.html",
+            "title": "Paul VI and Athenagoras · Common Declaration, 7 December 1965"
+          }
+        ]
+      },
+      {
+        "year": 1450,
+        "date": {
+          "en": "1450s",
+          "pt": "Década de 1450"
+        },
+        "name": {
+          "en": "Printed Bibles",
+          "pt": "Bíblias impressas"
+        },
+        "stage": {
+          "en": "Gutenberg’s press produced copies of the Latin Bible in Mainz.",
+          "pt": "A oficina de Gutenberg produziu exemplares da Bíblia em latim em Mainz."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Christianity timeline",
+            "url": "https://pluralism.org/christianity"
+          }
+        ]
+      },
+      {
+        "year": 1517,
+        "date": {
+          "en": "1517",
+          "pt": "1517"
+        },
+        "name": {
+          "en": "Indulgences challenged",
+          "pt": "Contestação das indulgências"
+        },
+        "stage": {
+          "en": "Luther’s challenge to indulgences helped launch several Western reform movements.",
+          "pt": "A crítica de Lutero às indulgências impulsionou vários movimentos de reforma no Ocidente."
+        },
+        "sources": [
+          {
+            "url": "https://museeprotestant.org/en/notice/martin-luther-1483-1546/",
+            "title": "Musée protestant · Martin Luther and the Diet of Speyer"
+          },
+          {
+            "title": "Harvard Pluralism Project · Christianity timeline",
+            "url": "https://pluralism.org/christianity"
+          }
+        ]
+      },
+      {
+        "year": 1948,
+        "date": {
+          "en": "1948",
+          "pt": "1948"
+        },
+        "name": {
+          "en": "World Council of Churches",
+          "pt": "Conselho Mundial de Igrejas"
+        },
+        "stage": {
+          "en": "Delegates from 147 churches in Amsterdam founded a council for cooperation among churches.",
+          "pt": "Representantes de 147 igrejas fundaram em Amsterdã um conselho para a cooperação entre igrejas."
+        },
+        "sources": [
+          {
+            "title": "World Council of Churches · First Assembly, Amsterdam",
+            "url": "https://www.oikoumene.org/about-the-wcc/organizational-structure/assembly"
+          }
+        ]
       }
     ]
   },
@@ -111,6 +512,367 @@
       "Igreja Católica Apostólica Romana",
       "Vatican",
       "Vaticano"
+    ],
+    "stage": {
+      "en": "Paul addressed an existing Christian community in Rome in his Letter to the Romans.",
+      "pt": "Na Carta aos Romanos, Paulo se dirigiu a uma comunidade cristã que já existia em Roma."
+    },
+    "today": {
+      "en": "The Latin Church and 23 Eastern Catholic Churches share full communion with the bishop of Rome.",
+      "pt": "A Igreja Latina e 23 Igrejas Católicas Orientais estão em plena comunhão com o bispo de Roma."
+    },
+    "milestones": [
+      {
+        "year": 96,
+        "date": {
+          "en": "c. 96 CE",
+          "pt": "c. 96 d.C."
+        },
+        "name": {
+          "en": "Rome writes to Corinth",
+          "pt": "Roma escreve a Corinto"
+        },
+        "stage": {
+          "en": "A letter attributed to Clement urged the church in Corinth to settle a leadership dispute.",
+          "pt": "Uma carta atribuída a Clemente pediu à igreja de Corinto que resolvesse uma disputa de liderança."
+        },
+        "sources": [
+          {
+            "url": "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-orientali/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/the-exercise-of-communion-in-the-life-of-the-early-church-and-its-implications-for-our-search-for-communion-today.html",
+            "title": "Catholic–Oriental Orthodox dialogue · The Exercise of Communion, §§10–14"
+          },
+          {
+            "url": "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070307.html",
+            "title": "Benedict XVI · Clement of Rome, 7 March 2007"
+          }
+        ]
+      },
+      {
+        "year": 313,
+        "date": {
+          "en": "313",
+          "pt": "313"
+        },
+        "name": {
+          "en": "Religious toleration",
+          "pt": "Tolerância religiosa"
+        },
+        "stage": {
+          "en": "The Edict of Milan gave Christians and other groups freedom to worship in the Roman Empire.",
+          "pt": "O Edito de Milão assegurou a cristãos e outros grupos liberdade de culto no Império Romano."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Christianity timeline",
+            "url": "https://pluralism.org/christianity"
+          }
+        ]
+      },
+      {
+        "year": 325,
+        "date": {
+          "en": "325",
+          "pt": "325"
+        },
+        "name": {
+          "en": "Council of Nicaea",
+          "pt": "Concílio de Niceia"
+        },
+        "stage": {
+          "en": "Bishops affirmed that the Son shares the same divine nature as the Father.",
+          "pt": "Os bispos afirmaram que o Filho tem a mesma natureza divina do Pai."
+        },
+        "sources": [
+          {
+            "url": "https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20250403_comunicato-1700-nicea_en.html",
+            "title": "International Theological Commission · Nicaea and Constantinople"
+          },
+          {
+            "url": "https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_2_the_father.html",
+            "title": "Catechism of the Catholic Church · §242"
+          }
+        ]
+      },
+      {
+        "year": 381,
+        "date": {
+          "en": "381",
+          "pt": "381"
+        },
+        "name": {
+          "en": "Constantinople takes second place",
+          "pt": "Constantinopla em segundo lugar"
+        },
+        "stage": {
+          "en": "The council ranked the bishop of Constantinople second in honor after the bishop of Rome.",
+          "pt": "O concílio deu ao bispo de Constantinopla o segundo lugar em honra, depois do bispo de Roma."
+        },
+        "sources": [
+          {
+            "title": "First Council of Nicaea, canon 6",
+            "url": "https://www.newadvent.org/fathers/3801.htm"
+          },
+          {
+            "url": "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/testo-in-inglese1.html",
+            "title": "Chieti Document (2016), §§14–19 and note 11 on Nicaea and Constantinople"
+          }
+        ]
+      },
+      {
+        "year": 1054,
+        "date": {
+          "en": "1054",
+          "pt": "1054"
+        },
+        "name": {
+          "en": "Rome and Constantinople",
+          "pt": "Roma e Constantinopla"
+        },
+        "stage": {
+          "en": "Papal envoys and a synod in Constantinople issued censures against particular individuals.",
+          "pt": "Enviados do papa e um sínodo em Constantinopla condenaram pessoas específicas."
+        },
+        "sources": [
+          {
+            "url": "https://www.vatican.va/content/paul-vi/en/speeches/1965/documents/hf_p-vi_spe_19651207_common-declaration.html",
+            "title": "Paul VI and Athenagoras · Common Declaration, 7 December 1965"
+          }
+        ]
+      },
+      {
+        "year": 1075,
+        "date": {
+          "en": "1075",
+          "pt": "1075"
+        },
+        "name": {
+          "en": "Papal authority",
+          "pt": "Autoridade papal"
+        },
+        "stage": {
+          "en": "A text in Gregory VII’s register claimed that the pope alone could remove or reinstate bishops.",
+          "pt": "Um texto nos registros de Gregório VII reservou ao papa o poder de destituir ou reintegrar bispos."
+        },
+        "sources": [
+          {
+            "url": "https://sourcebooks.fordham.edu/source/g7-dictpap.asp",
+            "title": "Fordham University · Dictatus Papae, 1075, §3"
+          }
+        ]
+      },
+      {
+        "year": 1179,
+        "date": {
+          "en": "1179",
+          "pt": "1179"
+        },
+        "name": {
+          "en": "Two thirds of the cardinals",
+          "pt": "Dois terços dos cardeais"
+        },
+        "stage": {
+          "en": "The Third Lateran Council made a two-thirds majority of the cardinals decisive in a disputed election.",
+          "pt": "O III Concílio de Latrão determinou que, em caso de disputa, bastavam os votos de dois terços dos cardeais."
+        },
+        "sources": [
+          {
+            "title": "Nicholas II, In nomine Domini, papal version, §§1–3 (1059)",
+            "url": "https://sourcebooks.fordham.edu/source/papal-elect1059.asp"
+          },
+          {
+            "title": "Third Lateran Council, canon 1 (1179)",
+            "url": "https://sourcebooks.fordham.edu/source/lat3-elect.asp"
+          },
+          {
+            "url": "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/document-d-alexandrie---synodalite-et-primaute-au-deuxieme-mille.html",
+            "title": "Catholic–Orthodox Joint Commission, Alexandria Document (2023), §§1.5–1.6"
+          }
+        ]
+      },
+      {
+        "year": 1450,
+        "date": {
+          "en": "1450s",
+          "pt": "Década de 1450"
+        },
+        "name": {
+          "en": "Printed Bibles",
+          "pt": "Bíblias impressas"
+        },
+        "stage": {
+          "en": "Gutenberg’s press produced copies of the Latin Bible in Mainz.",
+          "pt": "A oficina de Gutenberg produziu exemplares da Bíblia em latim em Mainz."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Christianity timeline",
+            "url": "https://pluralism.org/christianity"
+          }
+        ]
+      },
+      {
+        "year": 1517,
+        "date": {
+          "en": "1517",
+          "pt": "1517"
+        },
+        "name": {
+          "en": "Indulgences challenged",
+          "pt": "Contestação das indulgências"
+        },
+        "stage": {
+          "en": "Luther’s challenge to indulgences helped launch several Western reform movements.",
+          "pt": "A crítica de Lutero às indulgências impulsionou vários movimentos de reforma no Ocidente."
+        },
+        "sources": [
+          {
+            "url": "https://museeprotestant.org/en/notice/martin-luther-1483-1546/",
+            "title": "Musée protestant · Martin Luther and the Diet of Speyer"
+          },
+          {
+            "title": "Harvard Pluralism Project · Christianity timeline",
+            "url": "https://pluralism.org/christianity"
+          }
+        ]
+      },
+      {
+        "year": 1563,
+        "date": {
+          "en": "1563",
+          "pt": "1563"
+        },
+        "name": {
+          "en": "Council of Trent",
+          "pt": "Concílio de Trento"
+        },
+        "stage": {
+          "en": "Trent called for seminaries to educate future priests.",
+          "pt": "Trento determinou a criação de seminários para formar futuros sacerdotes."
+        },
+        "sources": [
+          {
+            "url": "https://www.vatican.va/content/paul-vi/en/speeches/1963/documents/hf_p-vi_spe_19631104_seminari.html",
+            "title": "Paul VI · The Council of Trent and seminaries, 1963"
+          }
+        ]
+      },
+      {
+        "year": 1870,
+        "date": {
+          "en": "1870",
+          "pt": "1870"
+        },
+        "name": {
+          "en": "First Vatican Council",
+          "pt": "Concílio Vaticano I"
+        },
+        "stage": {
+          "en": "Vatican I defined when papal teaching on faith or morals is infallible.",
+          "pt": "O Vaticano I definiu em que condições o ensinamento papal sobre fé ou moral é infalível."
+        },
+        "sources": [
+          {
+            "url": "https://www.vatican.va/content/pius-ix/en/documents/constitutio-dogmatica-pastor-aeternus-18-iulii-1870.html",
+            "title": "Vatican I · Pastor aeternus, chapter 4"
+          },
+          {
+            "url": "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/document-d-alexandrie---synodalite-et-primaute-au-deuxieme-mille.html",
+            "title": "Catholic–Orthodox dialogue · Alexandria document, §§1.1–1.9"
+          }
+        ]
+      },
+      {
+        "year": 1964,
+        "date": {
+          "en": "1964",
+          "pt": "1964"
+        },
+        "name": {
+          "en": "Second Vatican Council",
+          "pt": "Concílio Vaticano II"
+        },
+        "stage": {
+          "en": "Vatican II affirmed the equal dignity of Eastern and Western Catholic Churches.",
+          "pt": "O Vaticano II afirmou a igual dignidade das Igrejas Católicas do Oriente e do Ocidente."
+        },
+        "sources": [
+          {
+            "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html",
+            "title": "Vatican II · Orientalium Ecclesiarum, §§2–6"
+          }
+        ]
+      },
+      {
+        "year": 1990,
+        "date": {
+          "en": "1990",
+          "pt": "1990"
+        },
+        "name": {
+          "en": "Eastern canon law",
+          "pt": "Direito canônico oriental"
+        },
+        "stage": {
+          "en": "John Paul II promulgated a code of canons for the Eastern Catholic Churches.",
+          "pt": "João Paulo II promulgou um código de cânones para as Igrejas Católicas Orientais."
+        },
+        "sources": [
+          {
+            "url": "https://www.vatican.va/content/john-paul-ii/en/speeches/1993/january/documents/hf_jp-ii_spe_19930130_roman-rota.html",
+            "title": "John Paul II · Codes of canon law, address to the Roman Rota, 1993"
+          }
+        ]
+      },
+      {
+        "year": 2023,
+        "date": {
+          "en": "2023",
+          "pt": "2023"
+        },
+        "name": {
+          "en": "Synod of Bishops",
+          "pt": "Sínodo dos Bispos"
+        },
+        "stage": {
+          "en": "Women voted as members of the Catholic Synod of Bishops for the first time.",
+          "pt": "Pela primeira vez, mulheres votaram como integrantes do Sínodo dos Bispos da Igreja Católica."
+        },
+        "sources": [
+          {
+            "title": "General Secretariat of the Synod, changes to the XVI Ordinary General Assembly, §2",
+            "url": "https://www.synod.va/content/dam/synod/news/2023-04-26_punto_stampa/2024.04.26_EN_FAQ_Partecipanti_Assemblea.pdf"
+          },
+          {
+            "title": "Vatican News, participation and votes in the General Assembly (26 April 2023)",
+            "url": "https://www.vaticannews.va/en/vatican-city/news/2023-04/synod-synodality-general-assemblies-laypeople-eligible-vote.html"
+          },
+          {
+            "title": "Synod of Bishops, final report of group 5 on women’s participation, p. 72, note 164",
+            "url": "https://www.synod.va/content/dam/synod/process/implementation/10workinggroups/final-reports/sg5/SG-5_ENG_Final-Report.pdf#page=72"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "date": {
+          "en": "2025",
+          "pt": "2025"
+        },
+        "name": {
+          "en": "Election of Leo XIV",
+          "pt": "Eleição de Leão XIV"
+        },
+        "stage": {
+          "en": "The cardinals elected Robert Francis Prevost, who chose the name Leo XIV.",
+          "pt": "Os cardeais elegeram Robert Francis Prevost, que escolheu o nome Leão XIV."
+        },
+        "sources": [
+          {
+            "url": "https://www.vatican.va/content/leo-xiv/en/biography/documents/biografia_leone-xiv.html",
+            "title": "Holy See · Biography of Leo XIV"
+          }
+        ]
+      }
     ]
   },
   {
@@ -143,6 +905,83 @@
       {
         "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html",
         "title": "Vatican II · Unitatis redintegratio, §§13–15 and 19–22"
+      },
+      {
+        "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2001/10/25/0586/01717.html",
+        "title": "Holy See · Chaldean and Assyrian Eucharistic guidelines, 2001"
+      }
+    ],
+    "stage": {
+      "en": "Bishops in Persia organized around the bishop of Seleucia-Ctesiphon.",
+      "pt": "Bispos da Pérsia se organizaram em torno do bispo de Selêucia-Ctesifonte."
+    },
+    "today": {
+      "en": "In specific pastoral situations, Assyrian Christians and Chaldean Catholics may receive Communion in each other’s churches.",
+      "pt": "Em situações pastorais específicas, fiéis da Igreja Assíria e católicos caldeus podem comungar nas igrejas uns dos outros."
+    },
+    "milestones": [
+      {
+        "year": 410,
+        "date": {
+          "en": "410",
+          "pt": "410"
+        },
+        "name": {
+          "en": "Synod of Ctesiphon",
+          "pt": "Sínodo de Ctesifonte"
+        },
+        "stage": {
+          "en": "The synod recognized the royal capital as a center of Christian leadership in Persia.",
+          "pt": "O sínodo reconheceu a capital do reino como centro de liderança cristã na Pérsia."
+        },
+        "sources": [
+          {
+            "url": "https://www.iranicaonline.org/articles/christianity-i/",
+            "title": "Encyclopaedia Iranica · Christianity in pre-Islamic Persia"
+          }
+        ]
+      },
+      {
+        "year": 424,
+        "date": {
+          "en": "424",
+          "pt": "424"
+        },
+        "name": {
+          "en": "Local authority",
+          "pt": "Autoridade local"
+        },
+        "stage": {
+          "en": "A further synod reflected the growing independence of Persian bishops from Western jurisdictions.",
+          "pt": "Outro sínodo refletiu a crescente autonomia dos bispos da Pérsia em relação às jurisdições ocidentais."
+        },
+        "sources": [
+          {
+            "url": "https://www.iranicaonline.org/articles/christianity-i/",
+            "title": "Encyclopaedia Iranica · Christianity in pre-Islamic Persia"
+          }
+        ]
+      },
+      {
+        "year": 1994,
+        "date": {
+          "en": "1994",
+          "pt": "1994"
+        },
+        "name": {
+          "en": "Common declaration",
+          "pt": "Declaração conjunta"
+        },
+        "stage": {
+          "en": "Assyrian and Catholic leaders affirmed a common understanding of Christ’s humanity and divinity.",
+          "pt": "Líderes assírios e católicos afirmaram uma compreensão comum da humanidade e da divindade de Cristo."
+        },
+        "sources": [
+          {
+            "url": "https://www.vatican.va/content/john-paul-ii/en/speeches/1994/november/documents/hf_jp-ii_spe_19941111_dichiarazione-cristologica.html",
+            "title": "Catholic and Assyrian leaders · Common Christological Declaration, 1994"
+          }
+        ]
       }
     ]
   },
@@ -177,6 +1016,380 @@
         "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html",
         "title": "Vatican II · Orientalium Ecclesiarum, §§2–6"
       }
+    ],
+    "stage": {
+      "en": "Latin gradually replaced Greek as the main language of worship in Rome.",
+      "pt": "O latim substituiu aos poucos o grego como principal língua das celebrações em Roma."
+    },
+    "today": {
+      "en": "The Roman rite is the most widely used form of worship in the Latin Church.",
+      "pt": "O rito romano é a forma de celebração mais usada na Igreja Latina."
+    },
+    "milestones": [
+      {
+        "year": 381,
+        "date": {
+          "en": "381",
+          "pt": "381"
+        },
+        "name": {
+          "en": "Constantinople",
+          "pt": "Constantinopla"
+        },
+        "stage": {
+          "en": "The council expanded the profession of faith associated with Nicaea.",
+          "pt": "O concílio ampliou a profissão de fé associada a Niceia."
+        },
+        "sources": [
+          {
+            "url": "https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20250403_comunicato-1700-nicea_en.html",
+            "title": "International Theological Commission · Nicaea and Constantinople"
+          }
+        ]
+      },
+      {
+        "year": 1054,
+        "date": {
+          "en": "1054",
+          "pt": "1054"
+        },
+        "name": {
+          "en": "Rome and Constantinople",
+          "pt": "Roma e Constantinopla"
+        },
+        "stage": {
+          "en": "Papal envoys and a synod in Constantinople issued censures against particular individuals.",
+          "pt": "Enviados do papa e um sínodo em Constantinopla condenaram pessoas específicas."
+        },
+        "sources": [
+          {
+            "url": "https://www.vatican.va/content/paul-vi/en/speeches/1965/documents/hf_p-vi_spe_19651207_common-declaration.html",
+            "title": "Paul VI and Athenagoras · Common Declaration, 7 December 1965"
+          }
+        ]
+      },
+      {
+        "year": 1075,
+        "date": {
+          "en": "1075",
+          "pt": "1075"
+        },
+        "name": {
+          "en": "Papal authority",
+          "pt": "Autoridade papal"
+        },
+        "stage": {
+          "en": "A text in Gregory VII’s register claimed that the pope alone could remove or reinstate bishops.",
+          "pt": "Um texto nos registros de Gregório VII reservou ao papa o poder de destituir ou reintegrar bispos."
+        },
+        "sources": [
+          {
+            "url": "https://sourcebooks.fordham.edu/source/g7-dictpap.asp",
+            "title": "Fordham University · Dictatus Papae, 1075, §3"
+          }
+        ]
+      },
+      {
+        "year": 1179,
+        "date": {
+          "en": "1179",
+          "pt": "1179"
+        },
+        "name": {
+          "en": "Two thirds of the cardinals",
+          "pt": "Dois terços dos cardeais"
+        },
+        "stage": {
+          "en": "The Third Lateran Council made a two-thirds majority of the cardinals decisive in a disputed election.",
+          "pt": "O III Concílio de Latrão determinou que, em caso de disputa, bastavam os votos de dois terços dos cardeais."
+        },
+        "sources": [
+          {
+            "title": "Nicholas II, In nomine Domini, papal version, §§1–3 (1059)",
+            "url": "https://sourcebooks.fordham.edu/source/papal-elect1059.asp"
+          },
+          {
+            "title": "Third Lateran Council, canon 1 (1179)",
+            "url": "https://sourcebooks.fordham.edu/source/lat3-elect.asp"
+          },
+          {
+            "url": "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/document-d-alexandrie---synodalite-et-primaute-au-deuxieme-mille.html",
+            "title": "Catholic–Orthodox Joint Commission, Alexandria Document (2023), §§1.5–1.6"
+          }
+        ]
+      },
+      {
+        "year": 1309,
+        "date": {
+          "en": "1309",
+          "pt": "1309"
+        },
+        "name": {
+          "en": "Avignon",
+          "pt": "Avignon"
+        },
+        "stage": {
+          "en": "Clement V settled in Avignon, beginning a period of papal residence there.",
+          "pt": "Clemente V se instalou em Avignon, dando início a um período de residência dos papas na região."
+        },
+        "sources": [
+          {
+            "url": "https://palais-des-papes.com/9-papes-a-avignon/",
+            "title": "Palais des Papes · Avignon and the papacy"
+          },
+          {
+            "url": "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/document-d-alexandrie---synodalite-et-primaute-au-deuxieme-mille.html",
+            "title": "Catholic–Orthodox dialogue · Alexandria document, §§1.1–1.9"
+          }
+        ]
+      },
+      {
+        "year": 1414,
+        "date": {
+          "en": "1414",
+          "pt": "1414"
+        },
+        "name": {
+          "en": "Council of Constance",
+          "pt": "Concílio de Constança"
+        },
+        "stage": {
+          "en": "A council convened to resolve the rival claims to the papacy in the West.",
+          "pt": "Um concílio se reuniu para resolver a disputa entre os pretendentes ao papado no Ocidente."
+        },
+        "sources": [
+          {
+            "url": "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/document-d-alexandrie---synodalite-et-primaute-au-deuxieme-mille.html",
+            "title": "Catholic–Orthodox dialogue · Alexandria document, §§1.1–1.9"
+          }
+        ]
+      },
+      {
+        "year": 1450,
+        "date": {
+          "en": "1450s",
+          "pt": "Década de 1450"
+        },
+        "name": {
+          "en": "Printed Bibles",
+          "pt": "Bíblias impressas"
+        },
+        "stage": {
+          "en": "Gutenberg’s press produced copies of the Latin Bible in Mainz.",
+          "pt": "A oficina de Gutenberg produziu exemplares da Bíblia em latim em Mainz."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Christianity timeline",
+            "url": "https://pluralism.org/christianity"
+          }
+        ]
+      },
+      {
+        "year": 1517,
+        "date": {
+          "en": "1517",
+          "pt": "1517"
+        },
+        "name": {
+          "en": "Indulgences challenged",
+          "pt": "Contestação das indulgências"
+        },
+        "stage": {
+          "en": "Luther’s challenge to indulgences helped launch several Western reform movements.",
+          "pt": "A crítica de Lutero às indulgências impulsionou vários movimentos de reforma no Ocidente."
+        },
+        "sources": [
+          {
+            "url": "https://museeprotestant.org/en/notice/martin-luther-1483-1546/",
+            "title": "Musée protestant · Martin Luther and the Diet of Speyer"
+          },
+          {
+            "title": "Harvard Pluralism Project · Christianity timeline",
+            "url": "https://pluralism.org/christianity"
+          }
+        ]
+      },
+      {
+        "year": 1563,
+        "date": {
+          "en": "1563",
+          "pt": "1563"
+        },
+        "name": {
+          "en": "Council of Trent",
+          "pt": "Concílio de Trento"
+        },
+        "stage": {
+          "en": "Trent called for seminaries to educate future priests.",
+          "pt": "Trento determinou a criação de seminários para formar futuros sacerdotes."
+        },
+        "sources": [
+          {
+            "url": "https://www.vatican.va/content/paul-vi/en/speeches/1963/documents/hf_p-vi_spe_19631104_seminari.html",
+            "title": "Paul VI · The Council of Trent and seminaries, 1963"
+          }
+        ]
+      },
+      {
+        "year": 1570,
+        "date": {
+          "en": "1570",
+          "pt": "1570"
+        },
+        "name": {
+          "en": "Roman Missal",
+          "pt": "Missal Romano"
+        },
+        "stage": {
+          "en": "Pius V issued a Roman Missal following the Council of Trent.",
+          "pt": "Pio V publicou um Missal Romano após o Concílio de Trento."
+        },
+        "sources": [
+          {
+            "url": "https://www.vatican.va/content/paul-vi/en/apost_constitutions/documents/hf_p-vi_apc_19690403_missale-romanum.html",
+            "title": "Paul VI · Missale Romanum, 1969"
+          }
+        ]
+      },
+      {
+        "year": 1870,
+        "date": {
+          "en": "1870",
+          "pt": "1870"
+        },
+        "name": {
+          "en": "First Vatican Council",
+          "pt": "Concílio Vaticano I"
+        },
+        "stage": {
+          "en": "Vatican I defined when papal teaching on faith or morals is infallible.",
+          "pt": "O Vaticano I definiu em que condições o ensinamento papal sobre fé ou moral é infalível."
+        },
+        "sources": [
+          {
+            "url": "https://www.vatican.va/content/pius-ix/en/documents/constitutio-dogmatica-pastor-aeternus-18-iulii-1870.html",
+            "title": "Vatican I · Pastor aeternus, chapter 4"
+          },
+          {
+            "url": "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/document-d-alexandrie---synodalite-et-primaute-au-deuxieme-mille.html",
+            "title": "Catholic–Orthodox dialogue · Alexandria document, §§1.1–1.9"
+          }
+        ]
+      },
+      {
+        "year": 1917,
+        "date": {
+          "en": "1917",
+          "pt": "1917"
+        },
+        "name": {
+          "en": "Latin canon law",
+          "pt": "Direito canônico latino"
+        },
+        "stage": {
+          "en": "The Latin Church received its first Code of Canon Law.",
+          "pt": "A Igreja Latina recebeu seu primeiro Código de Direito Canônico."
+        },
+        "sources": [
+          {
+            "url": "https://www.vatican.va/content/john-paul-ii/en/speeches/1993/january/documents/hf_jp-ii_spe_19930130_roman-rota.html",
+            "title": "John Paul II · Codes of canon law, address to the Roman Rota, 1993"
+          }
+        ]
+      },
+      {
+        "year": 1963,
+        "date": {
+          "en": "1963",
+          "pt": "1963"
+        },
+        "name": {
+          "en": "Second Vatican Council",
+          "pt": "Concílio Vaticano II"
+        },
+        "stage": {
+          "en": "The council allowed wider use of local languages in worship with church approval.",
+          "pt": "O concílio permitiu ampliar o uso das línguas locais nas celebrações, com aprovação eclesiástica."
+        },
+        "sources": [
+          {
+            "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_en.html",
+            "title": "Vatican II · Sacrosanctum Concilium, §36"
+          }
+        ]
+      },
+      {
+        "year": 1969,
+        "date": {
+          "en": "1969",
+          "pt": "1969"
+        },
+        "name": {
+          "en": "Revised Mass",
+          "pt": "Revisão da missa"
+        },
+        "stage": {
+          "en": "Paul VI promulgated a revised Roman Missal after Vatican II.",
+          "pt": "Paulo VI promulgou uma nova edição do Missal Romano depois do Vaticano II."
+        },
+        "sources": [
+          {
+            "url": "https://www.vatican.va/content/paul-vi/en/apost_constitutions/documents/hf_p-vi_apc_19690403_missale-romanum.html",
+            "title": "Paul VI · Missale Romanum, 1969"
+          }
+        ]
+      },
+      {
+        "year": 1983,
+        "date": {
+          "en": "1983",
+          "pt": "1983"
+        },
+        "name": {
+          "en": "Revised code",
+          "pt": "Revisão do código"
+        },
+        "stage": {
+          "en": "John Paul II issued a new Code of Canon Law for the Latin Church.",
+          "pt": "João Paulo II promulgou um novo Código de Direito Canônico para a Igreja Latina."
+        },
+        "sources": [
+          {
+            "url": "https://www.vatican.va/content/john-paul-ii/en/speeches/1993/january/documents/hf_jp-ii_spe_19930130_roman-rota.html",
+            "title": "John Paul II · Codes of canon law, address to the Roman Rota, 1993"
+          }
+        ]
+      },
+      {
+        "year": 2023,
+        "date": {
+          "en": "2023",
+          "pt": "2023"
+        },
+        "name": {
+          "en": "Synod of Bishops",
+          "pt": "Sínodo dos Bispos"
+        },
+        "stage": {
+          "en": "Women voted as members of the Catholic Synod of Bishops for the first time.",
+          "pt": "Pela primeira vez, mulheres votaram como integrantes do Sínodo dos Bispos da Igreja Católica."
+        },
+        "sources": [
+          {
+            "title": "General Secretariat of the Synod, changes to the XVI Ordinary General Assembly, §2",
+            "url": "https://www.synod.va/content/dam/synod/news/2023-04-26_punto_stampa/2024.04.26_EN_FAQ_Partecipanti_Assemblea.pdf"
+          },
+          {
+            "title": "Vatican News, participation and votes in the General Assembly (26 April 2023)",
+            "url": "https://www.vaticannews.va/en/vatican-city/news/2023-04/synod-synodality-general-assemblies-laypeople-eligible-vote.html"
+          },
+          {
+            "title": "Synod of Bishops, final report of group 5 on women’s participation, p. 72, note 164",
+            "url": "https://www.synod.va/content/dam/synod/process/implementation/10workinggroups/final-reports/sg5/SG-5_ENG_Final-Report.pdf#page=72"
+          }
+        ]
+      }
     ]
   },
   {
@@ -209,6 +1422,37 @@
       {
         "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html",
         "title": "Vatican II · Unitatis redintegratio, §§13–15 and 19–22"
+      }
+    ],
+    "stage": {
+      "en": "Several churches rejected the Council of Chalcedon’s wording about Christ’s two natures.",
+      "pt": "Várias igrejas rejeitaram a fórmula do Concílio de Calcedônia sobre as duas naturezas de Cristo."
+    },
+    "today": {
+      "en": "The Coptic and Syriac Orthodox churches share communion while governing themselves separately.",
+      "pt": "As Igrejas Ortodoxas Copta e Siríaca estão em comunhão entre si e cada uma tem governo próprio."
+    },
+    "milestones": [
+      {
+        "year": 1973,
+        "date": {
+          "en": "1973",
+          "pt": "1973"
+        },
+        "name": {
+          "en": "Coptic–Catholic dialogue",
+          "pt": "Diálogo copta-católico"
+        },
+        "stage": {
+          "en": "Pope Shenouda III and Pope Paul VI signed a joint declaration about Christ.",
+          "pt": "O papa Shenouda III e o papa Paulo VI assinaram uma declaração conjunta sobre Cristo."
+        },
+        "sources": [
+          {
+            "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2023/05/11/230511a.html",
+            "title": "Holy See · Paul VI and Shenouda III, 50 years after the joint declaration"
+          }
+        ]
       }
     ]
   },
@@ -246,6 +1490,14 @@
       {
         "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html",
         "title": "Vatican II · Unitatis redintegratio, §§13–15 and 19–22"
+      },
+      {
+        "url": "https://www.vatican.va/content/leo-xiv/en/travels/2025/documents/20251129-dichiarazione-congiunta.html",
+        "title": "Leo XIV and Bartholomew · Joint Declaration, 29 November 2025"
+      },
+      {
+        "url": "https://www.oca.org/questions/teaching/how-is-the-orthodox-church-organized-and-held-together-as-one-worldwide-chu",
+        "title": "Orthodox Church in America · How the Orthodox Church is organized"
       }
     ],
     "links": [
@@ -259,6 +1511,142 @@
       "Great Schism",
       "Grande Cisma",
       "cisma do Oriente"
+    ],
+    "stage": {
+      "en": "Censures in 1054 deepened tensions between Rome and Constantinople.",
+      "pt": "As condenações de 1054 agravaram as tensões entre Roma e Constantinopla."
+    },
+    "today": {
+      "en": "Rome recognizes Orthodox priesthood and Eucharist, while the two sides continue to seek full communion.",
+      "pt": "Roma reconhece o sacerdócio e a Eucaristia ortodoxos, e ambos os lados continuam a buscar a plena comunhão."
+    },
+    "milestones": [
+      {
+        "year": 1204,
+        "date": {
+          "en": "1204",
+          "pt": "1204"
+        },
+        "name": {
+          "en": "Fourth Crusade",
+          "pt": "Quarta Cruzada"
+        },
+        "stage": {
+          "en": "Crusaders sacked Constantinople, deepening the rupture with the Latin West.",
+          "pt": "Os cruzados saquearam Constantinopla e aprofundaram a ruptura com o Ocidente latino."
+        },
+        "sources": [
+          {
+            "url": "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/document-d-alexandrie---synodalite-et-primaute-au-deuxieme-mille.html",
+            "title": "Catholic–Orthodox dialogue · Alexandria document, §§1.1–1.9"
+          }
+        ]
+      },
+      {
+        "year": 1274,
+        "date": {
+          "en": "1274",
+          "pt": "1274"
+        },
+        "name": {
+          "en": "Council of Lyon",
+          "pt": "Concílio de Lyon"
+        },
+        "stage": {
+          "en": "The council proclaimed a union between East and West that proved short-lived.",
+          "pt": "O concílio proclamou uma união entre Oriente e Ocidente que durou pouco."
+        },
+        "sources": [
+          {
+            "url": "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/document-d-alexandrie---synodalite-et-primaute-au-deuxieme-mille.html",
+            "title": "Catholic–Orthodox dialogue · Alexandria document, §§1.1–1.9"
+          }
+        ]
+      },
+      {
+        "year": 1439,
+        "date": {
+          "en": "1439",
+          "pt": "1439"
+        },
+        "name": {
+          "en": "Council of Florence",
+          "pt": "Concílio de Florença"
+        },
+        "stage": {
+          "en": "Greek and Latin delegates signed another agreement to restore communion.",
+          "pt": "Delegados gregos e latinos assinaram outro acordo para restabelecer a comunhão."
+        },
+        "sources": [
+          {
+            "url": "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/document-d-alexandrie---synodalite-et-primaute-au-deuxieme-mille.html",
+            "title": "Catholic–Orthodox dialogue · Alexandria document, §§1.1–1.9"
+          }
+        ]
+      },
+      {
+        "year": 1484,
+        "date": {
+          "en": "1484",
+          "pt": "1484"
+        },
+        "name": {
+          "en": "Rejection of the union",
+          "pt": "Rejeição da união"
+        },
+        "stage": {
+          "en": "A council in Constantinople rejected the union agreed at Florence.",
+          "pt": "Um concílio em Constantinopla rejeitou a união acordada em Florença."
+        },
+        "sources": [
+          {
+            "url": "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/document-d-alexandrie---synodalite-et-primaute-au-deuxieme-mille.html",
+            "title": "Catholic–Orthodox dialogue · Alexandria document, §§1.1–1.9"
+          }
+        ]
+      },
+      {
+        "year": 1965,
+        "date": {
+          "en": "1965",
+          "pt": "1965"
+        },
+        "name": {
+          "en": "Censures lifted",
+          "pt": "Retirada das condenações"
+        },
+        "stage": {
+          "en": "Paul VI and Athenagoras set aside the censures exchanged in 1054.",
+          "pt": "Paulo VI e Atenágoras retiraram as condenações recíprocas de 1054."
+        },
+        "sources": [
+          {
+            "url": "https://www.vatican.va/content/paul-vi/en/speeches/1965/documents/hf_p-vi_spe_19651207_common-declaration.html",
+            "title": "Paul VI and Athenagoras · Common Declaration, 7 December 1965"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "date": {
+          "en": "2025",
+          "pt": "2025"
+        },
+        "name": {
+          "en": "Joint declaration",
+          "pt": "Declaração conjunta"
+        },
+        "stage": {
+          "en": "Leo XIV and Bartholomew reaffirmed their goal of restoring full communion.",
+          "pt": "Leão XIV e Bartolomeu reafirmaram a meta de restabelecer a plena comunhão."
+        },
+        "sources": [
+          {
+            "url": "https://www.vatican.va/content/leo-xiv/en/travels/2025/documents/20251129-dichiarazione-congiunta.html",
+            "title": "Leo XIV and Bartholomew · Joint Declaration, 29 November 2025"
+          }
+        ]
+      }
     ]
   },
   {
@@ -298,6 +1686,79 @@
         "id": "catholic",
         "type": "communion"
       }
+    ],
+    "stage": {
+      "en": "The Maronites formally affirmed their bond with Rome.",
+      "pt": "Os maronitas confirmaram formalmente seu vínculo com Roma."
+    },
+    "today": {
+      "en": "The Maronite patriarch bears the title of Antioch and has his seat at Bkerke in Lebanon.",
+      "pt": "O patriarca maronita tem o título de patriarca de Antioquia e sua sede fica em Bkerke, no Líbano."
+    },
+    "milestones": [
+      {
+        "year": 1215,
+        "date": {
+          "en": "1215",
+          "pt": "1215"
+        },
+        "name": {
+          "en": "Lateran Council",
+          "pt": "Concílio de Latrão"
+        },
+        "stage": {
+          "en": "A Maronite patriarch visited Rome for the first time to attend the Fourth Lateran Council.",
+          "pt": "Pela primeira vez um patriarca maronita visitou Roma, para participar do IV Concílio de Latrão."
+        },
+        "sources": [
+          {
+            "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/churches-with-no-orthodox-counterpart/the-maronite-catholic-church/",
+            "title": "CNEWA · The Maronite Catholic Church"
+          }
+        ]
+      },
+      {
+        "year": 1736,
+        "date": {
+          "en": "1736",
+          "pt": "1736"
+        },
+        "name": {
+          "en": "Mount Lebanon",
+          "pt": "Monte Líbano"
+        },
+        "stage": {
+          "en": "A synod organized dioceses and drafted a body of Maronite church law.",
+          "pt": "Um sínodo organizou dioceses e elaborou um conjunto de normas para a Igreja Maronita."
+        },
+        "sources": [
+          {
+            "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/churches-with-no-orthodox-counterpart/the-maronite-catholic-church/",
+            "title": "CNEWA · The Maronite Catholic Church"
+          }
+        ]
+      },
+      {
+        "year": 1790,
+        "date": {
+          "en": "1790",
+          "pt": "1790"
+        },
+        "name": {
+          "en": "Bkerke",
+          "pt": "Bkerke"
+        },
+        "stage": {
+          "en": "Maronite patriarchs took up residence in Bkerke.",
+          "pt": "Os patriarcas maronitas passaram a residir em Bkerke."
+        },
+        "sources": [
+          {
+            "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/churches-with-no-orthodox-counterpart/the-maronite-catholic-church/",
+            "title": "CNEWA · The Maronite Catholic Church"
+          }
+        ]
+      }
     ]
   },
   {
@@ -330,6 +1791,14 @@
       {
         "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html",
         "title": "Vatican II · Unitatis redintegratio, §§13–15 and 19–22"
+      },
+      {
+        "url": "https://lutheranworld.org/who-we-are/history-lwf",
+        "title": "Lutheran World Federation · History of the LWF"
+      },
+      {
+        "url": "https://wcrc.eu/about/history/",
+        "title": "World Communion of Reformed Churches · History"
       }
     ],
     "aliases": [
@@ -338,6 +1807,37 @@
       "protestantismo",
       "Luther",
       "Lutero"
+    ],
+    "stage": {
+      "en": "Luther’s challenge to indulgences helped launch several Western reform movements.",
+      "pt": "A crítica de Lutero às indulgências impulsionou vários movimentos de reforma no Ocidente."
+    },
+    "today": {
+      "en": "Lutheran and Reformed churches maintain distinct international fellowships.",
+      "pt": "Luteranos e reformados mantêm organizações internacionais próprias."
+    },
+    "milestones": [
+      {
+        "year": 1529,
+        "date": {
+          "en": "1529",
+          "pt": "1529"
+        },
+        "name": {
+          "en": "Protest at Speyer",
+          "pt": "Protesto em Espira"
+        },
+        "stage": {
+          "en": "A protest against restrictions on reform gave Protestants their name.",
+          "pt": "O protesto contra restrições à reforma deu origem ao nome protestante."
+        },
+        "sources": [
+          {
+            "url": "https://museeprotestant.org/en/notice/martin-luther-1483-1546/",
+            "title": "Musée protestant · Martin Luther and the Diet of Speyer"
+          }
+        ]
+      }
     ]
   },
   {
@@ -370,6 +1870,62 @@
       {
         "url": "https://museeprotestant.org/en/notice/protestantism-in-switzerland/",
         "title": "Musée protestant · Protestantism in Switzerland"
+      },
+      {
+        "url": "https://wcrc.eu/about/history/",
+        "title": "World Communion of Reformed Churches · History"
+      }
+    ],
+    "stage": {
+      "en": "Zürich allowed Zwingli to base his preaching on Scripture alone.",
+      "pt": "Zurique permitiu que Zuínglio baseasse a pregação apenas nas Escrituras."
+    },
+    "today": {
+      "en": "The World Communion of Reformed Churches links churches across national borders.",
+      "pt": "A Comunhão Mundial das Igrejas Reformadas reúne igrejas de vários países."
+    },
+    "milestones": [
+      {
+        "year": 1536,
+        "date": {
+          "en": "1536",
+          "pt": "1536"
+        },
+        "name": {
+          "en": "Geneva",
+          "pt": "Genebra"
+        },
+        "stage": {
+          "en": "Geneva invited John Calvin to help consolidate local reforms.",
+          "pt": "Genebra convidou João Calvino para ajudar a consolidar as reformas locais."
+        },
+        "sources": [
+          {
+            "url": "https://museeprotestant.org/en/notice/protestantism-in-switzerland/",
+            "title": "Musée protestant · Protestantism in Switzerland"
+          }
+        ]
+      },
+      {
+        "year": 2010,
+        "date": {
+          "en": "2010",
+          "pt": "2010"
+        },
+        "name": {
+          "en": "World communion",
+          "pt": "Comunhão mundial"
+        },
+        "stage": {
+          "en": "Two international Reformed organizations united in Grand Rapids.",
+          "pt": "Duas organizações reformadas internacionais se uniram em Grand Rapids."
+        },
+        "sources": [
+          {
+            "url": "https://wcrc.eu/about/history/",
+            "title": "World Communion of Reformed Churches · History"
+          }
+        ]
       }
     ]
   },
@@ -410,7 +1966,16 @@
         "id": "reformed",
         "type": "split"
       }
-    ]
+    ],
+    "stage": {
+      "en": "In Zürich a group of reformers baptized people who personally professed faith.",
+      "pt": "Em Zurique, reformadores batizaram pessoas que professaram a própria fé."
+    },
+    "today": {
+      "en": "For many Anabaptists, baptism expresses a personal commitment to follow Jesus.",
+      "pt": "Para muitos anabatistas, o batismo expressa o compromisso pessoal de seguir Jesus."
+    },
+    "milestones": []
   },
   {
     "id": "lutheran",
@@ -438,6 +2003,62 @@
       {
         "url": "https://museeprotestant.org/en/notice/the-augsburg-confession-1530/",
         "title": "Musée protestant · The Augsburg Confession"
+      },
+      {
+        "url": "https://lutheranworld.org/who-we-are/history-lwf",
+        "title": "Lutheran World Federation · History of the LWF"
+      }
+    ],
+    "stage": {
+      "en": "German reformers presented the Augsburg Confession to Charles V.",
+      "pt": "Reformadores alemães apresentaram a Confissão de Augsburgo a Carlos V."
+    },
+    "today": {
+      "en": "The Augsburg Confession remains a reference for Lutheran teaching.",
+      "pt": "A Confissão de Augsburgo continua sendo uma referência para a doutrina luterana."
+    },
+    "milestones": [
+      {
+        "year": 1947,
+        "date": {
+          "en": "1947",
+          "pt": "1947"
+        },
+        "name": {
+          "en": "Lund assembly",
+          "pt": "Assembleia de Lund"
+        },
+        "stage": {
+          "en": "The Lutheran World Federation held its first assembly in Sweden.",
+          "pt": "A Federação Luterana Mundial realizou sua primeira assembleia na Suécia."
+        },
+        "sources": [
+          {
+            "url": "https://lutheranworld.org/who-we-are/history-lwf",
+            "title": "Lutheran World Federation · History of the LWF"
+          }
+        ]
+      },
+      {
+        "year": 1999,
+        "date": {
+          "en": "1999",
+          "pt": "1999"
+        },
+        "name": {
+          "en": "Agreement on justification",
+          "pt": "Acordo sobre a justificação"
+        },
+        "stage": {
+          "en": "Lutheran and Catholic representatives signed a joint declaration on justification.",
+          "pt": "Representantes luteranos e católicos assinaram uma declaração conjunta sobre a justificação."
+        },
+        "sources": [
+          {
+            "url": "https://lutheranworld.org/sites/default/files/2022-02/original_jddj_english.pdf#page=23",
+            "title": "Lutheran World Federation and Catholic Church · Joint Declaration on the Doctrine of Justification"
+          }
+        ]
       }
     ]
   },
@@ -471,12 +2092,93 @@
       {
         "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/private-lives/religion/collections/common-prayer/act-of-supremacy/",
         "title": "UK Parliament · Act of Supremacy 1534"
+      },
+      {
+        "url": "https://www.churchofengland.org/about/church-and-state/church-and-monarch",
+        "title": "Church of England · The Church and the Monarch"
+      },
+      {
+        "url": "https://www.churchofengland.org/national-bodies/general-synod",
+        "title": "Church of England · General Synod"
       }
     ],
     "links": [
       {
         "id": "catholic",
         "type": "split"
+      }
+    ],
+    "stage": {
+      "en": "Parliament declared Henry VIII supreme head of the Church of England.",
+      "pt": "O Parlamento declarou Henrique VIII chefe supremo da Igreja da Inglaterra."
+    },
+    "today": {
+      "en": "The monarch is supreme governor of the Church of England, and its General Synod considers church laws.",
+      "pt": "O monarca é governador supremo da Igreja da Inglaterra, e o Sínodo Geral delibera sobre as leis da igreja."
+    },
+    "milestones": [
+      {
+        "year": 1553,
+        "date": {
+          "en": "1553–1558",
+          "pt": "1553–1558"
+        },
+        "name": {
+          "en": "Mary I",
+          "pt": "Maria I"
+        },
+        "stage": {
+          "en": "Under Mary I, England restored communion with Rome.",
+          "pt": "No reinado de Maria I, a Inglaterra restabeleceu a comunhão com Roma."
+        },
+        "sources": [
+          {
+            "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/private-lives/religion/key-dates1/key-dates/",
+            "title": "UK Parliament · Religious legislation, 1275–1592"
+          }
+        ]
+      },
+      {
+        "year": 1559,
+        "date": {
+          "en": "1559",
+          "pt": "1559"
+        },
+        "name": {
+          "en": "Elizabeth I",
+          "pt": "Elizabeth I"
+        },
+        "stage": {
+          "en": "Parliament reversed the reunion and made Elizabeth I supreme governor of the English Church.",
+          "pt": "O Parlamento desfez a união e nomeou Elizabeth I governadora suprema da Igreja da Inglaterra."
+        },
+        "sources": [
+          {
+            "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/private-lives/religion/key-dates1/key-dates/",
+            "title": "UK Parliament · Religious legislation, 1275–1592"
+          }
+        ]
+      },
+      {
+        "year": 1970,
+        "date": {
+          "en": "1970",
+          "pt": "1970"
+        },
+        "name": {
+          "en": "General Synod",
+          "pt": "Sínodo Geral"
+        },
+        "stage": {
+          "en": "The General Synod replaced the Church Assembly.",
+          "pt": "O Sínodo Geral substituiu a antiga Assembleia da Igreja."
+        },
+        "sources": [
+          {
+            "url": "https://www.churchofengland.org/national-bodies/general-synod",
+            "title": "Church of England · General Synod"
+          }
+        ]
       }
     ]
   },
@@ -506,6 +2208,41 @@
       {
         "url": "https://museeprotestant.org/en/notice/the-mennonite-churches/",
         "title": "Musée protestant · The Mennonite Churches"
+      },
+      {
+        "url": "https://mwc-cmm.org/en/resources/assembly-news-1/",
+        "title": "Mennonite World Conference · First assembly, Basel, 1925"
+      }
+    ],
+    "stage": {
+      "en": "Dutch priest Menno Simons joined the Anabaptists.",
+      "pt": "O sacerdote neerlandês Menno Simons aderiu ao movimento anabatista."
+    },
+    "today": {
+      "en": "Mennonite World Conference brings Anabaptist churches together across countries.",
+      "pt": "O Congresso Mundial Menonita reúne igrejas anabatistas de vários países."
+    },
+    "milestones": [
+      {
+        "year": 1925,
+        "date": {
+          "en": "1925",
+          "pt": "1925"
+        },
+        "name": {
+          "en": "Basel gathering",
+          "pt": "Encontro de Basileia"
+        },
+        "stage": {
+          "en": "Mennonite pastors from seven countries gathered in Basel for worship and discussion.",
+          "pt": "Pastores menonitas de sete países se reuniram na Basileia para cultos e debates."
+        },
+        "sources": [
+          {
+            "url": "https://mwc-cmm.org/en/resources/assembly-news-1/",
+            "title": "Mennonite World Conference · First assembly, Basel, 1925"
+          }
+        ]
       }
     ]
   },
@@ -535,12 +2272,93 @@
       {
         "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/from-the-assyrian-church-of-the-east/the-chaldean-catholic-church/",
         "title": "CNEWA · The Chaldean Catholic Church"
+      },
+      {
+        "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/04/13/260413c.html",
+        "title": "Holy See · Election of the Chaldean Patriarch, 13 April 2026"
+      },
+      {
+        "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2001/10/25/0586/01717.html",
+        "title": "Holy See · Chaldean and Assyrian Eucharistic guidelines, 2001"
       }
     ],
     "links": [
       {
         "id": "catholic",
         "type": "union"
+      }
+    ],
+    "stage": {
+      "en": "A group of bishops elected a rival patriarch and sought communion with Rome.",
+      "pt": "Um grupo de bispos elegeu um patriarca rival e buscou a comunhão com Roma."
+    },
+    "today": {
+      "en": "The Chaldean Catholic Church has its own patriarch in Baghdad and remains in communion with Rome.",
+      "pt": "A Igreja Católica Caldeia tem patriarca próprio em Bagdá e está em comunhão com Roma."
+    },
+    "milestones": [
+      {
+        "year": 1553,
+        "date": {
+          "en": "1553",
+          "pt": "1553"
+        },
+        "name": {
+          "en": "Papal confirmation",
+          "pt": "Confirmação papal"
+        },
+        "stage": {
+          "en": "Julius III confirmed the candidate chosen by the breakaway bishops.",
+          "pt": "Júlio III confirmou o candidato escolhido pelos bispos dissidentes."
+        },
+        "sources": [
+          {
+            "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/from-the-assyrian-church-of-the-east/the-chaldean-catholic-church/",
+            "title": "CNEWA · The Chaldean Catholic Church"
+          }
+        ]
+      },
+      {
+        "year": 1830,
+        "date": {
+          "en": "1830",
+          "pt": "1830"
+        },
+        "name": {
+          "en": "One patriarchate",
+          "pt": "Um patriarcado"
+        },
+        "stage": {
+          "en": "Pius VIII confirmed John Hormizdas as head of all Chaldean Catholics.",
+          "pt": "Pio VIII confirmou João Hormizdas como chefe de todos os católicos caldeus."
+        },
+        "sources": [
+          {
+            "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/from-the-assyrian-church-of-the-east/the-chaldean-catholic-church/",
+            "title": "CNEWA · The Chaldean Catholic Church"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "date": {
+          "en": "2026",
+          "pt": "2026"
+        },
+        "name": {
+          "en": "Patriarchal election",
+          "pt": "Eleição patriarcal"
+        },
+        "stage": {
+          "en": "The synod elected Amel Shamon Nona, who took the name Paul III.",
+          "pt": "O sínodo elegeu Amel Shamon Nona, que adotou o nome de Paulo III."
+        },
+        "sources": [
+          {
+            "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/04/13/260413c.html",
+            "title": "Holy See · Election of the Chaldean Patriarch, 13 April 2026"
+          }
+        ]
       }
     ]
   },
@@ -574,6 +2392,10 @@
       {
         "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html",
         "title": "Vatican II · Orientalium Ecclesiarum, §§2–6"
+      },
+      {
+        "url": "https://ugcc.ua/en/church/history/return-to-kyiv/",
+        "title": "Ukrainian Greek Catholic Church · Return to Kyiv, 2005"
       }
     ],
     "links": [
@@ -585,6 +2407,108 @@
     "aliases": [
       "Union of Brest",
       "União de Brest"
+    ],
+    "stage": {
+      "en": "Some bishops in the province of Kyiv accepted union with Rome at Brest.",
+      "pt": "Parte dos bispos da província de Kyiv aceitou a união com Roma em Brest."
+    },
+    "today": {
+      "en": "The Ukrainian Greek Catholic Church follows the Byzantine rite and has its leadership in Kyiv.",
+      "pt": "A Igreja Greco-Católica Ucraniana segue o rito bizantino e tem sua sede em Kyiv."
+    },
+    "milestones": [
+      {
+        "year": 1700,
+        "date": {
+          "en": "1700",
+          "pt": "1700"
+        },
+        "name": {
+          "en": "Lviv joins",
+          "pt": "Adesão de Lviv"
+        },
+        "stage": {
+          "en": "The diocese of Lviv accepted the union more than a century after Brest.",
+          "pt": "A diocese de Lviv aderiu à união mais de um século depois de Brest."
+        },
+        "sources": [
+          {
+            "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/from-the-orthodox-church/the-ukrainian-catholic-church/",
+            "title": "CNEWA · The Ukrainian Catholic Church"
+          }
+        ]
+      },
+      {
+        "year": 1946,
+        "date": {
+          "en": "1946",
+          "pt": "1946"
+        },
+        "name": {
+          "en": "Soviet suppression",
+          "pt": "Repressão soviética"
+        },
+        "stage": {
+          "en": "Soviet suppression drove Ukrainian Greek Catholic communities underground.",
+          "pt": "A repressão soviética levou comunidades greco-católicas ucranianas à clandestinidade."
+        },
+        "sources": [
+          {
+            "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/from-the-orthodox-church/the-ukrainian-catholic-church/",
+            "title": "CNEWA · The Ukrainian Catholic Church"
+          },
+          {
+            "url": "https://ugcc.ua/en/church/history/the-church-in-the-underground/",
+            "title": "Ukrainian Greek Catholic Church · Underground years, 1946–1989"
+          }
+        ]
+      },
+      {
+        "year": 1989,
+        "date": {
+          "en": "1989",
+          "pt": "1989"
+        },
+        "name": {
+          "en": "Legal recognition",
+          "pt": "Reconhecimento legal"
+        },
+        "stage": {
+          "en": "Ukrainian Greek Catholic communities regained the right to register openly.",
+          "pt": "Comunidades greco-católicas ucranianas recuperaram o direito ao registro oficial."
+        },
+        "sources": [
+          {
+            "url": "https://ugcc.ua/en/church/history/revival-of-the-church/",
+            "title": "Ukrainian Greek Catholic Church · Revival, 1989"
+          },
+          {
+            "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/from-the-orthodox-church/the-ukrainian-catholic-church/",
+            "title": "CNEWA · The Ukrainian Catholic Church"
+          }
+        ]
+      },
+      {
+        "year": 2005,
+        "date": {
+          "en": "2005",
+          "pt": "2005"
+        },
+        "name": {
+          "en": "Kyiv",
+          "pt": "Kyiv"
+        },
+        "stage": {
+          "en": "The major archbishop moved his seat from Lviv to Kyiv.",
+          "pt": "O arcebispo maior transferiu sua sede de Lviv para Kyiv."
+        },
+        "sources": [
+          {
+            "url": "https://ugcc.ua/en/church/history/return-to-kyiv/",
+            "title": "Ukrainian Greek Catholic Church · Return to Kyiv, 2005"
+          }
+        ]
+      }
     ]
   },
   {
@@ -617,12 +2541,72 @@
       {
         "url": "https://museeprotestant.org/en/notice/the-baptist-churches/",
         "title": "Musée protestant · The Baptist Churches"
+      },
+      {
+        "url": "https://baptistworld.org/membership-information/",
+        "title": "Baptist World Alliance · Membership"
       }
     ],
     "links": [
       {
         "id": "anabaptist",
         "type": "contact"
+      }
+    ],
+    "stage": {
+      "en": "John Smyth’s congregation in Amsterdam adopted believers’ baptism.",
+      "pt": "A comunidade de John Smyth em Amsterdã adotou o batismo de quem professava a fé."
+    },
+    "today": {
+      "en": "The Baptist World Alliance links national conventions and unions of Baptist churches.",
+      "pt": "A Aliança Batista Mundial reúne convenções e uniões nacionais de igrejas batistas."
+    },
+    "milestones": [
+      {
+        "year": 1612,
+        "date": {
+          "en": "1612",
+          "pt": "1612"
+        },
+        "name": {
+          "en": "Return to England",
+          "pt": "Retorno à Inglaterra"
+        },
+        "stage": {
+          "en": "Thomas Helwys brought a Baptist congregation back to England.",
+          "pt": "Thomas Helwys levou uma comunidade batista de volta à Inglaterra."
+        },
+        "sources": [
+          {
+            "url": "https://baptistworld.org/wp-content/uploads/2021/01/Baptist-Anglican-Dialogue.pdf#page=21",
+            "title": "Baptist–Anglican dialogue · The Two World Communions"
+          },
+          {
+            "url": "https://museeprotestant.org/en/notice/the-baptist-churches/",
+            "title": "Musée protestant · The Baptist Churches"
+          }
+        ]
+      },
+      {
+        "year": 1905,
+        "date": {
+          "en": "1905",
+          "pt": "1905"
+        },
+        "name": {
+          "en": "World alliance",
+          "pt": "Aliança mundial"
+        },
+        "stage": {
+          "en": "Baptists founded the Baptist World Alliance.",
+          "pt": "Batistas fundaram a Aliança Batista Mundial."
+        },
+        "sources": [
+          {
+            "url": "https://baptistworld.org/membership-information/",
+            "title": "Baptist World Alliance · Membership"
+          }
+        ]
       }
     ]
   },
@@ -652,12 +2636,68 @@
       {
         "url": "https://loc.gov/exhibits/religion/rel02.html",
         "title": "Library of Congress · Religion in Eighteenth-Century America"
+      },
+      {
+        "url": "https://lausanne.org/gathering/lausanne-1974",
+        "title": "Lausanne Movement · First International Congress on World Evangelization"
       }
     ],
     "links": [
       {
         "id": "baptist",
         "type": "influence"
+      }
+    ],
+    "stage": {
+      "en": "Traveling preachers stressed personal conversion across Protestant denominations.",
+      "pt": "Pregadores itinerantes enfatizaram a conversão pessoal em várias denominações protestantes."
+    },
+    "today": {
+      "en": "Evangelical organizations use the Lausanne Covenant as a common statement of faith.",
+      "pt": "Organizações evangélicas usam o Pacto de Lausanne como declaração de fé comum."
+    },
+    "milestones": [
+      {
+        "year": 1974,
+        "date": {
+          "en": "1974",
+          "pt": "1974"
+        },
+        "name": {
+          "en": "Lausanne Covenant",
+          "pt": "Pacto de Lausanne"
+        },
+        "stage": {
+          "en": "An international congress in Switzerland produced the Lausanne Covenant on evangelization.",
+          "pt": "Um congresso internacional na Suíça produziu o Pacto de Lausanne sobre evangelização."
+        },
+        "sources": [
+          {
+            "url": "https://lausanne.org/gathering/lausanne-1974",
+            "title": "Lausanne Movement · First International Congress on World Evangelization"
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "date": {
+          "en": "2024",
+          "pt": "2024"
+        },
+        "name": {
+          "en": "Seoul congress",
+          "pt": "Congresso de Seul"
+        },
+        "stage": {
+          "en": "The Lausanne Movement held its fourth international congress in South Korea.",
+          "pt": "O Movimento de Lausanne realizou seu quarto congresso internacional na Coreia do Sul."
+        },
+        "sources": [
+          {
+            "url": "https://congress.lausanne.org/",
+            "title": "Lausanne Movement · Fourth Congress, Seoul 2024"
+          }
+        ]
       }
     ]
   },
@@ -695,12 +2735,93 @@
       {
         "url": "https://loc.gov/exhibits/religion/rel02.html",
         "title": "Library of Congress · Religion in Eighteenth-Century America"
+      },
+      {
+        "url": "https://www.umc.org/en/content/united-methodists-at-a-glance",
+        "title": "United Methodist Church · United Methodists at a Glance"
+      },
+      {
+        "url": "https://www.globalmethodist.org/launch-information",
+        "title": "Global Methodist Church · Our Formation"
       }
     ],
     "links": [
       {
         "id": "evangelical",
         "type": "contact"
+      }
+    ],
+    "stage": {
+      "en": "John Wesley described a change in his faith at a London gathering.",
+      "pt": "John Wesley relatou uma mudança em sua fé durante um encontro em Londres."
+    },
+    "today": {
+      "en": "The United Methodist Church and the Global Methodist Church both draw on Wesley’s legacy.",
+      "pt": "A Igreja Metodista Unida e a Igreja Metodista Global preservam o legado de Wesley."
+    },
+    "milestones": [
+      {
+        "year": 1784,
+        "date": {
+          "en": "1784",
+          "pt": "1784"
+        },
+        "name": {
+          "en": "Baltimore conference",
+          "pt": "Conferência de Baltimore"
+        },
+        "stage": {
+          "en": "American Methodists formed the Methodist Episcopal Church.",
+          "pt": "Metodistas dos Estados Unidos formaram a Igreja Metodista Episcopal."
+        },
+        "sources": [
+          {
+            "url": "https://www.umc.org/en/content/glossary-methodist-episcopal-church-the",
+            "title": "United Methodist Church · Methodist Episcopal Church"
+          }
+        ]
+      },
+      {
+        "year": 1844,
+        "date": {
+          "en": "1844",
+          "pt": "1844"
+        },
+        "name": {
+          "en": "Dispute over slavery",
+          "pt": "Disputa sobre a escravidão"
+        },
+        "stage": {
+          "en": "Slavery divided US Methodists into northern and southern churches.",
+          "pt": "A escravidão dividiu os metodistas dos EUA em igrejas do Norte e do Sul."
+        },
+        "sources": [
+          {
+            "url": "https://www.umc.org/en/content/united-methodists-at-a-glance",
+            "title": "United Methodist Church · United Methodists at a Glance"
+          }
+        ]
+      },
+      {
+        "year": 1939,
+        "date": {
+          "en": "1939",
+          "pt": "1939"
+        },
+        "name": {
+          "en": "Methodist reunion",
+          "pt": "Reunião metodista"
+        },
+        "stage": {
+          "en": "Northern and southern Methodists reunited but retained racial segregation.",
+          "pt": "Metodistas do Norte e do Sul voltaram a se unir, mas mantiveram a segregação racial."
+        },
+        "sources": [
+          {
+            "url": "https://www.umc.org/en/content/united-methodists-at-a-glance",
+            "title": "United Methodist Church · United Methodists at a Glance"
+          }
+        ]
       }
     ]
   },
@@ -734,9 +2855,22 @@
       {
         "url": "https://www.loc.gov/exhibits/religion/rel07.html",
         "title": "Library of Congress · Religion and the New Republic"
+      },
+      {
+        "url": "https://www.umc.org/en/content/the-churches-grow-1817-1843",
+        "title": "United Methodist Church · Revival and Growth, 1817–1843"
       }
     ],
-    "setting": true
+    "setting": true,
+    "stage": {
+      "en": "New waves of religious revivals spread in Kentucky and New England.",
+      "pt": "Novas ondas de avivamento religioso se espalharam pelo Kentucky e pela Nova Inglaterra."
+    },
+    "today": {
+      "en": "Outdoor camp meetings are a legacy of the Kentucky revivals in US religious history.",
+      "pt": "Os encontros religiosos em acampamentos ao ar livre são um legado dos avivamentos do Kentucky nos EUA."
+    },
+    "milestones": []
   },
   {
     "id": "restoration",
@@ -781,6 +2915,41 @@
       "Joseph Smith",
       "Mormonismo",
       "Mormonism"
+    ],
+    "stage": {
+      "en": "Joseph Smith and his followers organized a church in the United States.",
+      "pt": "Joseph Smith e seus seguidores organizaram uma igreja nos Estados Unidos."
+    },
+    "today": {
+      "en": "The Church of Jesus Christ of Latter-day Saints and Community of Christ both trace their origins to Smith’s movement.",
+      "pt": "A Igreja de Jesus Cristo dos Santos dos Últimos Dias e a Comunidade de Cristo têm origem no movimento de Smith."
+    },
+    "milestones": [
+      {
+        "year": 1844,
+        "date": {
+          "en": "1844",
+          "pt": "1844"
+        },
+        "name": {
+          "en": "Disputed succession",
+          "pt": "Sucessão em disputa"
+        },
+        "stage": {
+          "en": "Joseph Smith’s death left his followers divided over who should lead the church.",
+          "pt": "A morte de Joseph Smith dividiu os seguidores sobre quem deveria dirigir a igreja."
+        },
+        "sources": [
+          {
+            "url": "https://www.churchofjesuschrist.org/study/history/topics/first-presidency?lang=eng",
+            "title": "The Church of Jesus Christ of Latter-day Saints · First Presidency"
+          },
+          {
+            "url": "https://cofchrist.org/history/",
+            "title": "Community of Christ · History"
+          }
+        ]
+      }
     ]
   },
   {
@@ -813,9 +2982,48 @@
       {
         "url": "https://bri.adventist.org/wp-content/uploads/2020/05/AMustard-SDA-polity.pdf#page=1",
         "title": "A. Mustard · Seventh-day Adventist Polity, p. 1"
+      },
+      {
+        "url": "https://gc.adventist.org/beliefs/",
+        "title": "Seventh-day Adventist General Conference · The Sabbath"
       }
     ],
-    "setting": true
+    "setting": true,
+    "stage": {
+      "en": "Miller’s followers took different paths after Christ failed to return on the expected date in 1844.",
+      "pt": "Os seguidores de Miller se dividiram quando a volta de Cristo prevista para 1844 não ocorreu."
+    },
+    "today": {
+      "en": "Seventh-day Adventists observe Saturday as a day of rest and worship.",
+      "pt": "Os adventistas do sétimo dia guardam o sábado como dia de descanso e culto."
+    },
+    "milestones": [
+      {
+        "year": 1863,
+        "date": {
+          "en": "1863",
+          "pt": "1863"
+        },
+        "name": {
+          "en": "Battle Creek",
+          "pt": "Battle Creek"
+        },
+        "stage": {
+          "en": "Seventh-day Adventists organized their General Conference in Michigan.",
+          "pt": "Adventistas do sétimo dia organizaram sua Associação Geral em Michigan."
+        },
+        "sources": [
+          {
+            "url": "https://executivecommittee.adventist.org/newsletter/wp-content/uploads/2023/05/ECN-April-June-2023.pdf?searchsite=adventist.news&searchterm=Planned+Giving+and+Trust+Services#page=29",
+            "title": "Adventist General Conference · Organizing in Battle Creek, 1863"
+          },
+          {
+            "url": "https://bri.adventist.org/wp-content/uploads/2020/05/AMustard-SDA-polity.pdf#page=1",
+            "title": "A. Mustard · Seventh-day Adventist Polity, p. 1"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "latter-day-saints",
@@ -851,6 +3059,10 @@
       {
         "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20010605_battesimo_mormoni_en.html",
         "title": "Congregation for the Doctrine of the Faith · Response on baptism, 5 June 2001"
+      },
+      {
+        "url": "https://www.churchofjesuschrist.org/learn/first-presidency?lang=eng",
+        "title": "The Church of Jesus Christ of Latter-day Saints · First Presidency"
       }
     ],
     "aliases": [
@@ -859,6 +3071,58 @@
       "Utah",
       "mórmons",
       "SUD"
+    ],
+    "stage": {
+      "en": "Brigham Young reorganized the First Presidency in 1847.",
+      "pt": "Brigham Young reorganizou a Primeira Presidência em 1847."
+    },
+    "today": {
+      "en": "The Church president and two counselors form the First Presidency.",
+      "pt": "O presidente da Igreja e dois conselheiros formam a Primeira Presidência."
+    },
+    "milestones": [
+      {
+        "year": 1978,
+        "date": {
+          "en": "1978",
+          "pt": "1978"
+        },
+        "name": {
+          "en": "Priesthood eligibility",
+          "pt": "Acesso ao sacerdócio"
+        },
+        "stage": {
+          "en": "Church leaders lifted racial restrictions on ordination to the priesthood.",
+          "pt": "Os líderes da Igreja retiraram as restrições raciais à ordenação ao sacerdócio."
+        },
+        "sources": [
+          {
+            "url": "https://www.churchofjesuschrist.org/study/scriptures/dc-testament/od/2?lang=eng",
+            "title": "The Church of Jesus Christ of Latter-day Saints · Official Declaration 2"
+          }
+        ]
+      },
+      {
+        "year": 2001,
+        "date": {
+          "en": "2001",
+          "pt": "2001"
+        },
+        "name": {
+          "en": "Catholic ruling",
+          "pt": "Decisão católica"
+        },
+        "stage": {
+          "en": "Rome ruled that it does not recognize this church’s baptism as valid.",
+          "pt": "Roma declarou que não reconhece como válido o batismo dessa igreja."
+        },
+        "sources": [
+          {
+            "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20010605_battesimo_mormoni_en.html",
+            "title": "Congregation for the Doctrine of the Faith · Response on baptism, 5 June 2001"
+          }
+        ]
+      }
     ]
   },
   {
@@ -887,6 +3151,58 @@
       {
         "url": "https://cofchrist.org/history/",
         "title": "Community of Christ · History"
+      }
+    ],
+    "stage": {
+      "en": "Joseph Smith III accepted leadership of a reorganization of his father’s movement.",
+      "pt": "Joseph Smith III assumiu a liderança de uma reorganização do movimento de seu pai."
+    },
+    "today": {
+      "en": "The Independence Temple in Missouri is dedicated to peace and reconciliation.",
+      "pt": "O templo de Independence, no Missouri, é dedicado à paz e à reconciliação."
+    },
+    "milestones": [
+      {
+        "year": 1994,
+        "date": {
+          "en": "1994",
+          "pt": "1994"
+        },
+        "name": {
+          "en": "Independence Temple",
+          "pt": "Templo de Independence"
+        },
+        "stage": {
+          "en": "The church dedicated its temple in Independence, Missouri.",
+          "pt": "A igreja dedicou seu templo em Independence, no Missouri."
+        },
+        "sources": [
+          {
+            "url": "https://cofchrist.org/history/",
+            "title": "Community of Christ · History"
+          }
+        ]
+      },
+      {
+        "year": 2001,
+        "date": {
+          "en": "2001",
+          "pt": "2001"
+        },
+        "name": {
+          "en": "Community of Christ",
+          "pt": "Comunidade de Cristo"
+        },
+        "stage": {
+          "en": "The reorganized church adopted the name Community of Christ.",
+          "pt": "A igreja reorganizada adotou o nome Comunidade de Cristo."
+        },
+        "sources": [
+          {
+            "url": "https://cofchrist.org/history/",
+            "title": "Community of Christ · History"
+          }
+        ]
       }
     ]
   },
@@ -920,8 +3236,21 @@
       {
         "url": "https://news.ag.org/en/articles/news/1999/04/william-j-seymour-and-the-azusa-street-revival",
         "title": "Assemblies of God · William J. Seymour and the Azusa Street Revival"
+      },
+      {
+        "url": "https://ag.org/Beliefs/Statement-of-fundamental-truths",
+        "title": "Assemblies of God · Statement of Fundamental Truths, §8"
       }
-    ]
+    ],
+    "stage": {
+      "en": "William Seymour led the interracial Azusa Street revival in Los Angeles.",
+      "pt": "William Seymour liderou o avivamento interracial da Rua Azusa em Los Angeles."
+    },
+    "today": {
+      "en": "Speaking in tongues remains a sign of baptism in the Holy Spirit for the US Assemblies of God.",
+      "pt": "Para as Assembleias de Deus dos EUA, falar em línguas continua sendo um sinal do batismo no Espírito Santo."
+    },
+    "milestones": []
   },
   {
     "id": "assemblies-god",
@@ -953,6 +3282,41 @@
       {
         "url": "https://ag.org/about/about-the-ag",
         "title": "Assemblies of God USA · About the AG"
+      },
+      {
+        "url": "https://ag.org/Beliefs/Statement-of-fundamental-truths",
+        "title": "Assemblies of God · Statement of Fundamental Truths, §8"
+      }
+    ],
+    "stage": {
+      "en": "Pentecostal delegates founded the US Assemblies of God in Hot Springs, Arkansas.",
+      "pt": "Delegados pentecostais fundaram as Assembleias de Deus dos EUA em Hot Springs, no Arkansas."
+    },
+    "today": {
+      "en": "The Statement of Fundamental Truths sets out the denomination’s teachings on baptism and the Holy Spirit.",
+      "pt": "A Declaração de Verdades Fundamentais expõe o ensino da denominação sobre o batismo e o Espírito Santo."
+    },
+    "milestones": [
+      {
+        "year": 1916,
+        "date": {
+          "en": "1916",
+          "pt": "1916"
+        },
+        "name": {
+          "en": "Shared teachings",
+          "pt": "Doutrinas comuns"
+        },
+        "stage": {
+          "en": "The General Council adopted the Statement of Fundamental Truths.",
+          "pt": "O Conselho Geral adotou a Declaração de Verdades Fundamentais."
+        },
+        "sources": [
+          {
+            "url": "https://news.ag.org/en/article-repository/news/2021/12/this-week-in-ag-history-dec-16-1916-sft",
+            "title": "Assemblies of God · Adoption of the Statement of Fundamental Truths in 1916"
+          }
+        ]
       }
     ]
   },
@@ -990,6 +3354,10 @@
       {
         "url": "https://diocesedejoinville.com.br/site/a-igreja/",
         "title": "ICAB, Diocese de Joinville · A Igreja"
+      },
+      {
+        "url": "https://www.igrejacatolicabrasileira.org/documentos/estatuto_xx_cn.pdf#page=5",
+        "title": "ICAB · Estatuto do XX Concílio Nacional"
       }
     ],
     "links": [
@@ -1001,7 +3369,16 @@
     "aliases": [
       "ICAB",
       "Carlos Duarte Costa"
-    ]
+    ],
+    "stage": {
+      "en": "Carlos Duarte Costa founded an independent Catholic church in Rio de Janeiro.",
+      "pt": "Carlos Duarte Costa fundou uma igreja católica independente no Rio de Janeiro."
+    },
+    "today": {
+      "en": "The ICAB has its own Episcopal Council and National Council, independent of Rome.",
+      "pt": "A ICAB tem Conselho Episcopal e Concílio Nacional próprios, independentes de Roma."
+    },
+    "milestones": []
   },
   {
     "id": "united-methodist",
@@ -1029,6 +3406,74 @@
       {
         "url": "https://www.umc.org/en/content/methodist-history-the-uniting-conference-of-1968",
         "title": "United Methodist Commission on Archives and History · Uniting Conference of 1968"
+      },
+      {
+        "url": "https://www.umnews.org/en/news/40-year-ban-on-gay-clergy-struck-down",
+        "title": "UM News · General Conference vote on clergy, 2024"
+      },
+      {
+        "url": "https://www.umc.org/en/content/book-of-discipline-2553-disaffiliation-over-human-sexuality",
+        "title": "United Methodist Church · Book of Discipline, ¶2553"
+      },
+      {
+        "url": "https://www.umnews.org/en/news/heartbreak-hope-follow-season-of-church-exits",
+        "title": "UM News · Heartbreak, hope follow season of church exits"
+      }
+    ],
+    "stage": {
+      "en": "The Methodist Church and the Evangelical United Brethren Church merged.",
+      "pt": "A Igreja Metodista e a Igreja Evangélica dos Irmãos Unidos se uniram."
+    },
+    "today": {
+      "en": "The General Conference determines the denomination’s rules on who may be ordained.",
+      "pt": "A Conferência Geral define quem pode receber a ordenação na denominação."
+    },
+    "milestones": [
+      {
+        "year": 2019,
+        "date": {
+          "en": "2019",
+          "pt": "2019"
+        },
+        "name": {
+          "en": "Temporary exit rule",
+          "pt": "Regra temporária de saída"
+        },
+        "stage": {
+          "en": "US congregations could leave under a temporary rule amid disputes over sexuality.",
+          "pt": "Uma regra temporária permitiu a saída de congregações dos EUA em meio a divergências sobre sexualidade."
+        },
+        "sources": [
+          {
+            "url": "https://www.umc.org/en/content/book-of-discipline-2553-disaffiliation-over-human-sexuality",
+            "title": "United Methodist Church · Book of Discipline, ¶2553"
+          },
+          {
+            "url": "https://www.umnews.org/en/news/heartbreak-hope-follow-season-of-church-exits",
+            "title": "UM News · Heartbreak, hope follow season of church exits"
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "date": {
+          "en": "2024",
+          "pt": "2024"
+        },
+        "name": {
+          "en": "Ordination rules",
+          "pt": "Regras de ordenação"
+        },
+        "stage": {
+          "en": "Delegates removed the ban on ordaining openly gay people in same-sex relationships.",
+          "pt": "Delegados retiraram a proibição de ordenar pessoas abertamente gays em relações homoafetivas."
+        },
+        "sources": [
+          {
+            "url": "https://www.umnews.org/en/news/40-year-ban-on-gay-clergy-struck-down",
+            "title": "UM News · General Conference vote on clergy, 2024"
+          }
+        ]
       }
     ]
   },
@@ -1062,6 +3507,41 @@
       {
         "url": "https://www.scielo.br/j/rbcsoc/a/YWZWKnDk6LwvPpbSZ3PRnVQ",
         "title": "Revista Brasileira de Ciências Sociais · Igreja como partido"
+      },
+      {
+        "url": "https://www.universal.org/noticias/post/templo-de-salomao-um-marco-na-historia-da-universal/?p=113706",
+        "title": "Universal · A inauguração do Templo de Salomão"
+      }
+    ],
+    "stage": {
+      "en": "The Universal Church held its first official service in a former funeral home in Rio.",
+      "pt": "A Igreja Universal realizou sua primeira reunião oficial em uma antiga funerária no Rio."
+    },
+    "today": {
+      "en": "The church’s world headquarters is the Temple of Solomon in São Paulo.",
+      "pt": "A sede mundial da igreja é o Templo de Salomão, em São Paulo."
+    },
+    "milestones": [
+      {
+        "year": 2014,
+        "date": {
+          "en": "2014",
+          "pt": "2014"
+        },
+        "name": {
+          "en": "Temple of Solomon",
+          "pt": "Templo de Salomão"
+        },
+        "stage": {
+          "en": "The church opened its new headquarters in the Brás district of São Paulo.",
+          "pt": "A igreja inaugurou a nova sede no bairro do Brás, em São Paulo."
+        },
+        "sources": [
+          {
+            "url": "https://www.universal.org/noticias/post/templo-de-salomao-um-marco-na-historia-da-universal/?p=113706",
+            "title": "Universal · A inauguração do Templo de Salomão"
+          }
+        ]
       }
     ]
   },
@@ -1095,12 +3575,47 @@
       {
         "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2011/01/15/0030/00078.html",
         "title": "Holy See Press Office · Our Lady of Walsingham, 15 January 2011"
+      },
+      {
+        "url": "https://www.ordinariate.org.uk/",
+        "title": "Ordinariate of Our Lady of Walsingham · Worship and governance"
       }
     ],
     "links": [
       {
         "id": "catholic",
         "type": "union"
+      }
+    ],
+    "stage": {
+      "en": "Benedict XVI authorized Catholic jurisdictions for groups of former Anglicans.",
+      "pt": "Bento XVI autorizou jurisdições católicas para grupos de ex-anglicanos."
+    },
+    "today": {
+      "en": "Catholics in the Walsingham ordinariate can use approved liturgical books drawn from Anglican worship.",
+      "pt": "Católicos do ordinariato de Walsingham podem usar livros litúrgicos aprovados de tradição anglicana."
+    },
+    "milestones": [
+      {
+        "year": 2011,
+        "date": {
+          "en": "2011",
+          "pt": "2011"
+        },
+        "name": {
+          "en": "Walsingham",
+          "pt": "Walsingham"
+        },
+        "stage": {
+          "en": "Rome established the Ordinariate of Our Lady of Walsingham for England and Wales.",
+          "pt": "Roma criou o Ordinariato de Nossa Senhora de Walsingham para a Inglaterra e o País de Gales."
+        },
+        "sources": [
+          {
+            "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2011/01/15/0030/00078.html",
+            "title": "Holy See Press Office · Our Lady of Walsingham, 15 January 2011"
+          }
+        ]
       }
     ]
   },
@@ -1138,6 +3653,45 @@
       {
         "url": "https://old.mospat.ru/en/2019/04/04/news172309/",
         "title": "Russian Orthodox Church · Holy Synod statement, 4 April 2019"
+      },
+      {
+        "url": "https://www.pomisna.info/uk/document-post/dokumenty-zasidannya-svyashhennogo-synodu-2-lyutogo-2026-r/",
+        "title": "Orthodox Church of Ukraine · Holy Synod, 2 February 2026"
+      }
+    ],
+    "stage": {
+      "en": "A council in Kyiv united several Orthodox groups and elected Metropolitan Epiphanius.",
+      "pt": "Um concílio em Kyiv reuniu vários grupos ortodoxos e elegeu o metropolita Epifânio."
+    },
+    "today": {
+      "en": "The Orthodox Church of Ukraine has its own Holy Synod, and Moscow disputes its independence.",
+      "pt": "A Igreja Ortodoxa da Ucrânia tem seu próprio Santo Sínodo, e Moscou contesta sua independência."
+    },
+    "milestones": [
+      {
+        "year": 2019,
+        "date": {
+          "en": "2019",
+          "pt": "2019"
+        },
+        "name": {
+          "en": "Autocephaly",
+          "pt": "Autocefalia"
+        },
+        "stage": {
+          "en": "Constantinople granted the new church self-government, a decision Moscow rejected.",
+          "pt": "Constantinopla concedeu à nova igreja o direito de se governar, decisão rejeitada por Moscou."
+        },
+        "sources": [
+          {
+            "url": "https://www.pomisna.info/uk/predstoyatel/biografiya/",
+            "title": "Orthodox Church of Ukraine · Metropolitan Epiphanius, biography"
+          },
+          {
+            "url": "https://old.mospat.ru/en/2019/04/04/news172309/",
+            "title": "Russian Orthodox Church · Holy Synod statement, 4 April 2019"
+          }
+        ]
       }
     ]
   },
@@ -1175,6 +3729,41 @@
       {
         "url": "https://www.globalmethodist.org/launch-information",
         "title": "Global Methodist Church · Our Formation"
+      },
+      {
+        "url": "https://globalmethodist.org/wp-content/uploads/2024/12/2024-BOOK-OF-DOCTRINES-FINAL-2-288-copy.pdf#page=25",
+        "title": "Global Methodist Church · Book of Doctrines and Discipline, 2024"
+      }
+    ],
+    "stage": {
+      "en": "The Global Methodist Church launched as a separate denomination in May 2022.",
+      "pt": "A Igreja Metodista Global começou a atuar como denominação própria em maio de 2022."
+    },
+    "today": {
+      "en": "The Global Methodist Church has its own bishops and General Conference.",
+      "pt": "A Igreja Metodista Global tem bispos e Conferência Geral próprios."
+    },
+    "milestones": [
+      {
+        "year": 2024,
+        "date": {
+          "en": "2024",
+          "pt": "2024"
+        },
+        "name": {
+          "en": "First conference",
+          "pt": "Primeira conferência"
+        },
+        "stage": {
+          "en": "The new denomination held its first General Conference in September.",
+          "pt": "A nova denominação realizou sua primeira Conferência Geral em setembro."
+        },
+        "sources": [
+          {
+            "url": "https://www.globalmethodist.org/launch-information",
+            "title": "Global Methodist Church · Our Formation"
+          }
+        ]
       }
     ]
   }

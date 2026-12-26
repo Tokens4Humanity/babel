@@ -36,6 +36,43 @@ require("node:fs").mkdirSync("raw/review", { recursive: true });
       });
       await shot("roots");
       const length = await p.evaluate(() => db.lineages.length);
+      const checkPath = async (id) => {
+        const path = await p.evaluate((id) => {
+          const records = new Map(db.lineages.map((r) => [r.id, r]));
+          const end = records.get(id);
+          let events = [];
+          for (
+            let r = end, year = Infinity;
+            r;
+            year = r.year, r = records.get(r.parent)
+          ) {
+            events.unshift(
+              r,
+              ...(r.milestones || []).filter((m) => m.year < year),
+            );
+          }
+          return [...events.map((s) => tr(s.stage)), tr(end.today)];
+        }, id);
+        assert.deepEqual(
+          await p.locator(".step-description").allTextContents(),
+          path,
+        );
+        assert.deepEqual(
+          await p.locator(".line-index").allTextContents(),
+          path.map((_, i) => String(i + 1)),
+        );
+        assert.equal(
+          await p.locator(".line-steps li:has(.refs a)").count(),
+          path.length,
+        );
+        assert.equal(await p.locator(".line-compare, .line-path").count(), 0);
+      };
+      await checkPath("catholic");
+      await p.locator(".line-tools a[href='#line-today']").click();
+      await p.locator("#line-today summary").click();
+      await shot("today");
+      assert(await p.locator("#line-today .refs a").first().isVisible());
+      await p.locator(".line-return a[href='#lineage-record']").click();
       assert.equal(await p.locator(".wheel-name").count(), length);
       await p.locator("#enlarge-tree").click();
       assert.equal(await p.locator(".magnified").count(), 1);
@@ -51,12 +88,26 @@ require("node:fs").mkdirSync("raw/review", { recursive: true });
       await p.selectOption("#line-family", "all");
       await p.fill("#line-search", "Qafzeh");
       await p.keyboard.press("Enter");
+      await checkPath("qafzeh");
+      await p.fill("#line-search", lang === "en" ? "Nicaea" : "Niceia");
+      await p
+        .locator('#line-matches a[data-position][href="/religions/catholic"]')
+        .click();
+      assert.match(
+        await p.locator(".line-steps summary:focus").innerText(),
+        /325/,
+      );
+      await p.fill("#line-search", "Qafzeh");
+      await p.keyboard.press("Enter");
       await p.selectOption("#line-family", "christianity");
       await shot("chris");
       await p.locator(".branch-list [data-line=orthodox]").click();
       assert.match(p.url(), /religions\/orthodox/);
-      await p.locator(".line-refs summary").click();
+      await checkPath("orthodox");
       await shot("orthodox");
+      await p.locator(".line-pivot summary").click();
+      assert(await p.locator(".line-pivot .refs a").first().isVisible());
+      await shot("orthodoxsources");
       await p
         .locator(".line-rel a[href='/religions/ukrainian-catholic']")
         .first()
@@ -66,6 +117,7 @@ require("node:fs").mkdirSync("raw/review", { recursive: true });
           .locator('.rome-status a[href="/church/chart/east-ukrainian"]')
           .count(),
       );
+      await checkPath("ukrainian-catholic");
       await p.goBack();
       await p
         .locator(".branch-list [aria-current][data-line=orthodox]")
@@ -81,6 +133,7 @@ require("node:fs").mkdirSync("raw/review", { recursive: true });
       await p
         .locator(".line-list a[aria-current][data-line=restoration]")
         .waitFor();
+      await checkPath("restoration");
       await p.selectOption("#line-family", "all");
       assert.equal(await p.locator(".line-list a").count(), length);
       await p.locator('.line-list a[data-line="casa-branca"]').click();
@@ -88,6 +141,7 @@ require("node:fs").mkdirSync("raw/review", { recursive: true });
         await p.locator("#lineage-record").innerText(),
         /Casa Branca/,
       );
+      await checkPath("casa-branca");
       await shot("line_brazil");
       await p.fill("#line-search", "budismo");
       await p.locator('#line-matches [href="/religions/buddhism"]').click();

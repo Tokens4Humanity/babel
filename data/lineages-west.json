@@ -28,6 +28,62 @@
       {
         "title": "The Metropolitan Museum of Art · Mesopotamian Deities",
         "url": "https://www.metmuseum.org/essays/mesopotamian-deities"
+      },
+      {
+        "title": "Smarthistory · Ziggurat of Ur",
+        "url": "https://smarthistory.org/ziggurat-of-ur/"
+      }
+    ],
+    "stage": {
+      "en": "Builders raised the White Temple above the city of Uruk.",
+      "pt": "Construtores ergueram o Templo Branco acima da cidade de Uruk."
+    },
+    "today": {
+      "en": "The partly reconstructed ziggurat at Ur preserves the terraced shape of a Mesopotamian temple platform.",
+      "pt": "O zigurate de Ur, em parte reconstruído, conserva os terraços de uma plataforma de templo mesopotâmica."
+    },
+    "milestones": [
+      {
+        "year": -2600,
+        "date": {
+          "en": "3rd millennium BCE",
+          "pt": "III milênio a.C."
+        },
+        "name": {
+          "en": "City gods",
+          "pt": "Deuses das cidades"
+        },
+        "stage": {
+          "en": "Cuneiform tablets associate Uruk with An and Inanna, and Nippur with Enlil.",
+          "pt": "Tabuletas cuneiformes associam Uruk a An e Inanna, e Nipur a Enlil."
+        },
+        "sources": [
+          {
+            "title": "The Metropolitan Museum of Art · Mesopotamian Deities",
+            "url": "https://www.metmuseum.org/essays/mesopotamian-deities"
+          }
+        ]
+      },
+      {
+        "year": -2100,
+        "date": {
+          "en": "c. 2100 BCE",
+          "pt": "c. 2100 a.C."
+        },
+        "name": {
+          "en": "Ziggurat of Ur",
+          "pt": "Zigurate de Ur"
+        },
+        "stage": {
+          "en": "King Ur-Nammu built a stepped temple platform for Nanna, the moon deity of Ur.",
+          "pt": "O rei Ur-Nammu ergueu uma plataforma em degraus para o templo de Nanna, divindade lunar de Ur."
+        },
+        "sources": [
+          {
+            "title": "Smarthistory · Ziggurat of Ur",
+            "url": "https://smarthistory.org/ziggurat-of-ur/"
+          }
+        ]
       }
     ]
   },
@@ -56,6 +112,49 @@
       {
         "title": "The Metropolitan Museum of Art · Mesopotamian Deities",
         "url": "https://www.metmuseum.org/essays/mesopotamian-deities"
+      },
+      {
+        "title": "ORACC · Nebuchadnezzar II, Ištar Gate inscription Q005475",
+        "url": "https://oracc.museum.upenn.edu/ribo/babylon7/Q005475"
+      },
+      {
+        "title": "Berlin State Museums · Ancient Near Eastern Cultures",
+        "url": "https://www.smb.museum/en/museums-institutions/pergamonmuseum/exhibitions/detail/ancient-near-eastern-cultures/"
+      }
+    ],
+    "stage": {
+      "en": "The Babylonian creation poem placed Marduk above the other gods.",
+      "pt": "O poema babilônico da criação colocou Marduque acima dos outros deuses."
+    },
+    "today": {
+      "en": "Berlin’s Pergamon Museum houses a reconstruction of Babylon’s Ishtar Gate, dedicated to Marduk.",
+      "pt": "O Museu de Pérgamo, em Berlim, guarda uma reconstrução da Porta de Ishtar, erguida em honra de Marduque."
+    },
+    "milestones": [
+      {
+        "year": -580,
+        "date": {
+          "en": "6th century BCE",
+          "pt": "Século VI a.C."
+        },
+        "name": {
+          "en": "Ishtar Gate",
+          "pt": "Porta de Ishtar"
+        },
+        "stage": {
+          "en": "Nebuchadnezzar II credited Marduk in an inscription about building Babylon’s glazed brick gate.",
+          "pt": "Nabucodonosor II dedicou a Marduque uma inscrição sobre a porta de tijolos esmaltados da Babilônia."
+        },
+        "sources": [
+          {
+            "title": "ORACC · Nebuchadnezzar II, Ištar Gate inscription Q005475",
+            "url": "https://oracc.museum.upenn.edu/ribo/babylon7/Q005475"
+          },
+          {
+            "title": "Berlin State Museums · Ancient Near Eastern Cultures",
+            "url": "https://www.smb.museum/en/museums-institutions/pergamonmuseum/exhibitions/detail/ancient-near-eastern-cultures/"
+          }
+        ]
       }
     ]
   },
@@ -92,6 +191,62 @@
       {
         "title": "University College London · King Khufu",
         "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/chronology/kingkheops.html"
+      },
+      {
+        "title": "University College London · Book of the Dead, chapter 131",
+        "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/bd131.html"
+      }
+    ],
+    "stage": {
+      "en": "Scribes inscribed funerary spells inside the pyramid of Unas at Saqqara.",
+      "pt": "Escribas gravaram fórmulas funerárias na pirâmide de Unas, em Sacará."
+    },
+    "today": {
+      "en": "Researchers can trace three Coffin Texts in chapter 131 of the Book of the Dead.",
+      "pt": "Pesquisadores identificam trechos de três Textos dos Sarcófagos no capítulo 131 do Livro dos Mortos."
+    },
+    "milestones": [
+      {
+        "year": -2000,
+        "date": {
+          "en": "c. 2025–1700 BCE",
+          "pt": "c. 2025–1700 a.C."
+        },
+        "name": {
+          "en": "Coffin Texts",
+          "pt": "Textos dos Sarcófagos"
+        },
+        "stage": {
+          "en": "Scribes adapted some Pyramid Texts for coffins and burial chambers.",
+          "pt": "Escribas adaptaram parte dos Textos das Pirâmides para sarcófagos e câmaras funerárias."
+        },
+        "sources": [
+          {
+            "title": "University College London · Coffin Texts",
+            "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/coffin.html"
+          }
+        ]
+      },
+      {
+        "year": -1550,
+        "date": {
+          "en": "New Kingdom, c. 1550–1069 BCE",
+          "pt": "Império Novo, c. 1550–1069 a.C."
+        },
+        "name": {
+          "en": "Book of the Dead",
+          "pt": "Livro dos Mortos"
+        },
+        "stage": {
+          "en": "The papyrus of Nu preserves a spell that combines material from three Coffin Texts.",
+          "pt": "O papiro de Nu preserva uma fórmula que reúne trechos de três Textos dos Sarcófagos."
+        },
+        "sources": [
+          {
+            "title": "University College London · Book of the Dead, chapter 131",
+            "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/bd131.html"
+          }
+        ]
       }
     ]
   },
@@ -124,6 +279,41 @@
       {
         "title": "The Met Bulletin · The Amarna Period",
         "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Ancient_Art_The_Metropolitan_Museum_of_Art_Bulletin_v_49_no_4_Spring_1992.pdf#page=27"
+      },
+      {
+        "title": "The Met · Relief with the rays of Aten",
+        "url": "https://www.metmuseum.org/art/collection/search/544933"
+      }
+    ],
+    "stage": {
+      "en": "Akhenaten made the sun disk, Aten, the focus of royal worship.",
+      "pt": "Aquenáton colocou o disco solar, Aton, no centro do culto real."
+    },
+    "today": {
+      "en": "A relief at the Metropolitan Museum of Art preserves the rays of Aten carved during the Amarna period.",
+      "pt": "Um relevo no Metropolitan Museum of Art conserva os raios de Aton esculpidos no período de Amarna."
+    },
+    "milestones": [
+      {
+        "year": -1336,
+        "date": {
+          "en": "c. 1336–1327 BCE",
+          "pt": "c. 1336–1327 a.C."
+        },
+        "name": {
+          "en": "Tutankhamun’s court",
+          "pt": "A corte de Tutancâmon"
+        },
+        "stage": {
+          "en": "Under Tutankhamun, the court restored the cult of Amun-Re and other gods.",
+          "pt": "Sob Tutancâmon, a corte restaurou o culto a Amon-Rá e a outros deuses."
+        },
+        "sources": [
+          {
+            "title": "The Metropolitan Museum of Art · Tutankhamun’s World",
+            "url": "https://www.metmuseum.org/pt/perspectives/tutankhamuns-world"
+          }
+        ]
       }
     ]
   },
@@ -156,6 +346,45 @@
       {
         "title": "Encyclopaedia Iranica · Goštāsp, competing chronologies",
         "url": "https://www.iranicaonline.org/articles/gostasp/"
+      },
+      {
+        "title": "Encyclopaedia Iranica · Gathas",
+        "url": "https://www.iranicaonline.org/articles/gathas/"
+      },
+      {
+        "title": "Encyclopaedia Iranica · Yasna",
+        "url": "https://www.iranicaonline.org/articles/yasna/"
+      }
+    ],
+    "stage": {
+      "en": "The hymns attributed to Zarathustra addressed Ahura Mazda. Their date remains disputed.",
+      "pt": "Os hinos atribuídos a Zaratustra invocam Ahura Mazda. A data deles ainda é incerta."
+    },
+    "today": {
+      "en": "Zoroastrian priests recite these hymns, the Gathas, at the heart of the Yasna ritual.",
+      "pt": "Sacerdotes zoroastristas recitam esses hinos, os Gatas, na parte central do ritual Yasna."
+    },
+    "milestones": [
+      {
+        "year": 550,
+        "date": {
+          "en": "Probably 6th century CE",
+          "pt": "Provavelmente no séc. VI d.C."
+        },
+        "name": {
+          "en": "Writing the Avesta",
+          "pt": "O registro do Avesta"
+        },
+        "stage": {
+          "en": "In Sasanian Iran, scribes used a special alphabet to record the sounds of the oral tradition.",
+          "pt": "No Irã sassânida, escribas usaram um alfabeto próprio para registrar os sons da tradição oral."
+        },
+        "sources": [
+          {
+            "title": "Encyclopaedia Iranica · Pre-Islamic Persian literature",
+            "url": "https://www.iranicaonline.org/articles/iran-viii1-persian-literature-pre-islamic/"
+          }
+        ]
       }
     ]
   },
@@ -184,6 +413,62 @@
       {
         "title": "Encyclopaedia Iranica · Parsi communities, early history",
         "url": "https://www.iranicaonline.org/articles/parsi-communities-i-early-history/"
+      },
+      {
+        "title": "Bombay Parsi Punchayet · Parukh Dharamshala",
+        "url": "https://bombayparsipunchayet.org/parukh-dharamshala/"
+      }
+    ],
+    "stage": {
+      "en": "Zoroastrians from Iran settled in Gujarat. Accounts disagree about when they arrived.",
+      "pt": "Zoroastristas do Irã se estabeleceram em Gujarat. Os relatos divergem sobre a data da chegada."
+    },
+    "today": {
+      "en": "In Mumbai, the Bombay Parsi Punchayet runs the Parukh Dharamshala home for older people.",
+      "pt": "Em Mumbai, o conselho parsi de Bombaim mantém a casa de repouso Parukh Dharamshala."
+    },
+    "milestones": [
+      {
+        "year": 1478,
+        "date": {
+          "en": "1478",
+          "pt": "1478"
+        },
+        "name": {
+          "en": "Letters from Iran",
+          "pt": "Cartas do Irã"
+        },
+        "stage": {
+          "en": "An envoy brought Iranian priests’ answers on religious practice back to Parsi leaders in India.",
+          "pt": "Um emissário levou a líderes parsis na Índia as respostas de sacerdotes iranianos sobre práticas religiosas."
+        },
+        "sources": [
+          {
+            "title": "Encyclopaedia Iranica · Parsi communities, early history",
+            "url": "https://www.iranicaonline.org/articles/parsi-communities-i-early-history/"
+          }
+        ]
+      },
+      {
+        "year": 1675,
+        "date": {
+          "en": "17th century",
+          "pt": "Século XVII"
+        },
+        "name": {
+          "en": "Bombay Parsi Panchayat",
+          "pt": "Conselho parsi de Bombaim"
+        },
+        "stage": {
+          "en": "As Parsis moved from Gujarat to Bombay, they formed a council to guide community life.",
+          "pt": "Com a migração de Gujarat para Bombaim, os parsis criaram um conselho para orientar a vida comunitária."
+        },
+        "sources": [
+          {
+            "title": "Encyclopaedia Iranica · Bombay Parsi Panchayat",
+            "url": "https://www.iranicaonline.org/articles/bombay-parsi-panchayat-the-largest-zoroastrian-institution-in-modern-history/"
+          }
+        ]
       }
     ]
   },
@@ -216,6 +501,62 @@
       {
         "title": "University of Michigan · Ketef Hinnom Amulet",
         "url": "https://image-database.nes.lsa.umich.edu/items/show/96"
+      },
+      {
+        "title": "My Jewish Learning · Blessing the Children",
+        "url": "https://www.myjewishlearning.com/article/blessing-the-children/"
+      }
+    ],
+    "stage": {
+      "en": "Worship of YHWH took shape in the kingdoms of Israel and Judah.",
+      "pt": "O culto a YHWH ganhou forma nos reinos de Israel e Judá."
+    },
+    "today": {
+      "en": "Many Jewish parents use the priestly blessing from Numbers 6 to bless their children on Friday evenings.",
+      "pt": "Muitos pais judeus usam a bênção sacerdotal de Números 6 para abençoar os filhos na noite de sexta-feira."
+    },
+    "milestones": [
+      {
+        "year": -722,
+        "date": {
+          "en": "722 BCE",
+          "pt": "722 a.C."
+        },
+        "name": {
+          "en": "Fall of the northern kingdom",
+          "pt": "Queda do reino do norte"
+        },
+        "stage": {
+          "en": "Assyria conquered the kingdom of Israel. The southern kingdom of Judah survived.",
+          "pt": "A Assíria conquistou o reino de Israel. O reino de Judá, ao sul, sobreviveu."
+        },
+        "sources": [
+          {
+            "title": "Harvard Divinity School · Judaism, pp. 4–9",
+            "url": "https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8"
+          }
+        ]
+      },
+      {
+        "year": -600,
+        "date": {
+          "en": "c. 600 BCE",
+          "pt": "c. 600 a.C."
+        },
+        "name": {
+          "en": "Ketef Hinnom",
+          "pt": "Ketef Hinnom"
+        },
+        "stage": {
+          "en": "Two silver amulets near Jerusalem preserve words also found in the blessing of Numbers 6.",
+          "pt": "Dois amuletos de prata perto de Jerusalém preservam palavras da bênção de Números 6."
+        },
+        "sources": [
+          {
+            "title": "University of Michigan · Ketef Hinnom Amulet",
+            "url": "https://image-database.nes.lsa.umich.edu/items/show/96"
+          }
+        ]
       }
     ]
   },
@@ -244,11 +585,188 @@
       {
         "title": "Harvard Divinity School · Judaism, pp. 4–9",
         "url": "https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8"
+      },
+      {
+        "title": "My Jewish Learning · Tisha B’Av",
+        "url": "https://www.myjewishlearning.com/article/tisha-bav-101/"
       }
     ],
     "aliases": [
       "Jewish",
       "judeus"
+    ],
+    "stage": {
+      "en": "Babylonian forces destroyed the Jerusalem Temple and deported many Judeans.",
+      "pt": "As forças babilônicas destruíram o Templo de Jerusalém e deportaram muitos habitantes de Judá."
+    },
+    "today": {
+      "en": "Many Jews fast on Tisha B’Av to mourn the destruction of both Temples in Jerusalem.",
+      "pt": "Muitos judeus jejuam em Tishá BeAv em memória da destruição dos dois templos de Jerusalém."
+    },
+    "milestones": [
+      {
+        "year": -515,
+        "date": {
+          "en": "c. 515 BCE",
+          "pt": "c. 515 a.C."
+        },
+        "name": {
+          "en": "The Second Temple",
+          "pt": "O Segundo Templo"
+        },
+        "stage": {
+          "en": "Judeans rebuilt the Temple in Jerusalem and resumed worship there.",
+          "pt": "Os judeus reconstruíram o Templo de Jerusalém e retomaram o culto no local."
+        },
+        "sources": [
+          {
+            "title": "Harvard Divinity School · Judaism, pp. 4–9",
+            "url": "https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8"
+          }
+        ]
+      },
+      {
+        "year": 70,
+        "date": {
+          "en": "70 CE",
+          "pt": "70 d.C."
+        },
+        "name": {
+          "en": "Loss of the rebuilt sanctuary",
+          "pt": "Perda do santuário reconstruído"
+        },
+        "stage": {
+          "en": "Roman troops destroyed the rebuilt Temple. Jewish communities adapted worship to life without it.",
+          "pt": "Tropas romanas destruíram o Templo reconstruído. Comunidades judaicas adaptaram o culto à vida sem ele."
+        },
+        "sources": [
+          {
+            "title": "Harvard Divinity School · Judaism, pp. 4–9",
+            "url": "https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8"
+          },
+          {
+            "title": "My Jewish Learning · Tisha B’Av",
+            "url": "https://www.myjewishlearning.com/article/tisha-bav-101/"
+          }
+        ]
+      },
+      {
+        "year": 200,
+        "date": {
+          "en": "c. 200 CE",
+          "pt": "c. 200 d.C."
+        },
+        "name": {
+          "en": "The Mishnah",
+          "pt": "A Mishná"
+        },
+        "stage": {
+          "en": "Rabbis gathered generations of oral teaching into the Mishnah.",
+          "pt": "Rabinos reuniram na Mishná ensinamentos transmitidos oralmente por gerações."
+        },
+        "sources": [
+          {
+            "title": "Harvard Divinity School · Judaism, pp. 4–9",
+            "url": "https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8"
+          },
+          {
+            "title": "My Jewish Learning · What Is the Mishnah?",
+            "url": "https://www.myjewishlearning.com/article/mishnah/"
+          },
+          {
+            "title": "Harvard Pluralism Project · Rabbinic Text",
+            "url": "https://pluralism.org/rabbinic-text"
+          }
+        ]
+      },
+      {
+        "year": 500,
+        "date": {
+          "en": "c. 500 CE",
+          "pt": "c. 500 d.C."
+        },
+        "name": {
+          "en": "Babylonian Talmud",
+          "pt": "Talmude Babilônico"
+        },
+        "stage": {
+          "en": "Generations of debate on the Mishnah took written form in the Babylonian Talmud.",
+          "pt": "Gerações de debates sobre a Mishná ganharam forma escrita no Talmude Babilônico."
+        },
+        "sources": [
+          {
+            "title": "UCLA Law Library · Basic Sources of Jewish Law",
+            "url": "https://libguides.law.ucla.edu/jewishlaw/primary"
+          },
+          {
+            "title": "Harvard Pluralism Project · Rabbinic Text",
+            "url": "https://pluralism.org/rabbinic-text"
+          }
+        ]
+      },
+      {
+        "year": 850,
+        "date": {
+          "en": "9th century",
+          "pt": "Século IX"
+        },
+        "name": {
+          "en": "Order of prayers",
+          "pt": "Ordem das orações"
+        },
+        "stage": {
+          "en": "Amram Gaon compiled one of the earliest known Jewish prayer books in Babylonia.",
+          "pt": "Amram Gaon compilou na Babilônia um dos mais antigos livros de orações judaicas conhecidos."
+        },
+        "sources": [
+          {
+            "url": "https://www.myjewishlearning.com/article/siddur-contents-shabbat-holiday-liturgy/",
+            "title": "My Jewish Learning · Shabbat and holiday liturgy"
+          }
+        ]
+      },
+      {
+        "year": 1070,
+        "date": {
+          "en": "11th century",
+          "pt": "Século XI"
+        },
+        "name": {
+          "en": "Rashi’s commentaries",
+          "pt": "Comentários de Rashi"
+        },
+        "stage": {
+          "en": "Rashi wrote commentaries that helped readers interpret the Torah and the Talmud.",
+          "pt": "Rashi escreveu comentários para ajudar os leitores a interpretar a Torá e o Talmude."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Rabbinic Text",
+            "url": "https://pluralism.org/rabbinic-text"
+          }
+        ]
+      },
+      {
+        "year": 1488,
+        "date": {
+          "en": "1488",
+          "pt": "1488"
+        },
+        "name": {
+          "en": "Printing in Italy",
+          "pt": "Impressão na Itália"
+        },
+        "stage": {
+          "en": "The Soncino press published a complete Hebrew Bible in Italy.",
+          "pt": "A oficina Soncino publicou uma Bíblia hebraica completa na Itália."
+        },
+        "sources": [
+          {
+            "title": "Library of Congress · The Preservation of Hebrew Books by Christians",
+            "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/71/54/53/2020715453/2020715453.pdf#page=221"
+          }
+        ]
+      }
     ]
   },
   {
@@ -276,6 +794,62 @@
       {
         "title": "Harvard Divinity School · Judaism, pp. 4–9",
         "url": "https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8"
+      },
+      {
+        "title": "Israel Museum · The Faces behind the Scrolls",
+        "url": "https://www.imj.org.il/en/exhibitions/faces-behind-scrolls-0"
+      }
+    ],
+    "stage": {
+      "en": "Judeans rebuilt the Temple in Jerusalem and resumed worship there.",
+      "pt": "Os judeus reconstruíram o Templo de Jerusalém e retomaram o culto no local."
+    },
+    "today": {
+      "en": "The Israel Museum’s Shrine of the Book preserves the Great Isaiah Scroll from the Second Temple era.",
+      "pt": "O Santuário do Livro, no Museu de Israel, conserva o Grande Rolo de Isaías, da época do Segundo Templo."
+    },
+    "milestones": [
+      {
+        "year": 70,
+        "date": {
+          "en": "70 CE",
+          "pt": "70 d.C."
+        },
+        "name": {
+          "en": "Destruction of the Temple",
+          "pt": "Destruição do Templo"
+        },
+        "stage": {
+          "en": "Roman troops destroyed the sanctuary in Jerusalem, ending the Second Temple period.",
+          "pt": "Tropas romanas destruíram o santuário em Jerusalém e encerraram o período do Segundo Templo."
+        },
+        "sources": [
+          {
+            "title": "Harvard Divinity School · Judaism, pp. 4–9",
+            "url": "https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8"
+          }
+        ]
+      },
+      {
+        "year": 1947,
+        "date": {
+          "en": "1947",
+          "pt": "1947"
+        },
+        "name": {
+          "en": "Qumran caves",
+          "pt": "Cavernas de Qumran"
+        },
+        "stage": {
+          "en": "Bedouin shepherds found scrolls near the Dead Sea, including a copy of Isaiah.",
+          "pt": "Pastores beduínos encontraram rolos perto do mar Morto, entre eles uma cópia de Isaías."
+        },
+        "sources": [
+          {
+            "title": "Israel Museum · The Faces behind the Scrolls",
+            "url": "https://www.imj.org.il/en/exhibitions/faces-behind-scrolls-0"
+          }
+        ]
       }
     ]
   },
@@ -308,6 +882,108 @@
       {
         "title": "My Jewish Learning · What Is the Mishnah?",
         "url": "https://www.myjewishlearning.com/article/mishnah/"
+      },
+      {
+        "title": "Harvard Pluralism Project · Rabbinic Text",
+        "url": "https://pluralism.org/rabbinic-text"
+      }
+    ],
+    "stage": {
+      "en": "Rabbis gathered generations of oral teaching into the Mishnah.",
+      "pt": "Rabinos reuniram na Mishná ensinamentos transmitidos oralmente por gerações."
+    },
+    "today": {
+      "en": "Readers still use Rashi’s commentary alongside the text of the Talmud.",
+      "pt": "Leitores ainda consultam os comentários de Rashi junto ao texto do Talmude."
+    },
+    "milestones": [
+      {
+        "year": 500,
+        "date": {
+          "en": "c. 500 CE",
+          "pt": "c. 500 d.C."
+        },
+        "name": {
+          "en": "Babylonian Talmud",
+          "pt": "Talmude Babilônico"
+        },
+        "stage": {
+          "en": "Generations of debate on the Mishnah took written form in the Babylonian Talmud.",
+          "pt": "Gerações de debates sobre a Mishná ganharam forma escrita no Talmude Babilônico."
+        },
+        "sources": [
+          {
+            "title": "UCLA Law Library · Basic Sources of Jewish Law",
+            "url": "https://libguides.law.ucla.edu/jewishlaw/primary"
+          },
+          {
+            "title": "Harvard Pluralism Project · Rabbinic Text",
+            "url": "https://pluralism.org/rabbinic-text"
+          }
+        ]
+      },
+      {
+        "year": 850,
+        "date": {
+          "en": "9th century",
+          "pt": "Século IX"
+        },
+        "name": {
+          "en": "Order of prayers",
+          "pt": "Ordem das orações"
+        },
+        "stage": {
+          "en": "Amram Gaon compiled one of the earliest known Jewish prayer books in Babylonia.",
+          "pt": "Amram Gaon compilou na Babilônia um dos mais antigos livros de orações judaicas conhecidos."
+        },
+        "sources": [
+          {
+            "url": "https://www.myjewishlearning.com/article/siddur-contents-shabbat-holiday-liturgy/",
+            "title": "My Jewish Learning · Shabbat and holiday liturgy"
+          }
+        ]
+      },
+      {
+        "year": 1070,
+        "date": {
+          "en": "11th century",
+          "pt": "Século XI"
+        },
+        "name": {
+          "en": "Rashi’s commentaries",
+          "pt": "Comentários de Rashi"
+        },
+        "stage": {
+          "en": "Rashi wrote commentaries that helped readers interpret the Torah and the Talmud.",
+          "pt": "Rashi escreveu comentários para ajudar os leitores a interpretar a Torá e o Talmude."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Rabbinic Text",
+            "url": "https://pluralism.org/rabbinic-text"
+          }
+        ]
+      },
+      {
+        "year": 1488,
+        "date": {
+          "en": "1488",
+          "pt": "1488"
+        },
+        "name": {
+          "en": "Printing in Italy",
+          "pt": "Impressão na Itália"
+        },
+        "stage": {
+          "en": "The Soncino press published a complete Hebrew Bible in Italy.",
+          "pt": "A oficina Soncino publicou uma Bíblia hebraica completa na Itália."
+        },
+        "sources": [
+          {
+            "title": "Library of Congress · The Preservation of Hebrew Books by Christians",
+            "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/71/54/53/2020715453/2020715453.pdf#page=221"
+          }
+        ]
       }
     ]
   },
@@ -336,6 +1012,62 @@
       {
         "title": "My Jewish Learning · The Karaites",
         "url": "https://www.myjewishlearning.com/article/the-karaites-a-medieval-jewish-sect/"
+      },
+      {
+        "title": "Karaite Jews of America · Our Synagogue",
+        "url": "https://karaites.org/our-synagogue/"
+      }
+    ],
+    "stage": {
+      "en": "Early Karaites challenged the authority of rabbinic oral law and turned to scripture directly.",
+      "pt": "Os caraítas questionaram a autoridade da lei oral rabínica e passaram a consultar as Escrituras diretamente."
+    },
+    "today": {
+      "en": "Congregation B’nai Israel holds Karaite services in Daly City, California.",
+      "pt": "A congregação B’nai Israel celebra cultos caraítas em Daly City, na Califórnia."
+    },
+    "milestones": [
+      {
+        "year": 950,
+        "date": {
+          "en": "9th–11th centuries",
+          "pt": "Séculos IX–XI"
+        },
+        "name": {
+          "en": "Karaite learning",
+          "pt": "Saber caraíta"
+        },
+        "stage": {
+          "en": "Karaite writers developed a body of scholarship during a period often called their golden age.",
+          "pt": "Autores caraítas desenvolveram uma tradição de pesquisa no período conhecido como sua idade de ouro."
+        },
+        "sources": [
+          {
+            "title": "Cambridge University Press · Medieval Karaism and Science",
+            "url": "https://www.cambridge.org/core/books/abs/science-in-medieval-jewish-cultures/medieval-karaism-and-science/F551B76314D45622FC26F12964E8F1A6"
+          }
+        ]
+      },
+      {
+        "year": 1982,
+        "date": {
+          "en": "1982",
+          "pt": "1982"
+        },
+        "name": {
+          "en": "San Francisco",
+          "pt": "São Francisco"
+        },
+        "stage": {
+          "en": "Immigrants founded the organization Karaite Jews of America in San Francisco.",
+          "pt": "Imigrantes fundaram em São Francisco a organização Karaite Jews of America."
+        },
+        "sources": [
+          {
+            "title": "Karaite Jews of America · Foundation for the Future",
+            "url": "https://www.karaites.org/uploads/7/4/1/3/7413835/kja_faq_update_2-14-17_2.pdf#page=2"
+          }
+        ]
       }
     ]
   },
@@ -364,6 +1096,41 @@
       {
         "title": "Harvard Pluralism Project · Kabbalah and Hasidism",
         "url": "https://pluralism.org/kabbalah-and-hasidism"
+      },
+      {
+        "title": "Chabad · History and Ideology",
+        "url": "https://www.chabad.org/library/article_cdo/aid/2346204/jewish/Background-History-and-Ideology.htm"
+      }
+    ],
+    "stage": {
+      "en": "The Baal Shem Tov and his disciples emphasized joy and closeness to God in prayer.",
+      "pt": "O Baal Shem Tov e seus discípulos deram destaque à alegria e à proximidade com Deus na oração."
+    },
+    "today": {
+      "en": "Families sent by Chabad, one Hasidic movement, lead Jewish centers around the world.",
+      "pt": "Famílias enviadas pelo Chabad, um movimento hassídico, dirigem centros judaicos em vários países."
+    },
+    "milestones": [
+      {
+        "year": 1772,
+        "date": {
+          "en": "1772",
+          "pt": "1772"
+        },
+        "name": {
+          "en": "Chabad",
+          "pt": "Chabad"
+        },
+        "stage": {
+          "en": "Chabad dates its origins to Rabbi Schneur Zalman’s leadership in what is now Belarus.",
+          "pt": "O Chabad situa sua origem na liderança do rabino Schneur Zalman na atual Belarus."
+        },
+        "sources": [
+          {
+            "title": "Chabad · History and Ideology",
+            "url": "https://www.chabad.org/library/article_cdo/aid/2346204/jewish/Background-History-and-Ideology.htm"
+          }
+        ]
       }
     ]
   },
@@ -392,6 +1159,41 @@
       {
         "title": "Harvard Pluralism Project · Modern Jewish Culture",
         "url": "https://pluralism.org/modern-jewish-culture"
+      },
+      {
+        "title": "Union for Reform Judaism · Who We Are",
+        "url": "https://urj.org/who-we-are"
+      }
+    ],
+    "stage": {
+      "en": "Jewish reformers in Hamburg called their new synagogue a temple.",
+      "pt": "Judeus reformistas de Hamburgo chamaram sua nova sinagoga de templo."
+    },
+    "today": {
+      "en": "The Union for Reform Judaism connects congregations across North America.",
+      "pt": "A União pelo Judaísmo Reformista reúne congregações de toda a América do Norte."
+    },
+    "milestones": [
+      {
+        "year": 1873,
+        "date": {
+          "en": "1873",
+          "pt": "1873"
+        },
+        "name": {
+          "en": "American congregations",
+          "pt": "Congregações nos EUA"
+        },
+        "stage": {
+          "en": "Rabbi Isaac Mayer Wise founded the Union of American Hebrew Congregations.",
+          "pt": "O rabino Isaac Mayer Wise fundou a União das Congregações Hebraicas Americanas."
+        },
+        "sources": [
+          {
+            "title": "Union for Reform Judaism · Who We Are",
+            "url": "https://urj.org/who-we-are"
+          }
+        ]
       }
     ]
   },
@@ -434,6 +1236,62 @@
       {
         "title": "Encyclopaedia Iranica · Manicheism",
         "url": "https://www.iranicaonline.org/articles/iran-ix1-religions-in-iran/iran-ix12-manicheism/"
+      },
+      {
+        "title": "Encyclopaedia Iranica · Manichean Script",
+        "url": "https://www.iranicaonline.org/articles/manichean-script/"
+      }
+    ],
+    "stage": {
+      "en": "Mani left a Jewish Christian community in Babylonia to preach a new religion.",
+      "pt": "Mani deixou uma comunidade judaico-cristã da Babilônia para pregar uma nova religião."
+    },
+    "today": {
+      "en": "Berlin’s Turfan Collection preserves Manichaean writings in several languages from Central Asia.",
+      "pt": "A coleção de Turfan, em Berlim, conserva escritos maniqueístas da Ásia Central em várias línguas."
+    },
+    "milestones": [
+      {
+        "year": 276,
+        "date": {
+          "en": "c. 274–277",
+          "pt": "c. 274–277"
+        },
+        "name": {
+          "en": "Mani’s death",
+          "pt": "Morte de Mani"
+        },
+        "stage": {
+          "en": "The Sasanian ruler Bahram I imprisoned Mani, who died in custody.",
+          "pt": "O governante sassânida Bahram I mandou prender Mani, que morreu na prisão."
+        },
+        "sources": [
+          {
+            "title": "Encyclopaedia Iranica · Manicheism",
+            "url": "https://www.iranicaonline.org/articles/iran-ix1-religions-in-iran/iran-ix12-manicheism/"
+          }
+        ]
+      },
+      {
+        "year": 762,
+        "date": {
+          "en": "762",
+          "pt": "762"
+        },
+        "name": {
+          "en": "Uyghur patronage",
+          "pt": "Apoio uigur"
+        },
+        "stage": {
+          "en": "The Uyghur ruler adopted Manichaeism at Luoyang in China.",
+          "pt": "O governante uigur adotou o maniqueísmo em Luoyang, na China."
+        },
+        "sources": [
+          {
+            "title": "Encyclopaedia Iranica · Chinese-Iranian Relations",
+            "url": "https://www.iranicaonline.org/articles/chinese-iranian-i/"
+          }
+        ]
       }
     ]
   },
@@ -476,11 +1334,159 @@
       {
         "title": "Quran 3:3–4 · Arabic and translations",
         "url": "https://quran.com/3%3A3-3%3A4"
+      },
+      {
+        "title": "Harvard Pluralism Project · Five Pillars of Islam",
+        "url": "https://pluralism.org/five-pillars-islam"
+      },
+      {
+        "title": "Harvard Pluralism Project · Salat",
+        "url": "https://pluralism.org/salat"
       }
     ],
     "aliases": [
       "Muslims",
       "muçulmanos"
+    ],
+    "stage": {
+      "en": "Muslim tradition dates Muhammad’s first revelation in Mecca to 610.",
+      "pt": "A tradição islâmica situa em 610 a primeira revelação a Maomé, em Meca."
+    },
+    "today": {
+      "en": "Muslims face Mecca for daily prayers and make the pilgrimage there if they are able.",
+      "pt": "Os muçulmanos rezam voltados para Meca e fazem a peregrinação à cidade quando têm condições."
+    },
+    "milestones": [
+      {
+        "year": 622,
+        "date": {
+          "en": "622",
+          "pt": "622"
+        },
+        "name": {
+          "en": "The Hijra",
+          "pt": "A Hégira"
+        },
+        "stage": {
+          "en": "Muhammad and his followers moved to Medina. The Islamic calendar counts years from this migration.",
+          "pt": "Maomé e seus seguidores migraram para Medina. Essa migração marca o início do calendário islâmico."
+        },
+        "sources": [
+          {
+            "title": "The Metropolitan Museum of Art · The Birth of Islam",
+            "url": "https://www.metmuseum.org/essays/the-birth-of-islam"
+          }
+        ]
+      },
+      {
+        "year": 632,
+        "date": {
+          "en": "632",
+          "pt": "632"
+        },
+        "name": {
+          "en": "Succession",
+          "pt": "Sucessão"
+        },
+        "stage": {
+          "en": "Muhammad died, leaving the community to decide who should lead it.",
+          "pt": "Maomé morreu e coube à comunidade decidir quem assumiria a liderança."
+        },
+        "sources": [
+          {
+            "title": "The Metropolitan Museum of Art · The Birth of Islam",
+            "url": "https://www.metmuseum.org/essays/the-birth-of-islam"
+          },
+          {
+            "title": "Harvard Pluralism Project · Sunni and Shi’i Interpretations",
+            "url": "https://pluralism.org/sunni-and-shi%E2%80%99i-interpretations"
+          }
+        ]
+      },
+      {
+        "year": 675,
+        "date": {
+          "en": "c. 650–700",
+          "pt": "c. 650–700"
+        },
+        "name": {
+          "en": "Early copies of the Quran",
+          "pt": "Primeiras cópias do Alcorão"
+        },
+        "stage": {
+          "en": "Some of the earliest surviving Quran manuscripts use a sloping Arabic script called Hijazi.",
+          "pt": "Alguns dos manuscritos mais antigos do Alcorão usam uma escrita árabe inclinada chamada hijazi."
+        },
+        "sources": [
+          {
+            "title": "The Met · Scripts in Development",
+            "url": "https://www.metmuseum.org/exhibitions/listings/2012/byzantium-and-islam/blog/topical-essays/posts/script"
+          }
+        ]
+      },
+      {
+        "year": 800,
+        "date": {
+          "en": "c. 750–900",
+          "pt": "c. 750–900"
+        },
+        "name": {
+          "en": "Kufic script",
+          "pt": "Escrita cúfica"
+        },
+        "stage": {
+          "en": "Scribes favored angular Kufic letters for copies of the Quran.",
+          "pt": "Copistas deram preferência às letras angulares da escrita cúfica nas cópias do Alcorão."
+        },
+        "sources": [
+          {
+            "title": "The Met · Scripts in Development",
+            "url": "https://www.metmuseum.org/exhibitions/listings/2012/byzantium-and-islam/blog/topical-essays/posts/script"
+          }
+        ]
+      },
+      {
+        "year": 1000,
+        "date": {
+          "en": "c. 1000",
+          "pt": "c. 1000"
+        },
+        "name": {
+          "en": "Cursive scripts",
+          "pt": "Escritas cursivas"
+        },
+        "stage": {
+          "en": "Scribes began copying the Quran in rounded cursive scripts.",
+          "pt": "Copistas começaram a usar escritas cursivas arredondadas nas cópias do Alcorão."
+        },
+        "sources": [
+          {
+            "title": "Smithsonian · Visual codifications of the Quran",
+            "url": "https://asia-archive.si.edu/wp-content/uploads/2017/07/Art-of-Quran-Preview-2.pdf#page=3"
+          }
+        ]
+      },
+      {
+        "year": 1924,
+        "date": {
+          "en": "1924",
+          "pt": "1924"
+        },
+        "name": {
+          "en": "Cairo edition",
+          "pt": "Edição do Cairo"
+        },
+        "stage": {
+          "en": "The layout of a printed Quran from Cairo influenced the design of later editions.",
+          "pt": "A diagramação de um Alcorão impresso no Cairo influenciou o formato de edições posteriores."
+        },
+        "sources": [
+          {
+            "title": "Smithsonian · Visual codifications of the Quran",
+            "url": "https://asia-archive.si.edu/wp-content/uploads/2017/07/Art-of-Quran-Preview-2.pdf#page=3"
+          }
+        ]
+      }
     ]
   },
   {
@@ -512,6 +1518,66 @@
       {
         "title": "Harvard Pluralism Project · Sunni and Shi’i Interpretations",
         "url": "https://pluralism.org/sunni-and-shi%E2%80%99i-interpretations"
+      },
+      {
+        "title": "Harvard Pluralism Project · Following the Straight Path",
+        "url": "https://pluralism.org/sites/g/files/omnuum10836/files/pluralism/files/8._shariah-_following_the_straight_path.docx_1.pdf#page=1"
+      }
+    ],
+    "stage": {
+      "en": "Many Muslims accepted Abu Bakr as the first caliph, a choice later upheld in Sunni tradition.",
+      "pt": "Muitos muçulmanos aceitaram Abu Bakr como primeiro califa, escolha depois reconhecida pela tradição sunita."
+    },
+    "today": {
+      "en": "Sunni jurists still draw on the Hanafi, Maliki, Shafi‘i and Hanbali schools of law.",
+      "pt": "Juristas sunitas ainda recorrem às escolas de direito hanafita, maliquita, xafeíta e hanbalita."
+    },
+    "milestones": [
+      {
+        "year": 850,
+        "date": {
+          "en": "8th–9th centuries",
+          "pt": "Séculos VIII–IX"
+        },
+        "name": {
+          "en": "Circles of jurists",
+          "pt": "Grupos de juristas"
+        },
+        "stage": {
+          "en": "Judges and students formed groups to interpret Islamic law.",
+          "pt": "Juízes e estudantes formaram grupos para interpretar o direito islâmico."
+        },
+        "sources": [
+          {
+            "title": "Stanford Law School · Introduction to the Law of Afghanistan",
+            "url": "https://law.stanford.edu/wp-content/uploads/2017/11/ALEP-Intoduction-to-Law-of-AFG_4th-Ed_ENGLISH.pdf#page=26"
+          }
+        ]
+      },
+      {
+        "year": 1050,
+        "date": {
+          "en": "By the 11th century",
+          "pt": "Até o século XI"
+        },
+        "name": {
+          "en": "Schools of law",
+          "pt": "Escolas de direito"
+        },
+        "stage": {
+          "en": "The groups had developed into organized legal schools with distinct methods.",
+          "pt": "Os grupos se tornaram escolas de direito organizadas, com métodos próprios."
+        },
+        "sources": [
+          {
+            "title": "Stanford Law School · Introduction to the Law of Afghanistan",
+            "url": "https://law.stanford.edu/wp-content/uploads/2017/11/ALEP-Intoduction-to-Law-of-AFG_4th-Ed_ENGLISH.pdf#page=26"
+          },
+          {
+            "title": "Harvard Pluralism Project · Following the Straight Path",
+            "url": "https://pluralism.org/sites/g/files/omnuum10836/files/pluralism/files/8._shariah-_following_the_straight_path.docx_1.pdf#page=1"
+          }
+        ]
       }
     ]
   },
@@ -545,6 +1611,37 @@
         "title": "Harvard Pluralism Project · Sunni and Shi’i Interpretations",
         "url": "https://pluralism.org/sunni-and-shi%E2%80%99i-interpretations"
       }
+    ],
+    "stage": {
+      "en": "Ali’s supporters held that he should succeed Muhammad as leader of the community.",
+      "pt": "Os partidários de Ali defendiam que ele deveria suceder a Maomé na liderança da comunidade."
+    },
+    "today": {
+      "en": "On Ashura, Shia communities commemorate the death of Husayn, Muhammad’s grandson.",
+      "pt": "Na Ashura, comunidades xiitas recordam a morte de Hussein, neto de Maomé."
+    },
+    "milestones": [
+      {
+        "year": 680,
+        "date": {
+          "en": "680",
+          "pt": "680"
+        },
+        "name": {
+          "en": "Death of Husayn",
+          "pt": "Morte de Hussein"
+        },
+        "stage": {
+          "en": "The killing of Muhammad’s grandson Husayn became a central event in Shia memory.",
+          "pt": "A morte violenta de Hussein, neto de Maomé, tornou-se central na memória xiita."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Sunni and Shi’i Interpretations",
+            "url": "https://pluralism.org/sunni-and-shi%E2%80%99i-interpretations"
+          }
+        ]
+      }
     ]
   },
   {
@@ -576,6 +1673,41 @@
       {
         "title": "Oxford University Press · Ibâḍism, Origins and Early Development in Oman",
         "url": "https://academic.oup.com/book/11314"
+      },
+      {
+        "title": "Cambridge University Press · The interpretation of Islam under Sultan Qaboos",
+        "url": "https://www.cambridge.org/core/books/abs/sultan-qaboos-and-modern-oman-19702020/interpretation-of-islam-under-sultan-qaboos/97403CEE961EAEF922D6CD936DD8C0CE"
+      }
+    ],
+    "stage": {
+      "en": "A distinct Ibadi view of legitimate leadership emerged in Basra.",
+      "pt": "Em Basra, surgiu uma visão ibadita própria sobre o que torna legítima uma liderança."
+    },
+    "today": {
+      "en": "Ibadi communities continue in Oman and parts of North Africa.",
+      "pt": "Há comunidades ibaditas em Omã e em partes do norte da África."
+    },
+    "milestones": [
+      {
+        "year": 751,
+        "date": {
+          "en": "751",
+          "pt": "751"
+        },
+        "name": {
+          "en": "Omani imamate",
+          "pt": "Imamado de Omã"
+        },
+        "stage": {
+          "en": "Al-Julanda ibn Masud led an early Ibadi imamate in Oman.",
+          "pt": "Al-Julanda ibn Masud liderou um dos primeiros imamados ibaditas em Omã."
+        },
+        "sources": [
+          {
+            "title": "Cambridge University Press · Sultan Qaboos and Modern Oman",
+            "url": "https://www.cambridge.org/core/books/abs/sultan-qaboos-and-modern-oman-19702020/from-the-first-renaissance-to-the-second-the-historical-and-legal-basis-for-the-sultanate/BBADC121A91029F931373477CA346AA0"
+          }
+        ]
       }
     ]
   },
@@ -608,6 +1740,83 @@
       {
         "title": "The Metropolitan Museum of Art · Art of the Sufis",
         "url": "https://www.metmuseum.org/essays/art-of-the-sufis"
+      },
+      {
+        "title": "UNESCO · Mevlevi Sema ceremony",
+        "url": "https://ich.unesco.org/en/RL/mevlevi-sema-ceremony-00100?RL=00100"
+      }
+    ],
+    "stage": {
+      "en": "Early Sufis sought closeness to God through simplicity and devotion.",
+      "pt": "Os primeiros sufis buscavam a proximidade com Deus por meio da simplicidade e da devoção."
+    },
+    "today": {
+      "en": "In Türkiye, the Mevlevi Sema ceremony brings music and ritual turning together.",
+      "pt": "Na Turquia, a cerimônia sema da ordem mevlevi reúne música e giros rituais."
+    },
+    "milestones": [
+      {
+        "year": 1273,
+        "date": {
+          "en": "1273",
+          "pt": "1273"
+        },
+        "name": {
+          "en": "Mevlevi order",
+          "pt": "Ordem mevlevi"
+        },
+        "stage": {
+          "en": "The Mevlevi order formed in Konya and later spread across the Ottoman Empire.",
+          "pt": "A ordem mevlevi surgiu em Konya e depois se difundiu pelo Império Otomano."
+        },
+        "sources": [
+          {
+            "title": "UNESCO · Mevlevi Sema ceremony",
+            "url": "https://ich.unesco.org/en/RL/mevlevi-sema-ceremony-00100?RL=00100"
+          }
+        ]
+      },
+      {
+        "year": 1925,
+        "date": {
+          "en": "1925",
+          "pt": "1925"
+        },
+        "name": {
+          "en": "Closure of the lodges",
+          "pt": "Fechamento das casas"
+        },
+        "stage": {
+          "en": "Türkiye closed the Mevlevi lodges where disciples trained in prayer, music and movement.",
+          "pt": "A Turquia fechou as casas mevlevis onde discípulos aprendiam oração, música e dança."
+        },
+        "sources": [
+          {
+            "title": "UNESCO · Mevlevi Sema ceremony, transmission",
+            "url": "https://ich.unesco.org/en/RL/manas-00100"
+          }
+        ]
+      },
+      {
+        "year": 1955,
+        "date": {
+          "en": "1950s",
+          "pt": "Década de 1950"
+        },
+        "name": {
+          "en": "Public ceremonies",
+          "pt": "Cerimônias públicas"
+        },
+        "stage": {
+          "en": "The Turkish government again allowed Mevlevi performances in public.",
+          "pt": "O governo turco voltou a permitir apresentações públicas dos mevlevis."
+        },
+        "sources": [
+          {
+            "title": "UNESCO · Mevlevi Sema ceremony, transmission",
+            "url": "https://ich.unesco.org/en/RL/manas-00100"
+          }
+        ]
       }
     ]
   },
@@ -636,6 +1845,62 @@
       {
         "title": "Institute of Ismaili Studies · Zaydiyya",
         "url": "https://www.iis.ac.uk/scholarly-contributions/zaydiyya/"
+      },
+      {
+        "title": "Defense Language Institute · Yemen cultural orientation",
+        "url": "https://fieldsupport.dliflc.edu/products/yemeni/au_co/website/arabic-yemeni.pdf#page=29"
+      }
+    ],
+    "stage": {
+      "en": "Zayd ibn Ali’s revolt divided Shia supporters in Kufa.",
+      "pt": "A revolta de Zayd ibn Ali dividiu os xiitas em Kufa."
+    },
+    "today": {
+      "en": "Zaydi communities remain concentrated in the northern and central highlands of Yemen.",
+      "pt": "Comunidades zaiditas continuam concentradas nas terras altas do norte e do centro do Iêmen."
+    },
+    "milestones": [
+      {
+        "year": 897,
+        "date": {
+          "en": "897",
+          "pt": "897"
+        },
+        "name": {
+          "en": "Imamate in Yemen",
+          "pt": "Imamado no Iêmen"
+        },
+        "stage": {
+          "en": "Yahya ibn Husayn founded a Zaydi imamate in Yemen.",
+          "pt": "Yahya ibn Husayn fundou um imamado zaidita no Iêmen."
+        },
+        "sources": [
+          {
+            "title": "Institute of Ismaili Studies · What is Shia Islam?",
+            "url": "https://www.iis.ac.uk/wp-content/uploads/2024/10/whatis-shia-islam.pdf#page=32"
+          }
+        ]
+      },
+      {
+        "year": 1962,
+        "date": {
+          "en": "1962",
+          "pt": "1962"
+        },
+        "name": {
+          "en": "End of the imamate",
+          "pt": "Fim do imamado"
+        },
+        "stage": {
+          "en": "The rule of Zaydi imams in North Yemen ended.",
+          "pt": "Terminou o governo dos imãs zaiditas no Iêmen do Norte."
+        },
+        "sources": [
+          {
+            "title": "Defense Language Institute · Yemen cultural orientation",
+            "url": "https://fieldsupport.dliflc.edu/products/yemeni/au_co/website/arabic-yemeni.pdf#page=29"
+          }
+        ]
       }
     ]
   },
@@ -664,6 +1929,83 @@
       {
         "title": "Encyclopaedia Iranica · Ismaʿili history",
         "url": "https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/"
+      },
+      {
+        "title": "Institute of Ismaili Studies · Modern Ismaili communities",
+        "url": "https://www.iis.ac.uk/wp-content/uploads/2024/10/modern-ismaili-communities.pdf#page=1"
+      }
+    ],
+    "stage": {
+      "en": "After Jaʿfar al-Sadiq died, some followers backed the line of his son Ismail.",
+      "pt": "Após a morte de Jaʿfar al-Sadiq, alguns seguidores apoiaram a linhagem de seu filho Ismail."
+    },
+    "today": {
+      "en": "The two main Ismaili traditions differ over who exercises the imam’s authority.",
+      "pt": "As duas principais tradições ismaelitas divergem quanto a quem exerce a autoridade do imã."
+    },
+    "milestones": [
+      {
+        "year": 909,
+        "date": {
+          "en": "909",
+          "pt": "909"
+        },
+        "name": {
+          "en": "Fatimid caliphate",
+          "pt": "Califado fatímida"
+        },
+        "stage": {
+          "en": "Ismaili leaders established the Fatimid caliphate in North Africa.",
+          "pt": "Líderes ismaelitas fundaram o califado fatímida no norte da África."
+        },
+        "sources": [
+          {
+            "title": "Encyclopaedia Iranica · Fatimids",
+            "url": "https://www.iranicaonline.org/articles/fatimids/"
+          }
+        ]
+      },
+      {
+        "year": 973,
+        "date": {
+          "en": "973",
+          "pt": "973"
+        },
+        "name": {
+          "en": "Move to Egypt",
+          "pt": "Mudança para o Egito"
+        },
+        "stage": {
+          "en": "The Fatimids moved the seat of their caliphate to Egypt.",
+          "pt": "Os fatímidas transferiram a sede do califado para o Egito."
+        },
+        "sources": [
+          {
+            "title": "Encyclopaedia Iranica · Fatimids",
+            "url": "https://www.iranicaonline.org/articles/fatimids/"
+          }
+        ]
+      },
+      {
+        "year": 1094,
+        "date": {
+          "en": "1094",
+          "pt": "1094"
+        },
+        "name": {
+          "en": "Disputed succession",
+          "pt": "Sucessão disputada"
+        },
+        "stage": {
+          "en": "Rival claims by two sons of al-Mustansir divided the Ismaili community.",
+          "pt": "A disputa entre dois filhos de al-Mustansir pela sucessão dividiu a comunidade ismaelita."
+        },
+        "sources": [
+          {
+            "title": "Institute of Ismaili Studies · Contested succession to al-Mustansir",
+            "url": "https://www.iis.ac.uk/multimedia/succession-to-fatimid-imam-al-mustansir/"
+          }
+        ]
       }
     ]
   },
@@ -697,6 +2039,41 @@
         "title": "Harvard Pluralism Project · Sunni and Shi’i Interpretations",
         "url": "https://pluralism.org/sunni-and-shi%E2%80%99i-interpretations"
       }
+    ],
+    "stage": {
+      "en": "After Hasan al-Askari died, some followers came to believe his son was the hidden twelfth imam.",
+      "pt": "Após a morte de Hasan al-Askari, alguns seguidores passaram a ver seu filho como o décimo segundo imã oculto."
+    },
+    "today": {
+      "en": "Twelvers await the return of the hidden imam as the Mahdi, who they believe will restore justice.",
+      "pt": "Os duodecimanos aguardam a volta do imã oculto como o Mahdi, que, segundo sua fé, restaurará a justiça."
+    },
+    "milestones": [
+      {
+        "year": 1501,
+        "date": {
+          "en": "1501",
+          "pt": "1501"
+        },
+        "name": {
+          "en": "Safavid Iran",
+          "pt": "Irã safávida"
+        },
+        "stage": {
+          "en": "Shah Ismail I made Twelver Shiism the official religion of the Safavid state.",
+          "pt": "O xá Ismail I tornou o xiismo duodecimano a religião oficial do Estado safávida."
+        },
+        "sources": [
+          {
+            "title": "Encyclopaedia Iranica · Safavid historiography",
+            "url": "https://www.iranicaonline.org/articles/historiography-vi/"
+          },
+          {
+            "title": "Encyclopaedia Iranica · Safavid and later inscriptions",
+            "url": "https://www.iranicaonline.org/articles/epigraphy-iv/"
+          }
+        ]
+      }
     ]
   },
   {
@@ -728,6 +2105,41 @@
       {
         "title": "Encyclopaedia Iranica · Ismaʿili history",
         "url": "https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/"
+      },
+      {
+        "title": "Pew Research Center · Religious practices in Israel",
+        "url": "https://www.pewresearch.org/religion/2016/03/08/muslim-and-christian-beliefs-and-practices/"
+      }
+    ],
+    "stage": {
+      "en": "Preachers in Cairo taught that the Fatimid caliph al-Hakim was a manifestation of the divine.",
+      "pt": "Pregadores do Cairo ensinaram que o califa fatímida al-Hakim era uma manifestação divina."
+    },
+    "today": {
+      "en": "Among the Druze in Israel, formal initiation gives access to deeper religious instruction.",
+      "pt": "Entre os drusos de Israel, a iniciação formal dá acesso a ensinamentos religiosos mais aprofundados."
+    },
+    "milestones": [
+      {
+        "year": 1043,
+        "date": {
+          "en": "1043",
+          "pt": "1043"
+        },
+        "name": {
+          "en": "End of the mission",
+          "pt": "Fim da missão"
+        },
+        "stage": {
+          "en": "After the public mission ended, communities in Syria passed on Druze teachings in secret.",
+          "pt": "Encerrada a missão pública, comunidades na Síria transmitiram em segredo os ensinamentos drusos."
+        },
+        "sources": [
+          {
+            "title": "Institute of Ismaili Studies · The Druzes",
+            "url": "https://www.iis.ac.uk/multimedia/the-druzes-from-ismaili-esotericism-to-the-formation-of-a-doctrinal-school-of-law/"
+          }
+        ]
       }
     ]
   },
@@ -756,6 +2168,66 @@
       {
         "title": "Institute of Ismaili Studies · Contested succession to al-Mustansir",
         "url": "https://www.iis.ac.uk/multimedia/succession-to-fatimid-imam-al-mustansir/"
+      },
+      {
+        "title": "The Ismaili · Mawlana Shah Rahim, our 50th Imam",
+        "url": "https://the.ismaili/au/en/news/mawlana-shah-rahim-our-50th-imam"
+      },
+      {
+        "title": "Institute of Ismaili Studies · Modern Ismaili communities",
+        "url": "https://www.iis.ac.uk/wp-content/uploads/2024/10/modern-ismaili-communities.pdf#page=1"
+      }
+    ],
+    "stage": {
+      "en": "After al-Mustansir’s death, one group recognized his elder son Nizar as imam.",
+      "pt": "Após a morte de al-Mustansir, um grupo reconheceu o filho mais velho dele, Nizar, como imã."
+    },
+    "today": {
+      "en": "The Nizari community recognizes Prince Rahim Aga Khan V as its 50th hereditary imam.",
+      "pt": "A comunidade nizarita reconhece o príncipe Rahim Aga Khan V como seu 50º imã hereditário."
+    },
+    "milestones": [
+      {
+        "year": 1256,
+        "date": {
+          "en": "1256",
+          "pt": "1256"
+        },
+        "name": {
+          "en": "Fall of Alamut",
+          "pt": "Queda de Alamut"
+        },
+        "stage": {
+          "en": "Mongol forces captured the Nizari fortress of Alamut in northern Iran.",
+          "pt": "Forças mongóis tomaram a fortaleza nizarita de Alamut, no norte do Irã."
+        },
+        "sources": [
+          {
+            "title": "Institute of Ismaili Studies · Alamut",
+            "url": "https://www.iis.ac.uk/scholarly-contributions/alamut/"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "date": {
+          "en": "2025",
+          "pt": "2025"
+        },
+        "name": {
+          "en": "Succession to the imamate",
+          "pt": "Sucessão no imamado"
+        },
+        "stage": {
+          "en": "Prince Rahim succeeded his father, Aga Khan IV.",
+          "pt": "O príncipe Rahim sucedeu a seu pai, o Aga Khan IV."
+        },
+        "sources": [
+          {
+            "title": "The Ismaili · Mawlana Shah Rahim, our 50th Imam",
+            "url": "https://the.ismaili/au/en/news/mawlana-shah-rahim-our-50th-imam"
+          }
+        ]
       }
     ]
   },
@@ -784,6 +2256,45 @@
       {
         "title": "Institute of Ismaili Studies · Contested succession to al-Mustansir",
         "url": "https://www.iis.ac.uk/multimedia/succession-to-fatimid-imam-al-mustansir/"
+      },
+      {
+        "title": "Dawoodi Bohras · Al-Daʿi Al-Mutlaq",
+        "url": "https://www.thedawoodibohras.com/glossary/al-da%CA%BFi-al-mutlaq/"
+      },
+      {
+        "title": "Institute of Ismaili Studies · Modern Ismaili communities",
+        "url": "https://www.iis.ac.uk/wp-content/uploads/2024/10/modern-ismaili-communities.pdf#page=1"
+      }
+    ],
+    "stage": {
+      "en": "Supporters of Ahmad, a younger son of al-Mustansir, recognized him as al-Mustaʿli.",
+      "pt": "Partidários de Ahmad, um dos filhos mais novos de al-Mustansir, o reconheceram como al-Mustaʿli."
+    },
+    "today": {
+      "en": "Among the Dawoodi Bohras, a religious leader called the daʿi al-mutlaq represents the hidden imam.",
+      "pt": "Entre os bohras daúdis, um líder religioso chamado daʿi al-mutlaq representa o imã oculto."
+    },
+    "milestones": [
+      {
+        "year": 1590,
+        "date": {
+          "en": "From the 16th century",
+          "pt": "A partir do século XVI"
+        },
+        "name": {
+          "en": "Tayyibi branches",
+          "pt": "Ramos taibitas"
+        },
+        "stage": {
+          "en": "The Tayyibi community divided into branches including the Dawoodis and Sulaymanis.",
+          "pt": "A comunidade taibita se dividiu em ramos, entre eles os daúdis e os sulaymanis."
+        },
+        "sources": [
+          {
+            "title": "Institute of Ismaili Studies · Modern Ismaili Communities",
+            "url": "https://www.iis.ac.uk/media/fdgast5u/modern-ismaili-communities.pdf#page=1"
+          }
+        ]
       }
     ]
   },
@@ -816,9 +2327,90 @@
       {
         "title": "Encyclopaedia Iranica · The concept of Mahdi in Twelver Shiʿism",
         "url": "https://www.iranicaonline.org/articles/islam-in-iran-vii-the-concept-of-mahdi-in-twelver-shiism/"
+      },
+      {
+        "title": "Bahá’í World Community · Shrine of the Báb",
+        "url": "https://www.bahai.org/the-bab/shrine"
+      },
+      {
+        "title": "Bahá’í World News Service · Shrine of the Báb",
+        "url": "https://dl.bahai.org/bwns/assets/documentlibrary/643/ShrineOfTheBab.pdf#page=1"
       }
     ],
-    "setting": true
+    "setting": true,
+    "stage": {
+      "en": "The Báb announced that he was preparing the way for the hidden imam’s return.",
+      "pt": "O Báb anunciou que preparava o caminho para a volta do imã oculto."
+    },
+    "today": {
+      "en": "The Bahá’í shrine on Mount Carmel in Haifa houses the Báb’s remains.",
+      "pt": "O santuário bahá’í no monte Carmelo, em Haifa, guarda os restos mortais do Báb."
+    },
+    "milestones": [
+      {
+        "year": 1848,
+        "date": {
+          "en": "1848",
+          "pt": "1848"
+        },
+        "name": {
+          "en": "A new claim",
+          "pt": "Uma nova declaração"
+        },
+        "stage": {
+          "en": "The Báb declared himself the promised imam and introduced a new religious law.",
+          "pt": "O Báb declarou ser o imã prometido e introduziu uma nova lei religiosa."
+        },
+        "sources": [
+          {
+            "title": "Encyclopaedia Iranica · The Babi movement",
+            "url": "https://www.iranicaonline.org/articles/babism-index/babism-i-the-babi-movement/"
+          }
+        ]
+      },
+      {
+        "year": 1850,
+        "date": {
+          "en": "1850",
+          "pt": "1850"
+        },
+        "name": {
+          "en": "Execution in Tabriz",
+          "pt": "Execução em Tabriz"
+        },
+        "stage": {
+          "en": "Iranian authorities executed the Báb by firing squad in Tabriz.",
+          "pt": "As autoridades iranianas executaram o Báb por fuzilamento em Tabriz."
+        },
+        "sources": [
+          {
+            "title": "Encyclopaedia Iranica · Babi executions and uprisings",
+            "url": "https://www.iranicaonline.org/articles/babism-index/babism-ii-babi-executions-and-uprisings/"
+          }
+        ]
+      },
+      {
+        "year": 1909,
+        "date": {
+          "en": "1909",
+          "pt": "1909"
+        },
+        "name": {
+          "en": "Burial on Mount Carmel",
+          "pt": "Sepultamento no monte Carmelo"
+        },
+        "stage": {
+          "en": "Abdu’l-Bahá placed the Báb’s remains in a shrine on Mount Carmel.",
+          "pt": "Abdu’l-Bahá depositou os restos mortais do Báb em um santuário no monte Carmelo."
+        },
+        "sources": [
+          {
+            "title": "Bahá’í World News Service · Shrine of the Báb",
+            "url": "https://dl.bahai.org/bwns/assets/documentlibrary/643/ShrineOfTheBab.pdf#page=1"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "bahai",
@@ -845,6 +2437,41 @@
       {
         "title": "Encyclopaedia Iranica · Conversion to Babism and the Bahai faith",
         "url": "https://www.iranicaonline.org/articles/conversion-v/"
+      },
+      {
+        "title": "Bahá’í World News Service · Administration",
+        "url": "https://news.bahai.org/media-information/administration"
+      }
+    ],
+    "stage": {
+      "en": "In Baghdad, Bahá’u’lláh told a small circle he was the messenger foretold by the Báb.",
+      "pt": "Em Bagdá, Bahá’u’lláh contou a um pequeno grupo que era o mensageiro anunciado pelo Báb."
+    },
+    "today": {
+      "en": "Members of national Bahá’í assemblies elect the Universal House of Justice every five years.",
+      "pt": "Membros das assembleias nacionais bahá’ís elegem a Casa Universal de Justiça a cada cinco anos."
+    },
+    "milestones": [
+      {
+        "year": 1963,
+        "date": {
+          "en": "1963",
+          "pt": "1963"
+        },
+        "name": {
+          "en": "First global election",
+          "pt": "Primeira eleição mundial"
+        },
+        "stage": {
+          "en": "Bahá’í representatives elected the first Universal House of Justice.",
+          "pt": "Representantes bahá’ís elegeram pela primeira vez a Casa Universal de Justiça."
+        },
+        "sources": [
+          {
+            "title": "Bahá’í World News Service · Administration",
+            "url": "https://news.bahai.org/media-information/administration"
+          }
+        ]
       }
     ]
   }

@@ -28,8 +28,13 @@ def build():
         assert isinstance(e.get('setting',False),bool) and (not e.get('setting') or e['parent']), k
         assert all(isinstance(a,str) and a.strip() for a in e.get('aliases',[])), k
         assert e.get('rome') in ('context','full','separate',None), k
-        assert all(e[field][lang].strip() for lang in ('en','pt') for field in ('date','name','before','after')), k
-        assert e['sources'] and all(s['url'].startswith('https://') and s['title'] for s in e['sources']), k
+        assert all(e[field][lang].strip() for lang in ('en','pt') for field in ('before','after','today')), k
+        previous = None
+        for item in [e] + e.get('milestones', []):
+            assert isinstance(item['year'], int) and (previous is None or item['year'] > previous), k
+            previous = item['year']
+            assert all(item[field][lang].strip() for lang in ('en','pt') for field in ('date','name','stage')), k
+            assert item['sources'] and all(s['url'].startswith('https://') and s['title'].strip() for s in item['sources']), k
         for link in e.get('links', []):
             assert link['id'] in nodes and link['id'] != k and link['type'] in ('influence','contact','communion','split','union'), k
         seen = {k}

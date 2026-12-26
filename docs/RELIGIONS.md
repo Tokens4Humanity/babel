@@ -12,6 +12,14 @@ A branch follows a historical connection. It can trace a religious movement, a l
 
 The date printed beside a record takes precedence over its sorting key. Where dating is contested, read the accompanying text. A text, an archaeological feature or an institution may be much younger than the tradition it attests. Some lines stop where our selection ends. Many living communities, oral histories and regional traditions still need coverage.
 
+## Following a tradition to the present
+
+Select a record to read its numbered history from the earliest evidence in that path to the present. The world view opens with [Rome and Catholicism](https://babel.tokens4humanity.com/religions/catholic) as an example. The side branches stay available. In a family view the numbers on the tree point to the matching entries in the timeline. Intervening events can change a practice, a text or an institution without forming a new branch. Select any stage to inspect its evidence.
+
+For example, the [Ukrainian Greek Catholic path](https://babel.tokens4humanity.com/religions/ukrainian-catholic) follows the earlier Byzantine setting through the Union of Brest. It then follows the communities that accepted the union through suppression in 1946 and legal recognition in 1989. [Eastern Orthodoxy](https://babel.tokens4humanity.com/religions/orthodox) has its own continuing path. The chronology in each case uses the date anchors of the selected records. Estimated date ranges can overlap.
+
+A dashed connector marks a historical setting. A change of setting can mean contact between communities or a movement arising in a wider culture. Numbering indicates order, with no ranking of religions by age or maturity. For an archaeological site the final step describes what survives or what researchers can establish today. Each path is a selection of documented moments and can grow as sources are added.
+
 ## How different histories meet
 
 - [Second Temple Judaism](https://babel.tokens4humanity.com/religions/second-temple) provides a historical context for the [followers of Jesus](https://babel.tokens4humanity.com/religions/christianity). The chart also follows [rabbinic Judaism](https://babel.tokens4humanity.com/religions/rabbinic). Judaism has its own continuing history.
@@ -26,6 +34,8 @@ Where shown, communion with Rome identifies the present relationship of a church
 
 The four files collect [regional traditions and archaeological evidence](../data/lineages-world.json), [West Asia and Egypt](../data/lineages-west.json), [South, East and Southeast Asia](../data/lineages-asia.json) and [Christianity and related movements](../data/lineages-christian.json). File boundaries are editorial. Records can connect across files.
 
-Use a stable lowercase ID, a signed year for sorting, a display date, a name, and a concise earlier and later account in each interface language. A negative year indicates BCE. Give each record a source title and link, preferably including both primary evidence and independent historical scholarship. Identify whose interpretation is being described. Explain uncertainty beside the claim.
+Use a stable lowercase ID and a signed year for sorting. Translate the display date, name, short change (`stage`), and present-day outcome or evidence (`today`) into both interface languages. Keep the fuller historical context in `before` and `after` for readers opening the stage. A negative year indicates BCE. Give each record a source title and link, preferably including both primary evidence and independent historical scholarship. Identify whose interpretation is being described. Explain uncertainty beside the claim.
+
+Put intermediate developments in `milestones`. Each item needs a later `year`, translated `date`, `name` and `stage`, and its own `sources`. Keep these in strictly increasing order. When crossing into a child record, the timeline includes only parent milestones earlier than the child’s start. Review that context for all affected branches. A shared event that still matters after a fork needs its own citation on each relevant path.
 
 Use a null parent when the evidence does not justify a predecessor. Set `setting` for context rather than direct institutional descent. Add `links` for other documented connections. Keep search aliases separate from names. Run `python3 scripts/bundle.py`, `python3 scripts/catalog.py`, `node scripts/pages.mjs` and `node scripts/pages.mjs --check`. The build checks parent dates, cycles, duplicate IDs, missing translations and dangling links. Run `tests/religions.cjs` against a preview and inspect both interfaces.

@@ -32,6 +32,83 @@
       {
         "title": "UNESCO · Rigveda manuscripts in Pune",
         "url": "https://media.unesco.org/sites/default/files/webform/mow001/india_rigveda.pdf"
+      },
+      {
+        "title": "UNESCO · Tradition of Vedic chanting",
+        "url": "https://ich.unesco.org/en/RL/tradition-of-vedic-chanting-00062"
+      }
+    ],
+    "stage": {
+      "en": "Poets in South Asia composed Sanskrit hymns and passed them on orally.",
+      "pt": "Poetas do sul da Ásia compuseram hinos em sânscrito e os transmitiram oralmente."
+    },
+    "today": {
+      "en": "Students of Vedic chanting learn precise accents and recitation patterns to preserve each word’s sound.",
+      "pt": "Aprendizes do canto védico treinam a acentuação e a recitação para preservar a sonoridade de cada palavra."
+    },
+    "milestones": [
+      {
+        "year": -800,
+        "date": {
+          "en": "c. 1000–600 BCE",
+          "pt": "c. 1000–600 a.C."
+        },
+        "name": {
+          "en": "Early Upanishads",
+          "pt": "Primeiras Upanixades"
+        },
+        "stage": {
+          "en": "Vedic teachers explored questions about the self alongside discussions of ritual.",
+          "pt": "Mestres védicos exploraram questões sobre o eu ao lado das discussões sobre o ritual."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Hinduism timeline",
+            "url": "https://pluralism.org/hinduism"
+          }
+        ]
+      },
+      {
+        "year": 1464,
+        "date": {
+          "en": "1464",
+          "pt": "1464"
+        },
+        "name": {
+          "en": "Rig Veda manuscript",
+          "pt": "Manuscrito do Rig Veda"
+        },
+        "stage": {
+          "en": "The oldest dated copy in the collection of 30 manuscripts in Pune comes from this year.",
+          "pt": "A cópia datada mais antiga do acervo de 30 manuscritos em Pune é desse ano."
+        },
+        "sources": [
+          {
+            "title": "UNESCO · Rigveda manuscripts in Pune",
+            "url": "https://media.unesco.org/sites/default/files/webform/mow001/india_rigveda.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2008,
+        "date": {
+          "en": "2008",
+          "pt": "2008"
+        },
+        "name": {
+          "en": "Heritage recognition",
+          "pt": "Reconhecimento patrimonial"
+        },
+        "stage": {
+          "en": "UNESCO added Vedic chanting to its list of intangible cultural heritage.",
+          "pt": "A UNESCO incluiu o canto védico na lista do patrimônio cultural imaterial."
+        },
+        "sources": [
+          {
+            "title": "UNESCO · Tradition of Vedic chanting",
+            "url": "https://ich.unesco.org/en/RL/tradition-of-vedic-chanting-00062"
+          }
+        ]
       }
     ]
   },
@@ -68,6 +145,125 @@
       {
         "title": "Harvard Pluralism Project · Hinduism overview",
         "url": "https://pluralism.org/hinduism-0"
+      },
+      {
+        "title": "Harvard Pluralism Project · Home Altar",
+        "url": "https://pluralism.org/home-altar"
+      }
+    ],
+    "stage": {
+      "en": "The epics drew together ideas of duty, knowledge and devotion across regional traditions.",
+      "pt": "Os épicos reuniram ideias de dever, conhecimento e devoção de várias tradições regionais."
+    },
+    "today": {
+      "en": "Many Hindu families keep an altar at home for worship and reading sacred texts.",
+      "pt": "Muitas famílias hindus mantêm um altar em casa para o culto e a leitura de textos sagrados."
+    },
+    "milestones": [
+      {
+        "year": -200,
+        "date": {
+          "en": "3rd–1st c. BCE",
+          "pt": "Sécs. III–I a.C."
+        },
+        "name": {
+          "en": "Early temples",
+          "pt": "Templos antigos"
+        },
+        "stage": {
+          "en": "Texts and inscriptions document temples dedicated to Krishna and Vishnu.",
+          "pt": "Textos e inscrições registram templos dedicados a Krishna e Vishnu."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Hinduism timeline",
+            "url": "https://pluralism.org/hinduism"
+          }
+        ]
+      },
+      {
+        "year": -100,
+        "date": {
+          "en": "c. 200 BCE–100 CE",
+          "pt": "c. 200 a.C.–100 d.C."
+        },
+        "name": {
+          "en": "Bhagavad Gita",
+          "pt": "Bhagavad Gita"
+        },
+        "stage": {
+          "en": "In the Mahabharata, Krishna’s dialogue with Arjuna linked devotion to action and duty.",
+          "pt": "No Mahabharata, o diálogo de Krishna com Arjuna ligou a devoção à ação e ao dever."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Hinduism timeline",
+            "url": "https://pluralism.org/hinduism"
+          }
+        ]
+      },
+      {
+        "year": 200,
+        "date": {
+          "en": "2nd–6th c.",
+          "pt": "Sécs. II–VI"
+        },
+        "name": {
+          "en": "Southeast Asia",
+          "pt": "Sudeste Asiático"
+        },
+        "stage": {
+          "en": "Hindu communities grew in Java, Sumatra and Cambodia.",
+          "pt": "Comunidades hindus cresceram em Java, Sumatra e no Camboja."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Hinduism timeline",
+            "url": "https://pluralism.org/hinduism"
+          }
+        ]
+      },
+      {
+        "year": 700,
+        "date": {
+          "en": "6th–9th c.",
+          "pt": "Sécs. VI–IX"
+        },
+        "name": {
+          "en": "Tamil devotional poetry",
+          "pt": "Poesia devocional tâmil"
+        },
+        "stage": {
+          "en": "Tamil poets composed hymns to Shiva and Vishnu in their own language.",
+          "pt": "Poetas tâmeis compuseram hinos a Shiva e Vishnu na língua da região."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Hinduism timeline",
+            "url": "https://pluralism.org/hinduism"
+          }
+        ]
+      },
+      {
+        "year": 1893,
+        "date": {
+          "en": "1893",
+          "pt": "1893"
+        },
+        "name": {
+          "en": "Chicago parliament",
+          "pt": "Parlamento de Chicago"
+        },
+        "stage": {
+          "en": "Hindu teachers including Vivekananda addressed the World’s Parliament of Religions.",
+          "pt": "Mestres hindus, entre eles Vivekananda, discursaram no Parlamento Mundial das Religiões."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Hinduism timeline",
+            "url": "https://pluralism.org/hinduism"
+          }
+        ]
       }
     ]
   },
@@ -96,6 +292,62 @@
       {
         "title": "Harvard Pluralism Project · Hinduism timeline",
         "url": "https://pluralism.org/hinduism"
+      },
+      {
+        "title": "Harvard Pluralism Project · Vishnu",
+        "url": "https://pluralism.org/vishnu"
+      }
+    ],
+    "stage": {
+      "en": "Communities centered worship on Vishnu, especially through devotion to Krishna.",
+      "pt": "Comunidades centraram o culto em Vishnu, em especial por meio da devoção a Krishna."
+    },
+    "today": {
+      "en": "Many devotees worship Krishna as an avatar of Vishnu.",
+      "pt": "Muitos devotos veneram Krishna como um avatar de Vishnu."
+    },
+    "milestones": [
+      {
+        "year": 800,
+        "date": {
+          "en": "8th–9th c.",
+          "pt": "Sécs. VIII–IX"
+        },
+        "name": {
+          "en": "Alvar hymns",
+          "pt": "Hinos dos Alvars"
+        },
+        "stage": {
+          "en": "Tamil poets known as Alvars addressed songs to Vishnu that later formed a sacred collection.",
+          "pt": "Poetas tâmeis chamados Alvars cantaram a Vishnu em hinos depois reunidos numa coletânea sagrada."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Hinduism timeline",
+            "url": "https://pluralism.org/hinduism"
+          }
+        ]
+      },
+      {
+        "year": 1100,
+        "date": {
+          "en": "11th–12th c.",
+          "pt": "Sécs. XI–XII"
+        },
+        "name": {
+          "en": "Ramanuja",
+          "pt": "Ramanuja"
+        },
+        "stage": {
+          "en": "Ramanuja developed a reading of Vedanta in the Sri Vaishnava tradition at Srirangam.",
+          "pt": "Em Srirangam, Ramanuja desenvolveu uma leitura do Vedanta na tradição sri vaishnava."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Hinduism timeline",
+            "url": "https://pluralism.org/hinduism"
+          }
+        ]
       }
     ]
   },
@@ -124,6 +376,62 @@
       {
         "title": "Harvard Pluralism Project · Hinduism timeline",
         "url": "https://pluralism.org/hinduism"
+      },
+      {
+        "title": "Harvard Pluralism Project · The Great Night of Shiva",
+        "url": "https://pluralism.org/the-great-night-of-shiva"
+      }
+    ],
+    "stage": {
+      "en": "Distinct traditions of worship centered on Shiva took shape.",
+      "pt": "Ganharam forma tradições de culto centradas em Shiva."
+    },
+    "today": {
+      "en": "During Shivaratri, priests at New York’s Ganesha Temple bathe a symbol of Shiva in offerings such as milk.",
+      "pt": "No festival de Shivaratri, sacerdotes do templo de Ganesha em Nova York banham um símbolo de Shiva com oferendas como leite."
+    },
+    "milestones": [
+      {
+        "year": 650,
+        "date": {
+          "en": "6th–8th c.",
+          "pt": "Sécs. VI–VIII"
+        },
+        "name": {
+          "en": "Nayanar poets",
+          "pt": "Poetas Nayanars"
+        },
+        "stage": {
+          "en": "Tamil hymns to Shiva by the Nayanars later entered the Shaiva Siddhanta canon.",
+          "pt": "Os hinos dos Nayanars a Shiva, em tâmil, passaram a integrar o cânone da tradição Shaiva Siddhanta."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Hinduism timeline",
+            "url": "https://pluralism.org/hinduism"
+          }
+        ]
+      },
+      {
+        "year": 1080,
+        "date": {
+          "en": "Late 11th c.",
+          "pt": "Fim do séc. XI"
+        },
+        "name": {
+          "en": "Shiva in bronze",
+          "pt": "Shiva em bronze"
+        },
+        "stage": {
+          "en": "Chola metalworkers in southern India cast Shiva dancing within a ring of fire.",
+          "pt": "No sul da Índia, artesãos da dinastia Chola fundiram em bronze Shiva dançando num círculo de fogo."
+        },
+        "sources": [
+          {
+            "url": "https://www.metmuseum.org/art/collection/search/39328",
+            "title": "The Met · Shiva as Lord of Dance, 39328"
+          }
+        ]
       }
     ]
   },
@@ -156,6 +464,62 @@
       {
         "title": "Harvard Pluralism Project · Shakta",
         "url": "https://pluralism.org/shakta"
+      },
+      {
+        "title": "UNESCO · Durga Puja in Kolkata",
+        "url": "https://ich.unesco.org/en/RL/durga-puja-in-kolkata-00703?RL=00703"
+      }
+    ],
+    "stage": {
+      "en": "Devotees placed the Goddess, Shakti, at the center of worship.",
+      "pt": "Devotos colocaram a Deusa, Shakti, no centro do culto."
+    },
+    "today": {
+      "en": "At Durga Puja in Kolkata, painters add eyes to clay images of the goddess Durga.",
+      "pt": "No festival Durga Puja em Calcutá, artistas pintam os olhos das imagens de argila da deusa Durga."
+    },
+    "milestones": [
+      {
+        "year": 550,
+        "date": {
+          "en": "5th–7th c.",
+          "pt": "Sécs. V–VII"
+        },
+        "name": {
+          "en": "Devi Mahatmya",
+          "pt": "Devi Mahatmya"
+        },
+        "stage": {
+          "en": "A section of the Markandeya Purana celebrated the power of the Goddess.",
+          "pt": "Uma seção do Markandeya Purana exaltou o poder da Deusa."
+        },
+        "sources": [
+          {
+            "url": "https://artistproject.metmuseum.org/toah/ht/06/ssn.html",
+            "title": "The Met · South Asia, North, 500–1000"
+          }
+        ]
+      },
+      {
+        "year": 2021,
+        "date": {
+          "en": "2021",
+          "pt": "2021"
+        },
+        "name": {
+          "en": "Durga Puja in Kolkata",
+          "pt": "Durga Puja em Calcutá"
+        },
+        "stage": {
+          "en": "UNESCO recognized Kolkata’s festival as intangible cultural heritage.",
+          "pt": "A UNESCO reconheceu o festival de Calcutá como patrimônio cultural imaterial."
+        },
+        "sources": [
+          {
+            "title": "UNESCO · Durga Puja in Kolkata",
+            "url": "https://ich.unesco.org/en/RL/durga-puja-in-kolkata-00703?RL=00703"
+          }
+        ]
       }
     ]
   },
@@ -184,6 +548,45 @@
       {
         "title": "Harvard Pluralism Project · Hinduism timeline",
         "url": "https://pluralism.org/hinduism"
+      },
+      {
+        "title": "ISKCON · What is ISKCON?",
+        "url": "https://iskcon.org/what-is-iskcon/"
+      },
+      {
+        "title": "ISKCON · Hare Krishna meditation",
+        "url": "https://iskcon.org/meditation/"
+      }
+    ],
+    "stage": {
+      "en": "In Bengal, Chaitanya helped spread the public singing of Krishna’s praises.",
+      "pt": "Em Bengala, Chaitanya ajudou a difundir o canto público de louvor a Krishna."
+    },
+    "today": {
+      "en": "At Gaudiya gatherings such as ISKCON’s kirtan, participants sing divine names together.",
+      "pt": "Em encontros da tradição gaudiya, como o kirtan da ISKCON, os participantes cantam juntos nomes divinos."
+    },
+    "milestones": [
+      {
+        "year": 1966,
+        "date": {
+          "en": "1966",
+          "pt": "1966"
+        },
+        "name": {
+          "en": "New York",
+          "pt": "Nova York"
+        },
+        "stage": {
+          "en": "Prabhupada founded ISKCON in New York to share Gaudiya teachings.",
+          "pt": "Prabhupada fundou a ISKCON em Nova York para divulgar os ensinamentos da tradição gaudiya."
+        },
+        "sources": [
+          {
+            "url": "https://iskcon.org/history/",
+            "title": "ISKCON · History"
+          }
+        ]
       }
     ]
   },
@@ -216,6 +619,41 @@
       {
         "title": "Harvard Pluralism Project · Hinduism timeline",
         "url": "https://pluralism.org/hinduism"
+      },
+      {
+        "title": "ISKCON · Hare Krishna meditation",
+        "url": "https://iskcon.org/meditation/"
+      }
+    ],
+    "stage": {
+      "en": "A. C. Bhaktivedanta Swami Prabhupada founded ISKCON in New York.",
+      "pt": "A. C. Bhaktivedanta Swami Prabhupada fundou a ISKCON em Nova York."
+    },
+    "today": {
+      "en": "ISKCON teaches a meditation called japa in which a person repeats a mantra while counting on beads.",
+      "pt": "A ISKCON ensina uma meditação chamada japa, em que a pessoa repete um mantra e acompanha as repetições num cordão de contas."
+    },
+    "milestones": [
+      {
+        "year": 1969,
+        "date": {
+          "en": "1969–1973",
+          "pt": "1969–1973"
+        },
+        "name": {
+          "en": "New temples",
+          "pt": "Novos templos"
+        },
+        "stage": {
+          "en": "ISKCON opened temples in several regions including Europe, Africa and South America.",
+          "pt": "A ISKCON abriu templos em várias regiões, entre elas Europa, África e América do Sul."
+        },
+        "sources": [
+          {
+            "url": "https://iskcon.org/history/",
+            "title": "ISKCON · History"
+          }
+        ]
       }
     ]
   },
@@ -252,6 +690,83 @@
       {
         "title": "Stanford Encyclopedia of Philosophy · Jaina Philosophy",
         "url": "https://plato.stanford.edu/entries/jaina-philosophy/"
+      },
+      {
+        "title": "Harvard Pluralism Project · Ahimsa in Daily Life",
+        "url": "https://pluralism.org/ahimsa-in-daily-life"
+      }
+    ],
+    "stage": {
+      "en": "Jain tradition places Mahavira, the last of this cycle’s 24 teachers, in this period.",
+      "pt": "A tradição jainista situa nesse período Mahavira, o último dos 24 mestres deste ciclo."
+    },
+    "today": {
+      "en": "Jains practice nonviolence in daily life through choices such as eating a vegetarian diet.",
+      "pt": "Os jainistas praticam a não violência no dia a dia por meio de escolhas como a alimentação vegetariana."
+    },
+    "milestones": [
+      {
+        "year": -350,
+        "date": {
+          "en": "From 4th c. BCE",
+          "pt": "Desde o séc. IV a.C."
+        },
+        "name": {
+          "en": "Monastic traditions",
+          "pt": "Tradições monásticas"
+        },
+        "stage": {
+          "en": "Digambara and Shvetambara communities began to differ over what renunciation required.",
+          "pt": "Comunidades digambaras e shvetambaras começaram a divergir sobre as exigências da renúncia."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Jain Renouncers",
+            "url": "https://pluralism.org/jain-renouncers-sky-clad-and-white-clad"
+          }
+        ]
+      },
+      {
+        "year": 450,
+        "date": {
+          "en": "5th c. CE",
+          "pt": "Séc. V d.C."
+        },
+        "name": {
+          "en": "Council of Valabhi",
+          "pt": "Concílio de Valabhi"
+        },
+        "stage": {
+          "en": "Shvetambara teachers committed their canon to writing at Valabhi in Gujarat.",
+          "pt": "Mestres shvetambaras registraram seu cânone por escrito em Valabhi, em Gujarat."
+        },
+        "sources": [
+          {
+            "title": "Jainpedia · Śvetāmbara canon",
+            "url": "https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/"
+          }
+        ]
+      },
+      {
+        "year": 1981,
+        "date": {
+          "en": "1981",
+          "pt": "1981"
+        },
+        "name": {
+          "en": "North American federation",
+          "pt": "Federação norte-americana"
+        },
+        "stage": {
+          "en": "A federation brought Jain associations together across the United States and Canada.",
+          "pt": "Uma federação reuniu associações jainistas dos Estados Unidos e do Canadá."
+        },
+        "sources": [
+          {
+            "url": "https://www.jaina.org/",
+            "title": "JAINA · Federation of Jain Associations in North America"
+          }
+        ]
       }
     ]
   },
@@ -280,6 +795,37 @@
       {
         "title": "Harvard Pluralism Project · Jain Renouncers",
         "url": "https://pluralism.org/jain-renouncers-sky-clad-and-white-clad"
+      }
+    ],
+    "stage": {
+      "en": "Different interpretations of renunciation gradually distinguished two monastic traditions.",
+      "pt": "Leituras distintas da renúncia diferenciaram aos poucos duas tradições monásticas."
+    },
+    "today": {
+      "en": "Strict Digambara monks renounce clothing, while Shvetambara monks wear white.",
+      "pt": "Monges digambaras de observância estrita renunciam às roupas, enquanto os shvetambaras vestem branco."
+    },
+    "milestones": [
+      {
+        "year": 450,
+        "date": {
+          "en": "5th c. CE",
+          "pt": "Séc. V d.C."
+        },
+        "name": {
+          "en": "Shvetambara scriptures",
+          "pt": "Escrituras shvetambaras"
+        },
+        "stage": {
+          "en": "The council at Valabhi recorded the scriptures of the Shvetambara community.",
+          "pt": "O concílio de Valabhi registrou as escrituras da comunidade shvetambara."
+        },
+        "sources": [
+          {
+            "title": "Jainpedia · Śvetāmbara canon",
+            "url": "https://jainpedia.org/article/themes/principles/sacred-writings/svetambara-canon/"
+          }
+        ]
       }
     ]
   },
@@ -322,6 +868,116 @@
       {
         "title": "Harvard Pluralism Project · Guru Gobind Singh",
         "url": "https://pluralism.org/guru-gobind-singh"
+      },
+      {
+        "title": "Harvard Pluralism Project · The Guru Granth Sahib",
+        "url": "https://pluralism.org/the-guru-granth-sahib"
+      },
+      {
+        "title": "Harvard Pluralism Project · The Sikh Scripture",
+        "url": "https://pluralism.org/the-sikh-scripture"
+      }
+    ],
+    "stage": {
+      "en": "Guru Nanak preached through hymns and gathered disciples in Punjab.",
+      "pt": "Guru Nanak pregou por meio de hinos e reuniu discípulos no Punjab."
+    },
+    "today": {
+      "en": "Sikhs honor the Guru Granth Sahib as their Guru and read its hymns in the gurdwara, their place of worship.",
+      "pt": "Os siques reverenciam o Guru Granth Sahib como seu guru e leem seus hinos no gurdwara, o local de culto."
+    },
+    "milestones": [
+      {
+        "year": 1604,
+        "date": {
+          "en": "1604",
+          "pt": "1604"
+        },
+        "name": {
+          "en": "Adi Granth",
+          "pt": "Adi Granth"
+        },
+        "stage": {
+          "en": "Guru Arjan installed the new collection of hymns in the temple at Amritsar.",
+          "pt": "Guru Arjan instalou a nova coletânea de hinos no templo de Amritsar."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · The Sikh Scripture",
+            "url": "https://pluralism.org/the-sikh-scripture"
+          }
+        ]
+      },
+      {
+        "year": 1699,
+        "date": {
+          "en": "1699",
+          "pt": "1699"
+        },
+        "name": {
+          "en": "Khalsa",
+          "pt": "Khalsa"
+        },
+        "stage": {
+          "en": "Guru Gobind Singh established a community of initiated Sikhs.",
+          "pt": "Guru Gobind Singh instituiu uma comunidade de siques iniciados."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Guru Gobind Singh",
+            "url": "https://pluralism.org/guru-gobind-singh"
+          },
+          {
+            "title": "Harvard Pluralism Project · The Five K’s",
+            "url": "https://pluralism.org/sites/g/files/omnuum10836/files/pluralism/files/the_five_ks.pdf"
+          }
+        ]
+      },
+      {
+        "year": 1708,
+        "date": {
+          "en": "1708",
+          "pt": "1708"
+        },
+        "name": {
+          "en": "Succession",
+          "pt": "Sucessão"
+        },
+        "stage": {
+          "en": "Guru Gobind Singh ended the succession of human Gurus, entrusting authority to scripture and community.",
+          "pt": "Guru Gobind Singh encerrou a sucessão de gurus humanos e confiou a autoridade à escritura e à comunidade."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · The Sikh Scripture",
+            "url": "https://pluralism.org/the-sikh-scripture"
+          },
+          {
+            "title": "Harvard Pluralism Project · Guru Gobind Singh",
+            "url": "https://pluralism.org/guru-gobind-singh"
+          }
+        ]
+      },
+      {
+        "year": 1945,
+        "date": {
+          "en": "1945",
+          "pt": "1945"
+        },
+        "name": {
+          "en": "Code of conduct",
+          "pt": "Código de conduta"
+        },
+        "stage": {
+          "en": "The Sikh body known as the SGPC approved revisions to the Sikh code of conduct.",
+          "pt": "A instituição sique conhecida como SGPC aprovou alterações no código de conduta da comunidade."
+        },
+        "sources": [
+          {
+            "url": "https://sgpc.net/storage/2025/06/Sikh-Rehat-Maryada-English-n.pdf",
+            "title": "SGPC · Sikh Rehat Maryada"
+          }
+        ]
       }
     ]
   },
@@ -355,6 +1011,62 @@
         "title": "Harvard Pluralism Project · The Five K’s",
         "url": "https://pluralism.org/sites/g/files/omnuum10836/files/pluralism/files/the_five_ks.pdf"
       }
+    ],
+    "stage": {
+      "en": "Guru Gobind Singh inaugurated a community of initiated Sikhs within the Sikh tradition.",
+      "pt": "Guru Gobind Singh inaugurou uma comunidade de iniciados dentro da tradição sique."
+    },
+    "today": {
+      "en": "The Five Ks worn by Khalsa Sikhs include a steel bracelet, a wooden comb and uncut hair.",
+      "pt": "Entre os cinco símbolos da Khalsa estão um bracelete de aço, um pente de madeira e o cabelo sem cortar."
+    },
+    "milestones": [
+      {
+        "year": 1708,
+        "date": {
+          "en": "1708",
+          "pt": "1708"
+        },
+        "name": {
+          "en": "Succession",
+          "pt": "Sucessão"
+        },
+        "stage": {
+          "en": "The tenth Guru entrusted religious authority to Sikh scripture and the community.",
+          "pt": "O décimo guru confiou a autoridade religiosa à escritura sique e à comunidade."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · The Sikh Scripture",
+            "url": "https://pluralism.org/the-sikh-scripture"
+          },
+          {
+            "title": "Harvard Pluralism Project · Guru Gobind Singh",
+            "url": "https://pluralism.org/guru-gobind-singh"
+          }
+        ]
+      },
+      {
+        "year": 1945,
+        "date": {
+          "en": "1945",
+          "pt": "1945"
+        },
+        "name": {
+          "en": "Code of conduct",
+          "pt": "Código de conduta"
+        },
+        "stage": {
+          "en": "The Sikh body known as the SGPC approved revisions to the Sikh code of conduct.",
+          "pt": "A instituição sique conhecida como SGPC aprovou alterações no código de conduta da comunidade."
+        },
+        "sources": [
+          {
+            "url": "https://sgpc.net/storage/2025/06/Sikh-Rehat-Maryada-English-n.pdf",
+            "title": "SGPC · Sikh Rehat Maryada"
+          }
+        ]
+      }
     ]
   },
   {
@@ -386,6 +1098,108 @@
       {
         "title": "Stanford Encyclopedia of Philosophy · Buddha",
         "url": "https://plato.stanford.edu/entries/buddha/"
+      },
+      {
+        "title": "United Nations · Vesak Day",
+        "url": "https://www.un.org/en/observances/vesak-day"
+      }
+    ],
+    "stage": {
+      "en": "Gautama taught a path out of suffering and drew both monastic and lay followers in India.",
+      "pt": "Gautama ensinou um caminho para superar o sofrimento e reuniu monges, monjas e leigos na Índia."
+    },
+    "today": {
+      "en": "On Vesak, Buddhists commemorate the Buddha’s birth, awakening and death.",
+      "pt": "No Vesak, budistas celebram o nascimento, o despertar e a morte de Buda."
+    },
+    "milestones": [
+      {
+        "year": -400,
+        "date": {
+          "en": "After the Buddha’s death",
+          "pt": "Após a morte de Buda"
+        },
+        "name": {
+          "en": "First council",
+          "pt": "Primeiro concílio"
+        },
+        "stage": {
+          "en": "An undated tradition describes disciples gathering to recite teachings and monastic rules.",
+          "pt": "Segundo a tradição, discípulos se reuniram para recitar ensinamentos e regras monásticas em data incerta."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Buddhism timeline",
+            "url": "https://pluralism.org/buddhism"
+          }
+        ]
+      },
+      {
+        "year": -260,
+        "date": {
+          "en": "3rd c. BCE",
+          "pt": "Séc. III a.C."
+        },
+        "name": {
+          "en": "Ashoka’s patronage",
+          "pt": "Apoio de Ashoka"
+        },
+        "stage": {
+          "en": "Emperor Ashoka adopted Buddhism and supported its spread across South Asia.",
+          "pt": "O imperador Ashoka adotou o budismo e apoiou sua difusão no sul da Ásia."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Buddhism timeline",
+            "url": "https://pluralism.org/buddhism"
+          },
+          {
+            "title": "Harvard Pluralism Project · The Expansion of Buddhism",
+            "url": "https://pluralism.org/the-expansion-of-buddhism"
+          }
+        ]
+      },
+      {
+        "year": 1893,
+        "date": {
+          "en": "1893",
+          "pt": "1893"
+        },
+        "name": {
+          "en": "Chicago parliament",
+          "pt": "Parlamento de Chicago"
+        },
+        "stage": {
+          "en": "Buddhist teachers from Sri Lanka and Japan addressed the World’s Parliament of Religions.",
+          "pt": "Mestres budistas do Sri Lanka e do Japão discursaram no Parlamento Mundial das Religiões."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Buddhism timeline",
+            "url": "https://pluralism.org/buddhism"
+          }
+        ]
+      },
+      {
+        "year": 1999,
+        "date": {
+          "en": "1999",
+          "pt": "1999"
+        },
+        "name": {
+          "en": "Vesak",
+          "pt": "Vesak"
+        },
+        "stage": {
+          "en": "The UN General Assembly recognized Vesak as an international observance.",
+          "pt": "A Assembleia Geral da ONU reconheceu o Vesak como celebração internacional."
+        },
+        "sources": [
+          {
+            "title": "United Nations · Vesak Day",
+            "url": "https://www.un.org/en/observances/vesak-day"
+          }
+        ]
       }
     ]
   },
@@ -418,6 +1232,83 @@
       {
         "title": "Harvard Pluralism Project · The Expansion of Buddhism",
         "url": "https://pluralism.org/the-expansion-of-buddhism"
+      },
+      {
+        "title": "Pali Text Society · About the society",
+        "url": "https://palitextsociety.org/about-the-pali-text-society/"
+      }
+    ],
+    "stage": {
+      "en": "Tradition dates the arrival of Buddhist missions in Sri Lanka to Ashoka’s reign.",
+      "pt": "A tradição situa a chegada de missões budistas ao Sri Lanka no reinado de Ashoka."
+    },
+    "today": {
+      "en": "The Pali Text Society publishes editions and English translations of texts central to Theravada Buddhism.",
+      "pt": "A Pali Text Society publica edições e traduções para o inglês de textos centrais do budismo theravada."
+    },
+    "milestones": [
+      {
+        "year": -29,
+        "date": {
+          "en": "1st c. BCE",
+          "pt": "Séc. I a.C."
+        },
+        "name": {
+          "en": "From memory to palm leaves",
+          "pt": "Da memória às folhas de palmeira"
+        },
+        "stage": {
+          "en": "Theravada tradition recalls Sri Lankan monks writing down the canon on palm leaves.",
+          "pt": "A tradição theravada relata que monges no Sri Lanka registraram o cânone em folhas de palmeira."
+        },
+        "sources": [
+          {
+            "url": "https://www.tipitaka.org/chattha",
+            "title": "Vipassana Research Institute · Theravada account of the councils"
+          }
+        ]
+      },
+      {
+        "year": 430,
+        "date": {
+          "en": "5th c.",
+          "pt": "Séc. V"
+        },
+        "name": {
+          "en": "Buddhaghosa",
+          "pt": "Buddhaghosa"
+        },
+        "stage": {
+          "en": "Buddhaghosa reworked Sri Lankan commentaries in Pali and wrote a guide to Buddhist practice.",
+          "pt": "Buddhaghosa reelaborou em páli comentários do Sri Lanka e escreveu um guia de prática budista."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Buddhism timeline",
+            "url": "https://pluralism.org/buddhism"
+          }
+        ]
+      },
+      {
+        "year": 1881,
+        "date": {
+          "en": "1881",
+          "pt": "1881"
+        },
+        "name": {
+          "en": "Pali Text Society",
+          "pt": "Pali Text Society"
+        },
+        "stage": {
+          "en": "T. W. Rhys Davids founded a society to support research on Pali texts.",
+          "pt": "T. W. Rhys Davids fundou uma sociedade dedicada à pesquisa de textos em páli."
+        },
+        "sources": [
+          {
+            "title": "Pali Text Society · About the society",
+            "url": "https://palitextsociety.org/about-the-pali-text-society/"
+          }
+        ]
       }
     ]
   },
@@ -450,6 +1341,62 @@
       {
         "title": "Harvard Pluralism Project · The Expansion of Buddhism",
         "url": "https://pluralism.org/the-expansion-of-buddhism"
+      },
+      {
+        "title": "Harvard Pluralism Project · Kathina",
+        "url": "https://pluralism.org/kathina"
+      }
+    ],
+    "stage": {
+      "en": "Royal support helped Theravada communities expand in what is now Myanmar.",
+      "pt": "O apoio real ajudou as comunidades theravada a crescer no território do atual Mianmar."
+    },
+    "today": {
+      "en": "At Kathina, laypeople offer new robes to members of the monastic community.",
+      "pt": "Na festa de Kathina, leigos oferecem novas vestes a integrantes da comunidade monástica."
+    },
+    "milestones": [
+      {
+        "year": 1279,
+        "date": {
+          "en": "Late 13th c.",
+          "pt": "Fim do séc. XIII"
+        },
+        "name": {
+          "en": "Sukhothai",
+          "pt": "Sukhothai"
+        },
+        "stage": {
+          "en": "A monk traveled to Sri Lanka to obtain Theravada texts for Sukhothai in present-day Thailand.",
+          "pt": "Um monge viajou ao Sri Lanka em busca de textos theravada para Sukhothai, na atual Tailândia."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Buddhism timeline",
+            "url": "https://pluralism.org/buddhism"
+          }
+        ]
+      },
+      {
+        "year": 1954,
+        "date": {
+          "en": "1954–1956",
+          "pt": "1954–1956"
+        },
+        "name": {
+          "en": "Council in Yangon",
+          "pt": "Concílio em Yangon"
+        },
+        "stage": {
+          "en": "Monks compared editions of the Pali canon and recited the texts at the council in Yangon.",
+          "pt": "Monges compararam edições do cânone páli e recitaram os textos no concílio em Yangon."
+        },
+        "sources": [
+          {
+            "title": "Vipassana Research Institute · The Six Dhamma Councils",
+            "url": "https://www.tipitaka.org/chattha.html"
+          }
+        ]
       }
     ]
   },
@@ -483,6 +1430,37 @@
         "title": "Forest Sangha · Wat Pah Pong branch monasteries",
         "url": "https://www.forestsangha.org/"
       }
+    ],
+    "stage": {
+      "en": "Ajahn Chah settled in a Thai forest where disciples gathered to practice with him.",
+      "pt": "Ajahn Chah se estabeleceu numa floresta tailandesa onde discípulos se reuniram para praticar com ele."
+    },
+    "today": {
+      "en": "An international network of monasteries now follows the Wat Pah Pong tradition.",
+      "pt": "Uma rede internacional de mosteiros segue hoje a tradição de Wat Pah Pong."
+    },
+    "milestones": [
+      {
+        "year": 1975,
+        "date": {
+          "en": "1975",
+          "pt": "1975"
+        },
+        "name": {
+          "en": "Wat Pah Nanachat",
+          "pt": "Wat Pah Nanachat"
+        },
+        "stage": {
+          "en": "Ajahn Chah’s students founded a monastery in Thailand for English-speaking monks.",
+          "pt": "Discípulos de Ajahn Chah fundaram na Tailândia um mosteiro para monges de língua inglesa."
+        },
+        "sources": [
+          {
+            "title": "Forest Sangha · Ajahn Chah",
+            "url": "https://www.forestsangha.org/ajahn-chah-biography"
+          }
+        ]
+      }
     ]
   },
   {
@@ -514,6 +1492,66 @@
       {
         "title": "Harvard Pluralism Project · Buddhism timeline",
         "url": "https://pluralism.org/buddhism"
+      },
+      {
+        "title": "Harvard Pluralism Project · Bodhisattva",
+        "url": "https://pluralism.org/bodhisattva"
+      }
+    ],
+    "stage": {
+      "en": "Mahayana texts urged practitioners to seek awakening for the benefit of all beings.",
+      "pt": "Textos mahayana incentivaram a busca do despertar em benefício de todos os seres."
+    },
+    "today": {
+      "en": "The bodhisattva vow still commits practitioners to helping all beings reach awakening.",
+      "pt": "O voto do bodisatva ainda compromete os praticantes a ajudar todos os seres a alcançar o despertar."
+    },
+    "milestones": [
+      {
+        "year": 406,
+        "date": {
+          "en": "406",
+          "pt": "406"
+        },
+        "name": {
+          "en": "Lotus Sutra",
+          "pt": "Sutra do Lótus"
+        },
+        "stage": {
+          "en": "Kumarajiva translated the Lotus Sutra from Sanskrit into Chinese.",
+          "pt": "Kumarajiva traduziu o Sutra do Lótus do sânscrito para o chinês."
+        },
+        "sources": [
+          {
+            "title": "Columbia University Press · The Essential Lotus",
+            "url": "https://cup.columbia.edu/book/the-essential-lotus/9780231125079/"
+          },
+          {
+            "title": "Stanford Encyclopedia of Philosophy · Chan Buddhism",
+            "url": "https://plato.stanford.edu/entries/buddhism-chan/"
+          }
+        ]
+      },
+      {
+        "year": 1253,
+        "date": {
+          "en": "1253",
+          "pt": "1253"
+        },
+        "name": {
+          "en": "Lotus devotion in Japan",
+          "pt": "Devoção no Japão"
+        },
+        "stage": {
+          "en": "In Japan, Nichiren made reciting the title of the Lotus Sutra central to practice.",
+          "pt": "No Japão, Nichiren deu à recitação do título do Sutra do Lótus um papel central na prática."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Buddhism timeline",
+            "url": "https://pluralism.org/buddhism"
+          }
+        ]
       }
     ]
   },
@@ -550,6 +1588,87 @@
       {
         "title": "Harvard Pluralism Project · Vajrayana Buddhism",
         "url": "https://pluralism.org/vajrayana-buddhism"
+      },
+      {
+        "title": "84000 · Translating the Words of the Buddha",
+        "url": "https://www.84000.co/news/a-one-hundred-year-vision-clearly-within-reach"
+      },
+      {
+        "title": "84000 · The Kangyur and Tengyur",
+        "url": "https://scholar.84000.co/article/facts-and-figures-about-the-kangyur-and-tengyur"
+      }
+    ],
+    "stage": {
+      "en": "Tantric Buddhist teachings traveled from India to Tibet and met local traditions.",
+      "pt": "Ensinamentos budistas tântricos chegaram da Índia ao Tibete e interagiram com tradições locais."
+    },
+    "today": {
+      "en": "The 84000 project publishes English translations of the Tibetan Buddhist canon online.",
+      "pt": "O projeto 84000 publica na internet traduções do cânone budista tibetano para o inglês."
+    },
+    "milestones": [
+      {
+        "year": 770,
+        "date": {
+          "en": "8th c.",
+          "pt": "Séc. VIII"
+        },
+        "name": {
+          "en": "Tibetan monastic life",
+          "pt": "Vida monástica tibetana"
+        },
+        "stage": {
+          "en": "The first Buddhist monastery in Tibet opened and monks began receiving ordination there.",
+          "pt": "O primeiro mosteiro budista do Tibete começou a funcionar e monges passaram a receber a ordenação ali."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Buddhism timeline",
+            "url": "https://pluralism.org/buddhism"
+          }
+        ]
+      },
+      {
+        "year": 1410,
+        "date": {
+          "en": "Early 15th c.",
+          "pt": "Início do séc. XV"
+        },
+        "name": {
+          "en": "Woodblock printing",
+          "pt": "Impressão em xilogravura"
+        },
+        "stage": {
+          "en": "Printing from wooden blocks helped standardize Tibetan collections, but regional versions persisted.",
+          "pt": "A impressão com blocos de madeira ajudou a uniformizar coletâneas tibetanas, ainda com versões regionais."
+        },
+        "sources": [
+          {
+            "title": "84000 · The Kangyur and Tengyur",
+            "url": "https://scholar.84000.co/article/facts-and-figures-about-the-kangyur-and-tengyur"
+          }
+        ]
+      },
+      {
+        "year": 2010,
+        "date": {
+          "en": "2010",
+          "pt": "2010"
+        },
+        "name": {
+          "en": "84000",
+          "pt": "84000"
+        },
+        "stage": {
+          "en": "The 84000 initiative launched a long-term project to translate the Tibetan canon into English.",
+          "pt": "A iniciativa 84000 lançou um projeto de longo prazo para traduzir o cânone tibetano para o inglês."
+        },
+        "sources": [
+          {
+            "title": "84000 · Translating the Words of the Buddha",
+            "url": "https://www.84000.co/news/a-one-hundred-year-vision-clearly-within-reach"
+          }
+        ]
       }
     ]
   },
@@ -600,9 +1719,69 @@
       {
         "title": "Stanford Encyclopedia of Philosophy · Chan Buddhism",
         "url": "https://plato.stanford.edu/entries/buddhism-chan/"
+      },
+      {
+        "title": "CBETA · About us",
+        "url": "https://cbeta.org/en/about"
       }
     ],
-    "setting": true
+    "setting": true,
+    "stage": {
+      "en": "A Han account records a prince providing a meal for Buddhist monks and laypeople in China.",
+      "pt": "Um relato da dinastia Han registra que um príncipe ofereceu uma refeição a monges e leigos budistas na China."
+    },
+    "today": {
+      "en": "Readers can consult the Chinese Buddhist canon in the CBETA digital archive.",
+      "pt": "Leitores podem consultar o cânone budista chinês no acervo digital da CBETA."
+    },
+    "milestones": [
+      {
+        "year": 406,
+        "date": {
+          "en": "406",
+          "pt": "406"
+        },
+        "name": {
+          "en": "Translation at Chang’an",
+          "pt": "Tradução em Chang’an"
+        },
+        "stage": {
+          "en": "Kumarajiva and his team translated the Lotus Sutra into Chinese.",
+          "pt": "Kumarajiva e sua equipe produziram uma versão chinesa do Sutra do Lótus."
+        },
+        "sources": [
+          {
+            "title": "Columbia University Press · The Essential Lotus",
+            "url": "https://cup.columbia.edu/book/the-essential-lotus/9780231125079/"
+          },
+          {
+            "title": "Stanford Encyclopedia of Philosophy · Chan Buddhism",
+            "url": "https://plato.stanford.edu/entries/buddhism-chan/"
+          }
+        ]
+      },
+      {
+        "year": 1998,
+        "date": {
+          "en": "1998",
+          "pt": "1998"
+        },
+        "name": {
+          "en": "Digital canon",
+          "pt": "Cânone digital"
+        },
+        "stage": {
+          "en": "The CBETA association brought Buddhist groups together to digitize texts.",
+          "pt": "A associação CBETA reuniu grupos budistas para digitalizar textos."
+        },
+        "sources": [
+          {
+            "title": "CBETA · About us",
+            "url": "https://cbeta.org/en/about"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "korean-buddhism",
@@ -629,9 +1808,86 @@
       {
         "title": "Harvard Pluralism Project · Buddhism timeline",
         "url": "https://pluralism.org/buddhism"
+      },
+      {
+        "title": "UNESCO · Haeinsa Temple and the Tripitaka Koreana",
+        "url": "https://whc.unesco.org/en/list/737"
       }
     ],
-    "setting": true
+    "setting": true,
+    "stage": {
+      "en": "A monk carried Buddhist texts and images from China to the court of Goguryeo.",
+      "pt": "Um monge levou textos e imagens budistas da China à corte de Goguryeo."
+    },
+    "today": {
+      "en": "Haeinsa Temple preserves about 80,000 engraved wooden blocks of the Korean Buddhist canon.",
+      "pt": "O templo de Haeinsa guarda cerca de 80 mil blocos de madeira gravados com o cânone budista coreano."
+    },
+    "milestones": [
+      {
+        "year": 668,
+        "date": {
+          "en": "668",
+          "pt": "668"
+        },
+        "name": {
+          "en": "Unified Silla",
+          "pt": "Silla unificada"
+        },
+        "stage": {
+          "en": "Buddhism flourished after Silla united much of the Korean peninsula.",
+          "pt": "O budismo floresceu depois que Silla unificou grande parte da península coreana."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Buddhism timeline",
+            "url": "https://pluralism.org/buddhism"
+          }
+        ]
+      },
+      {
+        "year": 1237,
+        "date": {
+          "en": "13th c.",
+          "pt": "Séc. XIII"
+        },
+        "name": {
+          "en": "Tripitaka Koreana",
+          "pt": "Tripitaka Koreana"
+        },
+        "stage": {
+          "en": "Korean artisans carved a Buddhist canon into wooden printing blocks during the Mongol invasions.",
+          "pt": "Durante as invasões mongóis, artesãos coreanos gravaram um cânone budista em blocos de impressão."
+        },
+        "sources": [
+          {
+            "title": "UNESCO · Haeinsa Temple and the Tripitaka Koreana",
+            "url": "https://whc.unesco.org/en/list/737"
+          }
+        ]
+      },
+      {
+        "year": 1450,
+        "date": {
+          "en": "15th c.",
+          "pt": "Séc. XV"
+        },
+        "name": {
+          "en": "Haeinsa",
+          "pt": "Haeinsa"
+        },
+        "stage": {
+          "en": "Builders constructed special halls at Haeinsa to protect the woodblocks.",
+          "pt": "Construtores ergueram em Haeinsa pavilhões próprios para preservar os blocos de madeira."
+        },
+        "sources": [
+          {
+            "title": "UNESCO · Haeinsa Temple and the Tripitaka Koreana",
+            "url": "https://whc.unesco.org/en/list/737"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "japanese-buddhism",
@@ -662,9 +1918,65 @@
       {
         "title": "Harvard Pluralism Project · The Expansion of Buddhism",
         "url": "https://pluralism.org/the-expansion-of-buddhism"
+      },
+      {
+        "title": "Tōdai-ji · History",
+        "url": "https://www.todaiji.or.jp/en/history/"
       }
     ],
-    "setting": true
+    "setting": true,
+    "stage": {
+      "en": "An embassy from Baekje offered Buddhist scriptures and an image of the Buddha to the Japanese court.",
+      "pt": "Uma missão de Baekje ofereceu à corte japonesa escrituras e uma imagem de Buda."
+    },
+    "today": {
+      "en": "At Tōdai-ji in Nara, the Great Buddha remains a focus of worship.",
+      "pt": "No templo Tōdai-ji em Nara, o Grande Buda continua a receber a devoção dos fiéis."
+    },
+    "milestones": [
+      {
+        "year": 752,
+        "date": {
+          "en": "752",
+          "pt": "752"
+        },
+        "name": {
+          "en": "Nara’s Great Buddha",
+          "pt": "Grande Buda de Nara"
+        },
+        "stage": {
+          "en": "A ceremony at Tōdai-ji marked the dedication of the colossal statue of the Buddha Vairocana.",
+          "pt": "Uma cerimônia em Tōdai-ji marcou a consagração da estátua monumental do Buda Vairocana."
+        },
+        "sources": [
+          {
+            "title": "Tōdai-ji · History",
+            "url": "https://www.todaiji.or.jp/en/history/"
+          }
+        ]
+      },
+      {
+        "year": 1868,
+        "date": {
+          "en": "1868",
+          "pt": "1868"
+        },
+        "name": {
+          "en": "Meiji policy",
+          "pt": "Política Meiji"
+        },
+        "stage": {
+          "en": "The government ordered Buddhist temples and Shinto shrines to separate their practices.",
+          "pt": "O governo ordenou a separação das práticas de templos budistas e santuários xintoístas."
+        },
+        "sources": [
+          {
+            "title": "Kokugakuin University · Shinbutsu bunri",
+            "url": "https://d-museum.kokugakuin.ac.jp/bts/detail/?id=3940"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "chan",
@@ -697,9 +2009,65 @@
       {
         "title": "Stanford Encyclopedia of Philosophy · Chan Buddhism",
         "url": "https://plato.stanford.edu/entries/buddhism-chan/"
+      },
+      {
+        "title": "Columbia University Press · The Platform Sutra",
+        "url": "https://cup.columbia.edu/book/the-platform-sutra-of-the-sixth-patriarch/9780231501347/"
       }
     ],
-    "setting": true
+    "setting": true,
+    "stage": {
+      "en": "A distinct Chinese Buddhist school known as Chan began to take shape.",
+      "pt": "Começou a se formar na China uma escola budista conhecida como chan."
+    },
+    "today": {
+      "en": "The Platform Sutra remains a key text for readers exploring Chan and its teachings on awakening.",
+      "pt": "O Sutra da Plataforma continua sendo um texto central para entender o chan e seus ensinamentos sobre o despertar."
+    },
+    "milestones": [
+      {
+        "year": 780,
+        "date": {
+          "en": "8th c.",
+          "pt": "Séc. VIII"
+        },
+        "name": {
+          "en": "Platform Sutra",
+          "pt": "Sutra da Plataforma"
+        },
+        "stage": {
+          "en": "The Platform Sutra presented teachings attributed to Huineng, remembered as the sixth Chan patriarch.",
+          "pt": "O Sutra da Plataforma apresentou ensinamentos atribuídos a Huineng, lembrado como o sexto patriarca chan."
+        },
+        "sources": [
+          {
+            "title": "Columbia University Press · The Platform Sutra",
+            "url": "https://cup.columbia.edu/book/the-platform-sutra-of-the-sixth-patriarch/9780231501347/"
+          }
+        ]
+      },
+      {
+        "year": 1190,
+        "date": {
+          "en": "12th c.",
+          "pt": "Séc. XII"
+        },
+        "name": {
+          "en": "Transmission to Japan",
+          "pt": "Transmissão ao Japão"
+        },
+        "stage": {
+          "en": "Eisai returned from China and helped establish the Rinzai lineage in Japan.",
+          "pt": "Eisai voltou da China e ajudou a estabelecer a linhagem rinzai no Japão."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Buddhism timeline",
+            "url": "https://pluralism.org/buddhism"
+          }
+        ]
+      }
+    ]
   },
   {
     "id": "zen",
@@ -736,6 +2104,41 @@
       {
         "title": "Stanford Encyclopedia of Philosophy · Chan Buddhism",
         "url": "https://plato.stanford.edu/entries/buddhism-chan/"
+      },
+      {
+        "title": "Sōtō Zen · Head temples",
+        "url": "https://www.sotozen.com/eng/about/HeadTemples/index.html"
+      }
+    ],
+    "stage": {
+      "en": "Eisai brought Rinzai teachings from China to Japan.",
+      "pt": "Eisai levou da China ao Japão os ensinamentos da tradição rinzai."
+    },
+    "today": {
+      "en": "Eiheiji remains one of the two head temples of the Sōtō Zen school in Japan.",
+      "pt": "Eiheiji continua sendo um dos dois templos principais da escola zen sōtō no Japão."
+    },
+    "milestones": [
+      {
+        "year": 1244,
+        "date": {
+          "en": "1244",
+          "pt": "1244"
+        },
+        "name": {
+          "en": "Eiheiji",
+          "pt": "Eiheiji"
+        },
+        "stage": {
+          "en": "Dōgen founded the practice center later named Eiheiji.",
+          "pt": "Dōgen fundou o centro de prática que depois recebeu o nome de Eiheiji."
+        },
+        "sources": [
+          {
+            "title": "Sōtō Zen · Head temples",
+            "url": "https://www.sotozen.com/eng/about/HeadTemples/index.html"
+          }
+        ]
       }
     ]
   },
@@ -770,6 +2173,62 @@
       {
         "title": "Harvard Pluralism Project · Buddhism timeline",
         "url": "https://pluralism.org/buddhism"
+      },
+      {
+        "title": "Buddhist Churches of America · Just Say the Nembutsu",
+        "url": "https://www.buddhistchurchesofamerica.org/post/just-say-the-nembutsu"
+      }
+    ],
+    "stage": {
+      "en": "Hōnen taught Japanese followers to focus on reciting the name of Amida Buddha.",
+      "pt": "Hōnen ensinou seus seguidores no Japão a concentrar a prática na recitação do nome do Buda Amida."
+    },
+    "today": {
+      "en": "In Jōdo Shinshū, followers practice the nembutsu by saying the name of Amida Buddha.",
+      "pt": "Na tradição Jōdo Shinshū, os fiéis praticam o nembutsu ao pronunciar o nome do Buda Amida."
+    },
+    "milestones": [
+      {
+        "year": 1230,
+        "date": {
+          "en": "13th c.",
+          "pt": "Séc. XIII"
+        },
+        "name": {
+          "en": "Jōdo Shinshū",
+          "pt": "Jōdo Shinshū"
+        },
+        "stage": {
+          "en": "Hōnen’s disciple Shinran inspired a new Pure Land movement.",
+          "pt": "Shinran, discípulo de Hōnen, inspirou um novo movimento da Terra Pura."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Buddhism timeline",
+            "url": "https://pluralism.org/buddhism"
+          }
+        ]
+      },
+      {
+        "year": 1899,
+        "date": {
+          "en": "1899",
+          "pt": "1899"
+        },
+        "name": {
+          "en": "North American mission",
+          "pt": "Missão na América do Norte"
+        },
+        "stage": {
+          "en": "Jōdo Shinshū missionaries helped establish a Buddhist association in San Francisco.",
+          "pt": "Missionários da tradição Jōdo Shinshū ajudaram a fundar uma associação budista em São Francisco."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project · Buddhism timeline",
+            "url": "https://pluralism.org/buddhism"
+          }
+        ]
       }
     ]
   },
@@ -798,6 +2257,41 @@
       {
         "title": "Harvard Pluralism Project · Buddhism timeline",
         "url": "https://pluralism.org/buddhism"
+      },
+      {
+        "title": "Nichiren Shū · Our Practice",
+        "url": "https://www.nichiren.or.jp/english/buddhism/page03.php"
+      }
+    ],
+    "stage": {
+      "en": "Nichiren began publicly teaching devotion to the Lotus Sutra through reciting its title.",
+      "pt": "Nichiren começou a ensinar em público a devoção ao Sutra do Lótus por meio da recitação do título."
+    },
+    "today": {
+      "en": "Nichiren Shū practitioners chant the title of the Lotus Sutra in a practice known as odaimoku.",
+      "pt": "Os seguidores da escola Nichiren Shū entoam o título do Sutra do Lótus numa prática chamada odaimoku."
+    },
+    "milestones": [
+      {
+        "year": 1274,
+        "date": {
+          "en": "1274",
+          "pt": "1274"
+        },
+        "name": {
+          "en": "Mount Minobu",
+          "pt": "Monte Minobu"
+        },
+        "stage": {
+          "en": "Nichiren settled in a hermitage on Mount Minobu, later a center of his tradition.",
+          "pt": "Nichiren se instalou numa ermida no monte Minobu, que se tornou um centro de sua tradição."
+        },
+        "sources": [
+          {
+            "title": "Nichiren Shū · Minobusan Kuonji",
+            "url": "https://www.nichiren.or.jp/english/temples/"
+          }
+        ]
       }
     ]
   },
@@ -830,6 +2324,62 @@
       {
         "title": "Soka Gakkai · Our history",
         "url": "https://www.sokaglobal.org/about-the-soka-gakkai/our-history.html"
+      },
+      {
+        "title": "Soka Gakkai · At a Glance",
+        "url": "https://www.sokaglobal.org/about-the-soka-gakkai/at-a-glance.html"
+      }
+    ],
+    "stage": {
+      "en": "Educators in Japan formed the association that became Soka Gakkai.",
+      "pt": "Educadores no Japão criaram a associação que deu origem à Soka Gakkai."
+    },
+    "today": {
+      "en": "Soka Gakkai members chant the title of the Lotus Sutra and recite passages at home each day.",
+      "pt": "Os membros da Soka Gakkai entoam o título do Sutra do Lótus e recitam trechos em casa diariamente."
+    },
+    "milestones": [
+      {
+        "year": 1975,
+        "date": {
+          "en": "1975",
+          "pt": "1975"
+        },
+        "name": {
+          "en": "Soka Gakkai International",
+          "pt": "Soka Gakkai International"
+        },
+        "stage": {
+          "en": "A new international association connected Soka Gakkai organizations in different countries.",
+          "pt": "Uma nova associação internacional ligou organizações da Soka Gakkai em vários países."
+        },
+        "sources": [
+          {
+            "title": "Soka Gakkai · Our history",
+            "url": "https://www.sokaglobal.org/about-the-soka-gakkai/our-history.html"
+          }
+        ]
+      },
+      {
+        "year": 1991,
+        "date": {
+          "en": "1991",
+          "pt": "1991"
+        },
+        "name": {
+          "en": "Institutional split",
+          "pt": "Ruptura institucional"
+        },
+        "stage": {
+          "en": "Soka Gakkai and the Nichiren Shōshū priesthood parted ways.",
+          "pt": "A Soka Gakkai e o clero da escola Nichiren Shōshū romperam os vínculos institucionais."
+        },
+        "sources": [
+          {
+            "title": "Soka Gakkai · Our history",
+            "url": "https://www.sokaglobal.org/about-the-soka-gakkai/our-history.html"
+          }
+        ]
       }
     ]
   },
@@ -863,6 +2413,58 @@
         "title": "Smithsonian National Museum of Asian Art · Shang dynasty",
         "url": "https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/explore-by-dynasty/shang-dynasty-2/"
       }
+    ],
+    "stage": {
+      "en": "At the Shang court, diviners read cracks in heated bones and shells to answer questions about rain.",
+      "pt": "Na corte Shang, adivinhos liam fissuras em ossos e cascos aquecidos para responder a perguntas sobre chuva."
+    },
+    "today": {
+      "en": "A tortoiseshell in the Smithsonian collection preserves questions about rain and a record of twenty deer taken on a hunt.",
+      "pt": "Um casco de tartaruga do acervo do Smithsonian conserva perguntas sobre chuva e o registro de vinte cervos abatidos numa caçada."
+    },
+    "milestones": [
+      {
+        "year": 1928,
+        "date": {
+          "en": "1928",
+          "pt": "1928"
+        },
+        "name": {
+          "en": "Excavations at Anyang",
+          "pt": "Escavações em Anyang"
+        },
+        "stage": {
+          "en": "Archaeologists began large-scale excavations at Yinxu that recovered thousands of oracle bones.",
+          "pt": "Arqueólogos iniciaram grandes escavações em Yinxu que revelaram milhares de ossos oraculares."
+        },
+        "sources": [
+          {
+            "url": "https://museum.sinica.edu.tw/en/exhibitions/205/",
+            "title": "Academia Sinica · Yinxu excavations and the inscribed deer skull"
+          }
+        ]
+      },
+      {
+        "year": 2017,
+        "date": {
+          "en": "2017",
+          "pt": "2017"
+        },
+        "name": {
+          "en": "Inscription archive",
+          "pt": "Acervo de inscrições"
+        },
+        "stage": {
+          "en": "UNESCO added Chinese oracle-bone inscriptions to its Memory of the World Register.",
+          "pt": "A UNESCO incluiu inscrições chinesas em ossos oraculares no Registro Memória do Mundo."
+        },
+        "sources": [
+          {
+            "title": "UNESCO · Chinese Oracle-Bone Inscriptions",
+            "url": "https://www.unesco.org/en/memory-world/chinese-oracle-bone-inscriptions"
+          }
+        ]
+      }
     ]
   },
   {
@@ -894,6 +2496,108 @@
       {
         "title": "Stanford Encyclopedia of Philosophy · Chinese Ethics",
         "url": "https://plato.stanford.edu/entries/ethics-chinese/"
+      },
+      {
+        "title": "UNESCO · Royal ancestral ritual in the Jongmyo shrine",
+        "url": "https://ich.unesco.org/en/RL/royal-ancestral-ritual-in-the-jongmyo-shrine-and-its-music-00016?RL=00016"
+      }
+    ],
+    "stage": {
+      "en": "Confucius taught that ritual practice could shape a person’s character.",
+      "pt": "Confúcio ensinou que a prática dos ritos podia formar o caráter de uma pessoa."
+    },
+    "today": {
+      "en": "At Jongmyo in Seoul, descendants of the Joseon royal family hold an annual Confucian rite with music and dance.",
+      "pt": "No santuário de Jongmyo, em Seul, descendentes da família real Joseon celebram anualmente um rito confuciano com música e dança."
+    },
+    "milestones": [
+      {
+        "year": -478,
+        "date": {
+          "en": "478 BCE",
+          "pt": "478 a.C."
+        },
+        "name": {
+          "en": "Temple at Qufu",
+          "pt": "Templo de Qufu"
+        },
+        "stage": {
+          "en": "A temple in Confucius’s hometown of Qufu commemorated him with offerings.",
+          "pt": "Em Qufu, sua cidade natal, um templo passou a homenagear Confúcio com oferendas."
+        },
+        "sources": [
+          {
+            "title": "UNESCO · Temple of Confucius at Qufu",
+            "url": "https://whc.unesco.org/en/list/704"
+          }
+        ]
+      },
+      {
+        "year": -136,
+        "date": {
+          "en": "136 BCE",
+          "pt": "136 a.C."
+        },
+        "name": {
+          "en": "Imperial education",
+          "pt": "Ensino imperial"
+        },
+        "stage": {
+          "en": "The Han court made the classics favored by Confucian scholars central to official education.",
+          "pt": "A corte Han pôs os clássicos valorizados pelos eruditos confucianos no centro do ensino oficial."
+        },
+        "sources": [
+          {
+            "title": "Columbia University · Confucianism",
+            "url": "https://afe.easia.columbia.edu/cosmos/ort/confucianism.htm"
+          }
+        ]
+      },
+      {
+        "year": 1150,
+        "date": {
+          "en": "12th c.",
+          "pt": "Séc. XII"
+        },
+        "name": {
+          "en": "The Four Books",
+          "pt": "Os Quatro Livros"
+        },
+        "stage": {
+          "en": "Zhu Xi grouped the Analects with three other texts and wrote commentaries on them.",
+          "pt": "Zhu Xi reuniu os Analectos e outros três textos e escreveu comentários sobre eles."
+        },
+        "sources": [
+          {
+            "title": "Stanford Encyclopedia of Philosophy · Song-Ming Confucianism",
+            "url": "https://plato.stanford.edu/entries/song-ming-confucianism/"
+          },
+          {
+            "title": "Stanford Encyclopedia of Philosophy · Zhu Xi",
+            "url": "https://plato.stanford.edu/entries/zhu-xi/"
+          }
+        ]
+      },
+      {
+        "year": 2008,
+        "date": {
+          "en": "2008",
+          "pt": "2008"
+        },
+        "name": {
+          "en": "Ritual in Korea",
+          "pt": "Rito na Coreia"
+        },
+        "stage": {
+          "en": "UNESCO recognized the ancestral rite at Jongmyo and its music as intangible cultural heritage.",
+          "pt": "A UNESCO reconheceu o rito ancestral de Jongmyo e sua música como patrimônio cultural imaterial."
+        },
+        "sources": [
+          {
+            "title": "UNESCO · Royal ancestral ritual in the Jongmyo shrine",
+            "url": "https://ich.unesco.org/en/RL/royal-ancestral-ritual-in-the-jongmyo-shrine-and-its-music-00016?RL=00016"
+          }
+        ]
       }
     ]
   },
@@ -936,6 +2640,62 @@
       {
         "title": "Stanford Encyclopedia of Philosophy · Zhu Xi",
         "url": "https://plato.stanford.edu/entries/zhu-xi/"
+      },
+      {
+        "title": "UNESCO · Seowon, Korean Neo-Confucian Academies",
+        "url": "https://whc.unesco.org/en/list/1498/"
+      }
+    ],
+    "stage": {
+      "en": "Zhu Xi compiled the Four Books, including the Analects, and wrote commentaries on them.",
+      "pt": "Zhu Xi reuniu os Quatro Livros, entre eles os Analectos, e escreveu comentários sobre eles."
+    },
+    "today": {
+      "en": "Nine Korean academies on UNESCO’s World Heritage List preserve spaces for learning and rites honoring scholars.",
+      "pt": "Nove academias coreanas da lista do Patrimônio Mundial da UNESCO preservam espaços de ensino e de ritos em homenagem aos mestres."
+    },
+    "milestones": [
+      {
+        "year": 1315,
+        "date": {
+          "en": "14th c.",
+          "pt": "Séc. XIV"
+        },
+        "name": {
+          "en": "Imperial examinations",
+          "pt": "Exames imperiais"
+        },
+        "stage": {
+          "en": "Yuan officials made Zhu Xi’s edition of the Four Books the basis of civil service exams.",
+          "pt": "Funcionários da dinastia Yuan adotaram a edição de Zhu Xi dos Quatro Livros como base dos exames imperiais."
+        },
+        "sources": [
+          {
+            "title": "Stanford Encyclopedia of Philosophy · Zhu Xi",
+            "url": "https://plato.stanford.edu/entries/zhu-xi/"
+          }
+        ]
+      },
+      {
+        "year": 1550,
+        "date": {
+          "en": "16th–17th c.",
+          "pt": "Sécs. XVI–XVII"
+        },
+        "name": {
+          "en": "Seowon in Korea",
+          "pt": "Seowon na Coreia"
+        },
+        "stage": {
+          "en": "Korean scholars established academies combining teaching and rites in honor of earlier scholars.",
+          "pt": "Eruditos coreanos criaram academias que reuniam ensino e ritos em homenagem a mestres do passado."
+        },
+        "sources": [
+          {
+            "title": "UNESCO · Seowon, Korean Neo-Confucian Academies",
+            "url": "https://whc.unesco.org/en/list/1498/"
+          }
+        ]
       }
     ]
   },
@@ -964,6 +2724,70 @@
       {
         "title": "Stanford Encyclopedia of Philosophy · Religious Daoism",
         "url": "https://plato.stanford.edu/entries/daoism-religion/"
+      },
+      {
+        "title": "University of Georgia · The Guodian Lao-tzu texts",
+        "url": "https://religion.uga.edu/sites/default/files/inline-files/guodian.pdf"
+      },
+      {
+        "title": "Stanford Encyclopedia of Philosophy · Laozi",
+        "url": "https://plato.stanford.edu/archives/spr2004/entries/laozi/"
+      }
+    ],
+    "stage": {
+      "en": "Short versions of passages later collected in the Daodejing circulated in China.",
+      "pt": "Na China, circulavam versões curtas de passagens reunidas mais tarde no Daodejing."
+    },
+    "today": {
+      "en": "Researchers compare bamboo and silk manuscripts with the Daodejing’s familiar 81-section editions.",
+      "pt": "Pesquisadores comparam manuscritos em bambu e seda com as conhecidas edições do Daodejing em 81 capítulos."
+    },
+    "milestones": [
+      {
+        "year": -168,
+        "date": {
+          "en": "168 BCE",
+          "pt": "168 a.C."
+        },
+        "name": {
+          "en": "Silk manuscripts",
+          "pt": "Manuscritos em seda"
+        },
+        "stage": {
+          "en": "A tomb at Mawangdui was sealed with two early silk copies of the text attributed to Laozi.",
+          "pt": "Uma tumba em Mawangdui foi selada com duas cópias em seda do texto atribuído a Laozi."
+        },
+        "sources": [
+          {
+            "title": "Stanford Encyclopedia of Philosophy · Laozi",
+            "url": "https://plato.stanford.edu/archives/spr2004/entries/laozi/"
+          }
+        ]
+      },
+      {
+        "year": 1993,
+        "date": {
+          "en": "1993",
+          "pt": "1993"
+        },
+        "name": {
+          "en": "Guodian discovery",
+          "pt": "Descoberta em Guodian"
+        },
+        "stage": {
+          "en": "Excavations at Guodian revealed bamboo slips preserving shorter versions of the text.",
+          "pt": "Escavações em Guodian revelaram tiras de bambu com versões mais curtas do texto."
+        },
+        "sources": [
+          {
+            "title": "Stanford Encyclopedia of Philosophy · Religious Daoism",
+            "url": "https://plato.stanford.edu/entries/daoism-religion/"
+          },
+          {
+            "title": "University of Georgia · The Guodian Lao-tzu texts",
+            "url": "https://religion.uga.edu/sites/default/files/inline-files/guodian.pdf"
+          }
+        ]
       }
     ]
   },
@@ -993,6 +2817,58 @@
         "title": "Stanford Encyclopedia of Philosophy · Religious Daoism",
         "url": "https://plato.stanford.edu/entries/daoism-religion/"
       }
+    ],
+    "stage": {
+      "en": "The tradition dates Zhang Daoling’s encounter with Lord Lao to this year.",
+      "pt": "A tradição situa neste ano o encontro de Zhang Daoling com o Senhor Lao."
+    },
+    "today": {
+      "en": "Priests in the Celestial Masters tradition can marry and live with their families.",
+      "pt": "Na tradição dos Mestres Celestiais, os sacerdotes podem se casar e viver com suas famílias."
+    },
+    "milestones": [
+      {
+        "year": 1000,
+        "date": {
+          "en": "10th–13th c.",
+          "pt": "Sécs. X–XIII"
+        },
+        "name": {
+          "en": "Ordination at Mount Longhu",
+          "pt": "Ordenações no monte Longhu"
+        },
+        "stage": {
+          "en": "The Celestial Masters based at Mount Longhu received official authority to ordain priests.",
+          "pt": "Os Mestres Celestiais do monte Longhu receberam autoridade oficial para ordenar sacerdotes."
+        },
+        "sources": [
+          {
+            "title": "Stanford Encyclopedia of Philosophy · Religious Daoism",
+            "url": "https://plato.stanford.edu/entries/daoism-religion/"
+          }
+        ]
+      },
+      {
+        "year": 1400,
+        "date": {
+          "en": "Ming era · 1368–1644",
+          "pt": "Dinastia Ming · 1368–1644"
+        },
+        "name": {
+          "en": "Imperial patronage",
+          "pt": "Apoio imperial"
+        },
+        "stage": {
+          "en": "The Ming court gave the Celestial Masters priority among Daoist schools.",
+          "pt": "A corte Ming concedeu prioridade aos Mestres Celestiais entre as escolas taoistas."
+        },
+        "sources": [
+          {
+            "title": "Stanford Encyclopedia of Philosophy · Religious Daoism",
+            "url": "https://plato.stanford.edu/entries/daoism-religion/"
+          }
+        ]
+      }
     ]
   },
   {
@@ -1020,6 +2896,58 @@
       {
         "title": "Stanford Encyclopedia of Philosophy · Religious Daoism",
         "url": "https://plato.stanford.edu/entries/daoism-religion/"
+      }
+    ],
+    "stage": {
+      "en": "Wang Zhe and his disciples founded Quanzhen in northern China.",
+      "pt": "Wang Zhe e seus discípulos fundaram a tradição Quanzhen no norte da China."
+    },
+    "today": {
+      "en": "Quanzhen monks practice meditation and internal alchemy as part of a celibate monastic life.",
+      "pt": "Monges da tradição Quanzhen praticam a meditação e a alquimia interna como parte de uma vida monástica celibatária."
+    },
+    "milestones": [
+      {
+        "year": 1270,
+        "date": {
+          "en": "Late 13th c.",
+          "pt": "Fim do séc. XIII"
+        },
+        "name": {
+          "en": "Suppression",
+          "pt": "Repressão"
+        },
+        "stage": {
+          "en": "During disputes with Buddhists, authorities burned a Daoist canon compiled by Quanzhen practitioners.",
+          "pt": "Em meio a disputas com budistas, autoridades queimaram um cânone taoista compilado por adeptos da Quanzhen."
+        },
+        "sources": [
+          {
+            "title": "Stanford Encyclopedia of Philosophy · Religious Daoism",
+            "url": "https://plato.stanford.edu/entries/daoism-religion/"
+          }
+        ]
+      },
+      {
+        "year": 1650,
+        "date": {
+          "en": "17th c.",
+          "pt": "Séc. XVII"
+        },
+        "name": {
+          "en": "Qing patronage",
+          "pt": "Apoio da dinastia Qing"
+        },
+        "stage": {
+          "en": "The teacher Wang Changyue secured the support of the new Qing dynasty.",
+          "pt": "O mestre Wang Changyue obteve o apoio da nova dinastia Qing."
+        },
+        "sources": [
+          {
+            "title": "Stanford Encyclopedia of Philosophy · Religious Daoism",
+            "url": "https://plato.stanford.edu/entries/daoism-religion/"
+          }
+        ]
       }
     ]
   },
@@ -1058,6 +2986,62 @@
       {
         "title": "Kokugakuin University · Shinbutsu bunri",
         "url": "https://d-museum.kokugakuin.ac.jp/bts/detail/?id=3940"
+      },
+      {
+        "title": "Jinja Honcho · Paying Your Respects",
+        "url": "https://www.jinjahoncho.or.jp/en/assets/pdf/pamphlet/jinja_EN.pdf"
+      }
+    ],
+    "stage": {
+      "en": "The Kojiki compiled oral accounts about the kami and the Japanese imperial court.",
+      "pt": "O Kojiki reuniu relatos orais sobre os kami e a corte imperial japonesa."
+    },
+    "today": {
+      "en": "At many shrines, worshippers honor the kami with two bows, two claps and a final bow.",
+      "pt": "Em muitos santuários, os fiéis homenageiam os kami com duas reverências, duas palmas e uma reverência final."
+    },
+    "milestones": [
+      {
+        "year": 1868,
+        "date": {
+          "en": "1868",
+          "pt": "1868"
+        },
+        "name": {
+          "en": "Meiji policy",
+          "pt": "Política Meiji"
+        },
+        "stage": {
+          "en": "The government ordered the separation of Buddhist and Shinto practices at shrines.",
+          "pt": "O governo ordenou que os santuários separassem as práticas budistas e xintoístas."
+        },
+        "sources": [
+          {
+            "title": "Kokugakuin University · Shinbutsu bunri",
+            "url": "https://d-museum.kokugakuin.ac.jp/bts/detail/?id=3940"
+          }
+        ]
+      },
+      {
+        "year": 1946,
+        "date": {
+          "en": "1946",
+          "pt": "1946"
+        },
+        "name": {
+          "en": "Jinja Honcho",
+          "pt": "Jinja Honcho"
+        },
+        "stage": {
+          "en": "Shrines across Japan formed a national association after the war.",
+          "pt": "Depois da guerra, santuários de várias partes do Japão formaram uma associação nacional."
+        },
+        "sources": [
+          {
+            "title": "Jinja Honcho · History of the association",
+            "url": "https://www.jinjahoncho.or.jp/en/honcho/"
+          }
+        ]
       }
     ]
   },
@@ -1092,6 +3076,41 @@
       {
         "title": "Kokugakuin University · Shinbutsu bunri",
         "url": "https://d-museum.kokugakuin.ac.jp/bts/detail/?id=3940"
+      },
+      {
+        "title": "Jinja Honcho · History of the association",
+        "url": "https://www.jinjahoncho.or.jp/en/honcho/"
+      }
+    ],
+    "stage": {
+      "en": "Japan’s government ordered the separation of Shinto shrines and Buddhist temples.",
+      "pt": "O governo japonês ordenou a separação dos santuários xintoístas e dos templos budistas."
+    },
+    "today": {
+      "en": "Jinja Honcho is an association connecting Shinto shrines across Japan.",
+      "pt": "A associação Jinja Honcho reúne santuários xintoístas de várias regiões do Japão."
+    },
+    "milestones": [
+      {
+        "year": 1946,
+        "date": {
+          "en": "1946",
+          "pt": "1946"
+        },
+        "name": {
+          "en": "Postwar reorganization",
+          "pt": "Reorganização no pós-guerra"
+        },
+        "stage": {
+          "en": "Shrine representatives joined together to establish Jinja Honcho.",
+          "pt": "Representantes de santuários se uniram para fundar a associação Jinja Honcho."
+        },
+        "sources": [
+          {
+            "title": "Jinja Honcho · History of the association",
+            "url": "https://www.jinjahoncho.or.jp/en/honcho/"
+          }
+        ]
       }
     ]
   },
@@ -1142,6 +3161,62 @@
       {
         "title": "Stanford University · Janet Hoskins on Cao Dai",
         "url": "https://aparc.fsi.stanford.edu/southeastasia/multimedia/jesus-lenin-and-victor-hugo-%E2%80%9Coutrageous%E2%80%9D-syncretism-caodai-religion-vietnam-and"
+      },
+      {
+        "title": "Vietnam National Authority of Tourism · Tây Ninh",
+        "url": "https://vietnam.travel/place-to-go/southeastern-vietnam/tay-ninh/"
+      }
+    ],
+    "stage": {
+      "en": "Cao Đài emerged publicly in Vietnam, drawing on several religious traditions.",
+      "pt": "O Cao Đài surgiu publicamente no Vietnã, reunindo elementos de várias tradições religiosas."
+    },
+    "today": {
+      "en": "Cao Đài communities hold ceremonies at their Holy See in Tây Ninh, Vietnam.",
+      "pt": "Comunidades do Cao Đài celebram cerimônias em sua Santa Sé em Tây Ninh, no Vietnã."
+    },
+    "milestones": [
+      {
+        "year": 1927,
+        "date": {
+          "en": "1927",
+          "pt": "1927"
+        },
+        "name": {
+          "en": "Tây Ninh",
+          "pt": "Tây Ninh"
+        },
+        "stage": {
+          "en": "Followers selected Tây Ninh as the site of their religious headquarters.",
+          "pt": "Os fiéis escolheram Tây Ninh como sede religiosa."
+        },
+        "sources": [
+          {
+            "title": "University of Nebraska–Lincoln · Religion in Vietnam",
+            "url": "https://archives-spec.unl.edu/keever/religion-in-vietnam"
+          }
+        ]
+      },
+      {
+        "year": 1986,
+        "date": {
+          "en": "1986",
+          "pt": "1986"
+        },
+        "name": {
+          "en": "New Orleans",
+          "pt": "Nova Orleans"
+        },
+        "stage": {
+          "en": "Five members founded a Cao Đài temple in New Orleans.",
+          "pt": "Cinco membros fundaram um templo do Cao Đài em Nova Orleans."
+        },
+        "sources": [
+          {
+            "title": "Harvard Pluralism Project Archive · Cao Dai Temple of New Orleans",
+            "url": "https://pluralismarchive.hsites.harvard.edu/cao-dai-temple-new-orleans"
+          }
+        ]
       }
     ]
   }

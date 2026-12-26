@@ -64,7 +64,7 @@ const sections = {
   ],
   "/religions": [
     "A family tree of world religions",
-    "Explore early ritual evidence, religious traditions and their branches. Compare dates for schisms, reunions and new movements with the sources behind each connection.",
+    "Follow a tradition from its earliest evidence to the present. Trace dated stages, splits and unions and open the sources for each change.",
   ],
   "/church": [
     "The Catholic Church · Org Chart",
@@ -132,7 +132,7 @@ function metadata(model) {
     if (row)
       return finish(
         row.name.en + " · " + row.date.en,
-        row.name.en + " · " + row.before.en + " " + row.after.en,
+        row.name.en + " · " + row.stage.en + " " + row.today.en,
       );
   }
   if (section === "translations" && Object.hasOwn(texts(), key)) {
