@@ -56,3 +56,18 @@ ffmpeg -i raw/Babel.mp4 -an -c:v libx264 -preset medium -crf 24 -movflags +fasts
 ```
 
 The preview command writes a contact sheet to `raw/review/film.png`. Use up to four times in seconds to also write individual full-size frames. Set `FFMPEG` if the executable is outside your path. The master has 3,072 frames at 1920 × 1080 and 24 fps. No audio track is included.
+
+## The Catholic Church
+
+[Watch the 27-second tour](https://babel.tokens4humanity.com/Church.mp4). A single silent camera move starts with the whole directory, crosses the Roman Curia and follows records in Atlanta and São João da Boa Vista, including Immaculate Heart of Mary and Paróquia Imaculada Conceição. The wide view shows scale. The close views make names readable.
+
+The [capture script](chart-data.cjs) reads the site's chart model and portrait images. The [renderer](chart.cjs) expands the groups and arranges them in columns for the camera. The December 2026 snapshot contains 6,173 distinct people, including emeriti. Multiple listings may describe one person. See [directory methodology](../docs/CHURCH.md), [photograph credits](../data/church-photos.json) and [cardinal portraits](../data/church-cardinals.json).
+
+With Chrome, Node.js and FFmpeg installed, run the following from the repository root. Set BABEL_URL to a preview URL ending in a slash to capture an unpublished revision.
+
+```sh
+npm install --prefix raw/movie --no-save playwright @napi-rs/canvas
+export NODE_PATH="$PWD/raw/movie/node_modules"
+node film/chart-data.cjs
+node film/chart.cjs raw/Church.mp4
+```

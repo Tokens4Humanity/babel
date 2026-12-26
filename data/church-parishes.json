@@ -229,7 +229,7 @@
     "id": "atl10",
     "name": "Epiphany of Our Lord Byzantine Catholic Church",
     "city": "Roswell",
-    "see": "atl",
+    "see": "dpsru",
     "staff": [
       [
         "Pastor",
@@ -240,6 +240,10 @@
       {
         "title": "Archdiocese of Atlanta · Priests",
         "url": "https://archatl.com/about/our-priests/"
+      },
+      {
+        "title": "Eparchy of Passaic · Roswell",
+        "url": "https://www.eparchyofpassaic.com/parishfinder"
       }
     ]
   },
@@ -819,7 +823,7 @@
     "id": "atl39",
     "name": "Saint Joseph Maronite Catholic Church",
     "city": "Sandy Springs",
-    "see": "atl",
+    "see": "dbrma",
     "staff": [
       [
         "Pastor",
@@ -830,6 +834,10 @@
       {
         "title": "Archdiocese of Atlanta · Priests",
         "url": "https://archatl.com/about/our-priests/"
+      },
+      {
+        "title": "Eparchy of Saint Maron of Brooklyn · Sandy Springs",
+        "url": "https://www.stmaron.org/parishes-f"
       }
     ]
   },
@@ -971,7 +979,7 @@
     "id": "atl47",
     "name": "St. Alphonsa Syro-Malabar Catholic Church",
     "city": "Loganville",
-    "see": "atl",
+    "see": "dchsm",
     "staff": [
       [
         "Pastor",
@@ -982,6 +990,10 @@
       {
         "title": "Archdiocese of Atlanta · Priests",
         "url": "https://archatl.com/about/our-priests/"
+      },
+      {
+        "title": "St. Thomas Syro-Malabar Eparchy of Chicago · Loganville",
+        "url": "https://stthomasdiocese.org/parishes/"
       }
     ]
   },
@@ -1457,7 +1469,7 @@
     "id": "atl72",
     "name": "St. John Chrysostom Melkite Catholic Church",
     "city": "Atlanta",
-    "see": "atl",
+    "see": "dneme",
     "staff": [
       [
         "Pastor",
@@ -1468,6 +1480,10 @@
       {
         "title": "Archdiocese of Atlanta · Priests",
         "url": "https://archatl.com/about/our-priests/"
+      },
+      {
+        "title": "Melkite Eparchy of Newton · Atlanta",
+        "url": "https://melkite.org/parish-locator/entry/120"
       }
     ]
   },
@@ -3758,6 +3774,27 @@
       {
         "title": "Diocese de São João da Boa Vista · Tambaú",
         "url": "https://diocesesaojoao.org.br/tambau-sp/"
+      }
+    ]
+  },
+  {
+    "id": "conyers",
+    "name": "Mother of God Ukrainian Catholic Church",
+    "city": "Conyers, Georgia",
+    "see": "dpauk",
+    "staff": [],
+    "sources": [
+      {
+        "title": "Saint Josaphat Eparchy · Georgia",
+        "url": "https://stjosaphateparchy.com/parishes/"
+      },
+      {
+        "title": "Mother of God Ukrainian Catholic Church",
+        "url": "https://mogchurch.com/"
+      },
+      {
+        "title": "Saint Josaphat Eparchy · Bishop Bohdan Danylo",
+        "url": "https://stjosaphateparchy.com/leadership/"
       }
     ]
   }

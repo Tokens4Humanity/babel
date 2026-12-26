@@ -78,13 +78,17 @@ const Church = (() => {
     return `<div class="clergy-line">${photo(key, name)}<div><b>${safe(name)}</b><span>${ministryName(title)}</span></div></div>`;
   }
   function parish(p) {
-    const r = roles()[p.see];
-    return `<a class="to-see" href="/church/diocese/${p.see}">← ${tr(r.role)} · ${r.leader}</a>
+    const r = roles()[p.see],
+      eastern = db.east.find((e) => e.sees.includes(p.see));
+    const parent = eastern
+      ? `<a class="to-see" href="/church/chart/${p.see}">← ${safe(tr(eastern.name))} · ${T("Local bishop", "Bispo local")}</a>`
+      : `<a class="to-see" href="/church/diocese/${p.see}">← ${tr(r.role)} · ${r.leader}</a>`;
+    return `${parent}
  <div class="parish-place">${photos()[p.id] ? photo(p.id, p.name, true) : ""}<div><h2>${safe(p.name)}</h2>${safe(p.city)} · ${stamp()}</div></div>
  <div class="staff-grid">${p.staff.map(staffLine).join("") || T("No names listed in this record.", "Sem nomes neste registro.")}</div>
  ${p.id === "ihm" ? `<p>${T("Atlanta’s directory already lists David DesPres in Smyrna. The appointment takes effect on 1 January 2027, when Jorge I. Camas, CJM, is due to take up the vicar’s post here.", "O diretório de Atlanta já indica David DesPres em Smyrna. A transferência entra em vigor em 1º de janeiro de 2027, quando Jorge I. Camas, CJM, deve assumir como vigário aqui.")}</p>` : ""}
  ${p.id === "mogi" ? `<p>${T("The diocese dates the parish to 1740. Its pastor, Msgr. João Paulo Ferreira Ielo, is also a vicar general of the diocese.", "A diocese data a paróquia de 1740. O pároco, Mons. João Paulo Ferreira Ielo, também é vigário-geral da diocese.")}</p>` : ""}
- ${credits(p, [p.id, ...p.staff.map((s) => s[2])])}${profile("local")}`;
+ ${credits(p, [p.id, ...p.staff.map((s) => s[2])])}${eastern ? "" : profile("local")}`;
   }
   function search(prompt, extra = "") {
     return `<div class="directory-filters"><input type="search" id="directory" aria-label="${prompt}" placeholder="${prompt}">${extra}</div><div id="church-results"></div>`;

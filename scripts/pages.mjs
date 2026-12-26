@@ -161,7 +161,18 @@ const groupLink = (g) =>
 const personLink = (p) =>
   `<a href="/church/person/${p.key}">${esc(p.name)}</a>`;
 function organization(view, id) {
-  if (view === "person") return Organization.biography(model.people.get(id));
+  if (view === "person") {
+    const p = model.people.get(id);
+    return (
+      Organization.biography(p) +
+      (p.branches || [])
+        .map(
+          (g) =>
+            `<h3>${esc(g.name)}</h3><div class="refs">${g.team.map(personLink).join("")}${g.children.map(groupLink).join("")}</div>`,
+        )
+        .join("")
+    );
+  }
   if (view === "changes")
     return env.window.PERSONNEL.changes
       .slice(0, 40)
@@ -170,7 +181,7 @@ function organization(view, id) {
   const g = model.groups.get(id) || model.root;
   return `<h2>${esc(g.name)}</h2>${Organization.context(g)}
  <p>${g.parent ? groupLink(g.parent) : personLink(model.people.get("bprevost"))}</p>
- <div class="refs">${g.children.map(groupLink).join("")}${g.people.map(personLink).join("")}</div>`;
+ <div class="refs">${(g.units || g.children).map(groupLink).join("")}${g.people.map(personLink).join("")}</div>`;
 }
 function content(path, info) {
   const [section, view, id] = Site.parts();

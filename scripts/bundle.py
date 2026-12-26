@@ -20,8 +20,18 @@ def build():
     for i,(group,title,slug,parent) in enumerate(db['church-atlas']['rows']):
         assert 0<=group<len(db['church-atlas']['groups']) and title and slug
         assert parent is None or 0<=parent<i
+    roster = read('data/church-roster')['people']
+    units = {p[2] for p in roster.values() if p[2]}
+    eastern = set()
+    for church in db['east']:
+        for unit, name, key in church.get('appointments', []):
+            assert unit in church['sees'] and key in roster and name
+            units.add(unit)
+        for unit in church['sees']:
+            assert unit in units and unit not in eastern, unit
+            eastern.add(unit)
     for record in db['church-parishes']:
-        assert record['see'] in db['church-roles']
+        assert record['see'] in ('sj', 'atl') or record['see'] in eastern
         assert all(person[0] and person[1] for person in record['staff'])
     local = db['church-ordinations']
     staff = {row[1] for p in db['church-parishes'] if p['see']=='sj' for row in p['staff']}

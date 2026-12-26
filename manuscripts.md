@@ -1773,9 +1773,9 @@ October 2018 · A month of prayer for the Church · [Holy See Press Office · Co
 
 **Italo-Albanian Catholic Church** · [Holy See · Scheda informativa sulle Chiese cattoliche orientali, 2010](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2010/10/07/0602/01352.html) · [CNEWA · The Catholic Eastern Churches, four canonical categories](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/)
 
-**Macedonian Greek Catholic Church** · [Holy See · Strumnizza-Skopje, 31 October 2018](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2018/10/31/181031d.html) · [Holy See · Scheda informativa sulle Chiese cattoliche orientali, 2010](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2010/10/07/0602/01352.html) · [CNEWA · The Catholic Eastern Churches, four canonical categories](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/)
+**Macedonian Greek Catholic Church** · [Holy See · Strumnizza-Skopje, 31 October 2018](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2018/10/31/181031d.html) · [Holy See · Scheda informativa sulle Chiese cattoliche orientali, 2010](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2010/10/07/0602/01352.html) · [CNEWA · The Catholic Eastern Churches, four canonical categories](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/) · [Holy See · Strumica-Skopje and the appointment of Kiro Stojanov, 31 May 2018](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2018/05/31/180531a.html) · [Catholic-Hierarchy · Eparchy of Strumica-Skopje](https://catholic-hierarchy.org/diocese/dssby.html)
 
-**Russian Greek Catholic Church** · [Holy See · Scheda informativa sulle Chiese cattoliche orientali, 2010](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2010/10/07/0602/01352.html) · [CNEWA · The Catholic Eastern Churches, four canonical categories](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/)
+**Russian Greek Catholic Church** · [Holy See · Scheda informativa sulle Chiese cattoliche orientali, 2010](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2010/10/07/0602/01352.html) · [CNEWA · The Catholic Eastern Churches, four canonical categories](https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/) · [Catholic-Hierarchy · Vacant sees in the Russian Federation](https://catholic-hierarchy.org/country/dru3.html)
 
 ### [Local ministries](data/church-parishes.json)
 
@@ -1799,7 +1799,7 @@ October 2018 · A month of prayer for the Church · [Holy See Press Office · Co
 
 **Divino Niño Jesus Catholic Mission · Duluth** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
 
-**Epiphany of Our Lord Byzantine Catholic Church · Roswell** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+**Epiphany of Our Lord Byzantine Catholic Church · Roswell** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/) · [Eparchy of Passaic · Roswell](https://www.eparchyofpassaic.com/parishfinder)
 
 **Good Samaritan Catholic Church · Ellijay** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
 
@@ -1857,7 +1857,7 @@ October 2018 · A month of prayer for the Church · [Holy See Press Office · Co
 
 **Saint Joseph Catholic Church, Dalton · Saint Toribio Romo Mission, Chatsworth** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
 
-**Saint Joseph Maronite Catholic Church · Sandy Springs** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+**Saint Joseph Maronite Catholic Church · Sandy Springs** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/) · [Eparchy of Saint Maron of Brooklyn · Sandy Springs](https://www.stmaron.org/parishes-f)
 
 **Saint Michael Catholic Church · Gainesville** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
 
@@ -1873,7 +1873,7 @@ October 2018 · A month of prayer for the Church · [Holy See Press Office · Co
 
 **St. Alphonsa Catholic Church · Loganville** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
 
-**St. Alphonsa Syro-Malabar Catholic Church · Loganville** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+**St. Alphonsa Syro-Malabar Catholic Church · Loganville** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/) · [St. Thomas Syro-Malabar Eparchy of Chicago · Loganville](https://stthomasdiocese.org/parishes/)
 
 **St. Andrew Catholic Church · Roswell** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
 
@@ -1923,7 +1923,7 @@ October 2018 · A month of prayer for the Church · [Holy See Press Office · Co
 
 **St. James the Apostle Catholic Church · McDonough** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
 
-**St. John Chrysostom Melkite Catholic Church · Atlanta** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
+**St. John Chrysostom Melkite Catholic Church · Atlanta** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/) · [Melkite Eparchy of Newton · Atlanta](https://melkite.org/parish-locator/entry/120)
 
 **St. John Neumann Catholic Church · Lilburn** · [Archdiocese of Atlanta · Priests](https://archatl.com/about/our-priests/)
 
@@ -2154,6 +2154,8 @@ October 2018 · A month of prayer for the Church · [Holy See Press Office · Co
 **Paróquia Santo Antônio e Beato Donizetti · Tambaú** · [Diocese de São João da Boa Vista · Tambaú](https://diocesesaojoao.org.br/tambau-sp/)
 
 **Santuário Nossa Senhora Aparecida e Beato Donizetti · Tambaú** · [Diocese de São João da Boa Vista · Tambaú](https://diocesesaojoao.org.br/tambau-sp/)
+
+**Mother of God Ukrainian Catholic Church · Conyers, Georgia** · [Saint Josaphat Eparchy · Georgia](https://stjosaphateparchy.com/parishes/) · [Mother of God Ukrainian Catholic Church](https://mogchurch.com/) · [Saint Josaphat Eparchy · Bishop Bohdan Danylo](https://stjosaphateparchy.com/leadership/)
 
 ### [Diocesan ordinations and offices](data/church-ordinations.json)
 
@@ -2997,6 +2999,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [scripts/roster.py](scripts/roster.py)
 - [scripts/voice.py](scripts/voice.py)
 
+- [tests/branches.cjs](tests/branches.cjs)
 - [tests/browser.cjs](tests/browser.cjs)
 - [tests/check.py](tests/check.py)
 - [tests/church.cjs](tests/church.cjs)
@@ -3104,6 +3107,10 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 [docs/CHURCH.md](docs/CHURCH.md)
 
 - [organization chart](https://babel.tokens4humanity.com/church)
+- [The 23 Eastern Catholic Churches](https://www.usccb.org/news/2026/pope-stresses-equal-dignity-eastern-catholic-churches)
+- [Latin canon 926](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann879-958_en.html)
+- [Eastern liturgical instruction, section 67](https://www.byzcath.org/index.php?id=296&option=com_content&task=view)
+- [Atlanta’s directory](https://archatl.com/places/rite-parishes/)
 - [History](https://babel.tokens4humanity.com/church/history)
 - [Papal authority](https://babel.tokens4humanity.com/church/history/pope)
 - [Participation](https://babel.tokens4humanity.com/church/history/participation)
@@ -3111,6 +3118,8 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [Saint Mary Major](https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2025/07/04/0475/00872.html)
 - [papal preacher](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2024/11/09/241109c.html)
 - [Bombay](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2025/01/25/250125f.pdf#page=2)
+- [São João da Boa Vista](https://babel.tokens4humanity.com/church/see/1534)
+- [archdiocese lists the diocese in the province of Ribeirão Preto](https://arquidioceserp.org.br/provincia-elesiastica/)
 - [João Paulo Ferreira Ielo](https://babel.tokens4humanity.com/church/person/local-joao_paulo_ferreira_ielo)
 
 [film/README.md](film/README.md)
@@ -3124,6 +3133,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [Webster, 1828](https://webstersdictionary1828.com/Dictionary/conversation)
 - [Merriam-Webster](https://www.merriam-webster.com/dictionary/conversation)
 - [contribute a reading](https://github.com/Tokens4Humanity/babel)
+- [Watch the 27-second tour](https://babel.tokens4humanity.com/Church.mp4)
 
 [lexicon.md](lexicon.md)
 

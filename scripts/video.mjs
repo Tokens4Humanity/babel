@@ -44,8 +44,10 @@ export default {
     const path = new URL(request.url).pathname;
     if (path.startsWith("/api/speech/")) return speech(request, env);
     const asset = await env.ASSETS.fetch(request);
-    if (path !== "/Babel.mp4" || asset.status !== 200) return asset;
-    const size = Number(asset.headers.get("content-length") || env.FILM_BYTES);
+    if (!["/Babel.mp4", "/Church.mp4"].includes(path) || asset.status !== 200)
+      return asset;
+    const fallback = path === "/Church.mp4" ? env.CHURCH_BYTES : env.FILM_BYTES;
+    const size = Number(asset.headers.get("content-length") || fallback);
     if (!size) return asset;
     const headers = new Headers(asset.headers);
     headers.set("Accept-Ranges", "bytes");

@@ -91,7 +91,7 @@ const home =
       await p.locator("#org-matches [data-person]").first().click();
       await p.locator(".path-target").waitFor();
       assert.equal(await p.locator("dialog.org-modal").count(), 0);
-      assert.equal(await p.locator("#org-sheet [data-person]").count(), 3);
+      assert.equal(await p.locator("#org-sheet [data-person]").count(), 7);
       assert.match(
         await p.locator("#org-sheet").innerText(),
         /Eugênio Barbosa Martins/,
@@ -161,7 +161,7 @@ const home =
         .locator('#org-sheet [data-branch="east-ukrainian"]')
         .first()
         .click();
-      await p.locator("#org-record summary").click();
+      await p.locator("#org-record summary").first().click();
       await shot("easternrecord");
       await go("church/chart/counsel");
       await p.locator("#org-record summary").waitFor();
@@ -176,7 +176,7 @@ const home =
         .locator('#org-sheet button[data-branch="office0"]')
         .first()
         .click();
-      await p.locator("#org-record summary").click();
+      await p.locator("#org-record summary").first().click();
       await shot("curiarecord");
       await click("church/world");
       await p.selectOption("#region", "South America");

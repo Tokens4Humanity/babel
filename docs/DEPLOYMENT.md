@@ -43,8 +43,8 @@ See the Cloudflare documentation for [static assets](https://developers.cloudfla
 
 ## Film playback
 
-The browser loads [the film](https://babel.tokens4humanity.com/Babel.mp4) only when someone opens its URL. The [Worker](../scripts/video.mjs) handles that path first. It streams single byte ranges so that playback can start at any point in browsers that rely on HTTP 206. The only asset directory remains public/. See [selective routing](https://developers.cloudflare.com/workers/static-assets/routing/worker-script/) and [FixedLengthStream](https://developers.cloudflare.com/workers/runtime-apis/streams/transformstream/#fixedlengthstream).
+The browser loads [the film](https://babel.tokens4humanity.com/Babel.mp4) or the [chart tour](https://babel.tokens4humanity.com/Church.mp4) when someone opens the corresponding URL. The [Worker](../scripts/video.mjs) handles both paths first. It streams single byte ranges so that playback can start at any point in browsers that rely on HTTP 206. The only asset directory remains public/. See [selective routing](https://developers.cloudflare.com/workers/static-assets/routing/worker-script/) and [FixedLengthStream](https://developers.cloudflare.com/workers/runtime-apis/streams/transformstream/#fixedlengthstream).
 
 Run `node tests/video.mjs` before deployment. After deployment, check the video response with `curl --range 10-19 -D - -o /dev/null https://babel.tokens4humanity.com/Babel.mp4` and confirm HTTP 206. Seek to 0:19, 0:36 and 2:07 in a browser to check the correction, the swipe and the closing invitation.
 
-When replacing public/Babel.mp4, update FILM_BYTES in wrangler.jsonc to match its length in bytes. The asset binding may omit Content-Length. The video test checks this fallback against the local file.
+When replacing public/Babel.mp4 or public/Church.mp4, update FILM_BYTES or CHURCH_BYTES respectively in wrangler.jsonc to match its length in bytes. The asset binding may omit Content-Length. The video test checks this fallback against the local file.
