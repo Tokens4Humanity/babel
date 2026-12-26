@@ -14,6 +14,8 @@ When did housing become a social right in Brazil? Why do some English Bibles use
 
 [Correlation](https://babel.tokens4humanity.com/constitution/correlation) plots two of seven constitutional dimensions for 2010, 2015, 2020 or 2023. Color the chart by HDI or taxes as a share of GDP. Select a country to inspect its provisions or download the scores as a CSV. [Compare two countries](https://babel.tokens4humanity.com/constitution/compare), [test historical scenarios](https://babel.tokens4humanity.com/constitution/scenarios) or [take the quiz](https://babel.tokens4humanity.com/constitution/quiz). [Sources and limits](docs/CONSTITUTIONS.md)
 
+[![Brazil and the United States agree on 14 of 41 comparable constitutional provisions. Seven rows show how their scores differ.](public/assets/readme/constitution-compare.png)](https://babel.tokens4humanity.com/constitution/compare?a=brazil&b=united-states)
+
 ### Bible
 
 [Watch the introduction](https://babel.tokens4humanity.com/Babel.mp4) · [Film sources and production notes](film/)
@@ -21,6 +23,8 @@ When did housing become a social right in Brazil? Why do some English Bibles use
 We’re tracing how the Bible has changed over the centuries and what its earliest readers might have understood. By comparing surviving manuscripts, historical translations and the ways people used words at the time, we can ask which original meanings the evidence supports and where more than one reading remains possible.
 
 Our translation research follows seven concepts across 20 passages. The manuscript viewer also examines three Greek variants and a psalm in two languages. When translators used “hell” for *Gehenna*, *Hades* and *Sheol*, which distinctions could readers still hear?
+
+[![The ending of Mark in Codex Sinaiticus with a movable divider between the English reading and the Greek manuscript](public/assets/readme/manuscripts.png)](https://babel.tokens4humanity.com/bible/manuscripts)
 
 [God](https://babel.tokens4humanity.com/bible/translations/god) follows YHWH, Adonai, Kyrios, Elohim and Theos. Compare the written name in Psalm 110:1 with the title in verse 5. [Christ](https://babel.tokens4humanity.com/bible/translations/christ) compares a king’s anointing in Psalm 2 with the quotation in Acts and the use of Christ alongside Jesus in Romans. Both topics distinguish religious teaching from evidence for how people understood the words.
 
@@ -43,6 +47,8 @@ The [Interpretations view](https://babel.tokens4humanity.com/bible/interpret) in
 [Evidence](https://babel.tokens4humanity.com/bible/evidence) asks what historians can establish about Jesus. Compare the dates of Paul’s letters with a surviving copy of Galatians, expand the scribe’s abbreviations and read the arguments about Josephus and Tacitus.
 
 [Compare Psalm 110 in Hebrew and Greek](https://babel.tokens4humanity.com/bible/manuscripts/psalm-110). The Greek scribe uses the same abbreviation for two different Hebrew expressions. Which marks distinguish the speaker from the person addressed?
+
+[![Psalm 110 in the Aleppo Codex and Codex Sinaiticus, with the corresponding Hebrew and Greek words highlighted](public/assets/readme/psalm-110.png)](https://babel.tokens4humanity.com/bible/manuscripts/psalm-110)
 
 ## Future research
 

@@ -510,26 +510,10 @@ function printedDetail(print, id) {
   if (!print?.detail) return "";
   // Detail coordinates use a reference width of 1940. Link the full unedited leaf.
   const [x, y, w, h] = print.detail;
+  const image = "assets/almeida-1681-" + id.toLowerCase().replace(".", "-") + ".jpg";
   const label = T("Open the 1681 page", "Abrir a página de 1681");
-  return (
-    '<a class="detail" aria-label="' +
-    label +
-    '" target="_blank" rel="noopener noreferrer" href="' +
-    print.url +
-    '" style="aspect-ratio:' +
-    w +
-    "/" +
-    h +
-    '"><img alt="" src="assets/almeida-1681-' +
-    id.toLowerCase().replace(".", "-") +
-    '.jpg" style="width:' +
-    194000 / w +
-    "%;left:" +
-    (-100 * x) / w +
-    "%;top:" +
-    (-100 * y) / h +
-    '%"></a>'
-  );
+  return `<a class="detail" aria-label="${label}" aria-haspopup="dialog" target="_blank" rel="noopener" href="${image}" style="aspect-ratio:${w}/${h}">
+    <img alt="" src="${image}" style="width:${194000 / w}%;left:${(-100 * x) / w}%;top:${(-100 * y) / h}%"></a>`;
 }
 function locator(p, ed) {
   const alternate = p.references?.[ed];
@@ -1070,7 +1054,7 @@ function pageViewer() {
     tr(scan.caption) +
     "</p>" +
     '<div class="folio-links">' +
-    out(image, T("Open scan", "Abrir imagem")) +
+    `<a href="${image}" aria-haspopup="dialog" target="_blank" rel="noopener">${T("Open scan", "Abrir imagem")}</a>` +
     out(scan.source, T("Image source", "Fonte da imagem")) +
     "</div>" +
     "</div>" +

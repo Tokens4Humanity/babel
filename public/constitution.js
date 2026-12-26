@@ -195,6 +195,8 @@ const Constitution = (() => {
     };
   }
   function origins(T) {
+    const archive = (url, label) =>
+      `<a href="${url}" target="_blank" rel="noopener noreferrer">${label} ↗</a>`;
     const records = [
       [
         T("4th century BCE", "Século IV a.C."),
@@ -248,18 +250,18 @@ const Constitution = (() => {
       ],
     ];
     const photo = (file, width, height, alt) =>
-      `<a class="folio" href="/assets/origins/${file}.jpg"><img src="/assets/origins/${file}.jpg" width="${width}" height="${height}" alt="${alt}"></a>`;
+      `<a class="folio" aria-haspopup="dialog" target="_blank" rel="noopener" href="/assets/origins/${file}.jpg"><img src="/assets/origins/${file}.jpg" width="${width}" height="${height}" alt="${alt}"></a>`;
     const plates = [
       "",
       `<figure class="title-leaf">${photo("san-marino", 285, 403, T("Printed title page with San Marino’s coat of arms", "Página de rosto impressa com o brasão de San Marino"))}
-      <figcaption>${T("Title page of the statutes, 1600.", "Página de rosto dos estatutos, 1600.")} ${source("https://commons.wikimedia.org/wiki/File:San_Marino_constitution_1600.jpg", "Wikimedia Commons")}</figcaption></figure>`,
+      <figcaption>${T("Title page of the statutes, 1600.", "Página de rosto dos estatutos, 1600.")} ${archive("https://commons.wikimedia.org/wiki/File:San_Marino_constitution_1600.jpg", "Wikimedia Commons")}</figcaption></figure>`,
       "",
-      `<figure><div class="parchments">${photo("us1", 630, 762, T("We the People and the first article", "We the People e o primeiro artigo"))}${photo("us4", 630, 764, T("Final articles and delegates’ signatures", "Artigos finais e assinaturas dos delegados"))}</div><figcaption>${T("The opening and signed pages, 1787.", "Primeira página e página de assinaturas, 1787.")} ${source("https://www.archives.gov/founding-docs/downloads", "U.S. National Archives")}</figcaption></figure>`,
+      `<figure><div class="parchments">${photo("us1", 630, 762, T("We the People and the first article", "We the People e o primeiro artigo"))}${photo("us4", 630, 764, T("Final articles and delegates’ signatures", "Artigos finais e assinaturas dos delegados"))}</div><figcaption>${T("The opening and signed pages, 1787.", "Primeira página e página de assinaturas, 1787.")} ${archive("https://www.archives.gov/founding-docs/downloads", "U.S. National Archives")}</figcaption></figure>`,
     ];
     return `<div class="origins"><h1>${T("What was the first constitution?", "Qual foi a primeira constituição?")}</h1>
     <p class="intro">${T("The answer depends on what we count. Rules for sharing power, a written charter and a constitution still in force each have a different history.", "A resposta depende do critério. As regras de divisão do poder, uma carta escrita e uma constituição ainda em vigor têm histórias diferentes.")}</p>
     <figure>${photo("athens", 1132, 557, T("Greek handwriting on a surviving papyrus of the Constitution of the Athenians", "Manuscrito grego em papiro da Constituição dos Atenienses"))}
-    <figcaption>${T("Constitution of the Athenians. This copy from around 100 CE describes the government of ancient Athens. The political system it describes is older.", "Constituição dos Atenienses. Esta cópia de cerca de 100 d.C. descreve o governo da antiga Atenas. A data do papiro indica quando o texto foi copiado. O sistema político é anterior.")} ${source("https://commons.wikimedia.org/wiki/File:BL_Papyrus_131-10v_Constitution_of_Athens.jpg", "British Library · Papyrus 131, 10v")}</figcaption></figure>
+    <figcaption>${T("Constitution of the Athenians. This copy from around 100 CE describes the government of ancient Athens. The political system it describes is older.", "Constituição dos Atenienses. Esta cópia de cerca de 100 d.C. descreve o governo da antiga Atenas. A data do papiro indica quando o texto foi copiado. O sistema político é anterior.")} ${archive("https://commons.wikimedia.org/wiki/File:BL_Papyrus_131-10v_Constitution_of_Athens.jpg", "British Library · Papyrus 131, 10v")}</figcaption></figure>
     <div class="events">${records.map((record, i) => eventHTML(record, plates[i])).join("")}</div></div>`;
   }
   function eventHTML([year, label, text, link], plate = "") {

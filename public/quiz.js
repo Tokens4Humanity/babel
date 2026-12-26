@@ -1,7 +1,7 @@
 "use strict";
 const Quiz = (() => {
   const eligible = Object.entries(window.Characteristics.years[2023])
-    .filter(([k, row]) => row && !row.borrowed && window.Indicators[k]?.flag)
+    .filter(([k, row]) => row && window.Indicators[k]?.flag)
     .map(([k]) => k);
   const records = Object.fromEntries(
     eligible.map((k) => [k, Scope.record(k, 2023)]),
@@ -93,7 +93,14 @@ const Quiz = (() => {
     const citation = edit
       ? Scope.evidence({ edit }, T)
       : `${Correlation.esc(rec.refs[q.field])} · CCP ${rec.event}`;
-    return `<p>${T("Which country’s constitutional texts include this provision?", "Os textos constitucionais de qual país incluem este dispositivo?")}</p>
+    const years = options.map((k) => {
+      const row = records[k];
+      const origin = row.borrowed
+        ? T("carried forward from ", "dados reaproveitados de ")
+        : "";
+      return `<span>${Compare.name(k, T)} · ${origin}${row.year}</span>`;
+    });
+    return `<p>${T("Which country’s record includes this provision?", "O registro de qual país inclui este dispositivo?")}</p>
    <h2>${Correlation.concepts(T)[q.field]}</h2><div class="answers">${options
      .map((k) => {
        const result = !guess
@@ -106,12 +113,14 @@ const Quiz = (() => {
        return `<button data-guess="${k}" ${guess ? "disabled" : ""} data-result="${result}">${Compare.flag(k)}${Compare.name(k, T)}</button>`;
      })
      .join("")}</div>
-   <div role="status">${guess ? `<h3>${guess === right ? T("Correct", "Correto") : T("The answer is", "A resposta é")} · ${Compare.name(right, T)}</h3><p>${T("Article reference", "Referência")} · ${citation} · ${q.field.toUpperCase()}</p><a href="/constitution/correlation?country=${right}">${T("Inspect the evidence", "Ver evidências")} →</a><button class="action" data-next>${T("Next question", "Próxima pergunta")} →</button>` : ""}</div>`;
+   <div role="status">${guess ? `<h3>${guess === right ? T("Correct", "Correto") : T("The answer is", "A resposta é")} · ${Compare.name(right, T)}</h3><p>${T("Article reference", "Referência")} · ${citation} · ${q.field.toUpperCase()}</p>
+   <p class="quiz-years">${years.join("")}</p>
+   <a href="/constitution/correlation?country=${right}">${T("Inspect the evidence", "Ver evidências")} →</a><button class="action" data-next>${T("Next question", "Próxima pergunta")} →</button>` : ""}</div>`;
   }
   function view(T) {
     return `<div class="law quiz">${controls(T)}
    <div class="battle">${round(T, current || draw())}</div>
-   <p class="method">${T("2023 coding with verified texts. Other texts or laws may also provide protection.", "Dados de 2023 com textos verificados. Outros textos ou leis também podem oferecer proteção.")} <a href="https://comparativeconstitutionsproject.org/download-data/">CCP v5 ↗</a> · <a href="/constitution/method#sources">${T("Verified texts", "Textos verificados")}</a></p></div>`;
+   <p class="method">${T("The 2023 dataset includes earlier records and verified texts. Other laws may also provide protection.", "A base de 2023 inclui registros anteriores e textos verificados. Outras leis também podem oferecer proteção.")} <a href="https://comparativeconstitutionsproject.org/download-data/">CCP v5 ↗</a> · <a href="/constitution/method#sources">${T("Verified texts", "Textos verificados")}</a></p></div>`;
   }
   function bind(T, links) {
     const root = document.querySelector("main");

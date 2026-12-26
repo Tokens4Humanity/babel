@@ -161,6 +161,25 @@ const local = pathToFileURL(process.cwd() + "/public/index.html").href;
         await page.click("[data-next]");
       }
       await page.click('[data-mode="fixed"]');
+      for (const id of ["quiz-a", "quiz-b"]) {
+        await page.click("#" + id);
+        const choices = page.locator("#" + id + "-options [role=option]");
+        assert.equal(await choices.count(), 183);
+        await page.press("#" + id, "Escape");
+      }
+      await pick("quiz-b", "pol");
+      const poland = new Set();
+      for (let n = 0; n < 6; n++) {
+        assert.deepEqual(await countries(), ["brazil", "poland"]);
+        poland.add(await page.innerText(".quiz h2"));
+        await cards.nth(n % 2).click();
+        const years = await page.locator(".quiz-years span").allTextContents();
+        assert.match(years[0], /2023/);
+        assert.match(years[1], /(?:carried forward from|reaproveitados de) 1997/);
+        assert.match(await page.innerText('[role="status"]'), /CCP (810|10382)/);
+        await page.click("[data-next]");
+      }
+      assert.equal(poland.size, 6);
       await pick("quiz-a", "USA");
       await pick("quiz-b", "BRA");
       const topics = new Set();

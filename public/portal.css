@@ -1332,6 +1332,15 @@ header .bar nav {
 .quiz .battle h2 {
   font-size: clamp(30px, 4vw, 46px);
 }
+.quiz .quiz-years {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2px 20px;
+  margin: 4px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
 .quiz .battle a {
   font-size: 14px;
 }

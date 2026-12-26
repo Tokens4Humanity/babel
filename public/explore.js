@@ -459,7 +459,7 @@ function psalmComparison() {
       const label = tr(page.name) + " · " + tr(page.label);
       return `<article><h3>${tr(page.name)}</h3>
       <p class="small">${tr(page.label)} · ${lang === "he" ? 110 : 109}:${line.verse}</p>
-      <a class="fragment" href="${page.image}" target="_blank" rel="noopener" aria-label="${T("Open complete page", "Abrir página inteira")} · ${label}" style="aspect-ratio:${w}/${h}">
+      <a class="fragment" aria-haspopup="dialog" href="${page.image}" target="_blank" rel="noopener" aria-label="${T("Open complete page", "Abrir página inteira")} · ${label}" style="aspect-ratio:${w}/${h}">
         <img src="${page.image}" alt="${label}" style="width:${(100 * page.size[0]) / w}%;left:${(-100 * x) / w}%;top:${(-100 * y) / h}%">
         <i style="left:${(100 * (l - x)) / w}%;top:${(100 * (t - y)) / h}%;width:${(100 * a) / w}%;height:${(100 * b) / h}%"></i>
       </a>
