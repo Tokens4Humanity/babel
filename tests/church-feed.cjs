@@ -37,6 +37,40 @@ fs.mkdirSync("raw/review", { recursive: true });
         waitUntil: "domcontentloaded",
       });
       await p.waitForSelector(".org-pope");
+      const footer = p.locator(".org-index");
+      const time = footer.locator("time");
+      if (offline) {
+        assert.equal(await time.count(), 0);
+        assert.match(await footer.innerText(), /Offline edition/);
+      } else {
+        const stamp = await p.evaluate(() => window.PERSONNEL.checkedAt);
+        assert.equal(await time.getAttribute("datetime"), stamp);
+        assert.match(
+          await footer.innerText(),
+          lang === "en" ? /Last sync/ : /Última sincronização/,
+        );
+        assert.equal(
+          await time.innerText(),
+          new Date(stamp).toLocaleDateString(
+            lang === "en" ? "en-GB" : "pt-BR",
+            {
+              day: "numeric",
+              month: "short",
+              year: "numeric",
+              timeZone: "UTC",
+            },
+          ),
+        );
+      }
+      assert.equal(
+        await footer.locator("a").getAttribute("href"),
+        "/church/world",
+      );
+      await footer.scrollIntoViewIfNeeded();
+      await p.screenshot({
+        path: "raw/review/sync-" + width + "-" + lang + ".png",
+      });
+      await p.evaluate(() => window.scrollTo(0, 0));
       await p.click(".org-facts summary");
       const date = await p.locator("#org-date").innerText();
       assert.match(date, offline ? /Offline edition/ : / UTC$/);

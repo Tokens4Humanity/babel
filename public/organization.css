@@ -356,6 +356,15 @@ main:has(.org-page) {
   font-size: 13px;
   padding: 10px 0;
 }
+.org-foot > span {
+  flex: 1 1 28rem;
+}
+.org-index {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+}
 .org-full {
   position: fixed;
   inset: 0;

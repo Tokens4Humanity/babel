@@ -578,6 +578,17 @@ const Organization = (() => {
     return `<button class="org-about" aria-haspopup="dialog" aria-label="${esc(T("About ", "Sobre ") + g.name)}">${name}
       <svg width="17" height="17" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path d="M10 9v5M10 6v1"/></svg></button>`;
   }
+  function syncLabel() {
+    const { checkedAt } = window.PERSONNEL;
+    if (!checkedAt) return T("Offline edition", "Edição offline");
+    const day = new Date(checkedAt).toLocaleDateString(T("en-GB", "pt-BR"), {
+      day: "numeric",
+      month: "short",
+      year: "numeric",
+      timeZone: "UTC",
+    });
+    return `${T("Last sync", "Última sincronização")} · <time datetime="${esc(checkedAt)}" title="${esc(checkedAt.slice(0, 16).replace("T", " "))} UTC">${esc(day)}</time>`;
+  }
   function chart(el, m) {
     const search = T(
       "Find a person, place, church or office",
@@ -590,7 +601,8 @@ const Organization = (() => {
  <select aria-label="${T("People", "Pessoas")}" id="org-filter"><option value="all">${T("All people", "Todas as pessoas")}</option><option value="current">${T("Exclude emeriti", "Excluir eméritos")}</option><option value="old">${T("Emeriti", "Eméritos")}</option></select>
  <div class="org-controls"><button data-zoom="-1" aria-label="Zoom −">−</button><button data-zoom="0" aria-label="${T("Fit width", "Ajustar largura")}">↔</button><button data-zoom="1" aria-label="Zoom +">+</button><button id="enlarge" title="${T("Full screen", "Tela cheia")}" aria-label="${T("Full screen", "Tela cheia")}">⛶</button></div></div>
  <div id="org-window" tabindex="0"><div id="org-sheet"></div></div>
- <div class="org-foot">${T("Click a name to expand its branch. Click the selected name or anyone without a branch to see career records.", "Clique no nome para expandir o ramo. Clique no nome selecionado ou em alguém sem ramificações para ver a trajetória.")} <a href="/church/world">${T("Browse the geographic index", "Explorar o índice geográfico")} →</a></div>`;
+ <div class="org-foot"><span>${T("Click a name to expand its branch. Click the selected name or anyone without a branch to see career records.", "Clique no nome para expandir o ramo. Clique no nome selecionado ou em alguém sem ramificações para ver a trajetória.")}</span>
+ <div class="org-index"><span>${syncLabel()}</span><a href="/church/world">${T("Browse the geographic index", "Explorar o índice geográfico")} →</a></div></div>`;
     const view = $("#org-window"),
       sheet = $("#org-sheet"),
       trail = $("#org-trail"),
