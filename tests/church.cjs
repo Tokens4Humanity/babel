@@ -75,13 +75,21 @@ const home =
       );
       await shot("tree");
       await p.locator(".org-pope").click();
+      await p.locator(".org-pope.path-target").waitFor();
+      assert.equal(await p.locator("dialog.org-modal").count(), 0);
+      assert.equal(
+        await p.evaluate(() => Site.path()),
+        "/church/person/bprevost",
+      );
+      await p.locator(".org-pope").click();
       await p.locator("dialog.org-modal[open]").waitFor();
-      assert.equal(await p.locator(".path-target").count(), 0);
-      assert.equal(await p.evaluate(() => Site.path()), "/church");
       await p.locator(".org-modal .move-record").first().waitFor();
       await shot("person");
       await p.locator(".org-close").click();
-      const regular = p.locator("#org-sheet .org-card[data-person]").first();
+      await p.locator("#org-trail [data-branch=world]").click();
+      const regular = p
+        .locator("#org-sheet .org-card[aria-haspopup=dialog]")
+        .first();
       await regular.click();
       await p.locator("dialog.org-modal[open]").waitFor();
       assert.equal(await p.locator(".org-head").count(), 8);
@@ -104,14 +112,27 @@ const home =
       await shot("ielo");
       const personPath = p.url();
       await p.locator('#org-sheet [data-person="bbarmar"]').click();
+      await p.locator('.path-target[data-person="bbarmar"]').waitFor();
+      assert.equal(
+        await p.locator(".org-subtree [data-branch^=local-]").count(),
+        78,
+      );
+      await p.locator(".path-target").click();
       await p.locator("dialog.org-modal[open]").waitFor();
       assert.match(
         await p.locator(".org-modal h2").first().innerText(),
         /Eugênio Barbosa Martins/,
       );
-      assert.equal(p.url(), personPath);
+      assert.equal(
+        await p.evaluate(() => Site.path()),
+        "/church/person/bbarmar",
+      );
       await p.locator(".org-close").click();
       await p.locator("dialog.org-modal").waitFor({ state: "detached" });
+      await p
+        .locator('#org-sheet [data-person="local-joao_paulo_ferreira_ielo"]')
+        .click();
+      assert.equal(p.url(), personPath);
       assert.equal(await p.locator(".path-target").count(), 1);
       await p.locator(".path-target").click();
       await p.locator(".org-modal .move-record").first().waitFor();

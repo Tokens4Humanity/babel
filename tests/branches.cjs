@@ -43,6 +43,34 @@ fs.mkdirSync("raw/review", { recursive: true });
       };
       const count = async (selector) =>
         p.locator("#org-sheet " + selector).count();
+      await go("chart/dtoro");
+      const chain = () =>
+        p
+          .locator(".org-ancestors .org-parent")
+          .evaluateAll((nodes) => nodes.map((n) => n.dataset.branch));
+      assert.deepEqual(await chain(), ["r1", "ccanada"]);
+      assert.equal(await count(".org-pope"), 1);
+      assert.equal(await count("[data-person=bleofm]"), 1);
+      assert.equal(await count(".show-branch, [data-focus]"), 0);
+      await shot("toronto");
+      await p.locator("[data-person=bleofm]").click();
+      await p.locator(".path-target[data-person=bleofm]").waitFor();
+      assert.equal(await count(".org-subtree [data-person]"), 3);
+      await p.locator(".path-target").click();
+      await p.locator("dialog.org-modal[open]").waitFor();
+      await p.keyboard.press("Escape");
+      await p.goBack();
+      await p.locator(".org-ancestors").waitFor();
+      assert.deepEqual(await chain(), ["r1", "ccanada"]);
+      await p.locator(".org-parent[data-branch=ccanada]").click();
+      assert.deepEqual(await chain(), ["r1"]);
+      await p.locator("#org-sheet [data-branch=dtoro]").first().click();
+      assert.deepEqual(await chain(), ["r1", "ccanada"]);
+      await go("chart/local-ihm");
+      await p
+        .locator('[data-person="local-carlos_gustavo_ortega_valera"]')
+        .click();
+      await p.locator("dialog.org-modal[open]").waitFor();
       await go("person/bbarmar");
       await shot("brazil");
       assert.equal(await count("[data-branch^=local-]"), 78);
@@ -55,7 +83,7 @@ fs.mkdirSync("raw/review", { recursive: true });
             .children.reduce((n, g) => n + g.people.length, 0),
         ),
       );
-      await p.locator('[data-focus="local-joao_paulo_ferreira_ielo"]').click();
+      await p.locator('[data-person="local-joao_paulo_ferreira_ielo"]').click();
       assert.equal(await count(".org-subtree [data-person]"), 4);
       await shot("ieleaf");
       await p
@@ -84,16 +112,23 @@ fs.mkdirSync("raw/review", { recursive: true });
       await shot("tworoles");
       await go("person/bbracab");
       assert.equal(await count(".org-subtree"), 0);
+      await go("chart/east");
+      assert((await count(".org-card[data-person]")) > 30);
+      assert.equal(await count('[data-person="bshevchuk"]'), 1);
+      await shot("eastteams");
+      await p.selectOption("#org-filter", "old");
+      assert((await count(".org-card[data-person]")) > 0);
+      assert.equal(await count('[data-person="bshevchuk"]'), 0);
       await go("chart/east-ukrainian");
       await shot("ukr");
       assert.equal(await count("[data-person=bdanylo]"), 1);
-      await p.locator("[data-focus=bdanylo]").click();
+      await search("Bohdan John Danylo", "bdanylo");
       await shot("danylo");
       assert.equal(await count('[data-branch="local-conyers"]'), 1);
       await p.locator('a[href="/church/parish/conyers"]').click();
       await p.locator('.to-see[href="/church/chart/dpauk"]').waitFor();
       await go("chart/east-russian");
-      assert(await p.locator("#org-window").isHidden());
+      assert.equal(await count(".org-pope"), 1);
       await go("chart/east-macedonian");
       assert.equal(await count("[data-person=bstojanov]"), 1);
       if (width === 1280) {

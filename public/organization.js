@@ -405,6 +405,10 @@ const Organization = (() => {
       s,
       {
         Bishop: "Bispo",
+        Patriarch: "Patriarca",
+        "Major Archbishop": "Arcebispo maior",
+        "Apostolic Administrator": "Administrador apostólico",
+        "Apostolic Exarch": "Exarca apostólico",
         Archbishop: "Arcebispo",
         "Auxiliary Bishop": "Bispo auxiliar",
         "Archbishop Emeritus": "Arcebispo emérito",
@@ -559,7 +563,7 @@ const Organization = (() => {
  <select aria-label="${T("People", "Pessoas")}" id="org-filter"><option value="all">${T("All people", "Todas as pessoas")}</option><option value="current">${T("Exclude emeriti", "Excluir eméritos")}</option><option value="old">${T("Emeriti", "Eméritos")}</option></select>
  <div class="org-controls"><button data-zoom="-1" aria-label="Zoom −">−</button><button data-zoom="0" aria-label="${T("Fit width", "Ajustar largura")}">↔</button><button data-zoom="1" aria-label="Zoom +">+</button><button id="enlarge" title="${T("Full screen", "Tela cheia")}" aria-label="${T("Full screen", "Tela cheia")}">⛶</button></div></div>
  <div id="org-trail"></div><div id="org-record"></div><div id="org-window" tabindex="0"><div id="org-sheet"></div></div>
- <div class="org-foot">${T("Click a name for career records. Search or use the branch icon to see the people above and below.", "Clique no nome para ver a trajetória. Use a busca ou o ícone de ramificação para ver quem está acima e abaixo.")} <a href="/church/world">${T("Browse the geographic index", "Explorar o índice geográfico")} →</a></div>`;
+ <div class="org-foot">${T("Click a name to expand its branch. Click the selected name or anyone without a branch to see career records.", "Clique no nome para expandir o ramo. Clique no nome selecionado ou em alguém sem ramificações para ver a trajetória.")} <a href="/church/world">${T("Browse the geographic index", "Explorar o índice geográfico")} →</a></div>`;
     const view = $("#org-window"),
       sheet = $("#org-sheet"),
       trail = $("#org-trail"),
@@ -580,16 +584,47 @@ const Organization = (() => {
           : g.members.size - g.live;
     const btn = (g, cl = "") =>
       `<button class="branch-btn ${cl}" data-branch="${g.id}"><span>${esc(g.name)}</span><small>${!g.members.size && (g.tradition || g.parish) ? "" : num(count(g))} ›</small></button>`;
+    function canExpand(p) {
+      if (p === selected) return false;
+      if (p.key === "bprevost") return true;
+      if (
+        !selected &&
+        current.leads?.includes(p) &&
+        p.groups.length === 1 &&
+        !current.children.length &&
+        current.team.every(show) &&
+        current.people.filter(show).length === current.team.length + 1
+      )
+        return false;
+      return p.branches?.some(
+        (g) => g.team.length || g.children.some((c) => c.members.size),
+      );
+    }
     function entry(p, body) {
-      if (p === selected || (!p.branches && p.key !== "bprevost")) return body;
-      const title = esc(T("Show branch for ", "Ver ramo de ") + personName(p));
-      return `<div class="org-entry">${body}<button class="show-branch" data-focus="${p.key}" title="${title}" aria-label="${title}">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="6" rx="1"/><path d="M12 8v4M5 16v-4h14v4"/><rect x="2" y="16" width="6" height="6" rx="1"/><rect x="16" y="16" width="6" height="6" rx="1"/></svg>
-        </button></div>`;
+      const expand = canExpand(p);
+      const action = expand
+        ? T("Show branch for ", "Ver ramo de ")
+        : T("Career records for ", "Trajetória de ");
+      return body.replace(
+        "<button ",
+        `<button ${expand ? "data-expand" : 'aria-haspopup="dialog"'} aria-label="${esc(action + personName(p))}" `,
+      );
     }
     function card(p, g, result = false) {
-      const context =
-        g.appointment === p
+      const context = g.tradition
+        ? [
+            g.church?.appointments?.some((row) => row[2] === p.key)
+              ? T("Bishop", "Bispo")
+              : compactRole(p),
+            g.church
+              ? g.church.appointments?.find((row) => row[2] === p.key)?.[1] ||
+                p.place
+              : p.groups.find((group) => group.eastern?.parent === g)?.eastern
+                  .name,
+          ]
+            .filter(Boolean)
+            .join(" · ")
+        : g.appointment === p
           ? T("Bishop of ", "Bispo de ") + g.name
           : g.detail
             ? tr(g.detail.role)
@@ -612,6 +647,27 @@ const Organization = (() => {
       return result ? body : entry(p, body);
     }
     function sample(g, n) {
+      if (g.tradition) {
+        const rank = (p) =>
+          /^(Patriarch|Major Archbishop) of /.test(p.role)
+            ? 0
+            : p.card
+              ? 1
+              : /^(Archbishop|Bishop) of /.test(p.role)
+                ? 2
+                : 3;
+        return [...g.members]
+          .filter(show)
+          .sort(
+            (a, b) =>
+              Number(!!a.old) - Number(!!b.old) ||
+              rank(a) - rank(b) ||
+              a.name.localeCompare(b.name),
+          )
+          .slice(0, n)
+          .map((p) => card(p, g))
+          .join("");
+      }
       const members = g.people.length
         ? g.people
         : g.children.flatMap((x) =>
@@ -631,12 +687,10 @@ const Organization = (() => {
         .join("");
     }
     function preview(g) {
-      if (g.tradition)
-        return `<div class="twig">${btn(g, "twig-head")}${g.children.map((c) => btn(c, "church-leaf")).join("")}</div>`;
       const prefix = g.parish
         ? `<a href="/church/parish/${g.parish.id}">${esc(g.parish.city)} ↗</a>`
         : "";
-      const display = g.children.length ? 3 : 6;
+      const display = g.children.length || g.tradition ? 3 : 6;
       return `<div class="twig">${btn(g, "twig-head")}${prefix}${sample(g, display)}${count(g) > display ? `<button class="org-more" data-branch="${g.id}">+ ${num(count(g) - display)} ${T("more", "mais")} →</button>` : ""}</div>`;
     }
     // Render the complete unit, without the sample limit used by the world overview.
@@ -777,31 +831,56 @@ const Organization = (() => {
       const root = current === m.root,
         parents = [];
       for (let g = current; g; g = g.parent) parents.unshift(g);
-      trail.innerHTML = selected
-        ? `<button data-branch="world">← ${T("Full chart", "Organograma completo")}</button>`
-        : root
+      trail.innerHTML =
+        root && !selected
           ? ""
-          : parents
-              .map(
-                (g) => `<button data-branch="${g.id}">${esc(g.name)}</button>`,
-              )
-              .join(" › ");
+          : `<button data-branch="world">← ${T("Full chart", "Organograma completo")}</button>`;
+      const pope = entry(
+        m.people.get("bprevost"),
+        `<button class="org-pope${selected ? " path-target" : ""}" data-person="bprevost">${portrait(m.people.get("bprevost"))}<span>${T("Pope Leo XIV", "Papa Leão XIV")}<small>Robert Francis Prevost</small></span></button>`,
+      );
+      const above = root
+        ? pope
+        : `<div class="org-ancestors">${pope}${parents
+            .slice(1, -1)
+            .map(
+              (g) =>
+                `<button class="org-parent" data-branch="${g.id}">${esc(g.name)}</button>` +
+                (g.leads || []).map((p) => card(p, g)).join(""),
+            )
+            .join("")}</div>`;
       $("#org-record").innerHTML = context(current);
-      $("#org-filter").hidden = !!current.tradition || !!selected;
-      view.hidden = !!current.church && !current.units;
-      if (view.hidden) el.classList.remove("org-full");
-      if (view.hidden) {
-        sheet.innerHTML = "";
-        return;
-      }
-      if (current.units) {
+      $("#org-filter").hidden = !!selected || !current.members.size;
+      view.hidden = false;
+      if (
+        current.church ||
+        ((current.see || current.parish) && !current.children.length)
+      ) {
+        const people = current.people.filter(show);
+        const leads = (current.leads || []).filter(show);
+        const others = people.filter((p) => !leads.includes(p));
+        const team = leads.length
+          ? others.filter((p) => current.team.includes(p))
+          : others;
+        const rest = others.filter((p) => !team.includes(p));
+        const focus = `<div class="org-focus"><strong>${esc(current.name)}</strong>
+          ${current.parish ? `<a href="/church/parish/${current.parish.id}">${T("Parish record", "Paróquia")} →</a>` : ""}
+          ${leads.map((p) => card(p, current)).join("")}</div>`;
         sheet.style.width = Math.max(275, view.clientWidth - 4) + "px";
         sheet.innerHTML =
-          `<div class="org-focus"><strong>${esc(current.name)}</strong></div>` +
+          above +
+          focus +
           forest(
-            current.units.map((g) => subtree(g, true)),
+            current.units
+              ? current.units
+                  .filter((g) => count(g) || mode === "all")
+                  .map((g) => subtree(g))
+              : team.map((p) => card(p, current)),
             current.color,
-          );
+          ) +
+          (rest.length
+            ? `<div class="org-previous"><div>${T("Other appointments and former roles", "Outras nomeações e cargos anteriores")}</div>${rest.map((p) => card(p, current)).join("")}</div>`
+            : "");
         sheet.style.zoom = scale = 1;
         view.scrollTop = view.scrollLeft = 0;
         return;
@@ -815,11 +894,9 @@ const Organization = (() => {
       const cols = Array.from({ length: n }, () => []);
       items.forEach((g, i) => cols[i % n].push(g));
       const top = root
-        ? entry(
-            m.people.get("bprevost"),
-            `<button class="org-pope${selected ? " path-target" : ""}" data-person="bprevost">${portrait(m.people.get("bprevost"))}<span>${T("Pope Leo XIV", "Papa Leão XIV")}<small>Robert Francis Prevost</small></span></button>`,
-          )
-        : `<div class="org-focus"><strong>${esc(current.name)}</strong>
+        ? above
+        : above +
+          `<div class="org-focus"><strong>${esc(current.name)}</strong>
  ${current.parish ? `<a href="/church/parish/${current.parish.id}">${T("Parish record", "Paróquia")} →</a>` : ""}
  ${["datla", "dsajb"].includes(current.id) ? `<a href="/church/diocese/${current.id === "datla" ? "atl" : "sj"}">${T("Diocesan record", "Diocese")} →</a>` : ""}
  ${sub.length && direct.length ? `<div class="org-leads">${direct.map((p) => card(p, current)).join("")}</div>` : ""}</div>`;
@@ -836,10 +913,10 @@ const Organization = (() => {
                   return `<div class="org-column" data-color="${current.color}">${col.map((p) => card(p, current)).join("")}</div>`;
                 if (selected)
                   return `<div class="org-column" data-color="${branch.color}">${btn(branch, "org-head")}${branch.children.map((c) => subtree(c, true)).join("")}</div>`;
-                const below = branch.children.filter(
+                const below = (branch.units || branch.children).filter(
                   (c) => count(c) || (!c.members.size && mode === "all"),
                 );
-                if (!root && col.length > 1)
+                if (!root && (col.length > 1 || branch.church))
                   return `<div class="org-column" data-color="${branch.color}">${col.map(preview).join("")}</div>`;
                 return `<div class="org-column" data-color="${branch.color}">${btn(branch, "org-head")}${branch.people
                   .filter(show)
@@ -864,7 +941,7 @@ const Organization = (() => {
       current = g;
       field.value = "";
       matches.hidden = true;
-      if (!count(g)) {
+      if (g === m.root || !count(g)) {
         $("#org-filter").value = mode = "all";
       }
       Site.write(g === m.root ? "/church" : chartUrl(g), true);
@@ -920,9 +997,12 @@ const Organization = (() => {
     el.addEventListener("click", (e) => {
       const b = e.target.closest("button");
       if (e.target !== field && !e.target.closest("a")) matches.hidden = true;
-      if (b?.dataset.focus || (b?.dataset.person && matches.contains(b))) {
+      if (
+        b?.dataset.person &&
+        (b.hasAttribute("data-expand") || matches.contains(b))
+      ) {
         e.stopImmediatePropagation();
-        selected = m.people.get(b.dataset.focus || b.dataset.person);
+        selected = m.people.get(b.dataset.person);
         $("#org-filter").value = mode = "all";
         field.value = "";
         field.blur();
@@ -978,7 +1058,11 @@ const Organization = (() => {
       if (!el.isConnected) return resize.disconnect();
       if (oldWidth === view.clientWidth) return;
       oldWidth = view.clientWidth;
-      if (!view.hidden && (selected?.branches || current.units)) draw();
+      if (
+        !view.hidden &&
+        (selected?.branches || current.units || current.see || current.parish)
+      )
+        draw();
     });
     resize.observe(view);
     let drag;

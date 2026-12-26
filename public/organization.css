@@ -511,12 +511,6 @@ main:has(.org-page) {
 .org-column[data-color="7"] {
   --accent: #50628e;
 }
-.branch-btn.church-leaf {
-  color: var(--ink);
-  padding: 6px 5px;
-  font-weight: 450;
-  font-size: 12px;
-}
 #org-matches .place-match {
   display: block;
   padding: 9px 14px;
@@ -697,57 +691,8 @@ main:has(.org-page) {
   flex: none;
 }
 
-.org-entry {
-  display: flex;
-  align-items: stretch;
-  margin-top: 5px;
-  min-width: 0;
-}
-.org-entry > :first-child {
-  min-width: 0;
+.org-card {
   overflow-wrap: anywhere;
-  margin: 0;
-  border-radius: 5px 0 0 5px;
-}
-.org-entry:has(.org-pope) {
-  width: fit-content;
-  margin: 0 auto;
-}
-.org-entry .show-branch {
-  width: 34px;
-  flex: none;
-  color: var(--blue);
-  background: var(--paper);
-  border: 1px solid var(--hair);
-  border-left: 0;
-  padding: 0;
-  border-radius: 0 5px 5px 0;
-  display: grid;
-  place-items: center;
-}
-.org-entry .show-branch:hover {
-  background: var(--selected);
-}
-.org-entry:has(.org-pope) .show-branch,
-.person-path .show-branch {
-  border-color: var(--outline);
-  width: 40px;
-}
-.person-path .org-entry {
-  width: min(335px, 100%);
-  margin-top: 0;
-}
-.path-see > .org-entry {
-  position: relative;
-  margin-top: 21px;
-}
-.path-see > .org-entry:before {
-  content: "";
-  position: absolute;
-  bottom: 100%;
-  height: 21px;
-  left: 50%;
-  border-left: 1px solid var(--path);
 }
 .org-below .org-column {
   text-align: left;
@@ -791,12 +736,10 @@ main:has(.org-page) {
   padding-left: 13px;
   border-left: 1px solid var(--rail);
 }
-.org-ministry > .org-card,
-.org-ministry > .org-entry {
+.org-ministry > .org-card {
   position: relative;
 }
-.org-ministry > .org-card:before,
-.org-ministry > .org-entry:before {
+.org-ministry > .org-card:before {
   content: "";
   position: absolute;
   width: 13px;
@@ -855,4 +798,61 @@ main:has(.org-page) {
   .path-target .career-link {
     flex: 0 0 auto;
   }
+}
+
+.org-ancestors {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  position: relative;
+  padding-bottom: 15px;
+  isolation: isolate;
+}
+.org-ancestors:before {
+  content: "";
+  position: absolute;
+  top: 5px;
+  bottom: 0;
+  left: 50%;
+  border-left: 1px solid var(--rail);
+  z-index: -1;
+}
+.org-parent {
+  font: 500 14px/1.35 Inter;
+  background: var(--paper);
+  padding: 6px 15px;
+  border-radius: 5px;
+  border: 1px solid var(--outline);
+}
+.org-parent:hover,
+.org-pope:hover {
+  background: var(--selected);
+}
+.org-ancestors .org-card,
+.org-focus > .org-card {
+  width: min(268px, 100%);
+  margin: 0 auto;
+}
+.org-focus > .org-card {
+  margin-top: 7px;
+  min-width: min(235px, 100%);
+  font-family: Inter;
+}
+.org-focus > .org-card b {
+  font-weight: 550;
+  font-size: 15px;
+}
+.org-previous {
+  border-top: 1px solid var(--outline);
+  margin: 25px auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(224px, 100%), 1fr));
+  gap: 7px;
+  padding: 12px 8px;
+}
+.org-previous > div {
+  grid-column: 1/-1;
+  color: var(--muted);
+  font-size: 14px;
 }
