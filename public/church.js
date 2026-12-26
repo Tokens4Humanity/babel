@@ -164,11 +164,14 @@ const Church = (() => {
       missions: T("Missions & empire", "Missões e império"),
       participation: T("Participation", "Participação"),
     };
-    return Timeline.sequence(
-      records("history"),
-      topics,
-      Timeline.article,
-      "/church/history",
+    return (
+      (Site.parts()[2] ? "" : Religions.history()) +
+      Timeline.sequence(
+        records("history"),
+        topics,
+        Timeline.article,
+        "/church/history",
+      )
     );
   }
 

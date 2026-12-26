@@ -209,6 +209,13 @@ def catalog():
         add(link(" · ".join(case["refs"]),case["thread"])+" · "+" · ".join(link(a["name"],a["url"])+" ("+a["license"]+")" for a in case["answers"]))
     add("## Historical comparisons")
     add("[Comparison method](CONTRIBUTING.md#compare-historical-records) · [Bible origins, prayers and preaching](data/history-pairs.json) · [Institutional history](data/church-history.json) · [Mass responses](data/mass-comparisons.json) · [Book witnesses](data/book-evidence.json)")
+    add("## Family tree of religions")
+    add("[How to read the tree](docs/RELIGIONS.md) · [Interactive chart](https://babel.tokens4humanity.com/religions)")
+    for file,title in (("world","Ritual evidence and regional traditions"), ("west","Western Asia and Egypt"), ("christian","Christianity and related movements"), ("asia","South, East and Southeast Asia")):
+        path="data/lineages-"+file+".json"
+        add("### "+link(title,path))
+        for r in sorted(read(path),key=lambda row:row["year"]):
+            add("**"+link(r["name"]["en"],"https://babel.tokens4humanity.com/religions/"+r["id"])+"** · "+r["date"]["en"]+" · "+book_citations(r))
     add("## Church and prayers")
     add("[Coverage, dated appointments and rights](docs/CHURCH.md) · [Worldwide index](data/church-atlas.json) · [Extraction](scripts/atlas.py) · [Wikipedia contributors, adapted under CC BY-SA 4.0]("+read("data/church-atlas.json")["source"]+")")
     add("### Personnel directory and careers")
@@ -309,7 +316,7 @@ def catalog():
         add("\n".join("- "+link(str(p.relative_to(ROOT)),str(p.relative_to(ROOT))) for p in files))
     add("## Additional references and reuse terms")
     seen = set(re.findall(r"\]\((https?://[^)]+)\)", "\n".join(out)))
-    for doc in ("docs/SOURCES.md","docs/PORTUGUESE.md","docs/METHOD.md","docs/READINGS.md","docs/RECEPTION.md","docs/CHURCH.md","film/README.md","lexicon.md"):
+    for doc in ("docs/SOURCES.md","docs/PORTUGUESE.md","docs/METHOD.md","docs/READINGS.md","docs/RECEPTION.md","docs/CHURCH.md","docs/RELIGIONS.md","film/README.md","lexicon.md"):
         items = []
         for title,url in re.findall(r"\[([^\]\n]+)\]\((https?://[^)\s]+)\)",(ROOT/doc).read_text()):
             if url not in seen:

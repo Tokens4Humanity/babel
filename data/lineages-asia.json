@@ -1,0 +1,1148 @@
+[
+  {
+    "id": "vedic",
+    "parent": null,
+    "year": -1400,
+    "date": {
+      "en": "c. 1400–900 BCE",
+      "pt": "c. 1400–900 a.C."
+    },
+    "name": {
+      "en": "Vedic hymns",
+      "pt": "Hinos védicos"
+    },
+    "kind": "witness",
+    "before": {
+      "en": "People in the Indus Valley had built cities long before these hymns took shape.",
+      "pt": "Os povos do vale do Indo já construíam cidades muito antes da composição desses hinos."
+    },
+    "after": {
+      "en": "Poets composed the Rig Veda in Sanskrit and passed the hymns on orally. The oldest of 30 manuscripts in the Pune collection listed by UNESCO dates to 1464 CE.",
+      "pt": "Poetas compuseram o Rig Veda em sânscrito e transmitiram os hinos oralmente. O mais antigo dos 30 manuscritos da coleção de Pune listados pela UNESCO data de 1464 d.C."
+    },
+    "sources": [
+      {
+        "title": "Harvard Pluralism Project · Hinduism timeline",
+        "url": "https://pluralism.org/hinduism"
+      },
+      {
+        "title": "Harvard Pluralism Project · The Textures of Tradition",
+        "url": "https://pluralism.org/the-textures-of-tradition"
+      },
+      {
+        "title": "UNESCO · Rigveda manuscripts in Pune",
+        "url": "https://media.unesco.org/sites/default/files/webform/mow001/india_rigveda.pdf"
+      }
+    ]
+  },
+  {
+    "id": "hinduism",
+    "parent": "vedic",
+    "year": -500,
+    "date": {
+      "en": "500 BCE–500 CE",
+      "pt": "500 a.C.–500 d.C."
+    },
+    "name": {
+      "en": "Hindu traditions",
+      "pt": "Tradições hindus"
+    },
+    "kind": "branch",
+    "before": {
+      "en": "Vedic teachers debated sacrifice and the nature of the self as regional traditions flourished.",
+      "pt": "Mestres védicos debatiam o sacrifício e a natureza do eu enquanto tradições regionais floresciam."
+    },
+    "after": {
+      "en": "Epic poems brought several strands together. In the Bhagavad Gita, Krishna connects knowledge, duty and devotion. The umbrella term Hinduism came much later.",
+      "pt": "Poemas épicos reuniram várias correntes. No Bhagavad Gita, Krishna liga conhecimento, dever e devoção. O termo abrangente hinduísmo surgiu muito depois."
+    },
+    "sources": [
+      {
+        "title": "Harvard Pluralism Project · Hinduism timeline",
+        "url": "https://pluralism.org/hinduism"
+      },
+      {
+        "title": "Harvard Pluralism Project · The Textures of Tradition",
+        "url": "https://pluralism.org/the-textures-of-tradition"
+      },
+      {
+        "title": "Harvard Pluralism Project · Hinduism overview",
+        "url": "https://pluralism.org/hinduism-0"
+      }
+    ]
+  },
+  {
+    "id": "vaishnavism",
+    "parent": "hinduism",
+    "year": 400,
+    "date": {
+      "en": "c. 400 CE",
+      "pt": "c. 400 d.C."
+    },
+    "name": {
+      "en": "Vaishnavism",
+      "pt": "Vaishnavismo"
+    },
+    "kind": "branch",
+    "before": {
+      "en": "Inscriptional and literary evidence points to temples for Vishnu and Krishna centuries earlier.",
+      "pt": "Inscrições e textos indicam que já havia templos dedicados a Vishnu e Krishna séculos antes."
+    },
+    "after": {
+      "en": "Devotion to Vishnu took more distinct forms. In southern India, the Alvars later sang of Vishnu in Tamil.",
+      "pt": "A devoção a Vishnu ganhou formas mais definidas. No sul da Índia, os Alvars mais tarde cantaram em tâmil em louvor a Vishnu."
+    },
+    "sources": [
+      {
+        "title": "Harvard Pluralism Project · Hinduism timeline",
+        "url": "https://pluralism.org/hinduism"
+      }
+    ]
+  },
+  {
+    "id": "shaivism",
+    "parent": "hinduism",
+    "year": 400,
+    "date": {
+      "en": "c. 400 CE",
+      "pt": "c. 400 d.C."
+    },
+    "name": {
+      "en": "Shaivism",
+      "pt": "Xivaísmo"
+    },
+    "kind": "branch",
+    "before": {
+      "en": "Hindu worship already included many deities.",
+      "pt": "Os cultos hindus já incluíam muitas divindades."
+    },
+    "after": {
+      "en": "Communities centered their worship on Shiva. Tamil poets known as the Nayanars later composed hymns that became sacred texts in one Shaiva tradition.",
+      "pt": "Comunidades passaram a concentrar seu culto em Shiva. Poetas tâmeis conhecidos como Nayanars compuseram hinos que mais tarde se tornaram textos sagrados de uma tradição xivaíta."
+    },
+    "sources": [
+      {
+        "title": "Harvard Pluralism Project · Hinduism timeline",
+        "url": "https://pluralism.org/hinduism"
+      }
+    ]
+  },
+  {
+    "id": "shaktism",
+    "parent": "hinduism",
+    "year": 400,
+    "date": {
+      "en": "c. 400 CE",
+      "pt": "c. 400 d.C."
+    },
+    "name": {
+      "en": "Shaktism",
+      "pt": "Shaktismo"
+    },
+    "kind": "branch",
+    "before": {
+      "en": "Hindu communities worshipped many gods and goddesses.",
+      "pt": "Comunidades hindus cultuavam muitos deuses e deusas."
+    },
+    "after": {
+      "en": "In Shakta traditions the Goddess takes center stage. Shakti means power or energy. This period marks a growing devotional tradition with no single founding date.",
+      "pt": "Nas tradições shaktas, a Deusa ocupa o lugar central. Shakti significa força ou energia. O período marca o crescimento dessa devoção, sem data única de fundação."
+    },
+    "sources": [
+      {
+        "title": "Harvard Pluralism Project · Hinduism timeline",
+        "url": "https://pluralism.org/hinduism"
+      },
+      {
+        "title": "Harvard Pluralism Project · Shakta",
+        "url": "https://pluralism.org/shakta"
+      }
+    ]
+  },
+  {
+    "id": "gaudiya",
+    "parent": "vaishnavism",
+    "year": 1500,
+    "date": {
+      "en": "Early 1500s",
+      "pt": "Início do séc. XVI"
+    },
+    "name": {
+      "en": "Gaudiya Vaishnavism",
+      "pt": "Vaishnavismo gaudiya"
+    },
+    "kind": "movement",
+    "before": {
+      "en": "Devotees had sung to Vishnu and Krishna for centuries.",
+      "pt": "Devotos já cantavam em louvor a Vishnu e Krishna havia séculos."
+    },
+    "after": {
+      "en": "In Bengal, Chaitanya encouraged people to sing Krishna’s praises together in public. His followers developed the Gaudiya tradition.",
+      "pt": "Em Bengala, Chaitanya incentivou as pessoas a cantar juntas em louvor a Krishna nos espaços públicos. Seus seguidores desenvolveram a tradição gaudiya."
+    },
+    "sources": [
+      {
+        "title": "Harvard Pluralism Project · Hinduism timeline",
+        "url": "https://pluralism.org/hinduism"
+      }
+    ]
+  },
+  {
+    "id": "iskcon",
+    "parent": "gaudiya",
+    "year": 1966,
+    "date": {
+      "en": "1966",
+      "pt": "1966"
+    },
+    "name": {
+      "en": "Hare Krishna · ISKCON",
+      "pt": "Hare Krishna · ISKCON"
+    },
+    "kind": "movement",
+    "before": {
+      "en": "The Gaudiya tradition of devotion to Krishna already had a long history in India.",
+      "pt": "A devoção gaudiya a Krishna já tinha uma longa história na Índia."
+    },
+    "after": {
+      "en": "A. C. Bhaktivedanta Swami Prabhupada founded the International Society for Krishna Consciousness in New York. The date belongs to the organization.",
+      "pt": "A. C. Bhaktivedanta Swami Prabhupada fundou em Nova York a Sociedade Internacional para a Consciência de Krishna. A data se refere à organização."
+    },
+    "sources": [
+      {
+        "title": "ISKCON · What is ISKCON?",
+        "url": "https://iskcon.org/what-is-iskcon/"
+      },
+      {
+        "title": "Harvard Pluralism Project · Hinduism timeline",
+        "url": "https://pluralism.org/hinduism"
+      }
+    ]
+  },
+  {
+    "id": "jainism",
+    "parent": null,
+    "year": -550,
+    "date": {
+      "en": "6th c. BCE · tradition",
+      "pt": "Séc. VI a.C. · tradição"
+    },
+    "name": {
+      "en": "Jainism",
+      "pt": "Jainismo"
+    },
+    "kind": "root",
+    "before": {
+      "en": "Jain tradition remembers a succession of teachers who showed the way to liberation.",
+      "pt": "A tradição jainista recorda uma sucessão de mestres que mostraram o caminho da libertação."
+    },
+    "after": {
+      "en": "Jains count Mahavira as the 24th and last teacher of this cycle. The date reflects traditional accounts of his life.",
+      "pt": "Os jainistas consideram Mahavira o 24º e último mestre deste ciclo. A data vem dos relatos tradicionais sobre sua vida."
+    },
+    "sources": [
+      {
+        "title": "Harvard Pluralism Project · Tirthankaras",
+        "url": "https://pluralism.org/tirthankaras-%E2%80%9Cford-makers%E2%80%9D"
+      },
+      {
+        "title": "Harvard Pluralism Project · Jain Renouncers",
+        "url": "https://pluralism.org/jain-renouncers-sky-clad-and-white-clad"
+      },
+      {
+        "title": "Stanford Encyclopedia of Philosophy · Jaina Philosophy",
+        "url": "https://plato.stanford.edu/entries/jaina-philosophy/"
+      }
+    ]
+  },
+  {
+    "id": "jain-orders",
+    "parent": "jainism",
+    "year": -350,
+    "date": {
+      "en": "From 4th c. BCE",
+      "pt": "Desde o séc. IV a.C."
+    },
+    "name": {
+      "en": "Digambara and Shvetambara",
+      "pt": "Digambara e Shvetambara"
+    },
+    "kind": "split",
+    "before": {
+      "en": "Jain renouncers gave up possessions and family life.",
+      "pt": "Ascetas jainistas renunciavam aos bens e à vida familiar."
+    },
+    "after": {
+      "en": "Two traditions took shape over centuries. Strict Digambara monks renounce clothing, while Shvetambara monks wear white. Dress is one visible difference.",
+      "pt": "Duas tradições tomaram forma ao longo de séculos. Monges digambaras de observância estrita renunciam às roupas, enquanto os shvetambaras usam branco. A vestimenta é uma diferença visível."
+    },
+    "sources": [
+      {
+        "title": "Harvard Pluralism Project · Jain Renouncers",
+        "url": "https://pluralism.org/jain-renouncers-sky-clad-and-white-clad"
+      }
+    ]
+  },
+  {
+    "id": "sikhism",
+    "parent": null,
+    "year": 1500,
+    "date": {
+      "en": "c. 1500",
+      "pt": "c. 1500"
+    },
+    "name": {
+      "en": "Sikhism",
+      "pt": "Siquismo"
+    },
+    "kind": "root",
+    "before": {
+      "en": "Guru Nanak lived among Hindus and Muslims in Punjab.",
+      "pt": "Guru Nanak viveu entre hindus e muçulmanos no Punjab."
+    },
+    "after": {
+      "en": "Nanak sang about one God and gathered disciples at Kartarpur. This community developed its own line of teachers.",
+      "pt": "Nanak cantava sobre um Deus único e reuniu discípulos em Kartarpur. A comunidade desenvolveu sua própria sucessão de mestres."
+    },
+    "links": [
+      {
+        "id": "hinduism",
+        "type": "contact"
+      },
+      {
+        "id": "islam",
+        "type": "contact"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Harvard Pluralism Project · Guru Nanak",
+        "url": "https://pluralism.org/guru-nanak"
+      },
+      {
+        "title": "Harvard Pluralism Project · Guru Gobind Singh",
+        "url": "https://pluralism.org/guru-gobind-singh"
+      }
+    ]
+  },
+  {
+    "id": "khalsa",
+    "parent": "sikhism",
+    "year": 1699,
+    "date": {
+      "en": "1699",
+      "pt": "1699"
+    },
+    "name": {
+      "en": "Khalsa",
+      "pt": "Khalsa"
+    },
+    "kind": "movement",
+    "before": {
+      "en": "Nine teachers had preceded Guru Gobind Singh in the Sikh community.",
+      "pt": "Nove mestres haviam precedido Guru Gobind Singh na comunidade sique."
+    },
+    "after": {
+      "en": "The tenth Guru established the Khalsa, a community of initiated Sikhs with shared commitments within the wider Sikh tradition.",
+      "pt": "O décimo guru instituiu a Khalsa, uma comunidade de siques iniciados com compromissos comuns dentro da tradição sique."
+    },
+    "sources": [
+      {
+        "title": "Harvard Pluralism Project · Guru Gobind Singh",
+        "url": "https://pluralism.org/guru-gobind-singh"
+      },
+      {
+        "title": "Harvard Pluralism Project · The Five K’s",
+        "url": "https://pluralism.org/sites/g/files/omnuum10836/files/pluralism/files/the_five_ks.pdf"
+      }
+    ]
+  },
+  {
+    "id": "buddhism",
+    "parent": null,
+    "year": -450,
+    "date": {
+      "en": "5th c. BCE",
+      "pt": "Séc. V a.C."
+    },
+    "name": {
+      "en": "Buddhism",
+      "pt": "Budismo"
+    },
+    "kind": "root",
+    "before": {
+      "en": "Accounts of Siddhartha Gautama describe him leaving home to understand suffering, aging and death.",
+      "pt": "Relatos sobre Siddhartha Gautama descrevem sua saída de casa para compreender o sofrimento, a velhice e a morte."
+    },
+    "after": {
+      "en": "Known as the Buddha, he taught a path of ethical conduct, meditation and insight in India. Monks, nuns and lay followers formed a community. His exact dates remain uncertain.",
+      "pt": "Conhecido como Buda, ele ensinou na Índia um caminho de conduta ética, meditação e compreensão. Monges, monjas e leigos formaram uma comunidade. As datas exatas de sua vida são incertas."
+    },
+    "sources": [
+      {
+        "title": "Harvard Pluralism Project · The Path of Awakening",
+        "url": "https://pluralism.org/the-path-of-awakening"
+      },
+      {
+        "title": "Stanford Encyclopedia of Philosophy · Buddha",
+        "url": "https://plato.stanford.edu/entries/buddha/"
+      }
+    ]
+  },
+  {
+    "id": "theravada",
+    "parent": "buddhism",
+    "year": -250,
+    "date": {
+      "en": "3rd c. BCE–5th c. CE",
+      "pt": "Séc. III a.C.–V d.C."
+    },
+    "name": {
+      "en": "Theravada",
+      "pt": "Theravada"
+    },
+    "kind": "branch",
+    "before": {
+      "en": "Accounts of Emperor Ashoka’s reign describe Buddhist missions to Sri Lanka.",
+      "pt": "Relatos do reinado do imperador Ashoka descrevem missões budistas ao Sri Lanka."
+    },
+    "after": {
+      "en": "Over centuries, a Theravada tradition developed on the island. In the fifth century CE Buddhaghosa reworked earlier Sinhalese commentaries in Pali.",
+      "pt": "Ao longo de séculos, uma tradição theravada se desenvolveu na ilha. No século V d.C., Buddhaghosa reelaborou em páli comentários anteriores em cingalês."
+    },
+    "sources": [
+      {
+        "title": "Harvard Pluralism Project · Buddhism timeline",
+        "url": "https://pluralism.org/buddhism"
+      },
+      {
+        "title": "Harvard Pluralism Project · The Expansion of Buddhism",
+        "url": "https://pluralism.org/the-expansion-of-buddhism"
+      }
+    ]
+  },
+  {
+    "id": "theravada-sea",
+    "parent": "theravada",
+    "year": 1050,
+    "date": {
+      "en": "11th–14th c.",
+      "pt": "Sécs. XI–XIV"
+    },
+    "name": {
+      "en": "Theravada in Southeast Asia",
+      "pt": "Theravada no Sudeste Asiático"
+    },
+    "kind": "branch",
+    "before": {
+      "en": "Parts of present-day Myanmar and Thailand already had Buddhist communities.",
+      "pt": "Partes dos atuais territórios de Mianmar e da Tailândia já tinham comunidades budistas."
+    },
+    "after": {
+      "en": "Rulers supported Theravada monasteries and monks sought texts in Sri Lanka. Cambodian and Lao courts also adopted Theravada practice.",
+      "pt": "Governantes apoiaram mosteiros theravada e monges buscaram textos no Sri Lanka. As cortes do Camboja e do Laos também adotaram práticas theravada."
+    },
+    "sources": [
+      {
+        "title": "Harvard Pluralism Project · Buddhism timeline",
+        "url": "https://pluralism.org/buddhism"
+      },
+      {
+        "title": "Harvard Pluralism Project · The Expansion of Buddhism",
+        "url": "https://pluralism.org/the-expansion-of-buddhism"
+      }
+    ]
+  },
+  {
+    "id": "wat-pah-pong",
+    "parent": "theravada-sea",
+    "year": 1954,
+    "date": {
+      "en": "1954",
+      "pt": "1954"
+    },
+    "name": {
+      "en": "Wat Pah Pong",
+      "pt": "Wat Pah Pong"
+    },
+    "kind": "movement",
+    "before": {
+      "en": "Ajahn Chah had spent years traveling and practicing meditation as a monk in Thailand.",
+      "pt": "Ajahn Chah havia passado anos viajando e praticando meditação como monge na Tailândia."
+    },
+    "after": {
+      "en": "He settled in a forest near his home village. The monastery that grew around him now has branches around the world.",
+      "pt": "Ele se estabeleceu numa floresta perto de sua aldeia natal. O mosteiro que se formou ao seu redor hoje tem filiais em vários países."
+    },
+    "sources": [
+      {
+        "title": "Forest Sangha · Ajahn Chah",
+        "url": "https://www.forestsangha.org/ajahn-chah-biography"
+      },
+      {
+        "title": "Forest Sangha · Wat Pah Pong branch monasteries",
+        "url": "https://www.forestsangha.org/"
+      }
+    ]
+  },
+  {
+    "id": "mahayana",
+    "parent": "buddhism",
+    "year": 1,
+    "date": {
+      "en": "Early centuries CE",
+      "pt": "Primeiros séculos d.C."
+    },
+    "name": {
+      "en": "Mahayana",
+      "pt": "Mahayana"
+    },
+    "kind": "branch",
+    "before": {
+      "en": "Buddhist communities had already developed different readings of the Buddha’s teachings.",
+      "pt": "Comunidades budistas já haviam desenvolvido leituras distintas dos ensinamentos de Buda."
+    },
+    "after": {
+      "en": "Mahayana texts urged practitioners to seek awakening for the benefit of all beings. Several traditions took up this ideal of the bodhisattva.",
+      "pt": "Textos mahayana incentivavam a busca do despertar em benefício de todos os seres. Várias tradições adotaram esse ideal do bodisatva."
+    },
+    "sources": [
+      {
+        "title": "Harvard Pluralism Project · Mahayana",
+        "url": "https://pluralism.org/mahayana-the-great-vehicle"
+      },
+      {
+        "title": "Harvard Pluralism Project · Buddhism timeline",
+        "url": "https://pluralism.org/buddhism"
+      }
+    ]
+  },
+  {
+    "id": "vajrayana",
+    "parent": "mahayana",
+    "year": 700,
+    "date": {
+      "en": "7th–8th c.",
+      "pt": "Sécs. VII–VIII"
+    },
+    "name": {
+      "en": "Vajrayana",
+      "pt": "Vajrayana"
+    },
+    "kind": "branch",
+    "before": {
+      "en": "Buddhists in India had developed tantric practices within Mahayana traditions.",
+      "pt": "Budistas na Índia haviam desenvolvido práticas tântricas em tradições mahayana."
+    },
+    "after": {
+      "en": "As these teachings traveled to Tibet, practitioners encountered local Bön traditions and Buddhism from East Asia. Tibetan Buddhism took shape through these exchanges.",
+      "pt": "Quando esses ensinamentos chegaram ao Tibete, os praticantes encontraram tradições locais bön e o budismo do Leste Asiático. O budismo tibetano tomou forma nesses intercâmbios."
+    },
+    "sources": [
+      {
+        "title": "Harvard Pluralism Project · The Expansion of Buddhism",
+        "url": "https://pluralism.org/the-expansion-of-buddhism"
+      },
+      {
+        "title": "Harvard Pluralism Project · The Path of Awakening",
+        "url": "https://pluralism.org/the-path-of-awakening"
+      },
+      {
+        "title": "Harvard Pluralism Project · Vajrayana Buddhism",
+        "url": "https://pluralism.org/vajrayana-buddhism"
+      }
+    ]
+  },
+  {
+    "id": "chinese-buddhism",
+    "parent": "buddhism",
+    "year": 65,
+    "date": {
+      "en": "c. 65 CE",
+      "pt": "c. 65 d.C."
+    },
+    "name": {
+      "en": "Buddhism in China",
+      "pt": "Budismo na China"
+    },
+    "kind": "witness",
+    "before": {
+      "en": "Monks traveled into China through Central Asia.",
+      "pt": "Monges viajaram para a China pela Ásia Central."
+    },
+    "after": {
+      "en": "A Han account mentions a prince feeding Buddhist monks and laypeople. The report attests to an existing community. Chinese translations later carried many Mahayana texts.",
+      "pt": "Um relato da dinastia Han menciona um príncipe que ofereceu comida a monges e leigos budistas. O registro indica que a comunidade já existia. Traduções chinesas difundiram depois muitos textos mahayana."
+    },
+    "links": [
+      {
+        "id": "mahayana",
+        "type": "influence"
+      },
+      {
+        "id": "confucianism",
+        "type": "contact"
+      },
+      {
+        "id": "daoism",
+        "type": "contact"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Harvard Pluralism Project · Buddhism timeline",
+        "url": "https://pluralism.org/buddhism"
+      },
+      {
+        "title": "Harvard Pluralism Project · The Expansion of Buddhism",
+        "url": "https://pluralism.org/the-expansion-of-buddhism"
+      },
+      {
+        "title": "Stanford Encyclopedia of Philosophy · Chan Buddhism",
+        "url": "https://plato.stanford.edu/entries/buddhism-chan/"
+      }
+    ],
+    "setting": true
+  },
+  {
+    "id": "korean-buddhism",
+    "parent": "chinese-buddhism",
+    "year": 372,
+    "date": {
+      "en": "372",
+      "pt": "372"
+    },
+    "name": {
+      "en": "Buddhism in Korea",
+      "pt": "Budismo na Coreia"
+    },
+    "kind": "witness",
+    "before": {
+      "en": "Buddhist texts and images circulated in China.",
+      "pt": "Textos e imagens budistas circulavam na China."
+    },
+    "after": {
+      "en": "A monk brought Buddhist scriptures and images to the Goguryeo court. The date marks an embassy to one Korean kingdom. Other kingdoms had their own histories.",
+      "pt": "Um monge levou escrituras e imagens budistas à corte de Goguryeo. A data marca uma missão diplomática a um dos reinos coreanos. Outros reinos tiveram trajetórias próprias."
+    },
+    "sources": [
+      {
+        "title": "Harvard Pluralism Project · Buddhism timeline",
+        "url": "https://pluralism.org/buddhism"
+      }
+    ],
+    "setting": true
+  },
+  {
+    "id": "japanese-buddhism",
+    "parent": "korean-buddhism",
+    "year": 550,
+    "date": {
+      "en": "6th c.",
+      "pt": "Séc. VI"
+    },
+    "name": {
+      "en": "Buddhism in Japan",
+      "pt": "Budismo no Japão"
+    },
+    "kind": "witness",
+    "before": {
+      "en": "The courts of the Korean peninsula had adopted Buddhist practices.",
+      "pt": "Cortes da península coreana haviam adotado práticas budistas."
+    },
+    "after": {
+      "en": "An embassy from Baekje presented scriptures and an image of the Buddha to the Japanese court. This episode documents one route into Japan.",
+      "pt": "Uma missão de Baekje ofereceu à corte japonesa escrituras e uma imagem de Buda. O episódio documenta uma das vias de entrada do budismo no Japão."
+    },
+    "sources": [
+      {
+        "title": "Harvard Pluralism Project · Buddhism timeline",
+        "url": "https://pluralism.org/buddhism"
+      },
+      {
+        "title": "Harvard Pluralism Project · The Expansion of Buddhism",
+        "url": "https://pluralism.org/the-expansion-of-buddhism"
+      }
+    ],
+    "setting": true
+  },
+  {
+    "id": "chan",
+    "parent": "chinese-buddhism",
+    "year": 560,
+    "date": {
+      "en": "From 6th c.",
+      "pt": "Desde o séc. VI"
+    },
+    "name": {
+      "en": "Chan Buddhism",
+      "pt": "Budismo chan"
+    },
+    "kind": "branch",
+    "before": {
+      "en": "Chinese Buddhists already practiced meditation and translated texts from several traditions.",
+      "pt": "Budistas chineses já praticavam meditação e traduziam textos de várias tradições."
+    },
+    "after": {
+      "en": "The Chan school emerged in China over centuries. Related traditions are known as Seon in Korea, Thiền in Vietnam and Zen in Japan.",
+      "pt": "A escola chan se formou na China ao longo de séculos. Tradições relacionadas são conhecidas como seon na Coreia, thiền no Vietnã e zen no Japão."
+    },
+    "links": [
+      {
+        "id": "korean-buddhism",
+        "type": "contact"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy · Chan Buddhism",
+        "url": "https://plato.stanford.edu/entries/buddhism-chan/"
+      }
+    ],
+    "setting": true
+  },
+  {
+    "id": "zen",
+    "parent": "chan",
+    "year": 1190,
+    "date": {
+      "en": "12th–13th c.",
+      "pt": "Sécs. XII–XIII"
+    },
+    "name": {
+      "en": "Zen in Japan",
+      "pt": "Zen no Japão"
+    },
+    "kind": "branch",
+    "before": {
+      "en": "Japanese monks traveled to China to learn from Chan teachers.",
+      "pt": "Monges japoneses viajavam à China para aprender com mestres chan."
+    },
+    "after": {
+      "en": "Eisai helped establish the Rinzai lineage in Japan. Dōgen later taught the tradition known there as Sōtō.",
+      "pt": "Eisai ajudou a estabelecer a linhagem rinzai no Japão. Dōgen ensinou mais tarde a tradição conhecida ali como sōtō."
+    },
+    "links": [
+      {
+        "id": "japanese-buddhism",
+        "type": "contact"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Harvard Pluralism Project · Buddhism timeline",
+        "url": "https://pluralism.org/buddhism"
+      },
+      {
+        "title": "Stanford Encyclopedia of Philosophy · Chan Buddhism",
+        "url": "https://plato.stanford.edu/entries/buddhism-chan/"
+      }
+    ]
+  },
+  {
+    "id": "pure-land-japan",
+    "parent": "japanese-buddhism",
+    "year": 1170,
+    "date": {
+      "en": "12th–13th c.",
+      "pt": "Sécs. XII–XIII"
+    },
+    "name": {
+      "en": "Pure Land in Japan",
+      "pt": "Terra Pura no Japão"
+    },
+    "kind": "branch",
+    "before": {
+      "en": "Japanese monks read Chinese Buddhist texts about the Pure Land of Amitabha Buddha.",
+      "pt": "Monges japoneses liam textos budistas chineses sobre a Terra Pura do Buda Amitabha."
+    },
+    "after": {
+      "en": "Hōnen emphasized reciting the Buddha’s name. His disciple Shinran inspired the movement known as Jōdo Shinshū.",
+      "pt": "Hōnen enfatizou a recitação do nome desse Buda. Seu discípulo Shinran inspirou o movimento conhecido como Jōdo Shinshū."
+    },
+    "links": [
+      {
+        "id": "chinese-buddhism",
+        "type": "influence"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Harvard Pluralism Project · Buddhism timeline",
+        "url": "https://pluralism.org/buddhism"
+      }
+    ]
+  },
+  {
+    "id": "nichiren",
+    "parent": "japanese-buddhism",
+    "year": 1253,
+    "date": {
+      "en": "1253",
+      "pt": "1253"
+    },
+    "name": {
+      "en": "Nichiren Buddhism",
+      "pt": "Budismo de Nichiren"
+    },
+    "kind": "movement",
+    "before": {
+      "en": "The Lotus Sutra already circulated among Japanese Buddhists.",
+      "pt": "O Sutra do Lótus já circulava entre os budistas japoneses."
+    },
+    "after": {
+      "en": "Nichiren made chanting the title of the Lotus Sutra central to practice. His followers trace the beginning of his public teaching to this year.",
+      "pt": "Nichiren deu um lugar central à recitação do título do Sutra do Lótus. Seus seguidores situam nesse ano o início de sua pregação pública."
+    },
+    "sources": [
+      {
+        "title": "Harvard Pluralism Project · Buddhism timeline",
+        "url": "https://pluralism.org/buddhism"
+      }
+    ]
+  },
+  {
+    "id": "soka-gakkai",
+    "parent": "nichiren",
+    "year": 1930,
+    "date": {
+      "en": "1930",
+      "pt": "1930"
+    },
+    "name": {
+      "en": "Soka Gakkai",
+      "pt": "Soka Gakkai"
+    },
+    "kind": "movement",
+    "before": {
+      "en": "Several Buddhist communities in Japan followed the teachings of Nichiren.",
+      "pt": "Várias comunidades budistas japonesas seguiam os ensinamentos de Nichiren."
+    },
+    "after": {
+      "en": "Educator Tsunesaburō Makiguchi founded the group that became Soka Gakkai. It worked with the Nichiren Shōshū priesthood until they parted in 1991.",
+      "pt": "O educador Tsunesaburō Makiguchi fundou o grupo que deu origem à Soka Gakkai. O movimento colaborou com o clero da escola Nichiren Shōshū até a separação em 1991."
+    },
+    "sources": [
+      {
+        "title": "Harvard Pluralism Project · Buddhism timeline",
+        "url": "https://pluralism.org/buddhism"
+      },
+      {
+        "title": "Soka Gakkai · Our history",
+        "url": "https://www.sokaglobal.org/about-the-soka-gakkai/our-history.html"
+      }
+    ]
+  },
+  {
+    "id": "shang",
+    "parent": null,
+    "year": -1300,
+    "date": {
+      "en": "c. 1300–1050 BCE",
+      "pt": "c. 1300–1050 a.C."
+    },
+    "name": {
+      "en": "Shang divination",
+      "pt": "Adivinhação na dinastia Shang"
+    },
+    "kind": "witness",
+    "before": {
+      "en": "Shang kings sought guidance from royal ancestors.",
+      "pt": "Os reis da dinastia Shang pediam orientação aos antepassados da família real."
+    },
+    "after": {
+      "en": "A surviving tortoiseshell records questions about rain and the outcome of a hunt. It documents one court’s rites and cannot date the beginnings of religion in China.",
+      "pt": "Um casco de tartaruga preserva perguntas sobre chuva e o resultado de uma caçada. Ele documenta ritos de uma corte e não permite datar o início da religião na China."
+    },
+    "sources": [
+      {
+        "title": "Smithsonian National Museum of Asian Art · Inscribed tortoiseshell S2012.9.445",
+        "url": "https://asia.si.edu/wp-content/uploads/2020/06/O2-S2012.9.445-Inscribed-tortoiseshell-FA.pdf"
+      },
+      {
+        "title": "Smithsonian National Museum of Asian Art · Shang dynasty",
+        "url": "https://asia.si.edu/education/educator-resources/teaching-china-with-the-smithsonian/explore-by-dynasty/shang-dynasty-2/"
+      }
+    ]
+  },
+  {
+    "id": "confucianism",
+    "parent": null,
+    "year": -500,
+    "date": {
+      "en": "6th–5th c. BCE",
+      "pt": "Sécs. VI–V a.C."
+    },
+    "name": {
+      "en": "Confucian traditions",
+      "pt": "Tradições confucianas"
+    },
+    "kind": "root",
+    "before": {
+      "en": "Confucius inherited ritual practices and classic texts from the Zhou world.",
+      "pt": "Confúcio recebeu práticas rituais e textos clássicos do mundo da dinastia Zhou."
+    },
+    "after": {
+      "en": "Sayings gathered in the Analects connect ritual with the cultivation of character. Scholars debate when the different parts of the collection took shape.",
+      "pt": "Ditos reunidos nos Analectos ligam o ritual à formação do caráter. Pesquisadores debatem quando as diferentes partes da coletânea tomaram forma."
+    },
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy · Confucius",
+        "url": "https://plato.stanford.edu/entries/confucius/index.html"
+      },
+      {
+        "title": "Stanford Encyclopedia of Philosophy · Chinese Ethics",
+        "url": "https://plato.stanford.edu/entries/ethics-chinese/"
+      }
+    ]
+  },
+  {
+    "id": "neo-confucianism",
+    "parent": "confucianism",
+    "year": 1150,
+    "date": {
+      "en": "12th c.",
+      "pt": "Séc. XII"
+    },
+    "name": {
+      "en": "Zhu Xi and the Four Books",
+      "pt": "Zhu Xi e os Quatro Livros"
+    },
+    "kind": "movement",
+    "before": {
+      "en": "Zhu Xi explored Chan Buddhism and Daoism before turning to earlier Confucian thinkers.",
+      "pt": "Zhu Xi investigou o budismo chan e o taoismo antes de se voltar para pensadores confucianos anteriores."
+    },
+    "after": {
+      "en": "He brought the Analects and three other texts together as the Four Books. His commentaries shaped how generations of readers approached the classics.",
+      "pt": "Ele reuniu os Analectos e outros três textos nos Quatro Livros. Seus comentários orientaram a leitura dos clássicos por gerações."
+    },
+    "links": [
+      {
+        "id": "chan",
+        "type": "contact"
+      },
+      {
+        "id": "daoism",
+        "type": "contact"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy · Song-Ming Confucianism",
+        "url": "https://plato.stanford.edu/entries/song-ming-confucianism/"
+      },
+      {
+        "title": "Stanford Encyclopedia of Philosophy · Zhu Xi",
+        "url": "https://plato.stanford.edu/entries/zhu-xi/"
+      }
+    ]
+  },
+  {
+    "id": "daoism",
+    "parent": null,
+    "year": -325,
+    "date": {
+      "en": "Late 4th c. BCE",
+      "pt": "Fim do séc. IV a.C."
+    },
+    "name": {
+      "en": "Early Daoist texts",
+      "pt": "Primeiros textos taoistas"
+    },
+    "kind": "witness",
+    "before": {
+      "en": "Tradition attributes the Daodejing to Laozi and places him centuries earlier.",
+      "pt": "A tradição atribui o Daodejing a Laozi e o situa séculos antes."
+    },
+    "after": {
+      "en": "The manuscripts from Guodian give us shorter versions of material now in the Daodejing. These copies help date the text. Daoist practices have their own histories.",
+      "pt": "Manuscritos de Guodian preservam versões mais curtas de passagens que hoje integram o Daodejing. Os achados ajudam a datar versões do texto. As práticas taoistas têm histórias próprias."
+    },
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy · Religious Daoism",
+        "url": "https://plato.stanford.edu/entries/daoism-religion/"
+      }
+    ]
+  },
+  {
+    "id": "celestial-masters",
+    "parent": "daoism",
+    "year": 142,
+    "date": {
+      "en": "142 · traditional",
+      "pt": "142 · tradição"
+    },
+    "name": {
+      "en": "Celestial Masters",
+      "pt": "Mestres Celestiais"
+    },
+    "kind": "movement",
+    "before": {
+      "en": "Texts attributed to Laozi had circulated for centuries.",
+      "pt": "Textos atribuídos a Laozi circulavam havia séculos."
+    },
+    "after": {
+      "en": "The Celestial Masters trace their community to a revelation that Zhang Daoling received from Lord Lao. The year comes from the tradition itself.",
+      "pt": "Os Mestres Celestiais atribuem a origem da comunidade a uma revelação do Senhor Lao a Zhang Daoling. O ano vem da própria tradição."
+    },
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy · Religious Daoism",
+        "url": "https://plato.stanford.edu/entries/daoism-religion/"
+      }
+    ]
+  },
+  {
+    "id": "quanzhen",
+    "parent": "daoism",
+    "year": 1167,
+    "date": {
+      "en": "Late 1160s",
+      "pt": "Fim da década de 1160"
+    },
+    "name": {
+      "en": "Quanzhen",
+      "pt": "Quanzhen"
+    },
+    "kind": "movement",
+    "before": {
+      "en": "Daoist traditions already included priests who married and lived with their families.",
+      "pt": "As tradições taoistas já incluíam sacerdotes que se casavam e viviam com suas famílias."
+    },
+    "after": {
+      "en": "Wang Zhe taught in Shandong. He and his disciples founded Quanzhen, which developed a celibate monastic order.",
+      "pt": "Wang Zhe ensinou em Shandong. Ele e seus discípulos fundaram a tradição Quanzhen, que desenvolveu uma ordem monástica celibatária."
+    },
+    "sources": [
+      {
+        "title": "Stanford Encyclopedia of Philosophy · Religious Daoism",
+        "url": "https://plato.stanford.edu/entries/daoism-religion/"
+      }
+    ]
+  },
+  {
+    "id": "shinto",
+    "parent": null,
+    "year": 712,
+    "date": {
+      "en": "712 · text",
+      "pt": "712 · texto"
+    },
+    "name": {
+      "en": "Shinto · the Kojiki",
+      "pt": "Xintoísmo · Kojiki"
+    },
+    "kind": "witness",
+    "before": {
+      "en": "Oral traditions in Japan told stories about the kami, the powers and deities honored in worship.",
+      "pt": "Tradições orais no Japão contavam histórias sobre os kami, as forças e divindades veneradas nos cultos."
+    },
+    "after": {
+      "en": "The compilers of the Kojiki recorded myths and accounts of the imperial court. The date marks the compilation. People already honored kami before it appeared.",
+      "pt": "Os compiladores do Kojiki registraram mitos e relatos da corte imperial. A data se refere à coletânea. A veneração dos kami já existia."
+    },
+    "links": [
+      {
+        "id": "japanese-buddhism",
+        "type": "contact"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Kokugakuin University · Kojiki",
+        "url": "https://d-museum.kokugakuin.ac.jp/bts/detail/?id=3809"
+      },
+      {
+        "title": "Kokugakuin University · Shinbutsu bunri",
+        "url": "https://d-museum.kokugakuin.ac.jp/bts/detail/?id=3940"
+      }
+    ]
+  },
+  {
+    "id": "meiji-separation",
+    "parent": "shinto",
+    "year": 1868,
+    "date": {
+      "en": "1868",
+      "pt": "1868"
+    },
+    "name": {
+      "en": "Shrines and temples separated",
+      "pt": "Separação de santuários e templos"
+    },
+    "kind": "split",
+    "before": {
+      "en": "For centuries, Japanese communities combined worship of kami with Buddhist practices.",
+      "pt": "Durante séculos, comunidades japonesas combinaram o culto aos kami com práticas budistas."
+    },
+    "after": {
+      "en": "The Meiji government ordered officials to separate Shinto and Buddhist institutions. The dividing line now familiar to many visitors owes much to that policy.",
+      "pt": "O governo Meiji ordenou a separação das instituições xintoístas e budistas. Essa política ajudou a definir a distinção que muitos visitantes reconhecem hoje."
+    },
+    "links": [
+      {
+        "id": "japanese-buddhism",
+        "type": "split"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Kokugakuin University · Shinbutsu bunri",
+        "url": "https://d-museum.kokugakuin.ac.jp/bts/detail/?id=3940"
+      }
+    ]
+  },
+  {
+    "id": "caodai",
+    "parent": null,
+    "year": 1926,
+    "date": {
+      "en": "1926",
+      "pt": "1926"
+    },
+    "name": {
+      "en": "Cao Đài",
+      "pt": "Cao Đài"
+    },
+    "kind": "movement",
+    "before": {
+      "en": "In southern Vietnam, Ngô Văn Chiêu reported receiving messages during séances.",
+      "pt": "No sul do Vietnã, Ngô Văn Chiêu relatou ter recebido mensagens em sessões mediúnicas."
+    },
+    "after": {
+      "en": "Cao Đài took public form in 1926. It drew on Buddhism, Daoism and Confucianism, and borrowed elements of Catholic organization.",
+      "pt": "O Cao Đài surgiu publicamente em 1926. Incorporou elementos do budismo, do taoismo e do confucionismo, além de aspectos da organização católica."
+    },
+    "links": [
+      {
+        "id": "buddhism",
+        "type": "influence"
+      },
+      {
+        "id": "confucianism",
+        "type": "influence"
+      },
+      {
+        "id": "daoism",
+        "type": "influence"
+      },
+      {
+        "id": "catholic",
+        "type": "influence"
+      }
+    ],
+    "sources": [
+      {
+        "title": "University of Nebraska–Lincoln · Religion in Vietnam",
+        "url": "https://archives-spec.unl.edu/keever/religion-in-vietnam"
+      },
+      {
+        "title": "Stanford University · Janet Hoskins on Cao Dai",
+        "url": "https://aparc.fsi.stanford.edu/southeastasia/multimedia/jesus-lenin-and-victor-hugo-%E2%80%9Coutrageous%E2%80%9D-syncretism-caodai-religion-vietnam-and"
+      }
+    ]
+  }
+]

@@ -18,6 +18,11 @@ fs.mkdirSync("raw/review", { recursive: true });
       ["/translations/christ", "Christ"],
       ["/books/catholic/dan", "Daniel"],
       ["/authors/rom", "Paul"],
+      ["/religions", "Qafzeh"],
+      ["/religions/orthodox", "Constantinople"],
+      ["/religions/restoration", "Joseph Smith"],
+      ["/church/chart/east-ukrainian", "Saint Josaphat"],
+      ["/church/person/bbarmar", "Paróquia Imaculada Conceição"],
       ["/church/history/pope", "pope"],
       [
         "/church/person/local-joao_paulo_ferreira_ielo",

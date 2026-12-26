@@ -175,7 +175,7 @@ const home =
       await p.locator('[data-branch="east"]').first().click();
       await shot("eastern");
       assert.equal(
-        await p.locator('#org-sheet [data-branch^="east-"]').count(),
+        await p.locator('#org-sheet .twig-head[data-branch^="east-"]').count(),
         23,
       );
       await p

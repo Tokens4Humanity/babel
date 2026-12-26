@@ -17,6 +17,27 @@ def build():
                 for field in item.values():
                     if isinstance(field,dict):
                         assert all(field[lang].strip() for lang in ('en','pt')),key
+    db['lineages'] = []
+    for group in ('world','west','christian','asia'):
+        db['lineages'].extend(read('data/lineages-'+group))
+    nodes = {e['id']:e for e in db['lineages']}
+    assert len(nodes) == len(db['lineages'])
+    for k,e in nodes.items():
+        assert re.fullmatch('[a-z0-9-]+', k) and isinstance(e['year'], int), k
+        assert e['kind'] in ('root','branch','split','union','movement','witness'), k
+        assert isinstance(e.get('setting',False),bool) and (not e.get('setting') or e['parent']), k
+        assert all(isinstance(a,str) and a.strip() for a in e.get('aliases',[])), k
+        assert e.get('rome') in ('context','full','separate',None), k
+        assert all(e[field][lang].strip() for lang in ('en','pt') for field in ('date','name','before','after')), k
+        assert e['sources'] and all(s['url'].startswith('https://') and s['title'] for s in e['sources']), k
+        for link in e.get('links', []):
+            assert link['id'] in nodes and link['id'] != k and link['type'] in ('influence','contact','communion','split','union'), k
+        seen = {k}
+        while e['parent']:
+            parent = e['parent']
+            assert parent in nodes and parent not in seen and nodes[parent]['year'] <= e['year'], k
+            seen.add(parent)
+            e = nodes[parent]
     for i,(group,title,slug,parent) in enumerate(db['church-atlas']['rows']):
         assert 0<=group<len(db['church-atlas']['groups']) and title and slug
         assert parent is None or 0<=parent<i

@@ -1,9 +1,10 @@
 # Babel
 
-> Open research from Tokens4Humanity on how manuscripts and their meanings changed over time. Current research covers the Bible and its reception.
+> Open research from Tokens4Humanity on how manuscripts and their meanings changed over time. Current research covers the Bible, its reception and the history of religious traditions.
 
 ## Explore
 
+- [Family tree of religions](https://babel.tokens4humanity.com/religions) · [Sources and dating](https://github.com/Tokens4Humanity/babel/blob/main/docs/RELIGIONS.md)
 - [Research pages](https://babel.tokens4humanity.com/pages)
 - [Canonical sitemap](https://babel.tokens4humanity.com/sitemap.xml)
 - [Sources and manuscripts](https://github.com/Tokens4Humanity/babel/blob/main/manuscripts.md)

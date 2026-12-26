@@ -1,0 +1,851 @@
+[
+  {
+    "id": "mesopotamia",
+    "parent": null,
+    "year": -3200,
+    "date": {
+      "en": "Late 4th millennium BCE",
+      "pt": "Fim do IV milênio a.C."
+    },
+    "name": {
+      "en": "Mesopotamian temples",
+      "pt": "Templos da Mesopotâmia"
+    },
+    "kind": "root",
+    "before": {
+      "en": "People in southern Mesopotamia built some of the earliest cities.",
+      "pt": "Os povos do sul da Mesopotâmia construíram algumas das primeiras cidades."
+    },
+    "after": {
+      "en": "At Uruk, the White Temple stood above the city. Later texts associate Uruk with the gods An and Inanna. These sources leave the beginnings of worship undated.",
+      "pt": "Em Uruk, o Templo Branco se erguia acima da cidade. Textos posteriores associam Uruk às divindades An e Inanna. Essas fontes não permitem datar o início do culto."
+    },
+    "sources": [
+      {
+        "title": "Smarthistory · White Temple and ziggurat, Uruk",
+        "url": "https://smarthistory.org/white-temple-and-ziggurat-uruk/"
+      },
+      {
+        "title": "The Metropolitan Museum of Art · Mesopotamian Deities",
+        "url": "https://www.metmuseum.org/essays/mesopotamian-deities"
+      }
+    ]
+  },
+  {
+    "id": "babylon",
+    "parent": "mesopotamia",
+    "year": -1100,
+    "date": {
+      "en": "Late 2nd millennium BCE",
+      "pt": "Fim do II milênio a.C."
+    },
+    "name": {
+      "en": "Marduk in Babylon",
+      "pt": "Marduque na Babilônia"
+    },
+    "kind": "witness",
+    "before": {
+      "en": "Enlil held first place among the gods in earlier traditions.",
+      "pt": "Em tradições anteriores, Enlil ocupava o primeiro lugar entre os deuses."
+    },
+    "after": {
+      "en": "The creation poem Enuma Elish gives the highest rank to Marduk, patron of Babylon. It tells how Enlil gave Marduk his own name.",
+      "pt": "O poema de criação Enuma Elish dá o posto mais alto a Marduque, protetor da Babilônia. O poema conta que Enlil lhe deu seu próprio nome."
+    },
+    "sources": [
+      {
+        "title": "The Metropolitan Museum of Art · Mesopotamian Deities",
+        "url": "https://www.metmuseum.org/essays/mesopotamian-deities"
+      }
+    ]
+  },
+  {
+    "id": "egypt",
+    "parent": null,
+    "year": -2350,
+    "date": {
+      "en": "c. 24th century BCE",
+      "pt": "c. séc. XXIV a.C."
+    },
+    "name": {
+      "en": "Ancient Egyptian religion",
+      "pt": "Religião do Egito antigo"
+    },
+    "kind": "root",
+    "before": {
+      "en": "Egyptian kings had built pyramids for generations.",
+      "pt": "Os reis do Egito já construíam pirâmides havia gerações."
+    },
+    "after": {
+      "en": "The pyramid of Unas at Saqqara preserves the earliest known Pyramid Texts. The words on its walls were meant to guide the king after death.",
+      "pt": "A pirâmide de Unas em Sacará preserva os mais antigos Textos das Pirâmides conhecidos. As palavras nas paredes deveriam guiar o rei após a morte."
+    },
+    "sources": [
+      {
+        "title": "Egyptian Ministry of Tourism and Antiquities · Pyramid of Unas",
+        "url": "https://egymonuments.gov.eg/monuments/pyramid-of-unas/"
+      },
+      {
+        "title": "University College London · King Unas",
+        "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/chronology/kingunas.html"
+      },
+      {
+        "title": "University College London · King Khufu",
+        "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/chronology/kingkheops.html"
+      }
+    ]
+  },
+  {
+    "id": "aten",
+    "parent": "egypt",
+    "year": -1353,
+    "date": {
+      "en": "c. 1353–1336 BCE",
+      "pt": "c. 1353–1336 a.C."
+    },
+    "name": {
+      "en": "Akhenaten and the Aten",
+      "pt": "Aquenáton e Aton"
+    },
+    "kind": "movement",
+    "before": {
+      "en": "Egyptian kings supported the worship of Amun-Re and other gods.",
+      "pt": "Os reis egípcios apoiavam o culto a Amon-Rá e a outros deuses."
+    },
+    "after": {
+      "en": "Akhenaten placed the sun disk, Aten, at the center of royal worship. Under Tutankhamun, the court restored the older cults.",
+      "pt": "Aquenáton colocou o disco solar, Aton, no centro do culto real. Sob Tutancâmon, a corte restaurou os cultos anteriores."
+    },
+    "sources": [
+      {
+        "title": "The Metropolitan Museum of Art · Tutankhamun’s World",
+        "url": "https://www.metmuseum.org/perspectives/tutankhamuns-world"
+      },
+      {
+        "title": "The Met Bulletin · The Amarna Period",
+        "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Ancient_Art_The_Metropolitan_Museum_of_Art_Bulletin_v_49_no_4_Spring_1992.pdf#page=27"
+      }
+    ]
+  },
+  {
+    "id": "zoroastrianism",
+    "parent": null,
+    "year": -1000,
+    "date": {
+      "en": "Disputed, often c. 1000 BCE",
+      "pt": "Data incerta, talvez c. 1000 a.C."
+    },
+    "name": {
+      "en": "Zoroastrianism",
+      "pt": "Zoroastrismo"
+    },
+    "kind": "root",
+    "before": {
+      "en": "The Gathas describe disputes among ancient Iranian priests over ritual practice.",
+      "pt": "Os Gatas descrevem divergências entre sacerdotes do antigo Irã sobre a prática dos rituais."
+    },
+    "after": {
+      "en": "These hymns invoke Ahura Mazda and preserve teachings attributed to Zarathustra. Proposed dates for his life range from the second to the first millennium BCE.",
+      "pt": "Esses hinos invocam Ahura Mazda e preservam ensinamentos atribuídos a Zaratustra. As datas propostas para sua vida vão do segundo ao primeiro milênio a.C."
+    },
+    "sources": [
+      {
+        "title": "Encyclopaedia Iranica · Zoroaster, general survey",
+        "url": "https://www.iranicaonline.org/articles/zoroaster-ii-general-survey/"
+      },
+      {
+        "title": "Encyclopaedia Iranica · Goštāsp, competing chronologies",
+        "url": "https://www.iranicaonline.org/articles/gostasp/"
+      }
+    ]
+  },
+  {
+    "id": "parsi",
+    "parent": "zoroastrianism",
+    "year": 800,
+    "date": {
+      "en": "8th–10th centuries",
+      "pt": "Séculos VIII–X"
+    },
+    "name": {
+      "en": "Parsis in India",
+      "pt": "Parsis na Índia"
+    },
+    "kind": "branch",
+    "before": {
+      "en": "Zoroastrians had long lived in Iran when some families migrated to India.",
+      "pt": "Os zoroastristas já viviam no Irã havia muito tempo quando algumas famílias migraram para a Índia."
+    },
+    "after": {
+      "en": "The Parsis trace their settlement in Gujarat to a landing at Sanjan. A much later poem tells the story and gives only approximate intervals.",
+      "pt": "Os parsis atribuem o início de sua comunidade em Gujarat ao desembarque em Sanjan. Um poema muito posterior narra a viagem e indica apenas intervalos aproximados."
+    },
+    "sources": [
+      {
+        "title": "Encyclopaedia Iranica · Parsi communities, early history",
+        "url": "https://www.iranicaonline.org/articles/parsi-communities-i-early-history/"
+      }
+    ]
+  },
+  {
+    "id": "israelite",
+    "parent": null,
+    "year": -900,
+    "date": {
+      "en": "Early 1st millennium BCE",
+      "pt": "Início do I milênio a.C."
+    },
+    "name": {
+      "en": "Israelite religion",
+      "pt": "Religião israelita"
+    },
+    "kind": "root",
+    "before": {
+      "en": "In Canaan, the kingdoms of Israel and Judah lived among peoples with different religious traditions.",
+      "pt": "Em Canaã, os reinos de Israel e Judá conviviam com povos de diferentes tradições religiosas."
+    },
+    "after": {
+      "en": "Worship of YHWH left traces in Judah. Around 600 BCE, someone engraved words also found in the priestly blessing of Numbers 6 on silver amulets near Jerusalem.",
+      "pt": "O culto a YHWH deixou vestígios em Judá. Por volta de 600 a.C., alguém gravou em amuletos de prata perto de Jerusalém palavras também presentes na bênção sacerdotal de Números 6."
+    },
+    "sources": [
+      {
+        "title": "Harvard Divinity School · Judaism, pp. 4–9",
+        "url": "https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8"
+      },
+      {
+        "title": "University of Michigan · Ketef Hinnom Amulet",
+        "url": "https://image-database.nes.lsa.umich.edu/items/show/96"
+      }
+    ]
+  },
+  {
+    "id": "judaism",
+    "parent": "israelite",
+    "year": -586,
+    "date": {
+      "en": "586 BCE and after",
+      "pt": "A partir de 586 a.C."
+    },
+    "name": {
+      "en": "Judaism and the exile",
+      "pt": "Judaísmo e exílio"
+    },
+    "kind": "witness",
+    "before": {
+      "en": "The Temple in Jerusalem was a center of worship in Judah.",
+      "pt": "O Templo de Jerusalém era um centro de culto em Judá."
+    },
+    "after": {
+      "en": "Babylonian forces destroyed the Temple and deported many Judeans. In exile, shared texts and memories helped sustain a community far from Jerusalem.",
+      "pt": "As forças babilônicas destruíram o Templo e deportaram muitos habitantes de Judá. No exílio, textos e memórias em comum ajudaram a manter a comunidade longe de Jerusalém."
+    },
+    "sources": [
+      {
+        "title": "Harvard Divinity School · Judaism, pp. 4–9",
+        "url": "https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8"
+      }
+    ],
+    "aliases": [
+      "Jewish",
+      "judeus"
+    ]
+  },
+  {
+    "id": "second-temple",
+    "parent": "judaism",
+    "year": -515,
+    "date": {
+      "en": "c. 515 BCE–70 CE",
+      "pt": "c. 515 a.C.–70 d.C."
+    },
+    "name": {
+      "en": "Second Temple Judaism",
+      "pt": "Judaísmo do Segundo Templo"
+    },
+    "kind": "witness",
+    "before": {
+      "en": "The Babylonian conquest had left Jerusalem without its Temple.",
+      "pt": "A conquista babilônica deixara Jerusalém sem seu Templo."
+    },
+    "after": {
+      "en": "Judeans rebuilt the Temple and resumed worship there. The period lasted until Roman forces destroyed the sanctuary in 70 CE.",
+      "pt": "Os judeus reconstruíram o Templo e retomaram o culto no local. O período durou até que as forças romanas destruíssem o santuário em 70 d.C."
+    },
+    "sources": [
+      {
+        "title": "Harvard Divinity School · Judaism, pp. 4–9",
+        "url": "https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8"
+      }
+    ]
+  },
+  {
+    "id": "rabbinic",
+    "parent": "second-temple",
+    "year": 200,
+    "date": {
+      "en": "c. 200 CE",
+      "pt": "c. 200 d.C."
+    },
+    "name": {
+      "en": "Rabbinic Judaism",
+      "pt": "Judaísmo rabínico"
+    },
+    "kind": "branch",
+    "before": {
+      "en": "After the loss of the Temple in 70 CE, rabbis passed on teachings about how to apply the Torah.",
+      "pt": "Depois da perda do Templo em 70 d.C., os rabinos transmitiram ensinamentos sobre como aplicar a Torá."
+    },
+    "after": {
+      "en": "Around 200, editors gathered many of these teachings into the Mishnah. Its date marks a compilation in a longer process of change.",
+      "pt": "Por volta de 200, os redatores reuniram muitos desses ensinamentos na Mishná. A data marca uma compilação em um processo mais longo de mudança."
+    },
+    "sources": [
+      {
+        "title": "Harvard Divinity School · Judaism, pp. 4–9",
+        "url": "https://rpl.hds.harvard.edu/sites/g/files/omnuum8216/files/rpl/files/judaism_pluralism_project_harvard_university_religious_literacy_project_harvard_divinity_school_march_24_2015.pdf#page=8"
+      },
+      {
+        "title": "My Jewish Learning · What Is the Mishnah?",
+        "url": "https://www.myjewishlearning.com/article/mishnah/"
+      }
+    ]
+  },
+  {
+    "id": "karaite",
+    "parent": "judaism",
+    "year": 790,
+    "date": {
+      "en": "Late 8th century",
+      "pt": "Fim do século VIII"
+    },
+    "name": {
+      "en": "Karaite Judaism",
+      "pt": "Judaísmo caraíta"
+    },
+    "kind": "branch",
+    "before": {
+      "en": "Rabbinic communities treated oral tradition as an authority for interpreting the Torah.",
+      "pt": "As comunidades rabínicas reconheciam a autoridade da tradição oral na interpretação da Torá."
+    },
+    "after": {
+      "en": "Early references to Karaites appear in this period. They challenged that authority and called for readers to examine the biblical text directly.",
+      "pt": "As primeiras referências aos caraítas aparecem nesse período. Eles questionaram essa autoridade e defenderam a leitura direta do texto bíblico."
+    },
+    "sources": [
+      {
+        "title": "My Jewish Learning · The Karaites",
+        "url": "https://www.myjewishlearning.com/article/the-karaites-a-medieval-jewish-sect/"
+      }
+    ]
+  },
+  {
+    "id": "hasidism",
+    "parent": "rabbinic",
+    "year": 1760,
+    "date": {
+      "en": "18th century",
+      "pt": "Século XVIII"
+    },
+    "name": {
+      "en": "Hasidism",
+      "pt": "Hassidismo"
+    },
+    "kind": "movement",
+    "before": {
+      "en": "Jewish mystics in Europe had developed traditions of interpretation known as Kabbalah.",
+      "pt": "Místicos judeus na Europa haviam desenvolvido tradições de interpretação conhecidas como Cabala."
+    },
+    "after": {
+      "en": "In Eastern Europe, the Baal Shem Tov and his followers drew on these teachings to emphasize joy and closeness to God in prayer.",
+      "pt": "No leste europeu, o Baal Shem Tov e seus seguidores recorreram a esses ensinamentos para valorizar a alegria e a proximidade com Deus na oração."
+    },
+    "sources": [
+      {
+        "title": "Harvard Pluralism Project · Kabbalah and Hasidism",
+        "url": "https://pluralism.org/kabbalah-and-hasidism"
+      }
+    ]
+  },
+  {
+    "id": "reform-judaism",
+    "parent": "rabbinic",
+    "year": 1818,
+    "date": {
+      "en": "1818",
+      "pt": "1818"
+    },
+    "name": {
+      "en": "Reform Judaism",
+      "pt": "Judaísmo reformista"
+    },
+    "kind": "movement",
+    "before": {
+      "en": "For many Jews the word “Temple” referred specifically to the sanctuary in Jerusalem.",
+      "pt": "Para muitos judeus, a palavra “Templo” designava especificamente o santuário de Jerusalém."
+    },
+    "after": {
+      "en": "In Hamburg, Jewish reformers called their new synagogue a temple. The name expressed their sense of belonging in Germany.",
+      "pt": "Em Hamburgo, reformistas judeus chamaram sua nova sinagoga de templo. O nome expressava seu sentimento de pertencimento à Alemanha."
+    },
+    "sources": [
+      {
+        "title": "Harvard Pluralism Project · Modern Jewish Culture",
+        "url": "https://pluralism.org/modern-jewish-culture"
+      }
+    ]
+  },
+  {
+    "id": "manichaeism",
+    "parent": null,
+    "year": 240,
+    "date": {
+      "en": "c. 240 CE",
+      "pt": "c. 240 d.C."
+    },
+    "name": {
+      "en": "Manichaeism",
+      "pt": "Maniqueísmo"
+    },
+    "kind": "root",
+    "before": {
+      "en": "Mani grew up in a Jewish Christian community in Babylonia that practiced ritual baptism.",
+      "pt": "Mani cresceu em uma comunidade judaico-cristã da Babilônia que praticava o batismo ritual."
+    },
+    "after": {
+      "en": "He left the community and began preaching his own religion. His teachings drew on Christian, Zoroastrian and Buddhist traditions.",
+      "pt": "Ele deixou a comunidade e começou a pregar sua própria religião. Seus ensinamentos incorporaram elementos cristãos, zoroastristas e budistas."
+    },
+    "links": [
+      {
+        "id": "christianity",
+        "type": "influence"
+      },
+      {
+        "id": "zoroastrianism",
+        "type": "influence"
+      },
+      {
+        "id": "buddhism",
+        "type": "influence"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Encyclopaedia Iranica · Manicheism",
+        "url": "https://www.iranicaonline.org/articles/iran-ix1-religions-in-iran/iran-ix12-manicheism/"
+      }
+    ]
+  },
+  {
+    "id": "islam",
+    "parent": null,
+    "year": 610,
+    "date": {
+      "en": "610–622",
+      "pt": "610–622"
+    },
+    "name": {
+      "en": "Islam",
+      "pt": "Islã"
+    },
+    "kind": "root",
+    "before": {
+      "en": "Mecca was a trading center and a destination for pilgrims to the Kaaba.",
+      "pt": "Meca era um centro comercial e um destino de peregrinos que visitavam a Caaba."
+    },
+    "after": {
+      "en": "Muslims date Muhammad’s first revelation to 610. He and his followers moved to Medina in 622. The Quran names the Torah and the Gospel as earlier revelations.",
+      "pt": "Os muçulmanos situam a primeira revelação a Maomé em 610. Ele e seus seguidores migraram para Medina em 622. O Alcorão menciona a Torá e o Evangelho como revelações anteriores."
+    },
+    "links": [
+      {
+        "id": "judaism",
+        "type": "contact"
+      },
+      {
+        "id": "christianity",
+        "type": "contact"
+      }
+    ],
+    "sources": [
+      {
+        "title": "The Metropolitan Museum of Art · The Birth of Islam",
+        "url": "https://www.metmuseum.org/essays/the-birth-of-islam"
+      },
+      {
+        "title": "Quran 3:3–4 · Arabic and translations",
+        "url": "https://quran.com/3%3A3-3%3A4"
+      }
+    ],
+    "aliases": [
+      "Muslims",
+      "muçulmanos"
+    ]
+  },
+  {
+    "id": "sunni",
+    "parent": "islam",
+    "year": 632,
+    "date": {
+      "en": "After 632",
+      "pt": "Após 632"
+    },
+    "name": {
+      "en": "Sunni Islam",
+      "pt": "Islã sunita"
+    },
+    "kind": "branch",
+    "before": {
+      "en": "Muhammad’s death in 632 raised the question of who would lead the community.",
+      "pt": "A morte de Maomé em 632 levantou a questão de quem lideraria a comunidade."
+    },
+    "after": {
+      "en": "Many accepted Abu Bakr as the first caliph. Sunni traditions developed over time around the Quran, the Prophet’s example and the community’s consensus.",
+      "pt": "Muitos aceitaram Abu Bakr como primeiro califa. As tradições sunitas se formaram ao longo do tempo em torno do Alcorão, do exemplo do Profeta e do consenso da comunidade."
+    },
+    "sources": [
+      {
+        "title": "The Metropolitan Museum of Art · The Birth of Islam",
+        "url": "https://www.metmuseum.org/essays/the-birth-of-islam"
+      },
+      {
+        "title": "Harvard Pluralism Project · Sunni and Shi’i Interpretations",
+        "url": "https://pluralism.org/sunni-and-shi%E2%80%99i-interpretations"
+      }
+    ]
+  },
+  {
+    "id": "shia",
+    "parent": "islam",
+    "year": 632,
+    "date": {
+      "en": "After 632",
+      "pt": "Após 632"
+    },
+    "name": {
+      "en": "Shia Islam",
+      "pt": "Islã xiita"
+    },
+    "kind": "branch",
+    "before": {
+      "en": "Muslims disagreed over who should succeed Muhammad as leader.",
+      "pt": "Os muçulmanos divergiram sobre quem deveria suceder a Maomé na liderança."
+    },
+    "after": {
+      "en": "Supporters of Ali, Muhammad’s cousin and son-in-law, held that he should succeed him. Different Shia traditions later recognized different lines of imams.",
+      "pt": "Para os partidários de Ali, primo e genro de Maomé, ele deveria ser o sucessor. Mais tarde, diferentes tradições xiitas reconheceram linhagens distintas de imãs."
+    },
+    "sources": [
+      {
+        "title": "The Metropolitan Museum of Art · The Birth of Islam",
+        "url": "https://www.metmuseum.org/essays/the-birth-of-islam"
+      },
+      {
+        "title": "Harvard Pluralism Project · Sunni and Shi’i Interpretations",
+        "url": "https://pluralism.org/sunni-and-shi%E2%80%99i-interpretations"
+      }
+    ]
+  },
+  {
+    "id": "ibadi",
+    "parent": "islam",
+    "year": 690,
+    "date": {
+      "en": "Late 7th–8th centuries",
+      "pt": "Fim do séc. VII e séc. VIII"
+    },
+    "name": {
+      "en": "Ibadi Islam",
+      "pt": "Islã ibadita"
+    },
+    "kind": "branch",
+    "before": {
+      "en": "Muslims in Basra debated what gave a ruler legitimate authority.",
+      "pt": "Em Basra, os muçulmanos debatiam o que tornava legítima a autoridade de um governante."
+    },
+    "after": {
+      "en": "Ibadi teaching took shape in these debates. Communities in Oman and North Africa developed their own traditions of leadership.",
+      "pt": "A doutrina ibadita tomou forma nesses debates. Comunidades em Omã e no norte da África desenvolveram tradições próprias de liderança."
+    },
+    "sources": [
+      {
+        "title": "Cambridge University Press · The establishment of the Ibāḍīya",
+        "url": "https://www.cambridge.org/core/books/abs/gateway-to-hell-a-gateway-to-paradise/survival-through-alliance-the-establishment-of-the-ibadiya/6F3B954C303CCBDA380452B261675F40"
+      },
+      {
+        "title": "Oxford University Press · Ibâḍism, Origins and Early Development in Oman",
+        "url": "https://academic.oup.com/book/11314"
+      }
+    ]
+  },
+  {
+    "id": "sufism",
+    "parent": "islam",
+    "year": 750,
+    "date": {
+      "en": "8th century onward",
+      "pt": "A partir do séc. VIII"
+    },
+    "name": {
+      "en": "Sufism",
+      "pt": "Sufismo"
+    },
+    "kind": "movement",
+    "before": {
+      "en": "Some Muslims called for a return to the simplicity they saw in Muhammad’s life.",
+      "pt": "Alguns muçulmanos defendiam a volta à simplicidade que viam na vida de Maomé."
+    },
+    "after": {
+      "en": "Sufis developed many ways of seeking closeness to God. Teachers gathered disciples into different orders that continue today.",
+      "pt": "Os sufis desenvolveram diversas formas de buscar a proximidade com Deus. Mestres reuniram discípulos em diferentes ordens que existem até hoje."
+    },
+    "sources": [
+      {
+        "title": "Harvard Pluralism Project · Sufism, Seeking God",
+        "url": "https://pluralism.org/sufism-seeking-god"
+      },
+      {
+        "title": "The Metropolitan Museum of Art · Art of the Sufis",
+        "url": "https://www.metmuseum.org/essays/art-of-the-sufis"
+      }
+    ]
+  },
+  {
+    "id": "zaydi",
+    "parent": "shia",
+    "year": 740,
+    "date": {
+      "en": "740",
+      "pt": "740"
+    },
+    "name": {
+      "en": "Zaydi Shia Islam",
+      "pt": "Xiismo zaidita"
+    },
+    "kind": "split",
+    "before": {
+      "en": "In Kufa, Shia supporters debated whether to back Zayd ibn Ali’s revolt.",
+      "pt": "Em Kufa, os xiitas debatiam se deviam apoiar a revolta de Zayd ibn Ali."
+    },
+    "after": {
+      "en": "Zayd declined to condemn the caliphs before Ali without qualification. Some supporters withdrew and backed his nephew Jaʿfar, while others stayed with Zayd.",
+      "pt": "Zayd se recusou a condenar sem ressalvas os califas anteriores a Ali. Alguns partidários passaram a apoiar seu sobrinho Jaʿfar, enquanto outros permaneceram com Zayd."
+    },
+    "sources": [
+      {
+        "title": "Institute of Ismaili Studies · Zaydiyya",
+        "url": "https://www.iis.ac.uk/scholarly-contributions/zaydiyya/"
+      }
+    ]
+  },
+  {
+    "id": "ismaili",
+    "parent": "shia",
+    "year": 765,
+    "date": {
+      "en": "765",
+      "pt": "765"
+    },
+    "name": {
+      "en": "Ismailism",
+      "pt": "Ismaelismo"
+    },
+    "kind": "split",
+    "before": {
+      "en": "The death of Imam Jaʿfar al-Sadiq divided his followers over the succession.",
+      "pt": "A morte do imã Jaʿfar al-Sadiq dividiu seus seguidores quanto à sucessão."
+    },
+    "after": {
+      "en": "Early Ismaili groups in Kufa supported the claims of his son Ismail or of Ismail’s son Muhammad.",
+      "pt": "Os primeiros grupos ismaelitas de Kufa defendiam os direitos de seu filho Ismail ou de Maomé, filho de Ismail."
+    },
+    "sources": [
+      {
+        "title": "Encyclopaedia Iranica · Ismaʿili history",
+        "url": "https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/"
+      }
+    ]
+  },
+  {
+    "id": "twelver",
+    "parent": "shia",
+    "year": 874,
+    "date": {
+      "en": "874 and after",
+      "pt": "A partir de 874"
+    },
+    "name": {
+      "en": "Twelver Shia Islam",
+      "pt": "Xiismo duodecimano"
+    },
+    "kind": "branch",
+    "before": {
+      "en": "When Hasan al-Askari died in 874, his followers disagreed over whether he had left an heir.",
+      "pt": "Quando Hasan al-Askari morreu em 874, seus seguidores divergiram sobre a existência de um herdeiro."
+    },
+    "after": {
+      "en": "Twelvers hold that his son, the twelfth imam, went into hiding. They expect his return as the Mahdi.",
+      "pt": "Os duodecimanos acreditam que seu filho, o décimo segundo imã, entrou em ocultação. Eles aguardam sua volta como o Mahdi."
+    },
+    "sources": [
+      {
+        "title": "Encyclopaedia Iranica · The concept of Mahdi in Twelver Shiʿism",
+        "url": "https://www.iranicaonline.org/articles/islam-in-iran-vii-the-concept-of-mahdi-in-twelver-shiism/"
+      },
+      {
+        "title": "Harvard Pluralism Project · Sunni and Shi’i Interpretations",
+        "url": "https://pluralism.org/sunni-and-shi%E2%80%99i-interpretations"
+      }
+    ]
+  },
+  {
+    "id": "druze",
+    "parent": "ismaili",
+    "year": 1017,
+    "date": {
+      "en": "From c. 1017",
+      "pt": "A partir de c. 1017"
+    },
+    "name": {
+      "en": "Druze faith",
+      "pt": "Fé drusa"
+    },
+    "kind": "movement",
+    "before": {
+      "en": "The Fatimid caliph al-Hakim ruled from Cairo and led an Ismaili community.",
+      "pt": "O califa fatímida al-Hakim governava no Cairo e liderava uma comunidade ismaelita."
+    },
+    "after": {
+      "en": "Preachers in Cairo began teaching that al-Hakim was a manifestation of the divine. Their movement developed into the distinct Druze faith.",
+      "pt": "Pregadores do Cairo começaram a ensinar que al-Hakim era uma manifestação divina. Seu movimento deu origem à fé drusa, uma tradição própria."
+    },
+    "sources": [
+      {
+        "title": "Encyclopaedia Iranica · al-Hakim",
+        "url": "https://www.iranicaonline.org/articles/hakem-be-amr-allah/"
+      },
+      {
+        "title": "Encyclopaedia Iranica · Ismaʿili history",
+        "url": "https://www.iranicaonline.org/articles/ismailism/iii-ismaili-history/"
+      }
+    ]
+  },
+  {
+    "id": "nizari",
+    "parent": "ismaili",
+    "year": 1094,
+    "date": {
+      "en": "1094",
+      "pt": "1094"
+    },
+    "name": {
+      "en": "Nizari Ismailis",
+      "pt": "Ismaelitas nizaritas"
+    },
+    "kind": "split",
+    "before": {
+      "en": "The Fatimid imam and caliph al-Mustansir died in 1094.",
+      "pt": "O imã e califa fatímida al-Mustansir morreu em 1094."
+    },
+    "after": {
+      "en": "Nizar’s followers held that their imam had chosen his elder son Nizar. Historians still debate what evidence survives for that designation.",
+      "pt": "Os seguidores de Nizar sustentavam que o imã havia escolhido seu filho mais velho, Nizar. Historiadores ainda debatem as evidências dessa escolha."
+    },
+    "sources": [
+      {
+        "title": "Institute of Ismaili Studies · Contested succession to al-Mustansir",
+        "url": "https://www.iis.ac.uk/multimedia/succession-to-fatimid-imam-al-mustansir/"
+      }
+    ]
+  },
+  {
+    "id": "mustali",
+    "parent": "ismaili",
+    "year": 1094,
+    "date": {
+      "en": "1094",
+      "pt": "1094"
+    },
+    "name": {
+      "en": "Mustaʿli Ismailis",
+      "pt": "Ismaelitas mustálitas"
+    },
+    "kind": "split",
+    "before": {
+      "en": "Two sons of al-Mustansir had supporters who claimed the succession.",
+      "pt": "Dois filhos de al-Mustansir tinham partidários que reivindicavam a sucessão."
+    },
+    "after": {
+      "en": "The Mustaʿli tradition holds that the dying imam chose his younger son Ahmad. He took the throne as al-Mustaʿli.",
+      "pt": "Segundo a tradição mustálita, o imã escolheu o filho mais novo, Ahmad, pouco antes de morrer. Ele assumiu o trono como al-Mustaʿli."
+    },
+    "sources": [
+      {
+        "title": "Institute of Ismaili Studies · Contested succession to al-Mustansir",
+        "url": "https://www.iis.ac.uk/multimedia/succession-to-fatimid-imam-al-mustansir/"
+      }
+    ]
+  },
+  {
+    "id": "babi",
+    "parent": "twelver",
+    "year": 1844,
+    "date": {
+      "en": "1844–1848",
+      "pt": "1844–1848"
+    },
+    "name": {
+      "en": "Babi movement",
+      "pt": "Movimento babi"
+    },
+    "kind": "movement",
+    "before": {
+      "en": "In Iran, some Shia Muslims in the Shaykhi school expected the imminent return of the hidden imam.",
+      "pt": "No Irã, alguns muçulmanos xiitas da escola sheikhita esperavam a volta iminente do imã oculto."
+    },
+    "after": {
+      "en": "In 1844 the Báb presented himself as the gate preparing the way for the imam. In 1848 he claimed to be the imam and introduced a new religious law.",
+      "pt": "Em 1844, o Báb se apresentou como a porta que preparava a chegada do imã. Em 1848, declarou ser o imã e introduziu uma nova lei religiosa."
+    },
+    "sources": [
+      {
+        "title": "Encyclopaedia Iranica · The Babi movement",
+        "url": "https://www.iranicaonline.org/articles/babism-index/babism-i-the-babi-movement/"
+      },
+      {
+        "title": "Encyclopaedia Iranica · The concept of Mahdi in Twelver Shiʿism",
+        "url": "https://www.iranicaonline.org/articles/islam-in-iran-vii-the-concept-of-mahdi-in-twelver-shiism/"
+      }
+    ],
+    "setting": true
+  },
+  {
+    "id": "bahai",
+    "parent": "babi",
+    "year": 1863,
+    "date": {
+      "en": "1863",
+      "pt": "1863"
+    },
+    "name": {
+      "en": "Bahá’í Faith",
+      "pt": "Fé bahá’í"
+    },
+    "kind": "movement",
+    "before": {
+      "en": "The Báb had foretold the appearance of another divine messenger.",
+      "pt": "O Báb havia anunciado a vinda de outro mensageiro divino."
+    },
+    "after": {
+      "en": "In Baghdad, Bahá’u’lláh told a small circle that he was the promised figure. His following grew into a distinct religious community.",
+      "pt": "Em Bagdá, Bahá’u’lláh revelou a um pequeno grupo que era a pessoa prometida. Seus seguidores formaram uma comunidade religiosa própria."
+    },
+    "sources": [
+      {
+        "title": "Encyclopaedia Iranica · Conversion to Babism and the Bahai faith",
+        "url": "https://www.iranicaonline.org/articles/conversion-v/"
+      }
+    ]
+  }
+]

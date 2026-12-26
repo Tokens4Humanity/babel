@@ -1,0 +1,549 @@
+[
+  {
+    "id": "qafzeh",
+    "parent": null,
+    "year": -98000,
+    "date": {
+      "en": "c. 100,000 years ago",
+      "pt": "Há cerca de 100 mil anos"
+    },
+    "name": {
+      "en": "Qafzeh burials",
+      "pt": "Sepultamentos de Qafzeh"
+    },
+    "kind": "witness",
+    "before": {
+      "en": "How far back can we trace a ritual? A grave preserves what people did. What they believed is harder to recover.",
+      "pt": "Até onde conseguimos rastrear um ritual? Um túmulo preserva o que as pessoas fizeram. É mais difícil saber no que acreditavam."
+    },
+    "after": {
+      "en": "At Qafzeh cave, archaeologists found human burials and pieces of red ochre. They suggest deliberate care for the dead. We cannot identify a religion or prove a belief in an afterlife from these finds.",
+      "pt": "Na caverna de Qafzeh, arqueólogos encontraram sepultamentos e pedaços de ocre vermelho. Os vestígios sugerem cuidado com os mortos. Eles não identificam uma religião nem comprovam a crença na vida após a morte."
+    },
+    "sources": [
+      {
+        "url": "https://humanorigins.si.edu/evidence/behavior/burial/qafzeh-oldest-intentional-burial",
+        "title": "Smithsonian Human Origins · Qafzeh"
+      },
+      {
+        "url": "https://humanorigins.si.edu/evidence/behavior/burial",
+        "title": "Smithsonian Human Origins · Burial"
+      }
+    ]
+  },
+  {
+    "id": "gobekli-tepe",
+    "parent": null,
+    "year": -9600,
+    "date": {
+      "en": "9600–8200 BCE",
+      "pt": "9600–8200 a.C."
+    },
+    "name": {
+      "en": "Göbekli Tepe",
+      "pt": "Göbekli Tepe"
+    },
+    "kind": "witness",
+    "before": {
+      "en": "Groups of hunter-gatherers gathered in what is now southeastern Türkiye.",
+      "pt": "Grupos de caçadores e coletores se reuniam no sudeste da atual Turquia."
+    },
+    "after": {
+      "en": "They built enclosures with massive carved pillars. The architecture suggests shared rituals. We have no name for the beliefs behind them.",
+      "pt": "Ergueram recintos com grandes pilares esculpidos. A arquitetura sugere rituais coletivos. Desconhecemos o nome das crenças ligadas a essas práticas."
+    },
+    "sources": [
+      {
+        "url": "https://whc.unesco.org/en/list/1572/",
+        "title": "UNESCO · Göbekli Tepe"
+      },
+      {
+        "url": "https://www.unesco.org/en/articles/four-sites-added-unescos-world-heritage-list-0",
+        "title": "UNESCO · Dating the enclosures"
+      }
+    ]
+  },
+  {
+    "id": "budj-bim",
+    "parent": null,
+    "year": -4600,
+    "date": {
+      "en": "At least 6,600 years ago",
+      "pt": "Há pelo menos 6.600 anos"
+    },
+    "name": {
+      "en": "Budj Bim",
+      "pt": "Budj Bim"
+    },
+    "kind": "witness",
+    "before": {
+      "en": "Gunditjmara accounts describe an ancestral being whose body became part of the landscape in southeastern Australia.",
+      "pt": "Na tradição Gunditjmara, o corpo de um ser ancestral passou a integrar a paisagem do sudeste da Austrália."
+    },
+    "after": {
+      "en": "Channels for catching eels document thousands of years of work on this land. The date measures the waterworks. The community tells its creation story in a different sense of time.",
+      "pt": "Canais para a pesca de enguias registram milênios de trabalho nessa terra. A data se refere às obras hidráulicas. A comunidade narra a criação em outra dimensão de tempo."
+    },
+    "sources": [
+      {
+        "url": "https://whc.unesco.org/en/list/1577/",
+        "title": "UNESCO · Budj Bim Cultural Landscape"
+      }
+    ]
+  },
+  {
+    "id": "chavin",
+    "parent": null,
+    "year": -1500,
+    "date": {
+      "en": "1500–500 BCE",
+      "pt": "1500–500 a.C."
+    },
+    "name": {
+      "en": "Chavín de Huántar",
+      "pt": "Chavín de Huántar"
+    },
+    "kind": "witness",
+    "before": {
+      "en": "In the Peruvian Andes, builders created ceremonial plazas and underground galleries.",
+      "pt": "Nos Andes peruanos, construtores criaram praças cerimoniais e galerias subterrâneas."
+    },
+    "after": {
+      "en": "The site became a pilgrimage center where visitors encountered carved images of humans and animals. These remains provide a window onto ritual life in the Andes.",
+      "pt": "O sítio se tornou um centro de peregrinação, com figuras humanas e animais esculpidas. Esses vestígios revelam aspectos da vida ritual nos Andes."
+    },
+    "sources": [
+      {
+        "url": "https://whc.unesco.org/pg.cfm?cid=31&id_site=330",
+        "title": "UNESCO · Chavin (Archaeological Site)"
+      }
+    ]
+  },
+  {
+    "id": "greek-rites",
+    "parent": null,
+    "year": -750,
+    "date": {
+      "en": "8th century BCE",
+      "pt": "Século VIII a.C."
+    },
+    "name": {
+      "en": "Greek worship",
+      "pt": "Cultos gregos"
+    },
+    "kind": "witness",
+    "before": {
+      "en": "Many Greek customs of worship reach back to the Bronze Age.",
+      "pt": "Muitos costumes religiosos gregos remontam à Idade do Bronze."
+    },
+    "after": {
+      "en": "The Iliad and the Odyssey gave widely known stories to the gods. Temples, offerings and local festivals show how people honored them in practice.",
+      "pt": "A Ilíada e a Odisseia difundiram histórias sobre os deuses. Templos, oferendas e festas locais revelam como as pessoas os cultuavam."
+    },
+    "sources": [
+      {
+        "url": "https://www.metmuseum.org/essays/greek-gods-and-religious-practices",
+        "title": "The Met · Greek Gods and Religious Practices"
+      }
+    ]
+  },
+  {
+    "id": "rome-temple",
+    "parent": null,
+    "year": -509,
+    "date": {
+      "en": "Traditionally 509 BCE",
+      "pt": "Data tradicional de 509 a.C."
+    },
+    "name": {
+      "en": "Capitoline worship",
+      "pt": "Culto no Capitólio"
+    },
+    "kind": "witness",
+    "before": {
+      "en": "Roman tradition attributes the building of a temple on the Capitoline Hill to the age of the kings.",
+      "pt": "A tradição romana atribui a construção de um templo no monte Capitolino à época dos reis."
+    },
+    "after": {
+      "en": "Accounts date its dedication to the start of the Republic. Jupiter, Juno and Minerva shared the sanctuary. The traditional date marks a building in Rome, only one part of Roman religion.",
+      "pt": "Relatos situam sua dedicação no início da República. Júpiter, Juno e Minerva compartilhavam o santuário. A data tradicional se refere a uma construção, apenas uma parte da religião romana."
+    },
+    "sources": [
+      {
+        "url": "https://smarthistory.org/jupiter-optimus/",
+        "title": "Smarthistory · Temple of Jupiter Optimus Maximus"
+      }
+    ]
+  },
+  {
+    "id": "maya-calendar",
+    "parent": null,
+    "year": -100,
+    "date": {
+      "en": "Over 2,000 years ago",
+      "pt": "Há mais de 2 mil anos"
+    },
+    "name": {
+      "en": "Maya sacred calendar",
+      "pt": "Calendário sagrado maia"
+    },
+    "kind": "witness",
+    "before": {
+      "en": "Ancient Maya communities developed several interlocking ways to reckon time.",
+      "pt": "Comunidades maias antigas desenvolveram vários calendários interligados."
+    },
+    "after": {
+      "en": "The sacred count combines 20 day names with 13 numbers. In the Guatemalan highlands, Maya daykeepers still celebrate the return of a 260-day cycle.",
+      "pt": "A contagem sagrada combina 20 nomes de dias com 13 números. No altiplano da Guatemala, guardiões maias do calendário ainda celebram a renovação do ciclo de 260 dias."
+    },
+    "sources": [
+      {
+        "url": "https://americanindian.si.edu/nk360/informational/maya-skies",
+        "title": "Smithsonian NMAI · Maya Skies"
+      },
+      {
+        "url": "https://maya.nmai.si.edu/calendar/calendar-system",
+        "title": "Smithsonian NMAI · The Calendar System"
+      }
+    ]
+  },
+  {
+    "id": "pueblo",
+    "parent": null,
+    "year": 550,
+    "date": {
+      "en": "6th–12th centuries",
+      "pt": "Séculos VI a XII"
+    },
+    "name": {
+      "en": "Ancestral Pueblo",
+      "pt": "Povos Pueblo ancestrais"
+    },
+    "kind": "witness",
+    "before": {
+      "en": "Ancestral Pueblo communities built villages on the plateau and in the cliffs of Mesa Verde in Colorado.",
+      "pt": "Comunidades Pueblo ancestrais construíram aldeias no planalto e nas falésias de Mesa Verde, no Colorado."
+    },
+    "after": {
+      "en": "Kivas, rooms built partly or entirely below ground, provide evidence of communal ceremonies. The landscape remains connected to living Pueblo communities.",
+      "pt": "As kivas, espaços total ou parcialmente subterrâneos, guardam sinais de cerimônias coletivas. A paisagem mantém vínculos com as comunidades Pueblo atuais."
+    },
+    "sources": [
+      {
+        "url": "https://whc.unesco.org/pg.cfm?cid=31&id_site=27",
+        "title": "UNESCO · Mesa Verde National Park"
+      }
+    ]
+  },
+  {
+    "id": "norse",
+    "parent": null,
+    "year": 850,
+    "date": {
+      "en": "9th century",
+      "pt": "Século IX"
+    },
+    "name": {
+      "en": "Norse religion",
+      "pt": "Religião nórdica"
+    },
+    "kind": "witness",
+    "before": {
+      "en": "Sacrifices to gods such as Odin were part of life in Viking communities.",
+      "pt": "Sacrifícios a deuses como Odin faziam parte da vida nas comunidades vikings."
+    },
+    "after": {
+      "en": "In parts of Denmark Christians and followers of the old gods lived alongside one another. Conversion proceeded at different speeds, even after rulers adopted Christianity.",
+      "pt": "Em partes da Dinamarca, cristãos e seguidores dos antigos deuses conviviam. A conversão seguiu ritmos diferentes, mesmo após a adesão de governantes ao cristianismo."
+    },
+    "sources": [
+      {
+        "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/",
+        "title": "National Museum of Denmark · Religion and ritual"
+      },
+      {
+        "url": "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/christianity-comes-to-denmark/?force=desktop",
+        "title": "National Museum of Denmark · Christianity comes to Denmark"
+      }
+    ],
+    "links": [
+      {
+        "id": "christianity",
+        "type": "contact"
+      }
+    ]
+  },
+  {
+    "id": "yoruba",
+    "parent": null,
+    "year": 550,
+    "date": {
+      "en": "From the 6th century",
+      "pt": "A partir do século VI"
+    },
+    "name": {
+      "en": "Yoruba traditions",
+      "pt": "Tradições iorubás"
+    },
+    "kind": "root",
+    "before": {
+      "en": "The date marks the early settlement of Ilé-Ifẹ̀ in what is now Nigeria. The beginnings of Yoruba religion remain undated.",
+      "pt": "A data marca a ocupação inicial de Ilé-Ifẹ̀, na atual Nigéria. Desconhecemos a data de origem das tradições religiosas iorubás."
+    },
+    "after": {
+      "en": "Ilé-Ifẹ̀ became a sacred center. Yoruba accounts of creation connect this place with the origins of the world. Different accounts assign different roles to the deities.",
+      "pt": "Ilé-Ifẹ̀ se tornou um centro sagrado. Relatos iorubás da criação ligam esse lugar à origem do mundo. As divindades têm papéis diferentes de um relato para outro."
+    },
+    "sources": [
+      {
+        "url": "https://www.metmuseum.org/it/essays/ife-from-ca-6th-century",
+        "title": "The Met · Ife (from ca. 6th century)"
+      },
+      {
+        "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Genesis_Ideas_of_Origin_in_African_Sculpture.pdf#page=35",
+        "title": "The Met · Ideas of Origin in African Sculpture"
+      }
+    ],
+    "aliases": [
+      "Yoruba",
+      "Iorubá",
+      "Ilé-Ifẹ̀"
+    ]
+  },
+  {
+    "id": "ifa",
+    "parent": "yoruba",
+    "year": 1850,
+    "date": {
+      "en": "19th–20th centuries",
+      "pt": "Séculos XIX e XX"
+    },
+    "name": {
+      "en": "Ifá",
+      "pt": "Ifá"
+    },
+    "kind": "witness",
+    "before": {
+      "en": "A Yoruba diviner interprets signs through a large body of verses transmitted by specialists.",
+      "pt": "Na tradição iorubá, o adivinho interpreta sinais a partir de um vasto conjunto de versos transmitidos por especialistas."
+    },
+    "after": {
+      "en": "A carved tray in the Met dates to these centuries. The date belongs to the object. Ifá is still practiced in West Africa and across the Atlantic.",
+      "pt": "Uma bandeja esculpida do acervo do Met data desses séculos. A data se refere ao objeto. A prática de Ifá continua na África Ocidental e nas Américas."
+    },
+    "sources": [
+      {
+        "url": "https://www.metmuseum.org/art/collection/search/314973",
+        "title": "The Met · Ifa Divination Tray"
+      },
+      {
+        "url": "https://ich.unesco.org/en/RL/ifa-divination-system-00146?lang=en",
+        "title": "UNESCO · Ifa divination system"
+      }
+    ]
+  },
+  {
+    "id": "casa-branca",
+    "parent": "yoruba",
+    "year": 1825,
+    "date": {
+      "en": "Early 19th century",
+      "pt": "Início do século XIX"
+    },
+    "name": {
+      "en": "Candomblé · Casa Branca",
+      "pt": "Candomblé · Casa Branca"
+    },
+    "kind": "movement",
+    "before": {
+      "en": "In Salvador, Bahia, three African women of the Nagô tradition founded a religious community near the Barroquinha church, according to its history.",
+      "pt": "Em Salvador, na Bahia, três africanas da nação nagô fundaram um terreiro perto da Igreja da Barroquinha, segundo a história da comunidade."
+    },
+    "after": {
+      "en": "The community moved to Engenho Velho. Casa Branca preserves a Jeje-Nagô heritage. Its history traces one house within the wider diversity of Candomblé.",
+      "pt": "A comunidade se mudou para o Engenho Velho. A Casa Branca preserva uma herança jeje-nagô. Essa história acompanha um terreiro entre as muitas tradições do candomblé."
+    },
+    "sources": [
+      {
+        "url": "https://portal.iphan.gov.br/uploads/ckfinder/arquivos/ARAUJO_Jefferson-Dissertacao_PEP.pdf#page=64",
+        "title": "IPHAN · Terreiro da Casa Branca, p. 64"
+      },
+      {
+        "url": "https://www.gov.br/iphan/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/banco-de-pareceres/tombamento/parecer-terreiro-cachoeira-ba-conselheira-marcia-santanna.pdf#page=4",
+        "title": "IPHAN · História dos terreiros na Bahia"
+      }
+    ],
+    "setting": true
+  },
+  {
+    "id": "lucumi",
+    "parent": "yoruba",
+    "year": 1850,
+    "date": {
+      "en": "19th century",
+      "pt": "Século XIX"
+    },
+    "name": {
+      "en": "Lucumí / Santería",
+      "pt": "Lucumí / Santería"
+    },
+    "kind": "movement",
+    "before": {
+      "en": "Enslaved Yoruba people carried practices honoring the orishas to Cuba.",
+      "pt": "Iorubás escravizados levaram para Cuba práticas de culto aos orixás."
+    },
+    "after": {
+      "en": "Cuban practitioners associated orishas with Catholic saints. Their tradition became known as Lucumí, Regla de Ocha or Santería.",
+      "pt": "Em Cuba, praticantes associaram orixás a santos católicos. A tradição ficou conhecida como Lucumí, Regla de Ocha ou Santería."
+    },
+    "sources": [
+      {
+        "url": "https://pluralism.org/lucumi",
+        "title": "Harvard Pluralism Project · Lucumi"
+      },
+      {
+        "url": "https://pluralism.org/encounter-in-the-courts",
+        "title": "Harvard Pluralism Project · Encounter in the Courts"
+      }
+    ],
+    "links": [
+      {
+        "id": "latin-catholic",
+        "type": "contact"
+      }
+    ],
+    "aliases": [
+      "Santería",
+      "Regla de Ocha"
+    ]
+  },
+  {
+    "id": "vodou",
+    "parent": null,
+    "year": 1780,
+    "date": {
+      "en": "Late 18th century",
+      "pt": "Fim do século XVIII"
+    },
+    "name": {
+      "en": "Haitian Vodou",
+      "pt": "Vodu haitiano"
+    },
+    "kind": "root",
+    "before": {
+      "en": "Enslaved people in Saint-Domingue brought together religious traditions from several regions of Africa under French colonial rule.",
+      "pt": "Em São Domingos, sob domínio colonial francês, pessoas escravizadas reuniram tradições religiosas de várias regiões da África."
+    },
+    "after": {
+      "en": "Communities associated spirits called lwa with Catholic saints. After independence in 1804, Haitians continued to develop their ways of serving the spirits.",
+      "pt": "As comunidades associaram os espíritos chamados lwa a santos católicos. Após a independência em 1804, haitianos continuaram a desenvolver suas formas de servir aos espíritos."
+    },
+    "sources": [
+      {
+        "url": "https://pluralism.org/vodou-serving-the-spirits",
+        "title": "Harvard Pluralism Project · Vodou, Serving the Spirits"
+      }
+    ],
+    "links": [
+      {
+        "id": "latin-catholic",
+        "type": "contact"
+      }
+    ]
+  },
+  {
+    "id": "maori",
+    "parent": null,
+    "year": 1275,
+    "date": {
+      "en": "c. 1250–1300",
+      "pt": "c. 1250–1300"
+    },
+    "name": {
+      "en": "Māori traditions",
+      "pt": "Tradições māori"
+    },
+    "kind": "root",
+    "before": {
+      "en": "Polynesian voyagers settled Aotearoa New Zealand around this period. Their traditions already had a history in the Pacific.",
+      "pt": "Navegadores polinésios se estabeleceram em Aotearoa, Nova Zelândia, nesse período. Suas tradições já tinham uma história no Pacífico."
+    },
+    "after": {
+      "en": "Māori creation accounts connect people, ancestors and the natural world. Many tell of a movement from Te Kore through Te Pō into the world of light.",
+      "pt": "Relatos māori da criação ligam pessoas, ancestrais e natureza. Muitos narram uma passagem de Te Kore por Te Pō até o mundo da luz."
+    },
+    "sources": [
+      {
+        "url": "https://teara.govt.nz/en/traditional-maori-religion-nga-karakia-a-te-maori/page-1",
+        "title": "Te Ara · Traditional Māori religion"
+      },
+      {
+        "url": "https://teara.govt.nz/en/history/page-1",
+        "title": "Te Ara · First arrivals"
+      }
+    ]
+  },
+  {
+    "id": "ratana",
+    "parent": "maori",
+    "year": 1925,
+    "date": {
+      "en": "1918–1925",
+      "pt": "1918–1925"
+    },
+    "name": {
+      "en": "Rātana",
+      "pt": "Rātana"
+    },
+    "kind": "movement",
+    "before": {
+      "en": "In 1918 the Māori farmer Tahupōtiki Wiremu Rātana reported a vision. At first he urged followers to keep attending their Christian churches.",
+      "pt": "Em 1918, o agricultor māori Tahupōtiki Wiremu Rātana relatou uma visão. De início, incentivou seus seguidores a frequentar as próprias igrejas cristãs."
+    },
+    "after": {
+      "en": "Differences over belief led to a new church in 1925. The Rātana movement also took on a political role in Māori life.",
+      "pt": "Diferenças de crença levaram à criação de uma igreja em 1925. O movimento Rātana também assumiu um papel político na vida māori."
+    },
+    "sources": [
+      {
+        "url": "https://teara.govt.nz/en/ratana-church-te-haahi-ratana",
+        "title": "Te Ara · Rātana Church"
+      }
+    ],
+    "links": [
+      {
+        "id": "christianity",
+        "type": "influence"
+      }
+    ],
+    "setting": true
+  },
+  {
+    "id": "wicca",
+    "parent": null,
+    "year": 1954,
+    "date": {
+      "en": "1950s",
+      "pt": "Década de 1950"
+    },
+    "name": {
+      "en": "Gardnerian Wicca",
+      "pt": "Wicca gardneriana"
+    },
+    "kind": "movement",
+    "before": {
+      "en": "Gerald Gardner said he had joined a group preserving an ancient British religion. His account of continuity is disputed.",
+      "pt": "Gerald Gardner afirmou ter ingressado em um grupo que preservava uma antiga religião britânica. A continuidade alegada é contestada."
+    },
+    "after": {
+      "en": "Gardner’s publications in England provide a dated record of modern Wicca. Later practitioners developed several traditions.",
+      "pt": "Os livros de Gardner publicados na Inglaterra documentam a Wicca moderna. Praticantes posteriores desenvolveram várias tradições."
+    },
+    "sources": [
+      {
+        "url": "https://pluralism.org/gardnerian-tradition",
+        "title": "Harvard Pluralism Project · Gardnerian tradition"
+      }
+    ]
+  }
+]

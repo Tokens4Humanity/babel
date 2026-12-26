@@ -1,0 +1,1181 @@
+[
+  {
+    "id": "christianity",
+    "parent": "second-temple",
+    "year": 30,
+    "date": {
+      "en": "c. 30 CE",
+      "pt": "c. 30 d.C."
+    },
+    "name": {
+      "en": "Followers of Jesus",
+      "pt": "Seguidores de Jesus"
+    },
+    "kind": "movement",
+    "before": {
+      "en": "Jesus taught in Galilee within the diverse Jewish world of his time.",
+      "pt": "Jesus ensinou na Galileia, entre as diversas correntes do judaísmo da época."
+    },
+    "after": {
+      "en": "After his death, his followers proclaimed his resurrection. Acts places an early community in Jerusalem. The separation from other Jewish communities was gradual.",
+      "pt": "Depois da morte de Jesus, seus seguidores anunciaram sua ressurreição. Atos situa uma das primeiras comunidades em Jerusalém. A separação das demais comunidades judaicas foi gradual."
+    },
+    "rome": "context",
+    "sources": [
+      {
+        "url": "https://pluralism.org/life-and-teachings-of-jesus",
+        "title": "Harvard Pluralism Project · Life and Teachings of Jesus"
+      },
+      {
+        "url": "https://pluralism.org/birth-of-the-church",
+        "title": "Harvard Pluralism Project · Birth of the Church"
+      }
+    ],
+    "setting": true
+  },
+  {
+    "id": "early-churches",
+    "parent": "christianity",
+    "year": 50,
+    "date": {
+      "en": "c. 50 CE",
+      "pt": "c. 50 d.C."
+    },
+    "name": {
+      "en": "Early Christian networks",
+      "pt": "Primeiras comunidades cristãs"
+    },
+    "kind": "witness",
+    "before": {
+      "en": "Followers of Jesus debated whether men from outside Judaism had to accept circumcision.",
+      "pt": "Os seguidores de Jesus debatiam se os homens de origem não judaica precisavam se circuncidar."
+    },
+    "after": {
+      "en": "The Jerusalem meeting allowed them to join without it. Paul’s letters show congregations in different cities exchanging news and sending aid.",
+      "pt": "A reunião de Jerusalém admitiu esses homens sem exigir a circuncisão. As cartas de Paulo mostram comunidades de várias cidades trocando notícias e enviando ajuda."
+    },
+    "rome": "context",
+    "sources": [
+      {
+        "url": "https://pluralism.org/birth-of-the-church",
+        "title": "Harvard Pluralism Project · Birth of the Church"
+      },
+      {
+        "url": "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-orientali/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/the-exercise-of-communion-in-the-life-of-the-early-church-and-its-implications-for-our-search-for-communion-today.html",
+        "title": "Catholic–Oriental Orthodox dialogue · The Exercise of Communion, §§10–14"
+      },
+      {
+        "url": "https://bible.usccb.org/bible/romans/0",
+        "title": "USCCB · Introduction to Romans"
+      }
+    ]
+  },
+  {
+    "id": "catholic",
+    "parent": "early-churches",
+    "year": 56,
+    "date": {
+      "en": "56–58 CE",
+      "pt": "56–58 d.C."
+    },
+    "name": {
+      "en": "Rome and Catholicism",
+      "pt": "Roma e o catolicismo"
+    },
+    "kind": "witness",
+    "before": {
+      "en": "Christians already met in homes in Rome when Paul wrote to them.",
+      "pt": "Cristãos já se reuniam em casas em Roma quando Paulo lhes escreveu."
+    },
+    "after": {
+      "en": "The date belongs to Paul’s letter. This community predates later divisions. Today the Catholic Church includes the Latin Church and 23 Eastern Catholic Churches united with the bishop of Rome, the Pope.",
+      "pt": "A data é a da carta de Paulo. Essa comunidade antecede as divisões posteriores. Hoje a Igreja Católica reúne a Igreja Latina e 23 Igrejas Católicas Orientais unidas ao bispo de Roma, o papa."
+    },
+    "rome": "full",
+    "sources": [
+      {
+        "url": "https://bible.usccb.org/bible/romans/0",
+        "title": "USCCB · Introduction to Romans"
+      },
+      {
+        "url": "https://www.usccb.org/news/2026/pope-stresses-equal-dignity-eastern-catholic-churches",
+        "title": "USCCB · Equal dignity of Eastern Catholic Churches"
+      },
+      {
+        "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html",
+        "title": "Vatican II · Orientalium Ecclesiarum, §§2–6"
+      }
+    ],
+    "aliases": [
+      "Roman Catholic Church",
+      "Igreja Católica Apostólica Romana",
+      "Vatican",
+      "Vaticano"
+    ]
+  },
+  {
+    "id": "church-east",
+    "parent": "early-churches",
+    "year": 300,
+    "date": {
+      "en": "c. 300",
+      "pt": "c. 300"
+    },
+    "name": {
+      "en": "Church of the East",
+      "pt": "Igreja do Oriente"
+    },
+    "kind": "branch",
+    "before": {
+      "en": "Christian communities lived under Persian rule beyond the Roman frontier.",
+      "pt": "Comunidades cristãs viviam sob domínio persa além da fronteira romana."
+    },
+    "after": {
+      "en": "Bishops organized around the bishop of Seleucia-Ctesiphon. Political boundaries and later disputes over Christ helped this East Syriac tradition develop separately.",
+      "pt": "Os bispos se organizaram em torno do bispo de Selêucia-Ctesifonte. Fronteiras políticas e debates posteriores sobre Cristo contribuíram para o desenvolvimento próprio dessa tradição siríaca oriental."
+    },
+    "rome": "separate",
+    "sources": [
+      {
+        "url": "https://cnewa.org/eastern-christian-churches/the-assyrian-church-of-the-east/",
+        "title": "CNEWA · The Assyrian Church of the East"
+      },
+      {
+        "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html",
+        "title": "Vatican II · Unitatis redintegratio, §§13–15 and 19–22"
+      }
+    ]
+  },
+  {
+    "id": "latin-catholic",
+    "parent": "catholic",
+    "year": 350,
+    "date": {
+      "en": "4th century",
+      "pt": "Século IV"
+    },
+    "name": {
+      "en": "Latin Church",
+      "pt": "Igreja Latina"
+    },
+    "kind": "witness",
+    "before": {
+      "en": "The early church in Rome used Greek in worship.",
+      "pt": "A comunidade cristã de Roma usava o grego nas celebrações."
+    },
+    "after": {
+      "en": "Latin gradually became the main language of worship in Rome. The Roman rite predominates in the Latin Church, while Eastern Catholics retain other rites.",
+      "pt": "O latim tornou-se aos poucos a principal língua das celebrações em Roma. O rito romano predomina na Igreja Latina, enquanto os católicos orientais conservam outros ritos."
+    },
+    "rome": "full",
+    "sources": [
+      {
+        "url": "https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20061111_gateway-conference_en.html",
+        "title": "Francis Arinze · Languages in Liturgy, 2006"
+      },
+      {
+        "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html",
+        "title": "Vatican II · Orientalium Ecclesiarum, §§2–6"
+      }
+    ]
+  },
+  {
+    "id": "oriental-orthodox",
+    "parent": "early-churches",
+    "year": 451,
+    "date": {
+      "en": "451",
+      "pt": "451"
+    },
+    "name": {
+      "en": "Oriental Orthodox Churches",
+      "pt": "Igrejas Ortodoxas Orientais"
+    },
+    "kind": "split",
+    "before": {
+      "en": "Bishops debated how to describe Christ as both human and divine.",
+      "pt": "Os bispos debatiam como descrever Cristo como humano e divino ao mesmo tempo."
+    },
+    "after": {
+      "en": "The Council of Chalcedon spoke of one person in two natures. Communities including the Coptic and Syriac Orthodox rejected that wording. Their separation unfolded over time.",
+      "pt": "O Concílio de Calcedônia falou de uma pessoa em duas naturezas. Comunidades como a copta e a siríaca ortodoxas rejeitaram essa fórmula. A separação se consolidou aos poucos."
+    },
+    "rome": "separate",
+    "sources": [
+      {
+        "url": "https://cnewa.org/eastern-christian-churches/oriental-orthodox-churches/",
+        "title": "CNEWA · Oriental Orthodox Churches"
+      },
+      {
+        "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html",
+        "title": "Vatican II · Unitatis redintegratio, §§13–15 and 19–22"
+      }
+    ]
+  },
+  {
+    "id": "orthodox",
+    "parent": "early-churches",
+    "year": 1054,
+    "date": {
+      "en": "1054–1204",
+      "pt": "1054–1204"
+    },
+    "name": {
+      "en": "Eastern Orthodoxy",
+      "pt": "Ortodoxia bizantina"
+    },
+    "kind": "split",
+    "before": {
+      "en": "Rome and Constantinople had grown apart when representatives exchanged censures against specific people in 1054.",
+      "pt": "Roma e Constantinopla já se distanciavam quando seus representantes trocaram condenações contra pessoas específicas em 1054."
+    },
+    "after": {
+      "en": "The sack of Constantinople in 1204 deepened the rupture. In 1965 both sides set aside the censures. Rome recognizes Orthodox priesthood and Eucharist, yet full communion remains broken.",
+      "pt": "O saque de Constantinopla em 1204 aprofundou a ruptura. Em 1965, os dois lados retiraram as condenações. Roma reconhece o sacerdócio e a Eucaristia ortodoxos, mas a plena comunhão continua interrompida."
+    },
+    "rome": "separate",
+    "sources": [
+      {
+        "url": "https://www.christianunity.va/content/unitacristiani/en/dialoghi/sezione-orientale/chiese-ortodosse-di-tradizione-bizantina/commissione-mista-internazionale-per-il-dialogo-teologico-tra-la/documenti-di-dialogo/document-d-alexandrie---synodalite-et-primaute-au-deuxieme-mille.html",
+        "title": "Catholic–Orthodox dialogue · Alexandria document, §§1.1–1.9"
+      },
+      {
+        "url": "https://www.vatican.va/content/paul-vi/en/speeches/1965/documents/hf_p-vi_spe_19651207_common-declaration.html",
+        "title": "Paul VI and Athenagoras · Common Declaration, 7 December 1965"
+      },
+      {
+        "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html",
+        "title": "Vatican II · Unitatis redintegratio, §§13–15 and 19–22"
+      }
+    ],
+    "links": [
+      {
+        "id": "catholic",
+        "type": "split"
+      }
+    ],
+    "aliases": [
+      "East-West Schism",
+      "Great Schism",
+      "Grande Cisma",
+      "cisma do Oriente"
+    ]
+  },
+  {
+    "id": "maronite",
+    "parent": "early-churches",
+    "year": 1182,
+    "date": {
+      "en": "1182",
+      "pt": "1182"
+    },
+    "name": {
+      "en": "Maronite Church",
+      "pt": "Igreja Maronita"
+    },
+    "kind": "witness",
+    "before": {
+      "en": "Maronites preserve a tradition of uninterrupted communion with Rome.",
+      "pt": "Os maronitas preservam a tradição de que sempre estiveram em comunhão com Roma."
+    },
+    "after": {
+      "en": "In 1182 they formally affirmed that bond. This date records a confirmation and leaves the earlier history open.",
+      "pt": "Em 1182, eles afirmaram formalmente esse vínculo. A data registra uma confirmação e deixa em aberto a história anterior."
+    },
+    "rome": "full",
+    "sources": [
+      {
+        "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/churches-with-no-orthodox-counterpart/the-maronite-catholic-church/",
+        "title": "CNEWA · The Maronite Catholic Church"
+      },
+      {
+        "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html",
+        "title": "Vatican II · Orientalium Ecclesiarum, §§2–6"
+      }
+    ],
+    "links": [
+      {
+        "id": "catholic",
+        "type": "communion"
+      }
+    ]
+  },
+  {
+    "id": "protestant",
+    "parent": "latin-catholic",
+    "year": 1517,
+    "date": {
+      "en": "1517–1529",
+      "pt": "1517–1529"
+    },
+    "name": {
+      "en": "Protestant Reformation",
+      "pt": "Reforma Protestante"
+    },
+    "kind": "movement",
+    "before": {
+      "en": "In 1517 Martin Luther challenged the preaching of indulgences within the Western Church.",
+      "pt": "Em 1517, Martinho Lutero questionou a pregação das indulgências na Igreja do Ocidente."
+    },
+    "after": {
+      "en": "The name Protestant recalls the 1529 protest at Speyer against restrictions on reform. Different cities and rulers backed different reforms, producing several churches.",
+      "pt": "O nome protestante remete ao protesto de 1529 em Espira contra restrições à reforma. Cidades e governantes apoiaram reformas diferentes, das quais surgiram várias igrejas."
+    },
+    "rome": "separate",
+    "sources": [
+      {
+        "url": "https://museeprotestant.org/en/notice/martin-luther-1483-1546/",
+        "title": "Musée protestant · Martin Luther and the Diet of Speyer"
+      },
+      {
+        "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_unitatis-redintegratio_en.html",
+        "title": "Vatican II · Unitatis redintegratio, §§13–15 and 19–22"
+      }
+    ],
+    "aliases": [
+      "protestantism",
+      "protestantes",
+      "protestantismo",
+      "Luther",
+      "Lutero"
+    ]
+  },
+  {
+    "id": "reformed",
+    "parent": "protestant",
+    "year": 1523,
+    "date": {
+      "en": "1523",
+      "pt": "1523"
+    },
+    "name": {
+      "en": "Reformed churches",
+      "pt": "Igrejas reformadas"
+    },
+    "kind": "branch",
+    "before": {
+      "en": "In Zürich, Huldrych Zwingli called for changes in worship based on his reading of Scripture.",
+      "pt": "Em Zurique, Ulrico Zuínglio propôs mudanças no culto com base em sua leitura das Escrituras."
+    },
+    "after": {
+      "en": "The city backed his preaching in 1523. Geneva later became another center under John Calvin. Reformed and Lutheran teachers differed over the Lord’s Supper.",
+      "pt": "A cidade apoiou sua pregação em 1523. Genebra tornou-se depois outro centro com João Calvino. Reformados e luteranos divergiram sobre a Ceia do Senhor."
+    },
+    "rome": "separate",
+    "sources": [
+      {
+        "url": "https://museeprotestant.org/en/notice/ulrich-zwingli-1484-1531/",
+        "title": "Musée protestant · Ulrich Zwingli"
+      },
+      {
+        "url": "https://museeprotestant.org/en/notice/protestantism-in-switzerland/",
+        "title": "Musée protestant · Protestantism in Switzerland"
+      }
+    ]
+  },
+  {
+    "id": "anabaptist",
+    "parent": "protestant",
+    "year": 1525,
+    "date": {
+      "en": "1525",
+      "pt": "1525"
+    },
+    "name": {
+      "en": "Anabaptists",
+      "pt": "Anabatistas"
+    },
+    "kind": "split",
+    "before": {
+      "en": "Zürich reformers disagreed about baptizing infants.",
+      "pt": "Os reformadores de Zurique discordavam sobre o batismo de crianças."
+    },
+    "after": {
+      "en": "In January 1525 a small group baptized people who personally professed faith. This gathering marks one starting point for the wider movement.",
+      "pt": "Em janeiro de 1525, um pequeno grupo batizou pessoas que professaram sua fé pessoalmente. O encontro marca um dos pontos de partida do movimento."
+    },
+    "rome": "separate",
+    "sources": [
+      {
+        "url": "https://mwc-cmm.org/en/stories/how-mennonites-came-be/",
+        "title": "Mennonite World Conference · How Mennonites came to be"
+      },
+      {
+        "url": "https://museeprotestant.org/en/notice/the-mennonite-churches/",
+        "title": "Musée protestant · The Mennonite Churches"
+      }
+    ],
+    "links": [
+      {
+        "id": "reformed",
+        "type": "split"
+      }
+    ]
+  },
+  {
+    "id": "lutheran",
+    "parent": "protestant",
+    "year": 1530,
+    "date": {
+      "en": "1530",
+      "pt": "1530"
+    },
+    "name": {
+      "en": "Lutheran churches",
+      "pt": "Igrejas luteranas"
+    },
+    "kind": "witness",
+    "before": {
+      "en": "German supporters of reform faced pressure to explain their teachings to Emperor Charles V.",
+      "pt": "Partidários alemães da reforma precisavam explicar seus ensinamentos ao imperador Carlos V."
+    },
+    "after": {
+      "en": "They presented the Augsburg Confession, drafted by Philip Melanchthon. The text became a shared statement of Lutheran belief.",
+      "pt": "Eles apresentaram a Confissão de Augsburgo, redigida por Filipe Melanchthon. O texto tornou-se uma expressão comum da fé luterana."
+    },
+    "rome": "separate",
+    "sources": [
+      {
+        "url": "https://museeprotestant.org/en/notice/the-augsburg-confession-1530/",
+        "title": "Musée protestant · The Augsburg Confession"
+      }
+    ]
+  },
+  {
+    "id": "anglican",
+    "parent": "latin-catholic",
+    "year": 1534,
+    "date": {
+      "en": "1534–1559",
+      "pt": "1534–1559"
+    },
+    "name": {
+      "en": "Church of England",
+      "pt": "Igreja da Inglaterra"
+    },
+    "kind": "split",
+    "before": {
+      "en": "The English Church recognized papal authority until Parliament made Henry VIII its supreme head in 1534.",
+      "pt": "A Igreja inglesa reconhecia a autoridade papal até que o Parlamento declarou Henrique VIII seu chefe supremo em 1534."
+    },
+    "after": {
+      "en": "Mary I restored communion with Rome. In 1559 Parliament reversed that decision and made Elizabeth I supreme governor of the Church of England.",
+      "pt": "Maria I restabeleceu a comunhão com Roma. Em 1559, o Parlamento reverteu a decisão e declarou Elizabeth I governadora suprema da Igreja da Inglaterra."
+    },
+    "rome": "separate",
+    "sources": [
+      {
+        "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/private-lives/religion/key-dates1/key-dates/",
+        "title": "UK Parliament · Religious legislation, 1275–1592"
+      },
+      {
+        "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/private-lives/religion/collections/common-prayer/act-of-supremacy/",
+        "title": "UK Parliament · Act of Supremacy 1534"
+      }
+    ],
+    "links": [
+      {
+        "id": "catholic",
+        "type": "split"
+      }
+    ]
+  },
+  {
+    "id": "mennonite",
+    "parent": "anabaptist",
+    "year": 1536,
+    "date": {
+      "en": "1536",
+      "pt": "1536"
+    },
+    "name": {
+      "en": "Mennonites",
+      "pt": "Menonitas"
+    },
+    "kind": "branch",
+    "before": {
+      "en": "Anabaptist communities already worshipped in secret amid persecution.",
+      "pt": "Comunidades anabatistas já se reuniam em segredo em meio à perseguição."
+    },
+    "after": {
+      "en": "In 1536 Dutch priest Menno Simons joined the movement. He helped communities organize, and his name became associated with this branch.",
+      "pt": "Em 1536, o sacerdote neerlandês Menno Simons aderiu ao movimento. Ele ajudou a organizar comunidades e seu nome passou a identificar esse ramo."
+    },
+    "rome": "separate",
+    "sources": [
+      {
+        "url": "https://museeprotestant.org/en/notice/the-mennonite-churches/",
+        "title": "Musée protestant · The Mennonite Churches"
+      }
+    ]
+  },
+  {
+    "id": "chaldean",
+    "parent": "church-east",
+    "year": 1552,
+    "date": {
+      "en": "1552–1553",
+      "pt": "1552–1553"
+    },
+    "name": {
+      "en": "Chaldean Catholics",
+      "pt": "Católicos caldeus"
+    },
+    "kind": "union",
+    "before": {
+      "en": "Bishops in the Church of the East disputed the succession to the patriarchate.",
+      "pt": "Bispos da Igreja do Oriente contestaram a sucessão no patriarcado."
+    },
+    "after": {
+      "en": "One group sought union with Rome. The pope confirmed its candidate in 1553. Further changes of allegiance preceded the consolidation of Chaldean Catholic leadership in 1830.",
+      "pt": "Um grupo buscou a união com Roma. O papa confirmou seu candidato em 1553. Outras mudanças de vínculo precederam a consolidação da liderança católica caldeia em 1830."
+    },
+    "rome": "full",
+    "sources": [
+      {
+        "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/from-the-assyrian-church-of-the-east/the-chaldean-catholic-church/",
+        "title": "CNEWA · The Chaldean Catholic Church"
+      }
+    ],
+    "links": [
+      {
+        "id": "catholic",
+        "type": "union"
+      }
+    ]
+  },
+  {
+    "id": "ukrainian-catholic",
+    "parent": "orthodox",
+    "year": 1595,
+    "date": {
+      "en": "1595–1596",
+      "pt": "1595–1596"
+    },
+    "name": {
+      "en": "Ukrainian Greek Catholics",
+      "pt": "Greco-católicos ucranianos"
+    },
+    "kind": "union",
+    "before": {
+      "en": "Orthodox bishops in the province of Kyiv debated union with Rome while seeking to preserve their Byzantine worship.",
+      "pt": "Os bispos ortodoxos da província de Kyiv debatiam a união com Roma e queriam preservar a liturgia bizantina."
+    },
+    "after": {
+      "en": "Some accepted the Union of Brest and others opposed it. Several dioceses joined much later. Both Orthodox and Greek Catholic communities continued.",
+      "pt": "Alguns aceitaram a União de Brest e outros se opuseram. Várias dioceses aderiram bem mais tarde. Comunidades ortodoxas e greco-católicas continuaram existindo."
+    },
+    "rome": "full",
+    "sources": [
+      {
+        "url": "https://cnewa.org/eastern-christian-churches/the-catholic-eastern-churches/from-the-orthodox-church/the-ukrainian-catholic-church/",
+        "title": "CNEWA · The Ukrainian Catholic Church"
+      },
+      {
+        "url": "https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html",
+        "title": "Vatican II · Orientalium Ecclesiarum, §§2–6"
+      }
+    ],
+    "links": [
+      {
+        "id": "catholic",
+        "type": "union"
+      }
+    ],
+    "aliases": [
+      "Union of Brest",
+      "União de Brest"
+    ]
+  },
+  {
+    "id": "baptist",
+    "parent": "protestant",
+    "year": 1609,
+    "date": {
+      "en": "1609–1612",
+      "pt": "1609–1612"
+    },
+    "name": {
+      "en": "English Baptists",
+      "pt": "Batistas ingleses"
+    },
+    "kind": "branch",
+    "before": {
+      "en": "English Separatists went into exile in Amsterdam, where John Smyth met Anabaptists.",
+      "pt": "Separatistas ingleses se exilaram em Amsterdã, onde John Smyth conheceu anabatistas."
+    },
+    "after": {
+      "en": "Smyth’s congregation adopted believers’ baptism in 1609. Thomas Helwys took the practice back to England. This is one origin of the English Baptist movement.",
+      "pt": "A comunidade de Smyth adotou o batismo de quem professava a fé em 1609. Thomas Helwys levou a prática de volta à Inglaterra. Essa é uma das origens do movimento batista inglês."
+    },
+    "rome": "separate",
+    "sources": [
+      {
+        "url": "https://baptistworld.org/wp-content/uploads/2021/01/Baptist-Anglican-Dialogue.pdf#page=21",
+        "title": "Baptist–Anglican dialogue · The Two World Communions"
+      },
+      {
+        "url": "https://museeprotestant.org/en/notice/the-baptist-churches/",
+        "title": "Musée protestant · The Baptist Churches"
+      }
+    ],
+    "links": [
+      {
+        "id": "anabaptist",
+        "type": "contact"
+      }
+    ]
+  },
+  {
+    "id": "evangelical",
+    "parent": "protestant",
+    "year": 1730,
+    "date": {
+      "en": "1730s–1740s",
+      "pt": "1730–1749"
+    },
+    "name": {
+      "en": "Evangelical revival",
+      "pt": "Avivamento evangélico"
+    },
+    "kind": "movement",
+    "before": {
+      "en": "Protestant congregations in Britain and its American colonies belonged to several denominations.",
+      "pt": "As comunidades protestantes da Grã-Bretanha e das colônias americanas pertenciam a diferentes denominações."
+    },
+    "after": {
+      "en": "Traveling preachers stressed personal conversion, often called the new birth. The revival crossed churches and helped spread evangelical practices among Baptists, Presbyterians and Methodists.",
+      "pt": "Pregadores itinerantes enfatizaram a conversão pessoal, chamada de novo nascimento. O avivamento atravessou fronteiras entre igrejas e difundiu práticas evangélicas entre batistas, presbiterianos e metodistas."
+    },
+    "rome": "context",
+    "sources": [
+      {
+        "url": "https://loc.gov/exhibits/religion/rel02.html",
+        "title": "Library of Congress · Religion in Eighteenth-Century America"
+      }
+    ],
+    "links": [
+      {
+        "id": "baptist",
+        "type": "influence"
+      }
+    ]
+  },
+  {
+    "id": "methodist",
+    "parent": "anglican",
+    "year": 1738,
+    "date": {
+      "en": "1738–1784",
+      "pt": "1738–1784"
+    },
+    "name": {
+      "en": "Methodists",
+      "pt": "Metodistas"
+    },
+    "kind": "movement",
+    "before": {
+      "en": "Anglican priest John Wesley described a turning point in his faith at a London meeting in 1738.",
+      "pt": "O sacerdote anglicano John Wesley descreveu uma mudança decisiva em sua fé numa reunião em Londres em 1738."
+    },
+    "after": {
+      "en": "Methodist societies grew around preaching and small groups. In 1784 American Methodists organized the Methodist Episcopal Church in Baltimore.",
+      "pt": "As sociedades metodistas cresceram em torno da pregação e de pequenos grupos. Em 1784, metodistas americanos organizaram a Igreja Metodista Episcopal em Baltimore."
+    },
+    "rome": "separate",
+    "sources": [
+      {
+        "url": "https://museeprotestant.org/en/notice/john-wesley-1703-1791-founder-of-methodism/",
+        "title": "Musée protestant · John Wesley"
+      },
+      {
+        "url": "https://www.umc.org/en/content/glossary-methodist-episcopal-church-the",
+        "title": "United Methodist Church · Methodist Episcopal Church"
+      },
+      {
+        "url": "https://loc.gov/exhibits/religion/rel02.html",
+        "title": "Library of Congress · Religion in Eighteenth-Century America"
+      }
+    ],
+    "links": [
+      {
+        "id": "evangelical",
+        "type": "contact"
+      }
+    ]
+  },
+  {
+    "id": "us-revival",
+    "parent": "evangelical",
+    "year": 1800,
+    "date": {
+      "en": "c. 1800",
+      "pt": "c. 1800"
+    },
+    "name": {
+      "en": "US revival movements",
+      "pt": "Avivamentos nos EUA"
+    },
+    "kind": "movement",
+    "before": {
+      "en": "Eighteenth-century revivals had already linked preachers across the Atlantic.",
+      "pt": "Os avivamentos do século XVIII já ligavam pregadores dos dois lados do Atlântico."
+    },
+    "after": {
+      "en": "Around 1800, new revivals spread in New England and Kentucky. This religious setting helps explain several later movements. It had no single governing body.",
+      "pt": "Por volta de 1800, novos avivamentos se espalharam pela Nova Inglaterra e pelo Kentucky. Esse ambiente religioso ajuda a explicar vários movimentos posteriores. Não havia uma direção única."
+    },
+    "rome": "context",
+    "sources": [
+      {
+        "url": "https://loc.gov/exhibits/religion/rel02.html",
+        "title": "Library of Congress · Religion in Eighteenth-Century America"
+      },
+      {
+        "url": "https://www.loc.gov/exhibits/religion/rel07.html",
+        "title": "Library of Congress · Religion and the New Republic"
+      }
+    ],
+    "setting": true
+  },
+  {
+    "id": "restoration",
+    "parent": "us-revival",
+    "year": 1830,
+    "date": {
+      "en": "1830",
+      "pt": "1830"
+    },
+    "name": {
+      "en": "Latter Day Saint movement",
+      "pt": "Movimento dos santos dos últimos dias"
+    },
+    "kind": "movement",
+    "before": {
+      "en": "Joseph Smith grew up amid competing churches and religious revivals in the United States.",
+      "pt": "Joseph Smith cresceu entre igrejas concorrentes e avivamentos religiosos nos Estados Unidos."
+    },
+    "after": {
+      "en": "In 1830 Smith and his followers organized a church. They understood it as a restoration of the church of Jesus Christ. The connection here is a shared American setting, with no direct split from Rome.",
+      "pt": "Em 1830, Smith e seus seguidores organizaram uma igreja. Para eles, era a restauração da igreja de Jesus Cristo. O vínculo aqui é com o ambiente religioso americano, sem ruptura direta com Roma."
+    },
+    "rome": "context",
+    "sources": [
+      {
+        "url": "https://www.loc.gov/exhibits/religion/rel07.html",
+        "title": "Library of Congress · Religion and the New Republic"
+      },
+      {
+        "url": "https://www.churchofjesuschrist.org/welcome/our-history?lang=eng",
+        "title": "The Church of Jesus Christ of Latter-day Saints · Our History"
+      },
+      {
+        "url": "https://cofchrist.org/history/",
+        "title": "Community of Christ · History"
+      }
+    ],
+    "setting": true,
+    "aliases": [
+      "Mormons",
+      "mórmons",
+      "Joseph Smith",
+      "Mormonismo",
+      "Mormonism"
+    ]
+  },
+  {
+    "id": "adventist",
+    "parent": "us-revival",
+    "year": 1844,
+    "date": {
+      "en": "1844–1863",
+      "pt": "1844–1863"
+    },
+    "name": {
+      "en": "Seventh-day Adventists",
+      "pt": "Adventistas do Sétimo Dia"
+    },
+    "kind": "branch",
+    "before": {
+      "en": "Many followers of William Miller expected Christ to return on 22 October 1844.",
+      "pt": "Muitos seguidores de William Miller esperavam a volta de Cristo em 22 de outubro de 1844."
+    },
+    "after": {
+      "en": "When that day passed, followers took different paths. One stream went on to organize the General Conference of Seventh-day Adventists in 1863.",
+      "pt": "Passada a data, os seguidores tomaram caminhos diferentes. Uma das correntes organizou a Associação Geral dos Adventistas do Sétimo Dia em 1863."
+    },
+    "rome": "separate",
+    "sources": [
+      {
+        "url": "https://encyclopedia.adventist.org/article?id=C9SQ",
+        "title": "Encyclopedia of Seventh-day Adventists · Millerite Movement"
+      },
+      {
+        "url": "https://bri.adventist.org/wp-content/uploads/2020/05/AMustard-SDA-polity.pdf#page=1",
+        "title": "A. Mustard · Seventh-day Adventist Polity, p. 1"
+      }
+    ],
+    "setting": true
+  },
+  {
+    "id": "latter-day-saints",
+    "parent": "restoration",
+    "year": 1847,
+    "date": {
+      "en": "1844–1847",
+      "pt": "1844–1847"
+    },
+    "name": {
+      "en": "Latter-day Saints (LDS)",
+      "pt": "Santos dos Últimos Dias (SUD)"
+    },
+    "kind": "branch",
+    "before": {
+      "en": "Joseph Smith’s death in 1844 left his followers divided over succession.",
+      "pt": "A morte de Joseph Smith em 1844 dividiu seus seguidores quanto à sucessão."
+    },
+    "after": {
+      "en": "Brigham Young reorganized the First Presidency in 1847. This branch is The Church of Jesus Christ of Latter-day Saints. In 2001 Rome ruled that it does not recognize this church’s baptism as valid.",
+      "pt": "Brigham Young reorganizou a Primeira Presidência em 1847. Este ramo é A Igreja de Jesus Cristo dos Santos dos Últimos Dias. Em 2001, Roma declarou que não reconhece o batismo dessa igreja como válido."
+    },
+    "rome": "separate",
+    "sources": [
+      {
+        "url": "https://www.churchofjesuschrist.org/study/history/topics/first-presidency?lang=eng",
+        "title": "The Church of Jesus Christ of Latter-day Saints · First Presidency"
+      },
+      {
+        "url": "https://cofchrist.org/history/",
+        "title": "Community of Christ · History"
+      },
+      {
+        "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20010605_battesimo_mormoni_en.html",
+        "title": "Congregation for the Doctrine of the Faith · Response on baptism, 5 June 2001"
+      }
+    ],
+    "aliases": [
+      "Mormons",
+      "LDS",
+      "Utah",
+      "mórmons",
+      "SUD"
+    ]
+  },
+  {
+    "id": "community-christ",
+    "parent": "restoration",
+    "year": 1860,
+    "date": {
+      "en": "1860",
+      "pt": "1860"
+    },
+    "name": {
+      "en": "Community of Christ",
+      "pt": "Comunidade de Cristo"
+    },
+    "kind": "branch",
+    "before": {
+      "en": "Some of Joseph Smith’s followers remained scattered after his death.",
+      "pt": "Parte dos seguidores de Joseph Smith permaneceu dispersa após sua morte."
+    },
+    "after": {
+      "en": "In 1860 his son Joseph Smith III accepted leadership of a reorganization. This branch is known today as Community of Christ.",
+      "pt": "Em 1860, seu filho Joseph Smith III assumiu a liderança de uma reorganização. Esse ramo é conhecido hoje como Comunidade de Cristo."
+    },
+    "rome": "separate",
+    "sources": [
+      {
+        "url": "https://cofchrist.org/history/",
+        "title": "Community of Christ · History"
+      }
+    ]
+  },
+  {
+    "id": "pentecostal",
+    "parent": "evangelical",
+    "year": 1906,
+    "date": {
+      "en": "1906",
+      "pt": "1906"
+    },
+    "name": {
+      "en": "Pentecostalism",
+      "pt": "Pentecostalismo"
+    },
+    "kind": "movement",
+    "before": {
+      "en": "The Holiness movement and early healing ministries helped shape Pentecostal worship.",
+      "pt": "O movimento de santidade e ministérios de cura contribuíram para a formação do culto pentecostal."
+    },
+    "after": {
+      "en": "In 1906 William Seymour led the interracial Azusa Street revival in Los Angeles. Visitors and publications spread practices such as speaking in tongues. Azusa was one center among several.",
+      "pt": "Em 1906, William Seymour liderou o avivamento da Rua Azusa em Los Angeles, reunindo pessoas de diferentes origens raciais. Visitantes e publicações difundiram práticas como falar em línguas. Azusa foi um centro entre vários."
+    },
+    "rome": "separate",
+    "sources": [
+      {
+        "url": "https://pluralism.org/fundamentalism-evangelicalism-and-pentecostalism",
+        "title": "Harvard Pluralism Project · Evangelicalism, Fundamentalism, and Pentecostalism"
+      },
+      {
+        "url": "https://news.ag.org/en/articles/news/1999/04/william-j-seymour-and-the-azusa-street-revival",
+        "title": "Assemblies of God · William J. Seymour and the Azusa Street Revival"
+      }
+    ]
+  },
+  {
+    "id": "assemblies-god",
+    "parent": "pentecostal",
+    "year": 1914,
+    "date": {
+      "en": "1914",
+      "pt": "1914"
+    },
+    "name": {
+      "en": "Assemblies of God USA",
+      "pt": "Assembleias de Deus nos EUA"
+    },
+    "kind": "branch",
+    "before": {
+      "en": "Pentecostal communities were active before a national organization took shape in the United States.",
+      "pt": "Comunidades pentecostais já atuavam antes da formação de uma organização nacional nos Estados Unidos."
+    },
+    "after": {
+      "en": "In 1914, some 300 participants met in Hot Springs, Arkansas, and founded the US Assemblies of God. This date applies to that organization alone.",
+      "pt": "Em 1914, cerca de 300 participantes se reuniram em Hot Springs, no Arkansas, e fundaram as Assembleias de Deus dos EUA. A data se refere apenas a essa organização."
+    },
+    "rome": "separate",
+    "sources": [
+      {
+        "url": "https://news.ag.org/en/articles/news/1999/04/william-j-seymour-and-the-azusa-street-revival",
+        "title": "Assemblies of God · William J. Seymour and the Azusa Street Revival"
+      },
+      {
+        "url": "https://ag.org/about/about-the-ag",
+        "title": "Assemblies of God USA · About the AG"
+      }
+    ]
+  },
+  {
+    "id": "icab",
+    "parent": "latin-catholic",
+    "year": 1945,
+    "date": {
+      "en": "1945",
+      "pt": "1945"
+    },
+    "name": {
+      "en": "Brazilian Catholic Apostolic Church",
+      "pt": "Igreja Católica Apostólica Brasileira"
+    },
+    "kind": "split",
+    "before": {
+      "en": "Carlos Duarte Costa had served as Roman Catholic bishop of Botucatu in Brazil.",
+      "pt": "Carlos Duarte Costa tinha sido bispo católico romano de Botucatu, em São Paulo."
+    },
+    "after": {
+      "en": "Rome excommunicated him in 1945. On 6 July that year he founded the Brazilian Catholic Apostolic Church (ICAB) in Rio de Janeiro. It governs itself independently of the pope.",
+      "pt": "Roma o excomungou em 1945. Em 6 de julho daquele ano, ele fundou a Igreja Católica Apostólica Brasileira (ICAB) no Rio de Janeiro. A ICAB se governa de forma independente do papa."
+    },
+    "rome": "separate",
+    "sources": [
+      {
+        "url": "https://www.catholic-hierarchy.org/bishop/bduco.html",
+        "title": "Catholic-Hierarchy · Carlos Duarte Costa, offices and dates"
+      },
+      {
+        "url": "https://igrejacatolicabrasileira.org/sobre",
+        "title": "ICAB · Sobre a Igreja Católica Apostólica Brasileira"
+      },
+      {
+        "url": "https://diocesedejoinville.com.br/site/a-igreja/",
+        "title": "ICAB, Diocese de Joinville · A Igreja"
+      }
+    ],
+    "links": [
+      {
+        "id": "catholic",
+        "type": "split"
+      }
+    ],
+    "aliases": [
+      "ICAB",
+      "Carlos Duarte Costa"
+    ]
+  },
+  {
+    "id": "united-methodist",
+    "parent": "methodist",
+    "year": 1968,
+    "date": {
+      "en": "1968",
+      "pt": "1968"
+    },
+    "name": {
+      "en": "United Methodist Church",
+      "pt": "Igreja Metodista Unida"
+    },
+    "kind": "union",
+    "before": {
+      "en": "The Methodist Church and the Evangelical United Brethren Church had separate governing structures.",
+      "pt": "A Igreja Metodista e a Igreja Evangélica dos Irmãos Unidos tinham estruturas de governo separadas."
+    },
+    "after": {
+      "en": "They merged in 1968 to form The United Methodist Church. The union also ended the separate jurisdiction that had segregated Black Methodist congregations in the United States.",
+      "pt": "Em 1968, elas se uniram para formar a Igreja Metodista Unida. A união também encerrou a jurisdição que segregava congregações metodistas negras nos Estados Unidos."
+    },
+    "rome": "separate",
+    "sources": [
+      {
+        "url": "https://www.umc.org/en/content/methodist-history-the-uniting-conference-of-1968",
+        "title": "United Methodist Commission on Archives and History · Uniting Conference of 1968"
+      }
+    ]
+  },
+  {
+    "id": "universal-brazil",
+    "parent": "pentecostal",
+    "year": 1977,
+    "date": {
+      "en": "1977",
+      "pt": "1977"
+    },
+    "name": {
+      "en": "Universal Church of the Kingdom of God",
+      "pt": "Igreja Universal do Reino de Deus"
+    },
+    "kind": "branch",
+    "before": {
+      "en": "Edir Macedo preached in a public square in Rio de Janeiro before the church had a building.",
+      "pt": "Edir Macedo pregava em uma praça no Rio de Janeiro antes de a igreja ter um local próprio."
+    },
+    "after": {
+      "en": "The church held its first official meeting in a former funeral home in 1977. Researchers place it within Brazilian neo-Pentecostalism, a family of churches with distinct leadership.",
+      "pt": "A igreja realizou sua primeira reunião oficial em uma antiga funerária em 1977. Pesquisadores a situam no neopentecostalismo brasileiro, que reúne igrejas com lideranças distintas."
+    },
+    "rome": "separate",
+    "sources": [
+      {
+        "url": "https://www.universal.org/noticias/post/universal-completa-47-anos-transformando-vidas-por-meio-da-fe/",
+        "title": "Igreja Universal do Reino de Deus · 47 anos"
+      },
+      {
+        "url": "https://www.scielo.br/j/rbcsoc/a/YWZWKnDk6LwvPpbSZ3PRnVQ",
+        "title": "Revista Brasileira de Ciências Sociais · Igreja como partido"
+      }
+    ]
+  },
+  {
+    "id": "anglican-ordinariates",
+    "parent": "anglican",
+    "year": 2009,
+    "date": {
+      "en": "2009–2011",
+      "pt": "2009–2011"
+    },
+    "name": {
+      "en": "Catholic Anglican ordinariates",
+      "pt": "Ordinariatos para ex-anglicanos"
+    },
+    "kind": "union",
+    "before": {
+      "en": "Some Anglican groups sought full communion with Rome while keeping parts of their worship.",
+      "pt": "Alguns grupos anglicanos buscavam a plena comunhão com Roma e queriam preservar elementos de sua liturgia."
+    },
+    "after": {
+      "en": "In 2009 Benedict XVI provided for Catholic jurisdictions for these groups. In 2011 Rome established Our Lady of Walsingham for England and Wales. The Church of England remained separate.",
+      "pt": "Em 2009, Bento XVI autorizou jurisdições católicas para esses grupos. Em 2011, Roma criou o ordinariato de Nossa Senhora de Walsingham para a Inglaterra e o País de Gales. A Igreja da Inglaterra permaneceu separada."
+    },
+    "rome": "full",
+    "sources": [
+      {
+        "url": "https://www.vatican.va/content/benedict-xvi/en/apost_constitutions/documents/hf_ben-xvi_apc_20091104_anglicanorum-coetibus.html",
+        "title": "Benedict XVI · Anglicanorum coetibus, 2009, I and III"
+      },
+      {
+        "url": "https://press.vatican.va/content/salastampa/it/bollettino/pubblico/2011/01/15/0030/00078.html",
+        "title": "Holy See Press Office · Our Lady of Walsingham, 15 January 2011"
+      }
+    ],
+    "links": [
+      {
+        "id": "catholic",
+        "type": "union"
+      }
+    ]
+  },
+  {
+    "id": "orthodox-ukraine",
+    "parent": "orthodox",
+    "year": 2018,
+    "date": {
+      "en": "2018–2019",
+      "pt": "2018–2019"
+    },
+    "name": {
+      "en": "Orthodox Church of Ukraine",
+      "pt": "Igreja Ortodoxa da Ucrânia"
+    },
+    "kind": "union",
+    "before": {
+      "en": "Several Orthodox jurisdictions coexisted in Ukraine. Representatives of some of them met in Kyiv in December 2018 and elected Metropolitan Epiphanius.",
+      "pt": "Diversas jurisdições ortodoxas coexistiam na Ucrânia. Representantes de algumas delas se reuniram em Kyiv em dezembro de 2018 e elegeram o metropolita Epifânio."
+    },
+    "after": {
+      "en": "In January 2019 the patriarch of Constantinople granted the new church autocephaly, the right to govern itself. The Moscow Patriarchate rejected that decision. Other Orthodox communities in Ukraine remained outside this union.",
+      "pt": "Em janeiro de 2019, o patriarca de Constantinopla concedeu à nova igreja a autocefalia, o direito de se governar. O Patriarcado de Moscou rejeitou a decisão. Outras comunidades ortodoxas na Ucrânia ficaram fora dessa união."
+    },
+    "rome": "separate",
+    "sources": [
+      {
+        "url": "https://www.pomisna.info/uk/vsi-novyny/roz-yasnennya-pres-sluzhby-kyyivskoyi-mytropoliyi-ukrayinskoyi-pravoslavnoyi-tserkvy-ptsu/",
+        "title": "Orthodox Church of Ukraine · Kyiv Metropolitanate statement, 16 May 2019"
+      },
+      {
+        "url": "https://www.pomisna.info/uk/predstoyatel/biografiya/",
+        "title": "Orthodox Church of Ukraine · Metropolitan Epiphanius, biography"
+      },
+      {
+        "url": "https://old.mospat.ru/en/2019/04/04/news172309/",
+        "title": "Russian Orthodox Church · Holy Synod statement, 4 April 2019"
+      }
+    ]
+  },
+  {
+    "id": "global-methodist",
+    "parent": "united-methodist",
+    "year": 2022,
+    "date": {
+      "en": "2022–2024",
+      "pt": "2022–2024"
+    },
+    "name": {
+      "en": "Global Methodist Church",
+      "pt": "Igreja Metodista Global"
+    },
+    "kind": "split",
+    "before": {
+      "en": "Disputes over sexuality led the United Methodist Church to allow congregations to leave under a temporary rule.",
+      "pt": "Divergências sobre sexualidade levaram a Igreja Metodista Unida a permitir a saída de congregações por meio de uma regra temporária."
+    },
+    "after": {
+      "en": "Some joined the Global Methodist Church, launched in May 2022. Others remained independent. The new denomination held its first general conference in September 2024.",
+      "pt": "Algumas aderiram à Igreja Metodista Global, fundada em maio de 2022. Outras permaneceram independentes. A nova denominação realizou sua primeira conferência geral em setembro de 2024."
+    },
+    "rome": "separate",
+    "sources": [
+      {
+        "url": "https://www.umc.org/en/content/book-of-discipline-2553-disaffiliation-over-human-sexuality",
+        "title": "United Methodist Church · Book of Discipline, ¶2553"
+      },
+      {
+        "url": "https://www.umnews.org/en/news/heartbreak-hope-follow-season-of-church-exits",
+        "title": "UM News · Heartbreak, hope follow season of church exits"
+      },
+      {
+        "url": "https://www.globalmethodist.org/launch-information",
+        "title": "Global Methodist Church · Our Formation"
+      }
+    ]
+  }
+]

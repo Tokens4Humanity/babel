@@ -62,6 +62,10 @@ const sections = {
     "The Lord’s Prayer and the history of Christian prayers",
     "Compare Matthew and Luke, trace the ending of the Lord’s Prayer and explore the origins and revisions of ten prayers and creeds.",
   ],
+  "/religions": [
+    "A family tree of world religions",
+    "Explore early ritual evidence, religious traditions and their branches. Compare dates for schisms, reunions and new movements with the sources behind each connection.",
+  ],
   "/church": [
     "The Catholic Church · Org Chart",
     "Trace Catholic offices from the pope through dioceses and parishes. Find clergy by name or place and inspect their documented career records.",
@@ -123,6 +127,14 @@ function metadata(model) {
     url: Site.origin + path,
   });
   if (Object.hasOwn(sections, path)) return finish(...sections[path]);
+  if (section === "religions") {
+    const row = db.lineages.find((r) => r.id === key);
+    if (row)
+      return finish(
+        row.name.en + " · " + row.date.en,
+        row.name.en + " · " + row.before.en + " " + row.after.en,
+      );
+  }
   if (section === "translations" && Object.hasOwn(texts(), key)) {
     const [label, question, desc] = texts()[key];
     return finish(label + " in Bible translations", question + " " + desc);

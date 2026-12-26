@@ -78,6 +78,7 @@ for (const p of [...db["prayers-devotion"], ...db["prayers-liturgy"]])
 for (const c of db.interpretations.cases)
   for (const ref of c.refs) add(Site.verse(ref));
 for (const key of env.window.verseIndex.order) add("/connections/" + key);
+for (const row of db.lineages) add("/religions/" + row.id);
 for (const row of db["church-history"]) add("/church/history/" + row.topic);
 for (const p of db["church-parishes"]) add("/church/parish/" + p.id);
 for (const g of model.groups.values())
@@ -124,23 +125,25 @@ function directory() {
   const groups = new Map();
   for (const [path, info] of pages) {
     if (path === "/pages") continue;
-    const name = path.startsWith("/church/person/")
-      ? "People"
-      : path.startsWith("/church/chart/")
-        ? "Organization chart"
-        : path.startsWith("/church/see/")
-          ? "Dioceses and jurisdictions"
-          : path.startsWith("/church/parish/")
-            ? "Parishes"
-            : path.startsWith("/church/")
-              ? "Church"
-              : path.startsWith("/books/")
-                ? "Books"
-                : path.startsWith("/authors/")
-                  ? "Authors"
-                  : path.startsWith("/connections/")
-                    ? "Cross-references"
-                    : "Research";
+    const name = path.startsWith("/religions/")
+      ? "Religions"
+      : path.startsWith("/church/person/")
+        ? "People"
+        : path.startsWith("/church/chart/")
+          ? "Organization chart"
+          : path.startsWith("/church/see/")
+            ? "Dioceses and jurisdictions"
+            : path.startsWith("/church/parish/")
+              ? "Parishes"
+              : path.startsWith("/church/")
+                ? "Church"
+                : path.startsWith("/books/")
+                  ? "Books"
+                  : path.startsWith("/authors/")
+                    ? "Authors"
+                    : path.startsWith("/connections/")
+                      ? "Cross-references"
+                      : "Research";
     if (!groups.has(name)) groups.set(name, []);
     groups.get(name).push([info.title.replace(/ \| Babel$/, ""), path]);
   }
@@ -149,7 +152,7 @@ function directory() {
    ${Array.from(
      groups,
      ([name, list]) =>
-       `<details><summary><span lang="en">${name}</span><span lang="pt">${{ Research: "Pesquisa", People: "Pessoas", "Organization chart": "Organograma", "Dioceses and jurisdictions": "Dioceses e jurisdições", Parishes: "Paróquias", Church: "Igreja", Books: "Livros", Authors: "Autores", "Cross-references": "Referências cruzadas" }[name]}</span></summary><div>${list
+       `<details><summary><span lang="en">${name}</span><span lang="pt">${{ Religions: "Religiões", Research: "Pesquisa", People: "Pessoas", "Organization chart": "Organograma", "Dioceses and jurisdictions": "Dioceses e jurisdições", Parishes: "Paróquias", Church: "Igreja", Books: "Livros", Authors: "Autores", "Cross-references": "Referências cruzadas" }[name]}</span></summary><div>${list
          .sort(([a], [b]) => a.localeCompare(b, "en"))
          .map(([label, url]) => `<a href="${url}">${esc(label)}</a>`)
          .join("")}</div></details>`,

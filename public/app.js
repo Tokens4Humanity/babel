@@ -248,6 +248,7 @@ function headerHTML() {
     manuscripts: T("Manuscripts", "Manuscritos"),
     evidence: T("Evidence", "Evidências"),
     connections: T("Cross-references", "Referências cruzadas"),
+    religions: T("Religions", "Religiões"),
     church: T("Church", "Igreja"),
     prayers: T("Prayers", "Orações"),
     homily: T("Homily", "Homilia"),
@@ -1405,6 +1406,7 @@ function pageHTML() {
         authors: Authorship.html,
         interpret: Interpret.html,
         prayers: Church.prayers,
+        religions: Religions.html,
         church: Church.html,
         homily: Liturgy.html,
         evidence,
@@ -1457,6 +1459,7 @@ function render() {
   ConnectionMap.init();
   if (page() === "interpret") Interpret.bind();
   if (page() === "church") Church.bind();
+  if (page() === "religions") Religions.bind();
   if (page() === "homily") Liturgy.bind();
   if (page() === "authors") Authorship.bind(authorState);
   if (page() === "books") {

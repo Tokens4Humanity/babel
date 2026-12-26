@@ -3,7 +3,7 @@ const Site = (() => {
   const local = location.protocol === "file:";
   const origin = "https://babel.tokens4humanity.com";
   const roots =
-    /^\/(?:translations|manuscripts|books|authors|evidence|origins|sources|prayers|homily|church|connections|interpret|pages)(?:\/|$)/;
+    /^\/(?:translations|manuscripts|books|authors|evidence|origins|sources|prayers|homily|church|religions|connections|interpret|pages)(?:\/|$)/;
   const seeIds = new Map();
   const see = window.BABEL["church-atlas"].rows.map((row, i) => {
     const key = JSON.stringify(row);
