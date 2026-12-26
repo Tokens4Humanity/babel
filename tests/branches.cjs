@@ -118,7 +118,14 @@ fs.mkdirSync("raw/review", { recursive: true });
       await shot("toronto");
       await p.locator("[data-person=bleofm]").click();
       await p.locator(".path-target[data-person=bleofm]").waitFor();
-      assert.equal(await count(".org-subtree [data-person]"), 3);
+      assert.equal(await count('.org-subtree [data-person^="b"]'), 3);
+      assert.equal(
+        await count('.org-subtree [data-branch^="par-"]'),
+        await p.evaluate(
+          () => window.PARISH_PACK.rows.filter((r) => r[0] === "dtoro").length,
+        ),
+      );
+      assert((await count('.org-subtree [data-person^="staff-"]')) > 180);
       await p.locator(".path-target").click();
       await p.locator("dialog.org-modal[open]").waitFor();
       await p.keyboard.press("Escape");

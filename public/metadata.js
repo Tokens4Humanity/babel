@@ -70,6 +70,10 @@ const sections = {
     "The Catholic Church · Org Chart",
     "Trace Catholic offices from the pope through dioceses and parishes. Find clergy by name or place and inspect their documented career records.",
   ],
+  "/church/coverage": [
+    "Catholic parish directory coverage and missing clergy records",
+    "Check which Catholic jurisdictions list named parish clergy, see unresolved directory lookups and inspect the sources for each parish.",
+  ],
   "/church/changes": [
     "Career changes in the Catholic Church",
     "Search announcements of appointments, resignations, transfers and other changes in Church offices by person, place and year.",

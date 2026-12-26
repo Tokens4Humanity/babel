@@ -42,7 +42,7 @@ const Organization = (() => {
     () => `<details class="org-facts"><summary><span><b>${num(4464622)}</b> ${T("pastoral workers worldwide", "agentes pastorais no mundo")}</span> <span><b>${num(465048)}</b> ${T("clergy", "clérigos")}</span> <span><b id="num-names">…</b> ${T("people indexed", "pessoas no índice")}</span> <span>${T("How counted", "Contagem")} ↓</span></summary>
  <p>${T("At the end of 2024 the Vatican counted 5,525 bishops, 407,421 priests and 52,102 permanent deacons. These clergy are included in the broader pastoral workforce alongside religious and lay workers. This is a ministry count, not a payroll.", "No fim de 2024 o Vaticano registrou 5.525 bispos, 407.421 padres e 52.102 diáconos permanentes. Esses clérigos estão incluídos no total dos agentes pastorais, junto com religiosos e leigos. São funções pastorais, não uma folha de pagamento.")} ${out(source, T("Vatican statistics", "Estatísticas do Vaticano"))}</p>
  <p id="org-date" hidden></p>
- <p>${T("Babel’s index counts each directory ID once, plus distinct local names. It includes retired people, bishops-elect and other officeholders. A person can appear in several branches. Group totals overlap. Geographic groups organize the chart and confer no authority. The index covers only a fraction of the global workforce.", "O índice do Babel conta cada identificador do diretório uma vez e acrescenta os nomes locais distintos. Inclui eméritos, bispos eleitos e outros titulares. A mesma pessoa pode aparecer em vários ramos. Os totais se sobrepõem. A geografia organiza o gráfico e não confere autoridade. O índice cobre apenas parte do total mundial.")} ${out(ch + "bishop/ll.html", "Catholic-Hierarchy")} · ${out("https://github.com/Tokens4Humanity/babel/blob/main/docs/CHURCH.md", T("Sources and coverage", "Fontes e cobertura"))}</p></details>`;
+ <p>${T("Babel’s index counts each directory ID once, plus local clergy names matched within their jurisdiction. It includes retired people, bishops-elect and other officeholders. A person can appear in several branches. Group totals overlap. Geographic groups organize the chart and confer no authority. The index covers only a fraction of the global workforce.", "O índice do Babel conta cada identificador do diretório uma vez e agrupa os nomes locais por jurisdição. Inclui eméritos, bispos eleitos e outros titulares. A mesma pessoa pode aparecer em vários ramos. Os totais se sobrepõem. A geografia organiza o gráfico e não confere autoridade. O índice cobre apenas parte do total mundial.")} ${out(ch + "bishop/ll.html", "Catholic-Hierarchy")} · ${out("https://github.com/Tokens4Humanity/babel/blob/main/docs/CHURCH.md", T("Sources and coverage", "Fontes e cobertura"))}</p></details>`;
   function html() {
     return `${figures()}<div id="organization" aria-busy="true">${T("Loading personnel records…", "Carregando registros…")}</div>`;
   }
@@ -109,7 +109,15 @@ const Organization = (() => {
     if (g.team.length || g.children.length)
       for (const p of g.leads) (p.branches ??= []).push(g);
   }
+  let built;
   function build() {
+    const lang = T("en", "pt");
+    if (
+      built?.lang === lang &&
+      built?.pack === window.PARISH_PACK &&
+      built?.roster === window.PERSONNEL
+    )
+      return built.value;
     const people = new Map(),
       groups = new Map(),
       byName = new Map();
@@ -310,6 +318,70 @@ const Organization = (() => {
         add(g, p);
       }
     }
+    // Imported parish staff have a local identity within one jurisdiction.
+    // Avoid joining two people by name across the world or promoting a parish
+    // employee to the status of an unrelated bishop with the same name.
+    const extra = window.PARISH_PACK;
+    if (extra) {
+      const units = new Map(extra.units.map((u) => [u.id, u]));
+      for (const [
+        k,
+        id,
+        name,
+        city,
+        uid,
+        staff,
+        date,
+        provider,
+      ] of extra.rows) {
+        if (provider === "base") continue;
+        const u = units.get(k);
+        let s = groups.get(k);
+        if (!s) {
+          const c =
+            groups.get("c" + fold(u.country).replaceAll(" ", "_")) || others;
+          s = group(k, u.name, c);
+          s.see = true;
+          s.extra = u;
+        }
+        const g = group("par-" + id, name, s);
+        g.parish = {
+          id,
+          name,
+          city,
+          staff,
+          date,
+          see: k,
+          unit: u,
+          provider,
+          sources: [{ url: extra.urls[uid] }],
+        };
+        for (const [role, full] of staff) {
+          const key =
+            "staff-" +
+            k +
+            "-" +
+            encodeURIComponent(full.normalize("NFC").toLowerCase())
+              .replaceAll("%", "_")
+              .replace(/[^a-z0-9_-]/g, "-");
+          let p = people.get(key);
+          if (!p) {
+            p = {
+              key,
+              name: full,
+              role: Church.ministryName(role),
+              place: city,
+              local: true,
+              unit: u,
+              groups: [],
+              changes: [],
+            };
+            people.set(key, p);
+          }
+          add(g, p);
+        }
+      }
+    }
     // Link to the same see from two indexes. Never clone the person or
     // attach an entire geographic group to a Church based on its location.
     for (const [id, church] of churches) {
@@ -403,7 +475,9 @@ const Organization = (() => {
         ),
       };
     });
-    return { people, groups, byName, root, places };
+    const value = { people, groups, byName, root, places };
+    built = { value, lang, pack: window.PARISH_PACK, roster: window.PERSONNEL };
+    return value;
   }
   function portrait(p) {
     if (!p.card) return Church.photo(p.pic, p.name);
@@ -443,21 +517,30 @@ const Organization = (() => {
  ${e.effective ? `<strong>${T("Effective", "Vigência")} · ${esc(e.effective)}</strong>` : ""}
  <p>${esc(tr(e.note))}</p>${out(e.url, T("Notice", "Comunicado"))} ${e.previousURL ? out(e.previousURL, T("Prior record", "Registro anterior")) : ""}</div></article>`;
   }
-  const chartUrl = (g) => "/church/chart/" + g.id;
+  const chartUrl = (g) =>
+    g.parish?.unit
+      ? Coverage.chart(g.parish.unit, g.parish.id)
+      : g.extra
+        ? Coverage.chart(g.extra)
+        : "/church/chart/" + g.id;
+  const parishLink = (p, label) =>
+    p.unit
+      ? out(esc(p.sources[0].url), label || T("Source", "Fonte"))
+      : `<a href="/church/parish/${p.id}">${label}</a>`;
   function biography(p) {
     const history = window.PERSONNEL.events[p.key] || [];
     const direct = p.groups.filter((x) => x.parish);
     const photoSource = db["church-photos"][p.pic]?.source;
     return `<div class="person-detail"><div class="person-intro">${portrait(p)}<div><h2>${esc(p.name)}</h2>${p.card ? `<span>${T("Cardinal", "Cardeal")} · ${p.card.elector ? T("Elector", "Eleitor") : T("Non-elector", "Não eleitor")}</span>` : ""}<p>${esc(p.role)}</p></div></div>
  ${p.missing ? `<p>${T("Absent from the directory since", "Ausente do diretório desde")} ${esc(p.missing)}. ${T("Reason unknown.", "Motivo desconhecido.")}</p>` : ""}
- <div class="role-paths">${p.groups.map((g) => `<a href="${g.parish ? "/church/parish/" + g.parish.id : chartUrl(g)}">${esc(g.name)} →</a>`).join("")}</div>
- <div class="refs">${p.local ? direct.map((g) => out(g.parish.sources[0].url, esc(g.parish.city))).join("") : out(ch + "bishop/" + p.key + ".html", "Catholic-Hierarchy") + out(ch + "bishop/" + p.page + ".html", T("Roster", "Diretório"))}
+ <div class="role-paths">${p.groups.map((g) => `<a href="${g.parish && !g.parish.unit ? "/church/parish/" + g.parish.id : chartUrl(g)}">${esc(g.name)} →</a>`).join("")}</div>
+ <div class="refs">${p.local ? direct.map((g) => out(esc(g.parish.sources[0].url), esc(g.parish.city || g.parish.name))).join("") : out(ch + "bishop/" + p.key + ".html", "Catholic-Hierarchy") + out(ch + "bishop/" + p.page + ".html", T("Roster", "Diretório"))}
  ${p.card ? out(p.card.url, T("Vatican biography & portrait", "Biografia e foto do Vaticano")) : photoSource ? out(photoSource, T("Photo", "Foto")) : ""}</div>
  ${p.offices?.length ? `<div class="role-paths">${p.offices.map((o) => out(o.url, tr(o.name))).join("")}</div>` : ""}
  ${
    p.local
      ? `<h3>${T("Career records", "Trajetória")}</h3>
- ${direct.map((g) => `<article class="move-record"><time>2026-12-25</time><div>${T("Directory snapshot", "Registro no diretório")} · ${esc(Church.ministryName(g.parish.staff.find((row) => row[1] === p.name)?.[0] || p.role))}<div>${out(g.parish.sources[0].url, esc(g.parish.name))}</div></div></article>`).join("")}
+ ${direct.map((g) => `<article class="move-record"><time>${esc(g.parish.date || "2026-12-25")}</time><div>${T("Directory snapshot", "Registro no diretório")} · ${esc(Church.ministryName(g.parish.staff.find((row) => row[1] === p.name)?.[0] || p.role))}<div>${out(esc(g.parish.sources[0].url), esc(g.parish.name))}</div></div></article>`).join("")}
  ${p.ordination ? `<article class="move-record"><time>${p.ordination}</time><div>${out(db["church-ordinations"].url, T("Priestly ordination", "Ordenação presbiteral"))}</div></article>` : ""}`
      : ""
  }
@@ -608,10 +691,15 @@ const Organization = (() => {
       trail = $("#org-trail"),
       field = el.querySelector("input"),
       matches = $("#org-matches");
-    let current = m.groups.get(Site.parts()[2]) || m.root,
+    const params = Site.params();
+    let current =
+        m.groups.get("par-" + params.get("parish")) ||
+        m.groups.get(params.get("see")) ||
+        m.groups.get(Site.parts()[2]) ||
+        m.root,
       selected = Site.path().startsWith("/church/person/")
         ? m.people.get(Site.parts()[2])
-        : null,
+        : m.people.get(params.get("clergy")) || null,
       mode = "all",
       scale = 1;
     const show = (p) => mode === "all" || Boolean(p.old) === (mode === "old");
@@ -639,7 +727,8 @@ const Organization = (() => {
       )
         return false;
       return p.branches?.some(
-        (g) => g.team.length || g.children.some((c) => c.members.size),
+        (g) =>
+          g.team.length || g.children.some((c) => c.members.size || c.parish),
       );
     }
     function entry(p, body) {
@@ -731,7 +820,10 @@ const Organization = (() => {
     }
     function preview(g) {
       const prefix = g.parish
-        ? `<a href="/church/parish/${g.parish.id}">${esc(g.parish.city)} ↗</a>`
+        ? parishLink(
+            g.parish,
+            esc(g.parish.city) + (g.parish.unit ? "" : " ↗"),
+          )
         : "";
       const display = g.children.length || g.tradition ? 3 : 6;
       return `<div class="twig">${btn(g, "twig-head")}${prefix}${sample(g, display)}${count(g) > display ? `<button class="org-more" data-branch="${g.id}">+ ${num(count(g) - display)} ${T("more", "mais")} →</button>` : ""}</div>`;
@@ -748,7 +840,7 @@ const Organization = (() => {
       const children = (g.units || g.children)
         .map((child) => subtree(child, all))
         .join("");
-      return `<div class="twig org-unit">${btn(g, "twig-head")}${g.parish ? `<a href="/church/parish/${g.parish.id}">${esc(g.parish.city)} ↗</a>` : ""}${staff}${team.length ? `<div class="org-ministry">${names(team)}</div>` : ""}${children}</div>`;
+      return `<div class="twig org-unit">${btn(g, "twig-head")}${g.parish ? parishLink(g.parish, esc(g.parish.city) + (g.parish.unit ? "" : " ↗")) : ""}${staff}${team.length ? `<div class="org-ministry">${names(team)}</div>` : ""}${children}</div>`;
     }
     function forest(items, color) {
       if (!items.length) return "";
@@ -898,7 +990,8 @@ const Organization = (() => {
           : others;
         const rest = others.filter((p) => !team.includes(p));
         const focus = `<div class="org-focus">${branchHeading(current)}
-          ${current.parish ? `<a href="/church/parish/${current.parish.id}">${T("Parish record", "Paróquia")} →</a>` : ""}
+          ${current.parish ? parishLink(current.parish, T("Parish record", "Paróquia") + " →") : ""}
+          ${current.parish && !current.people.length ? `<small>${T("No named clergy found", "Nenhum nome encontrado")}</small>` : ""}
           ${leads.map((p) => card(p, current)).join("")}</div>`;
         sheet.style.width = Math.max(275, view.clientWidth - 4) + "px";
         sheet.innerHTML =
@@ -929,7 +1022,8 @@ const Organization = (() => {
         ? above
         : above +
           `<div class="org-focus">${branchHeading(current)}
- ${current.parish ? `<a href="/church/parish/${current.parish.id}">${T("Parish record", "Paróquia")} →</a>` : ""}
+ ${current.parish ? parishLink(current.parish, T("Parish record", "Paróquia") + " →") : ""}
+          ${current.parish && !current.people.length ? `<small>${T("No named clergy found", "Nenhum nome encontrado")}</small>` : ""}
  ${["datla", "dsajb"].includes(current.id) ? `<a href="/church/diocese/${current.id === "datla" ? "atl" : "sj"}">${T("Diocesan record", "Diocese")} →</a>` : ""}
  ${sub.length && direct.length ? `<div class="org-leads">${direct.map((p) => card(p, current)).join("")}</div>` : ""}</div>`;
       sheet.style.setProperty("--cols", n);
@@ -956,7 +1050,7 @@ const Organization = (() => {
                   .map((p) => card(p, branch))
                   .join(
                     "",
-                  )}${below.map(preview).join("")}${branch.parish ? `<a href="/church/parish/${branch.parish.id}">${T("Parish record", "Paróquia")} →</a>` : ""}</div>`;
+                  )}${below.map(preview).join("")}${branch.parish ? parishLink(branch.parish, T("Parish record", "Paróquia") + " →") : ""}</div>`;
               })
               .join("")}</div>`
           : current.papal && !current.members.size
@@ -1042,7 +1136,12 @@ const Organization = (() => {
         field.value = "";
         field.blur();
         matches.replaceChildren();
-        const next = "/church/person/" + selected.key;
+        const next = selected.unit
+          ? Coverage.chart(selected.unit) +
+            (selected.unit.chart ? "?" : "&") +
+            "clergy=" +
+            selected.key
+          : "/church/person/" + selected.key;
         if (Site.path() !== next) Site.write(next);
         updateMetadata(m);
         draw();
@@ -1159,6 +1258,7 @@ const Organization = (() => {
   }
   async function bind() {
     const el = $("#organization");
+    const parishes = Coverage.load();
     if (!window.PERSONNEL) {
       loading ??= loadPersonnel();
       try {
@@ -1172,6 +1272,7 @@ const Organization = (() => {
         return;
       }
     }
+    await parishes;
     if (!el.isConnected) return;
     const m = build();
     updateMetadata(m);

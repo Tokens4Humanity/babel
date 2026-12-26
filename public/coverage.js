@@ -1,0 +1,256 @@
+"use strict";
+const Coverage = (() => {
+  const esc = (x) =>
+    String(x ?? "")
+      .replaceAll("&", "&amp;")
+      .replaceAll("<", "&lt;")
+      .replaceAll(">", "&gt;")
+      .replaceAll('"', "&quot;");
+  const fold = (s) =>
+    s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().trim();
+  const num = (n) => n.toLocaleString(T("en-US", "pt-BR"));
+  const source = (url, txt = T("Source", "Fonte")) =>
+    url && /^https?:\/\//.test(url) ? out(esc(url), txt) : "";
+  const index = (u) =>
+    "https://www.catholic-hierarchy.org/diocese/" + u.id + ".html";
+  const chart = (u, id = "") =>
+    (u.chart ? "/church/chart/" + u.id : "/church?see=" + u.id) +
+    (id ? (u.chart ? "?" : "&") + "parish=" + id : "");
+  let loading;
+  function load() {
+    return (loading ??= (async () => {
+      if (!Site.local)
+        try {
+          const response = await fetch("/api/church/parishes", {
+            cache: "no-cache",
+            signal: AbortSignal.timeout(14000),
+          });
+          if (response.status === 200) {
+            const data = await response.json();
+            if (
+              data.units?.length > 3000 &&
+              data.rows?.length >= 189 &&
+              data.urls?.length
+            )
+              window.PARISH_PACK = data;
+          }
+        } catch {}
+      if (!window.PARISH_PACK)
+        await new Promise((resolve) => {
+          const tag = document.createElement("script");
+          tag.src = Site.asset("parish-pack.js");
+          tag.onload = tag.onerror = resolve;
+          document.head.append(tag);
+        });
+      return window.PARISH_PACK;
+    })());
+  }
+  function html() {
+    return `<section class="coverage" id="coverage"><h2>${T("Parish coverage", "Cobertura das paróquias")}</h2><p>${T("Track the search for parish clergy in each jurisdiction. A directory can list a parish without naming its priest.", "Acompanhe a busca por padres e diáconos em cada jurisdição. Uma paróquia pode aparecer no diretório sem o nome do padre.")}</p><div id="coverage-body">${source("https://www.catholic-hierarchy.org/diocese/lc.html", T("Jurisdiction index", "Índice de jurisdições"))}</div></section>`;
+  }
+  const home = (u) => u.name + (u.country ? " · " + u.country : "");
+  function reason(u) {
+    const reasons = {
+      no_site: T("Website missing from index", "Site ausente no índice"),
+      not_found: T(
+        "No parish directory found",
+        "Diretório paroquial não localizado",
+      ),
+      review: T("New domain to verify", "Novo domínio a verificar"),
+      directory: T(
+        "Directory link under review",
+        "Link do diretório em análise",
+      ),
+      failed: T(
+        "Could not read the source",
+        "Não foi possível consultar a fonte",
+      ),
+      pending: T("Not checked yet", "Ainda não verificada"),
+    };
+    const why = u.reason || "";
+    if (why.includes("robots"))
+      return T("Automated access restricted", "Acesso automático restrito");
+    if (why.includes("Index detail"))
+      return T("Index page unavailable", "Página do índice indisponível");
+    if (why.startsWith("HTTP ")) return why;
+    if (why === "network 28")
+      return T("Request timed out", "Tempo de resposta esgotado");
+    if (/network (60|35)/.test(why))
+      return T(
+        "Could not verify the connection",
+        "Não foi possível verificar a conexão",
+      );
+    return reasons[u.stage] || T("Source unavailable", "Fonte indisponível");
+  }
+  function aggregate(data) {
+    const units = new Map(
+      data.units.map((x) => [x.id, { ...x, parishes: [], named: 0 }]),
+    );
+    for (const r of data.rows) {
+      const u = units.get(r[0]);
+      if (!u) continue;
+      u.parishes.push(r);
+      if (r[5].length) u.named++;
+    }
+    return units;
+  }
+  async function bind() {
+    const holder = $("#coverage-body");
+    const data = await load();
+    if (!holder.isConnected) return;
+    if (!data) {
+      holder.textContent = T(
+        "Could not load coverage.",
+        "Não foi possível carregar a cobertura.",
+      );
+      return;
+    }
+    const units = aggregate(data);
+    const jurisdictions = [...units.values()];
+    const listed = jurisdictions.filter((u) => u.parishes.length);
+    const failed = jurisdictions.filter((u) =>
+      ["failed", "not_found", "no_site"].includes(u.stage),
+    );
+    const named = data.rows.filter((r) => r[5].length).length;
+    const pending = jurisdictions.filter(
+      (u) => !u.parishes.length && u.stage === "pending",
+    );
+    const param = Site.params();
+    let selection = units.get(param.get("diocese")),
+      tab = selection ? "parishes" : param.get("show") || "units";
+    const categories = [
+      ["units", T("Jurisdictions", "Jurisdições"), units.size],
+      ["named", T("Parishes with clergy", "Paróquias com clero"), named],
+      ["empty", T("No names found", "Sem nomes"), data.rows.length - named],
+      [
+        "failed",
+        T("Failed lookups", "Falhas na busca"),
+        failed.length + data.failures.length,
+      ],
+      ["pending", T("Not checked", "Não verificadas"), pending.length],
+    ];
+    if (!categories.some((r) => r[0] === tab) && !selection) tab = "units";
+    const stamp = data.checkedAt.slice(0, 16).replace("T", " ") + " UTC";
+    const countries = [
+      ...new Set(jurisdictions.map((u) => u.country).filter(Boolean)),
+    ].sort((a, b) => a.localeCompare(b));
+    holder.parentElement.querySelector("p").hidden = true;
+    holder.innerHTML = `<div class="coverage-summary"><span>${T("Parish records in ", "Registros paroquiais em ")}<b>${num(listed.length)} ${T("of", "de")} ${num(units.size)}</b> ${T("jurisdictions", "jurisdições")} · ${num(data.rows.length)} ${T("local records", "registros locais")}</span><small>${T("Last check", "Última consulta")} · ${stamp}</small></div>
+ <div class="coverage-meter" aria-hidden="true"><i style="width:${(listed.length / units.size) * 100}%"></i></div>
+ <div class="coverage-counts">${categories.map(([id, text, count]) => `<button data-coverage="${id}"><b>${num(count)}</b>${text}</button>`).join("")}</div>
+ <div class="coverage-tools"><input id="coverage-search" type="search" placeholder="${T("Parish, person or diocese", "Paróquia, pessoa ou diocese")}" aria-label="${T("Search coverage", "Pesquisar cobertura")}"><select id="coverage-country" aria-label="${T("Country", "País")}"><option value="">${T("All countries", "Todos os países")}</option>${countries.map((c) => `<option>${esc(c)}</option>`).join("")}</select><details><summary>${T("How counted", "Contagem")}</summary><p>${T("Local records include missions and chapels listed alongside parishes. One named priest does not imply a complete roster. A missing name does not establish a vacancy. Failed lookups include individual parish pages and entire directories. A failed directory cannot tell us how many parishes are missing.", "Os registros incluem missões e capelas listadas junto às paróquias. Um nome não indica uma equipe completa. A falta de um nome não comprova vacância. As falhas incluem páginas de paróquias e diretórios inteiros. A falha de um diretório não revela quantas paróquias faltam.")} ${source("https://www.catholic-hierarchy.org/diocese/lc.html", T("Jurisdictions", "Jurisdições"))} · ${source("https://github.com/Tokens4Humanity/babel/blob/main/docs/CHURCH.md#parish-coverage", T("Method", "Método"))}</p></details></div>
+ <div class="coverage-heading" aria-live="polite"></div><div class="coverage-list"></div><button id="coverage-more" hidden>${T("Show more", "Mostrar mais")}</button>`;
+    const search = $("#coverage-search"),
+      country = $("#coverage-country"),
+      heading = holder.querySelector(".coverage-heading"),
+      list = holder.querySelector(".coverage-list"),
+      more = $("#coverage-more");
+    if (countries.includes(param.get("country")))
+      country.value = param.get("country");
+    search.value = param.get("q") || "";
+    function draw() {
+      holder
+        .querySelectorAll("button[data-coverage]")
+        .forEach((b) =>
+          b.setAttribute("aria-pressed", b.dataset.coverage === tab),
+        );
+      const terms = fold(search.value).split(/\s+/).filter(Boolean);
+      function matches(u, text = "") {
+        if (country.value && country.value !== u?.country) return false;
+        if (!terms.length) return true;
+        const q = fold((u ? home(u) : "") + " " + text);
+        return terms.every((t) => q.includes(t));
+      }
+      let rows, render;
+      if (tab === "units" || tab === "pending") {
+        rows = (tab === "pending" ? pending : jurisdictions).filter(
+          (u) =>
+            matches(u) ||
+            (terms.length &&
+              u.parishes.some((r) =>
+                matches(u, r[2] + " " + r[3] + " " + r[5].flat().join(" ")),
+              )),
+        );
+        rows.sort(
+          (a, b) =>
+            b.named - a.named ||
+            b.parishes.length - a.parishes.length ||
+            a.name.localeCompare(b.name),
+        );
+        render = (u) => {
+          const total = u.parishes.length;
+          return `<article><div><b>${total ? `<button data-unit="${u.id}">${esc(u.name)} →</button>` : esc(u.name)}</b><small>${esc([u.kind, u.country].filter(Boolean).join(" · "))}</small></div>
+    <div>${total ? `<span class="coverage-named">${num(u.named)} ${T("with clergy", "com clero")}</span> · ${num(total - u.named)} ${T("without names", "sem nomes")}` : reason(u)}
+    ${u.reported != null ? `<small>${num(u.reported)} ${T("parishes reported in", "paróquias informadas em")} ${u.year}</small>` : ""}</div><div>${total ? `<a href="${chart(u)}">${T("Org chart", "Organograma")}</a>` : ""} ${source(index(u))}</div></article>`;
+        };
+      } else if (tab === "failed") {
+        rows = [
+          ...data.failures.map((f) => ({ u: units.get(f.see), f })),
+          ...failed.map((u) => ({ u })),
+        ].filter(({ u, f }) => matches(u, f ? f.name + " " + f.city : ""));
+        render = ({ u, f }) =>
+          `<article><div><b>${esc(f?.name || u?.name || T("Unidentified entry", "Registro não identificado"))}</b><small>${f?.name ? T("Parish", "Paróquia") : T("Directory", "Diretório")} · ${esc(f && u ? home(u) : u?.country || "")}</small></div><div class="coverage-failed">${f ? esc(reason({ stage: "failed", reason: f.reason })) : reason(u)}</div><div>${source(f?.url || u?.url || (u && index(u)), T("Check source", "Ver fonte"))}</div></article>`;
+      } else {
+        rows = (selection ? selection.parishes : data.rows).filter(
+          (r) =>
+            (selection || (tab === "named") === !!r[5].length) &&
+            matches(
+              units.get(r[0]),
+              r[2] + " " + r[3] + " " + r[5].flat().join(" "),
+            ),
+        );
+        rows.sort((a, b) => a[2].localeCompare(b[2]));
+        render = (r) => {
+          const [k, id, name, city, uid, staff, date, provider] = r,
+            u = units.get(k);
+          const path =
+            provider === "base" ? "/church/chart/local-" + id : chart(u, id);
+          return `<article><div><b><a href="${path}">${esc(name)}</a></b><small>${esc([...new Set([city, u.name, u.country].filter(Boolean))].join(" · "))}</small></div>
+      <div>${staff.length ? staff.map(([role, name]) => `<div>${esc(name)} <small>${esc(Church.ministryName(role))}</small></div>`).join("") : `<span>${T("No named clergy found", "Nenhum nome encontrado")}</span>`}</div><div>${source(data.urls[uid])}<small>${date}</small></div></article>`;
+        };
+      }
+      const title = selection
+        ? home(selection)
+        : categories.find((c) => c[0] === tab)[1];
+      heading.innerHTML = `${selection ? `<button data-coverage="units">← ${T("All jurisdictions", "Todas as jurisdições")}</button> ` : ""}<b>${esc(title)}</b> · ${num(rows.length)}`;
+      list.innerHTML = rows.length
+        ? ""
+        : `<p>${T("No matching records.", "Nenhum registro encontrado.")}</p>`;
+      let offset = 0;
+      function show() {
+        list.insertAdjacentHTML(
+          "beforeend",
+          rows
+            .slice(offset, offset + 50)
+            .map(render)
+            .join(""),
+        );
+        offset += 50;
+        more.hidden = offset >= rows.length;
+      }
+      more.onclick = show;
+      show();
+    }
+    function update() {
+      const params = new URLSearchParams();
+      if (selection) params.set("diocese", selection.id);
+      else if (tab !== "units") params.set("show", tab);
+      if (country.value) params.set("country", country.value);
+      if (search.value) params.set("q", search.value);
+      Site.write("/church/coverage" + (params.size ? "?" + params : ""), true);
+      draw();
+    }
+    holder.onclick = (e) => {
+      const b = e.target.closest("[data-coverage],[data-unit]");
+      if (!b) return;
+      selection = units.get(b.dataset.unit);
+      tab = selection ? "parishes" : b.dataset.coverage;
+      update();
+      if (heading.getBoundingClientRect().top < 0)
+        holder.querySelector(".coverage-counts").scrollIntoView();
+    };
+    search.oninput = country.onchange = update;
+    draw();
+  }
+  return { html, bind, load, chart, aggregate };
+})();

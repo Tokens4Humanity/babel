@@ -138,6 +138,29 @@ async function publish(request, env) {
 export async function church(request, env) {
   const path = new URL(request.url).pathname;
   const api = path.startsWith("/api/church/");
+  if (path === "/api/church/parishes") {
+    if (!["GET", "HEAD"].includes(request.method)) return empty(405);
+    try {
+      const file = await env.CHURCH.get("parishes/current.json.gz", {
+        onlyIf: request.headers,
+      });
+      if (!file) return empty(204);
+      const headers = {
+        "content-type": "application/json; charset=utf-8",
+        "content-encoding": "gzip",
+        "cache-control": "public, max-age=60, must-revalidate",
+        "x-content-type-options": "nosniff",
+        etag: file.httpEtag,
+      };
+      if (!file.body) return new Response(null, { status: 304, headers });
+      return new Response(request.method === "HEAD" ? null : file.body, {
+        headers,
+        encodeBody: "manual",
+      });
+    } catch {
+      return empty(503);
+    }
+  }
   if (path === "/api/church/publish" && request.method === "POST")
     return publish(request, env);
   if (api && ![status, records].includes(path)) return empty(404);

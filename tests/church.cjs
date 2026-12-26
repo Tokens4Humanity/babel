@@ -187,7 +187,7 @@ const home =
       await p.locator(".notice-row").first().waitFor();
       await shot("transfer");
       await click("church");
-      assert.equal(await p.locator(".church-page .reading-tabs a").count(), 3);
+      assert.equal(await p.locator(".church-page .reading-tabs a").count(), 4);
       await p.locator(".org-search input").fill("sao joao da boa vista");
       await p.locator('#org-matches a[href="/church/see/1534"]').waitFor();
       await p.locator(".org-search input").fill("");

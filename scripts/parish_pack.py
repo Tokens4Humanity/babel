@@ -1,0 +1,289 @@
+"""Reconcile directory captures into a compact snapshot. Never infer a clergy assignment."""
+
+import gzip, json, re, sys, shutil, datetime, html, hashlib, subprocess, unicodedata, collections
+from pathlib import Path
+from urllib.parse import urlparse
+
+ROOT = Path("raw/enrich")
+
+
+def read(file):
+    return json.loads(Path(file).read_text())
+
+
+def rows(name):
+    file = ROOT / (name + ".jsonl")
+    if not file.exists():
+        return
+    for line in file.read_text().splitlines():
+        if line.strip().endswith(("}", "]")):
+            yield json.loads(line)
+
+
+def normal(text):
+    return "".join(
+        c for c in unicodedata.normalize("NFD", text.casefold()) if c.isalnum()
+    )
+
+
+def tidy(t):
+    s = " ".join(html.unescape(t or "").split()).strip(" ·:")
+    return s.title() if s.isupper() and len(s) > 4 else s
+
+
+def valid(u):
+    try:
+        p = urlparse(u)
+        return (
+            p.scheme in ("https", "http")
+            and p.hostname
+            and not p.username
+            and not re.search(r'[<>"\s\\]', u)
+        )
+    except ValueError:
+        return False
+
+
+def ident(*keys):
+    return hashlib.sha256("|".join(keys).encode()).hexdigest()[:14]
+
+
+def role(t):
+    return {
+        "parroco": "Pastor",
+        "paroco": "Pastor",
+        "cure": "Pastor",
+        "pfarrer": "Pastor",
+        "parishpriest": "Pastor",
+        "amministratoreparrocchiale": "Administrator",
+        "administradorparoquial": "Administrator",
+        "administradorparroquial": "Administrator",
+        "parrocoinsolidummoderatore": "Pastor in solidum",
+        "vicarioparroquial": "Parochial Vicar",
+        "vicarioparoquial": "Parochial Vicar",
+        "vicarioparrocchiale": "Parochial Vicar",
+        "diacono": "Deacon",
+    }.get(normal(t), t)
+
+
+def pack():
+    index = read(ROOT / "world/index.json")
+    roster = read("data/church-roster.json")["people"]
+    east = {s for group in read("data/east.json") for s in group["sees"]}
+    existing = {
+        p[2]: p for p in roster.values() if p[2] and (p[5] != 6 or p[2] in east)
+    }
+    dirs = {r["see"]: r for r in rows("world/details")}
+    visited = {r["see"]: r for r in rows("discovery/sources")}
+    inventory = []
+    for k, j in sorted(index.items()):
+        s = visited.get(k, {})
+        d = dirs.get(k, {})
+        state = s.get("state", "pending")
+        u = s.get("url") or d.get("website") or ""
+        country = j["country"] or (existing[k][4] if k in existing else "")
+        inventory.append(
+            dict(
+                id=k,
+                name=j["name"],
+                country=country,
+                kind=j["kind"],
+                stage=state,
+                reason=s.get("reason", ""),
+                url=u if valid(u) else "",
+                year=d.get("year"),
+                reported=d.get("reported"),
+                chart=k in existing,
+            )
+        )
+    data = {}
+    failures = []
+    seen = set()
+    aliases = collections.defaultdict(list)
+    urls = {}
+
+    def add(r, src):
+        k = r["see"]
+        u = r["url"]
+        if not valid(u):
+            return
+        title = tidy(r.get("name"))
+        city = tidy(r.get("city"))
+        if r.get("status") == "failed":
+            if (k, u) not in seen:
+                failures.append(
+                    dict(
+                        see=k if k in index else "",
+                        name=title,
+                        city=city,
+                        reason=tidy(r.get("reason"))[:130],
+                        url=u,
+                    )
+                )
+                seen.add((k, u))
+            return
+        if (
+            k not in index
+            or not title
+            or len(title) > 165
+            or len(city) > 90
+            or re.search(r"@|<|>|https?:|www\.|\d{6}", title + city)
+        ):
+            return
+        if src != "base" and k in ("dsajb", "datla"):
+            return
+        group_key = (
+            k,
+            normal(
+                re.sub(
+                    r"^(par[oó]quia|parroquia|parish of|igreja matriz)\s+",
+                    "",
+                    title,
+                    flags=re.I,
+                )
+            ),
+        )
+        if src in ["review", "detail"] and k in structured:
+            matches = aliases.get(group_key, [])
+            if not r.get("staff") or len(matches) != 1:
+                return
+            old = data[matches[0]]
+            if old[5] or (city and old[3] and normal(old[3]) != normal(city)):
+                return
+            title, city = old[2:4]
+        if src in ["review", "detail"] and re.search(
+            r"^(?:vicaria |zona pastoral|di[oó]ces[ei]|archdiocese|deanery|vikariat|parish office|decanato|d[eé]canat |centro pastoral|p[áa]rroco |parish priest|mass schedule|vicariate|cat[eé]ch|secteur |parish team|new york,|parish hall|pastoral zone|all parishes|chaplaincy|chapels?\b)",
+            title,
+            re.I,
+        ):
+            return
+        if not normal(title):
+            return
+        staff = []
+        for item in r["staff"]:
+            a, b = role(tidy(item[0])), tidy(item[1])
+            if (
+                not 3 <= len(b) <= 105
+                or not 1 <= len(a) <= 60
+                or re.search(r"[@<>\d]|https?:|www\.", b + a)
+            ):
+                continue
+            if re.search(
+                r"(?:^|\b)(?:vacant|vacante|vacância|none|pending|vacante|vacanza|to be appointed|not available)(?:$|\b)",
+                b,
+                re.I,
+            ):
+                continue
+            if src in ["review", "detail"] and a not in [
+                "Pastor",
+                "Administrator",
+                "Rector",
+                "Parochial Vicar",
+                "Deacon",
+                "Priest",
+                "Parish Priest",
+                "Parish Administrator",
+                "Vicar",
+                "Paroh",
+                "Župnik",
+                "Parochus",
+                "Vicario",
+                "Pároco",
+                "Proboszcz",
+                "Pastoor",
+            ]:
+                continue
+            if [a, b] not in staff:
+                staff.append([a, b])
+        id = r["id"] if src == "base" else ident(k, normal(title), normal(city))
+        if (
+            id in data
+            and len(data[id][5]) >= len(staff)
+            and not (src == "detail" and not data[id][5])
+        ):
+            return
+        if id not in data:
+            aliases[group_key].append(id)
+        ui = urls.setdefault(u, len(urls))
+        data[id] = [k, id, title, city, ui, staff, r["date"], src]
+
+    legacy = read("data/church-parishes.json")
+    structured = set()
+    for r in legacy:
+        k = {"atl": "datla", "sj": "dsajb"}.get(r["see"], r["see"])
+        add(dict(r, see=k, date="2026-12-25", url=r["sources"][0]["url"]), "base")
+    for src in ["it", "na", "br", "review", "detail"]:
+        for r in rows(src + "/results"):
+            if (
+                src not in ["review", "detail"]
+                and r["see"]
+                and r.get("status") != "failed"
+            ):
+                structured.add(r["see"])
+            add(r, src)
+    if (
+        len(inventory) < 3000
+        or len(data) < 189
+        or sum(1 for r in data.values() if r[-1] == "base") != 189
+    ):
+        raise ValueError("incomplete snapshot")
+    # The number of jurisdictions with a record does not count parishes worldwide.
+    return dict(
+        checkedAt=datetime.datetime.now(datetime.timezone.utc)
+        .isoformat(timespec="seconds")
+        .replace("+00:00", "Z"),
+        units=inventory,
+        urls=list(urls),
+        rows=list(data.values()),
+        failures=failures,
+    )
+
+
+if __name__ == "__main__":
+    data = pack()
+    encoded = json.dumps(data, ensure_ascii=False, separators=(",", ":")).encode()
+    file = ROOT / "parishes.json"
+    file.write_bytes(encoded)
+    (ROOT / "parishes.json.gz").write_bytes(
+        gzip.compress(encoded, compresslevel=7, mtime=0)
+    )
+    if "--publish" in sys.argv:
+        # Keep previous evidence versions. The current payload is a single atomic R2 object.
+        archive = ROOT / "parishes.json.gz"
+        assert archive.stat().st_size < 24500000 and not any(
+            "<script" in url.lower() for url in data["urls"]
+        )
+        stamp = data["checkedAt"].replace(":", "").replace("-", "")
+        import os
+
+        cli = [os.environ.get("WRANGLER", "wrangler"), "r2", "object", "put"]
+        for target in [
+            f"parishes/releases/{stamp}.json.gz",
+            "parishes/current.json.gz",
+        ]:
+            subprocess.run(
+                cli
+                + ["babel-church/" + target, "--remote", "--file", str(archive)]
+                + (
+                    ["--profile", os.environ["BABEL_PROFILE"]]
+                    if os.getenv("BABEL_PROFILE")
+                    else []
+                ),
+                check=True,
+            )
+    if "--offline" in sys.argv:
+        Path("public/parish-pack.js").write_bytes(
+            b"window.PARISH_PACK=" + encoded + b";\n"
+        )
+    print(
+        len(data["rows"]),
+        "parish records,",
+        sum(bool(r[5]) for r in data["rows"]),
+        "with names,",
+        len(set(r[0] for r in data["rows"])),
+        "jurisdictions,",
+        len(data["failures"]),
+        "individual failures,",
+        len(encoded),
+        "bytes",
+    )

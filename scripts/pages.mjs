@@ -199,6 +199,31 @@ function content(path, info) {
   const [section, view, id] = Site.parts();
   if (path === "/pages") return directory();
   let body = pageHTML();
+  if (path === "/church/coverage") {
+    const fallback = JSON.parse(
+      read("public/parish-pack.js").slice("window.PARISH_PACK=".length, -2),
+    );
+    const totals = new Map();
+    for (const [k, , , , , staff] of fallback.rows) {
+      if (!totals.has(k)) totals.set(k, [0, 0]);
+      const n = totals.get(k);
+      n[0]++;
+      if (staff.length) n[1]++;
+    }
+    const grid = fallback.units
+      .filter((u) => totals.has(u.id))
+      .map((u) => {
+        const [all, named] = totals.get(u.id);
+        const label = esc([u.name, u.country].filter(Boolean).join(" · "));
+        const route = "/church/chart/" + u.id;
+        return `<li>${pages.has(route) ? `<a href="${route}">${label}</a>` : label} · ${named} of ${all} with named clergy</li>`;
+      })
+      .join("");
+    return body.replace(
+      "</section>",
+      `<noscript><h3>Offline edition · ${fallback.checkedAt.slice(0, 10)}</h3><ul>${grid}</ul></noscript></section>`,
+    );
+  }
   if (section === "church") {
     if (body.includes('id="organization"')) {
       // Keep the live total on the overview. Repeating it on every profile

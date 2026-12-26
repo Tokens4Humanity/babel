@@ -68,6 +68,12 @@ const Church = (() => {
       s,
       {
         Pastor: "Pároco",
+        "Pastor in solidum": "Pároco solidário",
+        "Associate Pastor": "Vigário paroquial",
+        Priest: "Padre",
+        "Parish Priest": "Pároco",
+        "Parish Administrator": "Administrador paroquial",
+        Chaplain: "Capelão",
         Deacon: "Diácono",
         Administrator: "Administrador",
         Rector: "Reitor",
@@ -181,11 +187,13 @@ const Church = (() => {
       p = parishes().find((x) => x.id === id);
     const tabsList = [
       ["", T("Org Chart", "Organograma")],
-      ["changes", T("Career changes", "Mudanças na carreira")],
+      ["changes", T("Career changes", "Carreiras")],
       ["history", T("History", "História")],
+      ["coverage", T("Coverage", "Cobertura")],
     ];
     const content = new Map([
       ["changes", overview],
+      ["coverage", Coverage.html],
       ["chart", overview],
       ["person", overview],
       [
@@ -236,6 +244,7 @@ const Church = (() => {
  ${(content.get(view) || overview)()}</section>`;
   }
   function bind() {
+    if ($("#coverage")) return Coverage.bind();
     if ($("#organization")) return Organization.bind();
     const input = $("#directory");
     if (!input) return;

@@ -1621,6 +1621,10 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
 [Coverage, dated appointments and rights](docs/CHURCH.md) · [Worldwide index](data/church-atlas.json) · [Extraction](scripts/atlas.py) · [Wikipedia contributors, adapted under CC BY-SA 4.0](https://en.wikipedia.org/w/index.php?title=List_of_Catholic_dioceses&oldid=1390504464)
 
+### Parish coverage
+
+[Public tracker](https://babel.tokens4humanity.com/church/coverage) · [Local record sources and assignments](public/parish-pack.js) · [Current data](https://babel.tokens4humanity.com/api/church/parishes) · [Evidence and limitations](docs/CHURCH.md#parish-coverage) · [Display](public/coverage.js) · [Import and reconciliation](scripts/parish_pack.py)
+
 ### Personnel directory and careers
 
 [Daily records and sources](docs/CHURCH.md#daily-records) · [Last successful check](https://babel.tokens4humanity.com/api/church/status) · [Current data](https://babel.tokens4humanity.com/api/church/records) · [Import](scripts/refresh_church.py) · [Publication](scripts/church-feed.mjs) · [Schedule](.github/workflows/refresh-church.yml)
@@ -3736,6 +3740,15 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [scripts/mix.py](scripts/mix.py)
 - [scripts/openings.py](scripts/openings.py)
 - [scripts/ordinations.py](scripts/ordinations.py)
+- [scripts/parish_br.py](scripts/parish_br.py)
+- [scripts/parish_detail.py](scripts/parish_detail.py)
+- [scripts/parish_discover.py](scripts/parish_discover.py)
+- [scripts/parish_extract.py](scripts/parish_extract.py)
+- [scripts/parish_it.py](scripts/parish_it.py)
+- [scripts/parish_na.py](scripts/parish_na.py)
+- [scripts/parish_pack.py](scripts/parish_pack.py)
+- [scripts/parish_review.py](scripts/parish_review.py)
+- [scripts/parish_world.py](scripts/parish_world.py)
 - [scripts/refresh_church.py](scripts/refresh_church.py)
 - [scripts/review_queue.py](scripts/review_queue.py)
 - [scripts/roster.py](scripts/roster.py)
@@ -3749,6 +3762,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [tests/church.cjs](tests/church.cjs)
 - [tests/connections.cjs](tests/connections.cjs)
 - [tests/contrast.cjs](tests/contrast.cjs)
+- [tests/coverage.cjs](tests/coverage.cjs)
 - [tests/explore.cjs](tests/explore.cjs)
 - [tests/images.cjs](tests/images.cjs)
 - [tests/indexing.cjs](tests/indexing.cjs)
@@ -3855,6 +3869,13 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 - [organization chart](https://babel.tokens4humanity.com/church)
 - [career changes](https://babel.tokens4humanity.com/church/changes)
 - [Holy See's English appointment bulletins](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/12.html)
+- [current jurisdiction index maintained by David M. Cheney](https://www.catholic-hierarchy.org/diocese/lc.html)
+- [geographic index](https://babel.tokens4humanity.com/church/world)
+- [CEI parish directory](https://www.chiesacattolica.it/annuario-cei/ricerca-parrocchie/)
+- [Toronto](https://www.archtoronto.org/en/contact-us/find-a-parish/)
+- [Baltimore](https://www.archbalt.org/clergy-2/directory-of-priests-serving-in-the-archdiocese-of-baltimore/)
+- [WayHub](https://www.wayhub.app/dioceses)
+- [report corrections](https://github.com/Tokens4Humanity/babel/issues/new/choose)
 - [Latin canon 926](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann879-958_en.html)
 - [Eastern liturgical instruction, section 67](https://www.byzcath.org/index.php?id=296&option=com_content&task=view)
 - [Atlanta’s directory](https://archatl.com/places/rite-parishes/)

@@ -31,6 +31,7 @@ fs.mkdirSync("raw/review", { recursive: true });
       ],
       ["/church/see/1534", "São João da Boa Vista"],
       ["/church/changes", "Appointment"],
+      ["/church/coverage", "Parish coverage"],
       ["/manuscripts/psalm-110", "Psalm"],
       ["/connections/gen", "Genesis"],
       ["/interpret/john/1/1", "In the beginning"],
@@ -147,8 +148,8 @@ fs.mkdirSync("raw/review", { recursive: true });
       assert.deepEqual(
         await p.locator(".church-page .reading-tabs a").allTextContents(),
         lang === "en"
-          ? ["Org Chart", "Career changes", "History"]
-          : ["Organograma", "Mudanças na carreira", "História"],
+          ? ["Org Chart", "Career changes", "History", "Coverage"]
+          : ["Organograma", "Carreiras", "História", "Cobertura"],
       );
       await shot("newchart");
       await go("/#church/person/local-joao_paulo_ferreira_ielo");
