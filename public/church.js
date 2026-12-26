@@ -228,8 +228,10 @@ const Church = (() => {
             : world(),
       ],
     ]);
-    const active = tabsList.find(([k]) => k === view)?.[0] || "";
-    return `<section class="block liturgy faith church-page ${["", "chart", "changes", "person", undefined].includes(view) ? "org-page" : ""}"><h1>${T("The Catholic Church", "A Igreja Católica")}</h1>${tabs("church", tabsList, active)}
+    const tab = tabsList.find(([key]) => key === (view ?? ""));
+    const active = tab?.[0] ?? "";
+    const wide = tab || view === "chart" || view === "person";
+    return `<section class="block liturgy faith church-page ${wide ? "org-page" : ""}"><h1>${T("The Catholic Church", "A Igreja Católica")}</h1>${tabs("church", tabsList, active)}
  ${!["chart", "person"].includes(view) && active === "" && content.has(view) ? `<p><a href="/church">← ${tabsList[0][1]}</a></p>` : ""}
  ${(content.get(view) || overview)()}</section>`;
   }

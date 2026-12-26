@@ -77,8 +77,40 @@ require("node:fs").mkdirSync("raw/review", { recursive: true });
         );
       };
       await checkPath("catholic");
+      const panel = p.locator(".line-connections");
+      const connection = (id) =>
+        panel.locator('a[data-connection="' + id + '"]');
+      assert.equal(await panel.evaluate((n) => n.open), false);
+      assert.equal(await panel.locator("a[data-connection]").count(), 8);
+      await panel.locator("summary").click();
+      assert.equal(await panel.locator(".show-wheel").isVisible(), false);
+      await connection("orthodox").focus();
+      assert.equal(
+        await p
+          .locator('.line-contact[data-connection="orthodox"].tracing')
+          .count(),
+        1,
+      );
+      assert.match(await connection("orthodox").innerText(), /1054–1204/);
+      await shot("dotted");
+      await connection("orthodox").click();
+      await checkPath("orthodox");
+      assert.equal(await panel.evaluate((n) => n.open), false);
+      await p
+        .locator('.line-contact[data-connection="catholic"]')
+        .dispatchEvent("click");
+      assert.equal(await panel.evaluate((n) => n.open), true);
+      assert.equal(
+        await connection("catholic").evaluate(
+          (a) => document.activeElement === a,
+        ),
+        true,
+      );
+      assert.match(await connection("catholic").innerText(), /1054–1204/);
+      await connection("catholic").click();
       await p.locator(".wheel-name[data-line=latter-day-saints] text").click();
       await checkPath("latter-day-saints");
+      assert.equal(await panel.count(), 0);
       assert.equal(await p.locator(".line-steps > li").count(), 12);
       assert.equal(await p.locator(".wheel [data-dot]").count(), length);
       assert.equal(
@@ -134,6 +166,18 @@ require("node:fs").mkdirSync("raw/review", { recursive: true });
       assert.match(p.url(), /religions\/orthodox/);
       await checkPath("orthodox");
       await shot("orthodox");
+      await panel.locator("summary").click();
+      await panel.locator(".show-wheel").click();
+      assert.equal(await panel.evaluate((n) => n.open), true);
+      assert.equal(await panel.locator(".show-wheel").isVisible(), false);
+      assert.equal(
+        await p
+          .locator('.wheel .line-contact[data-connection="catholic"]')
+          .count(),
+        1,
+      );
+      await p.locator(".line-family-link").click();
+      await panel.locator("summary").click();
       await p.locator(".line-pivot summary").click();
       assert(await p.locator(".line-pivot .refs a").first().isVisible());
       await shot("orthodoxsources");
@@ -207,6 +251,23 @@ require("node:fs").mkdirSync("raw/review", { recursive: true });
             for (let r = records.get(id); r; r = records.get(r.parent))
               expected.unshift(r.id);
             Site.visit("/religions/" + id + "?family=all");
+            const connected = new Set(
+              (records.get(id).links || []).map((l) => l.id),
+            );
+            for (const r of records.values())
+              if (r.links?.some((l) => l.id === id)) connected.add(r.id);
+            const expectedLinks = [...connected].sort().join("|");
+            const keys = (selector) =>
+              [...document.querySelectorAll(selector)]
+                .map((e) => e.dataset.connection)
+                .sort()
+                .join("|");
+            if (
+              keys(".line-contact") !== expectedLinks ||
+              keys(".line-connections a[data-connection]") !== expectedLinks ||
+              document.querySelector(".line-connections[open]")
+            )
+              failures.push(id + " dotted connections");
             const sidebar = [...document.querySelectorAll(".line-steps > li")];
             const active = [
               ...document.querySelectorAll(".wheel-name.related"),

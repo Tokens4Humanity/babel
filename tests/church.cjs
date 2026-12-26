@@ -74,6 +74,18 @@ const home =
         lang === "pt" ? "6.173" : "6,173",
       );
       await shot("tree");
+      const tabLayout = () =>
+        p.locator(".church-page").evaluate((page) =>
+          [
+            page,
+            page.querySelector("h1"),
+            page.querySelector(".reading-tabs"),
+          ].map((node) => {
+            const { x, y, width, height } = node.getBoundingClientRect();
+            return node === page ? [x, width] : [x, y + scrollY, width, height];
+          }),
+        );
+      const chartLayout = await tabLayout();
       await p.locator(".org-pope").click();
       await p.locator(".org-pope.path-target").waitFor();
       assert.equal(await p.locator("dialog.org-modal").count(), 0);
@@ -163,6 +175,7 @@ const home =
       await p.waitForTimeout(400);
       await shot("mogi");
       await click("church/changes");
+      assert.deepEqual(await tabLayout(), chartLayout);
       await p.selectOption("#notice-type", "transfer");
       await p.fill("#notice-q", "DesPres");
       await p.locator(".notice-row").first().waitFor();
@@ -216,10 +229,12 @@ const home =
         await shot(name);
       }
       await click("church/history");
+      assert.deepEqual(await tabLayout(), chartLayout);
       assert.equal(await p.locator(".history-pair").count(), 20);
       assert.equal(await p.locator(".stage").count(), 40);
       await shot("churchhistory");
       await p.selectOption("#history-topic", "pope");
+      assert.deepEqual(await tabLayout(), chartLayout);
       assert.equal(await p.locator(".history-pair").count(), 3);
       await p.locator("#change-pope-election summary").click();
       await shot("election");

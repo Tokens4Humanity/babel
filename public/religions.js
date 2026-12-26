@@ -72,13 +72,44 @@ const Religions = (() => {
     return (index = { nodes, rows, children, path, groups, inGroup });
   }
   function connections(r) {
+    // The record that documents the link supplies its date from either end.
     const { rows, nodes } = model();
     const pairs = new Map();
-    for (const l of r.links || []) pairs.set(l.id, l.type);
-    for (const x of rows)
-      for (const l of x.links || [])
-        if (l.id === r.id && !pairs.has(x.id)) pairs.set(x.id, l.type);
-    return [...pairs].map(([id, type]) => [nodes.get(id), type]);
+    for (const owner of rows) {
+      for (const { id, type } of owner.links || []) {
+        if (owner !== r && id !== r.id) continue;
+        const other = owner === r ? nodes.get(id) : owner;
+        if (!pairs.has(other.id)) pairs.set(other.id, { other, type, owner });
+      }
+    }
+    return [...pairs.values()];
+  }
+  function connectionLabel(type) {
+    return type === "communion"
+      ? T("Communion affirmed", "Comunhão reafirmada")
+      : types()[type];
+  }
+  function connectionList(relations) {
+    if (!relations.length) return "";
+    const rows = relations
+      .map(({ other, type, owner }) => {
+        const context =
+          (type === "influence" || type === "contact") && owner !== other;
+        const when = context
+          ? `${label(owner.name)} · ${label(owner.date)}`
+          : label(owner.date);
+        return `<a href="/religions/${other.id}" data-connection="${other.id}">
+          <span class="contact-mark" aria-hidden="true"></span>
+          <span><b>${label(other.name)}</b><small>${connectionLabel(type)} · ${when}</small></span>
+          <span aria-hidden="true">→</span>
+        </a>`;
+      })
+      .join("");
+    return `<details class="line-connections">
+      <summary><span class="contact-mark" aria-hidden="true"></span>${T("Dotted connections", "Ligações pontilhadas")} (${relations.length})</summary>
+      <button type="button" class="show-wheel" data-scope="all" hidden>${T("Show on the world tree", "Ver na árvore mundial")} →</button>
+      <div>${rows}</div>
+    </details>`;
   }
   // Only named nodes on the highlighted path have a number. The dates on
   // the chart and in the sidebar come from the same historical records.
@@ -161,12 +192,12 @@ const Religions = (() => {
     <a class="back-tree" href="#line-tree">${T("Back to tree", "Voltar à árvore")} ↑</a>
    </div>
    ${chronology(r, match)}
+   ${connectionList(relations)}
    ${rome ? `<p class="rome-status">${rome}${Object.hasOwn(live, r.id) ? ` · <a href="/church${live[r.id] ? "/" + live[r.id] : ""}">${T("Org Chart", "Organograma")} →</a>` : ""}</p>` : ""}
    ${
-     branches.length || relations.length || examples
-       ? `<details class="line-extras"><summary>${T("Related traditions", "Tradições relacionadas")}</summary>
+     branches.length || examples
+       ? `<details class="line-extras"><summary>${T("More branches", "Outros ramos")}</summary>
    ${branches.length ? `<div class="line-rel" id="line-branches"><h3>${T("Follow a branch", "Seguir um ramo")}</h3>${branches.map((x) => link(x.id, `${label(x.name)} <span>${label(x.date)} →</span>`)).join("")}</div>` : ""}
-   ${relations.length ? `<div class="line-rel"><h3>${T("Other connections", "Outras ligações")}</h3>${relations.map(([x, type]) => link(x.id, `${label(x.name)} <span>${types()[type]} ↗</span>`)).join("")}</div>` : ""}
    ${examples}</details>`
        : ""
    }</article>`;
@@ -290,12 +321,15 @@ const Religions = (() => {
      <circle ${atTip ? `data-dot="${r.id}"` : ""} cx="0" cy="0" r="${sel && atTip ? 6 : 3.6}"/>
      <text transform="translate(9 0) rotate(${flip ? 180 : 0})" text-anchor="${flip ? "end" : "start"}" dy=".34em" font-size="${size}">${label(r.name)}</text></a>`;
     }
-    for (const [x] of connections(selected))
-      if (ids.has(x.id)) {
-        const a = nodes.get(selected.id),
-          b = nodes.get(x.id);
-        edges += `<path class="line-contact" d="M${point(a.angle, a.radius)} Q0 0 ${point(b.angle, b.radius)}"/>`;
-      }
+    // Terminal dots are drawn at their label tips, past the last bend.
+    const dot = (n) =>
+      point(n.angle, n.depth && !n.children.length ? end : n.radius);
+    for (const { other, type, owner } of connections(selected)) {
+      if (!ids.has(other.id)) continue;
+      const a = nodes.get(selected.id),
+        b = nodes.get(other.id);
+      edges += `<path class="line-contact" data-connection="${other.id}" d="M${dot(a)} Q0 0 ${dot(b)}"><title>${label(other.name)} · ${connectionLabel(type)} · ${label(owner.date)}</title></path>`;
+    }
     return `<svg class="wheel" role="group" aria-label="${T("Branches of religious traditions", "Ramos das tradições religiosas")}" viewBox="-500 -500 1000 1000"><g fill="none" stroke-linecap="round">${edges}</g>${points}${labels}</svg>`;
   }
   function tree(rows, selected) {
@@ -436,6 +470,8 @@ const Religions = (() => {
           b.setAttribute("aria-pressed", String(view === b.dataset.view)),
         );
       const wheel = view === "tree" && family === "all";
+      const showWheel = $(".show-wheel");
+      if (showWheel) showWheel.hidden = wheel;
       plot.className = wheel ? "tree" : "dates";
       $(".line-caption span").textContent = wheel
         ? T(
@@ -588,12 +624,24 @@ const Religions = (() => {
       root
         .querySelectorAll(".tracing")
         .forEach((el) => el.classList.remove("tracing"));
-      const item = target?.closest?.("[data-origin],[data-line][data-step]");
+      const item = target?.closest?.(
+        "[data-origin],[data-line],[data-dot],[data-connection]",
+      );
       if (!item || !root.contains(item)) return;
-      const id = item.dataset.origin || item.dataset.line;
+      const id =
+        item.dataset.origin ||
+        item.dataset.line ||
+        item.dataset.dot ||
+        item.dataset.connection;
+      if (
+        !item.dataset.origin &&
+        !item.dataset.step &&
+        !root.querySelector(`a[data-connection="${id}"],[data-origin="${id}"]`)
+      )
+        return;
       root
         .querySelectorAll(
-          `[data-line="${id}"],[data-dot="${id}"],[data-origin="${id}"]`,
+          `[data-line="${id}"],[data-dot="${id}"],[data-origin="${id}"],[data-connection="${id}"]`,
         )
         .forEach((el) => el.classList.add("tracing"));
     }
@@ -602,13 +650,25 @@ const Religions = (() => {
     for (const type of ["pointerleave", "focusout"])
       root.addEventListener(type, () => trace(null));
     root.addEventListener("click", (e) => {
+      const edge = e.target.closest(".line-contact");
+      if (edge) {
+        const panel = $(".line-connections");
+        panel.open = true;
+        const row = panel.querySelector(
+          `a[data-connection="${edge.dataset.connection}"]`,
+        );
+        row.focus({ preventScroll: true });
+        row.scrollIntoView({ block: "nearest" });
+        return;
+      }
       const area = e.target.closest("[data-scope]");
       if (area) {
         family = area.dataset.scope;
         view = "tree";
         address(true);
         draw();
-        if (mobile()) $(".line-controls").scrollIntoView();
+        if (mobile() || area.classList.contains("show-wheel"))
+          $(".line-controls").scrollIntoView();
         return;
       }
       const a = e.target.closest('a[href^="/religions/"]');
@@ -625,7 +685,13 @@ const Religions = (() => {
       if (!r) return;
       e.preventDefault();
       const match = r.milestones?.[a.dataset.position];
-      pick(r, plot.contains(a), match);
+      pick(
+        r,
+        plot.contains(a) ||
+          (a.hasAttribute("data-connection") &&
+            plot.classList.contains("tree")),
+        match,
+      );
       if (match) {
         const step = $(".line-pivot");
         step.scrollIntoView({ block: "center" });

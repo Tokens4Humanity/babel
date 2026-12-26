@@ -143,8 +143,95 @@ main:has(.lineages) {
 }
 .line-contact {
   stroke: var(--secondary);
-  stroke-dasharray: 6 6;
-  stroke-width: 2;
+  stroke-dasharray: 1 6;
+  stroke-width: 2.5;
+  cursor: pointer;
+}
+.line-contact.tracing {
+  stroke: var(--blue);
+  stroke-width: 4;
+}
+.wheel:has(.line-contact.tracing) .line-contact:not(.tracing) {
+  opacity: 0.22;
+}
+.line-connections {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: var(--blue);
+}
+.line-connections > summary,
+.line-connections a {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr) 12px;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  line-height: 1.35;
+  padding: 9px 5px 9px 0;
+  min-height: 44px;
+  margin: 0;
+  text-decoration: none;
+  list-style: none;
+}
+.line-connections[open] > summary {
+  margin: 0;
+}
+.line-connections > summary::-webkit-details-marker {
+  display: none;
+}
+.line-connections > summary:after {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+.line-connections[open] > summary:after {
+  transform: translateY(2px) rotate(225deg);
+}
+.contact-mark {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 2px;
+  color: var(--secondary);
+  background: radial-gradient(circle, currentColor 1.1px, transparent 1.4px)
+    center / 5px 2px repeat-x;
+}
+.contact-mark:before,
+.contact-mark:after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.line-connections a b {
+  font-weight: 550;
+  color: var(--ink);
+}
+.line-connections a small {
+  display: block;
+  font-size: 13px;
+  color: var(--secondary);
+  margin-top: 2px;
+}
+.line-connections a:is(.tracing, :hover, :focus-visible) {
+  background: var(--selected);
+  border-radius: 5px;
+}
+.line-connections a:is(.tracing, :hover, :focus-visible) :is(.contact-mark, b) {
+  color: var(--blue);
+}
+.show-wheel {
+  margin: 0 0 6px 38px;
+  font-size: 14px;
+  padding: 4px 0;
+}
+.show-wheel:hover {
+  text-decoration: underline;
 }
 #enlarge-tree {
   position: absolute;
