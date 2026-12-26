@@ -3,7 +3,7 @@
 // metadata stable when the reader changes interface language or filters.
 const sections = {
   "/": [
-    "Babel - analyze how important texts for society have changed over time",
+    "Babel — How key texts evolve",
     "Trace how texts that shape society change over time. Compare constitutional amendments across countries or follow a passage through Bible manuscripts and translations.",
   ],
   "/constitution": [

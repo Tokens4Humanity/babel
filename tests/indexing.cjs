@@ -61,10 +61,7 @@ fs.mkdirSync("raw/review", { recursive: true });
       );
       const title = await page.title();
       if (path === "/") {
-        assert.equal(
-          title,
-          "Babel - analyze how important texts for society have changed over time",
-        );
+        assert.equal(title, "Babel — How key texts evolve");
         assert.equal(await page.locator("main h1").textContent(), title);
         assert.equal(
           await page
@@ -97,6 +94,9 @@ fs.mkdirSync("raw/review", { recursive: true });
         path,
       );
       assert.equal(await page.locator('a[href^="/#"]').count(), 0);
+      if (["/constitution/compare", "/constitution/correlation"].includes(path)) {
+        assert.equal(await page.inputValue("#scope"), "Include verified texts");
+      }
       if (path === "/bible/church/chart/central") {
         const note = page.locator("#organization .branch-record");
         assert.equal(await note.isVisible(), false);

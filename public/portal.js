@@ -50,7 +50,7 @@ const Portal = (() => {
       ${Theme.control(T("Dark mode", "Modo escuro"))}</div></div>`;
   }
   function home(T) {
-    return `<h1 class="visually-hidden">${T("Babel - analyze how important texts for society have changed over time", "Babel - analise como textos importantes para a sociedade mudaram ao longo do tempo")}</h1>
+    return `<h1 class="visually-hidden">${T("Babel — How key texts evolve", "Babel — Como textos fundamentais evoluem")}</h1>
     <div class="collections">${[
       ["constitution", T("Constitution", "Constituição")],
       ["bible", T("Bible", "Bíblia")],

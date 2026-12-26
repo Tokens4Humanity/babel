@@ -55,12 +55,11 @@ const local = pathToFileURL(process.cwd() + "/public/index.html").href;
         () => !!document.querySelector(".match-view #side-b")?.oninput,
       );
       assert.equal(await selection("side-b"), "france");
-      assert.equal(await page.innerText(".agreement strong"), "24%");
+      assert.equal(await selection("scope"), "expanded");
       const scope = async (i) => {
         await page.click("#scope");
         await page.locator("#scope-options [role=option]").nth(i).click();
       };
-      await scope(1);
       assert.equal(await page.innerText(".agreement strong"), "53%");
       assert.match(await page.innerText(".shared-count"), /37\/40.*18\/40/);
       await page.click('[data-step="1"]');
@@ -69,6 +68,14 @@ const local = pathToFileURL(process.cwd() + "/public/index.html").href;
       assert.match(await page.innerText(".battle"), /1946 ¶11/);
       await page.click('[data-step="0"]');
       await scope(0);
+      assert.equal(await page.innerText(".agreement strong"), "24%");
+      if (url !== local) {
+        await page.reload();
+        assert.equal(await selection("scope"), "original");
+        assert.equal(await page.innerText(".agreement strong"), "24%");
+      }
+      await scope(1);
+      assert.equal(await page.innerText(".agreement strong"), "53%");
       await pick("side-b", "USA");
       assert.equal(await page.innerText(".agreement strong"), "34%");
       assert.equal(await page.locator(".battle .match-row").count(), 7);
@@ -120,9 +127,9 @@ const local = pathToFileURL(process.cwd() + "/public/index.html").href;
             .indexOf(field);
           return [...document.querySelectorAll("[data-guess]")]
             .filter((button) => {
-              const code =
-                window.Characteristics.years[2023][button.dataset.guess]
-                  .answers[idx];
+              const record = Scope.record(button.dataset.guess, 2023, "expanded");
+              if (record.edits?.[field]) return true;
+              const code = record.answers[idx];
               return (
                 code === 1 ||
                 (field === "strike" && code === 2) ||
@@ -193,7 +200,8 @@ const local = pathToFileURL(process.cwd() + "/public/index.html").href;
       await page.waitForSelector("#export-data:visible");
       const country = () => selection("focus-country");
       assert.equal(await page.locator(".balance tbody tr").count(), 168);
-      assert.match(await page.innerText(".to-rank"), /#141/);
+      assert.equal(await selection("scope"), "expanded");
+      assert.match(await page.innerText(".to-rank"), /#142/);
       assert.equal(
         await page.getAttribute(".dot.current", "data-lead"),
         "brazil",
@@ -201,7 +209,10 @@ const local = pathToFileURL(process.cwd() + "/public/index.html").href;
       assert.equal(await page.locator(".dot.current img").count(), 1);
       assert.match(await page.innerText('.same a[href*="b=nicaragua"]'), /86%/);
       assert.match(await page.innerText('.same a[href*="b=zimbabwe"]'), /78%/);
-      await scope(1);
+      assert.match(
+        await page.getAttribute('.same a[href*="b=nicaragua"]', "href"),
+        /scope=expanded/,
+      );
       await pick("focus-country", "France");
       assert.equal(await page.innerText(".feature:first-child b"), "67");
       await scope(2);
@@ -209,6 +220,8 @@ const local = pathToFileURL(process.cwd() + "/public/index.html").href;
       assert.equal(await page.innerText(".feature:first-child b"), "—");
       await scope(0);
       await pick("focus-country", "Brazil");
+      assert.match(await page.innerText(".to-rank"), /#141/);
+      await scope(1);
       await page.click('[data-band="4"]');
       const subset = await page.locator(".balance tbody tr").count();
       assert(subset > 0 && subset < 168);
@@ -251,15 +264,17 @@ const local = pathToFileURL(process.cwd() + "/public/index.html").href;
             ),
             min: Math.min(...counts),
             r: data.r,
+            original: sample({ scope: "original" }).r,
             direct: sample({ include: false }).r,
             constant: Correlation.pearson([1, 1, 1], [1, 2, 3]),
           };
         });
-        assert.equal(stats.full, 163);
+        assert.equal(stats.full, 164);
         assert.equal(stats.range, true);
         assert(stats.min >= 100);
-        assert(Math.abs(stats.r - 0.6131311128126805) < 1e-12);
-        assert(Math.abs(stats.direct - 0.5774214223225571) < 1e-12);
+        assert(Math.abs(stats.original - 0.6131311128126805) < 1e-12);
+        assert(Math.abs(stats.r - 0.5957571257938189) < 1e-12);
+        assert(Math.abs(stats.direct - 0.5419213848892283) < 1e-12);
         assert.equal(stats.constant, null);
       }
       assert.match(await page.locator(".plot-meta").innerText(), /171.+89/s);
@@ -294,6 +309,7 @@ const local = pathToFileURL(process.cwd() + "/public/index.html").href;
       assert.equal(await selection("axis-y"), "market");
       assert.equal(await country(), "united-states");
       assert.equal(await page.isChecked("#imputed"), false);
+      assert.equal(await selection("scope"), "expanded");
       await pick("focus-country", "vatican-city");
       assert.equal(await page.locator(".dot.current").count(), 0);
       await page.click(".score-list summary");
@@ -305,6 +321,8 @@ const local = pathToFileURL(process.cwd() + "/public/index.html").href;
       ]);
       const csv = fs.readFileSync(await download.path(), "utf8").split("\r\n");
       assert.equal(csv.length, 200);
+      assert(csv.slice(1).every((line) => line.includes('"expanded"')));
+      assert.match(csv.find((line) => line.includes('"france"')), /healthr/);
       assert.match(csv[0], /"plotted","social","civil"/);
       assert(csv.some((line) => line.includes('"brazil","2010"')));
       await page.click(".country-link");

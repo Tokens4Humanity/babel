@@ -138,23 +138,20 @@ const Scope = (() => {
     expanded: T("Include verified texts", "Incluir textos verificados"),
     exclude: T("Exclude preamble-only evidence", "Excluir só o preâmbulo"),
   });
-  const read = (q) =>
-    Object.hasOwn(
-      labels((s) => s),
-      q.get("scope"),
-    )
-      ? q.get("scope")
-      : "original";
+  const modeFor = (scope) =>
+    scope === "original" || scope === "exclude" ? scope : "expanded";
+  const read = (q) => modeFor(q.get("scope"));
   const sole = (ref) => /^preamble(?:[. ]+[a-z0-9]+)*$/i.test(ref || "");
   function record(key, year, scope) {
     const raw = years[year]?.[key];
-    if (!raw || !scope || scope === "original") return raw;
+    scope = modeFor(scope);
+    if (!raw || scope === "original") return raw;
     const edits = {};
     if (scope === "exclude") {
       for (const [field, ref] of Object.entries(raw.refs))
         if (sole(ref) && raw.answers[fields.indexOf(field)] < 90)
           edits[field] = { val: null, ref };
-    } else if (scope === "expanded") {
+    } else {
       for (const code of mappings[key] || []) {
         const [url, items] = texts[code];
         for (const [field, art] of Object.entries(items)) {
@@ -178,7 +175,7 @@ const Scope = (() => {
       : T("Preamble only · excluded", "Só preâmbulo · excluído");
   }
   function control(state, T) {
-    const mode = state.scope || "original";
+    const mode = modeFor(state.scope);
     return `<div class="scope-tools">
       ${Compare.picker("scope", T("Constitutional sources", "Fontes constitucionais"), mode, T, labels(T))}
       <p>${
@@ -257,7 +254,7 @@ const Scope = (() => {
     return `<section id="sources"><h2>${T("Constitutional sources by country", "Fontes constitucionais por país")}</h2>
       <p>${T("A preamble can carry rights, incorporate earlier documents or guide interpretation. France’s 1958 Preamble refers to the 1789 Declaration and the 1946 Preamble. Cameroon already has preamble citations in CCP.", "O preâmbulo pode garantir direitos, incorporar documentos anteriores ou orientar a interpretação. Na França, o de 1958 remete à Declaração de 1789 e ao Preâmbulo de 1946. O CCP já cita o preâmbulo de Camarões.")}</p>
       <p>${T("The first two columns after each country describe the 2023 CCP snapshot. A dash means missing data. The last column links to the edition checked and a relevant provision where identified. Editions vary and can differ from the snapshot.", "As duas colunas após cada país descrevem o recorte de 2023 do CCP. Traços indicam dados ausentes. A última coluna aponta a edição consultada e o dispositivo identificado. As edições podem diferir do recorte.")}</p>
-      <p>${T("The expanded view adds explicit guarantees once per topic. It keeps existing answers and cannot fill a missing country record. It is an exploratory comparison with uneven review coverage. Treaty references alone do not add rights. The exclusion test removes only answers whose sole recorded source is the preamble.", "A visão ampliada adiciona garantias expressas uma vez por tema. Mantém as respostas existentes e não preenche registros nacionais ausentes. A comparação é exploratória e a cobertura varia. A mera menção a um tratado não acrescenta direitos. A exclusão retira apenas respostas cuja única fonte registrada é o preâmbulo.")}</p>
+      <p>${T("By default, Babel includes verified texts and counts each guarantee once per topic. It keeps existing answers and cannot fill a missing country record. It is an exploratory comparison with uneven review coverage. Treaty references alone do not add rights. The exclusion test removes only answers whose sole recorded source is the preamble.", "Por padrão, o Babel inclui textos verificados e conta cada garantia uma vez por tema. Mantém as respostas existentes e não preenche registros nacionais ausentes. A comparação é exploratória e a cobertura varia. A mera menção a um tratado não acrescenta direitos. A exclusão retira apenas respostas cuja única fonte registrada é o preâmbulo.")}</p>
       <div class="scope-table" tabindex="0"><table><thead><tr><th>${T("Country", "País")}</th><th>${T("Preamble", "Preâmbulo")}</th><th>${T("Texts", "Textos")}</th><th>${T("Review", "Revisão")}</th><th>${T("Edition", "Edição")}</th></tr></thead><tbody>${items.join("")}</tbody></table></div></section>`;
   }
   return { read, record, control, attach, review, evidence, link, sole };

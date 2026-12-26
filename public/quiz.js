@@ -1,12 +1,10 @@
 "use strict";
 const Quiz = (() => {
-  const records = window.Characteristics.years[2023];
-  const eligible = Object.keys(records).filter(
-    (k) => records[k] && !records[k].borrowed && window.Indicators[k]?.flag,
-  );
-  // Avoid false distractors where a reviewed instrument explicitly guarantees the right.
-  const expanded = Object.fromEntries(
-    eligible.map((k) => [k, Scope.record(k, 2023, "expanded")]),
+  const eligible = Object.entries(window.Characteristics.years[2023])
+    .filter(([k, row]) => row && !row.borrowed && window.Indicators[k]?.flag)
+    .map(([k]) => k);
+  const records = Object.fromEntries(
+    eligible.map((k) => [k, Scope.record(k, 2023)]),
   );
   const questions = Object.keys(window.Characteristics.axes)
     .flatMap((axis) =>
@@ -15,8 +13,8 @@ const Quiz = (() => {
           no = [];
         for (const k of eligible) {
           const item = Correlation.calculate(records[k], axis).items[index];
-          if (item.val === 1 && item.ref) yes.push(k);
-          if (item.val === 0 && !expanded[k].edits?.[field]) no.push(k);
+          if (item.val === 1 && (item.ref || item.edit?.url)) yes.push(k);
+          if (item.val === 0) no.push(k);
         }
         return { field, yes, no };
       }),
@@ -91,11 +89,11 @@ const Quiz = (() => {
     if (!q)
       return `<p role="status">${T("No clear differences with article references for this pair. Choose another country.", "Não há diferenças com referências claras para este par. Escolha outro país.")}</p>`;
     const rec = records[right];
-    const context =
-      guess && options.includes("france")
-        ? `<p class="method">${T("The dataset misses some French guarantees, including health, free public education and the right to strike.", "A base omite algumas garantias francesas, como saúde, ensino público gratuito e direito de greve.")} <a href="https://qpc360.conseil-constitutionnel.fr/bloc-constitutionnalite">${T("1946 Preamble", "Preâmbulo de 1946")} ↗</a></p>`
-        : "";
-    return `<p>${T("Which country does the dataset cite for this provision?", "Qual país a base de dados cita para este dispositivo?")}</p>
+    const edit = rec.edits?.[q.field];
+    const citation = edit
+      ? Scope.evidence({ edit }, T)
+      : `${Correlation.esc(rec.refs[q.field])} · CCP ${rec.event}`;
+    return `<p>${T("Which country’s constitutional texts include this provision?", "Os textos constitucionais de qual país incluem este dispositivo?")}</p>
    <h2>${Correlation.concepts(T)[q.field]}</h2><div class="answers">${options
      .map((k) => {
        const result = !guess
@@ -108,12 +106,12 @@ const Quiz = (() => {
        return `<button data-guess="${k}" ${guess ? "disabled" : ""} data-result="${result}">${Compare.flag(k)}${Compare.name(k, T)}</button>`;
      })
      .join("")}</div>
-   <div role="status">${guess ? `<h3>${guess === right ? T("Correct", "Correto") : T("The answer is", "A resposta é")} · ${Compare.name(right, T)}</h3><p>${T("Article reference", "Referência")} · ${Correlation.esc(rec.refs[q.field])} · ${q.field.toUpperCase()} · CCP ${rec.event}</p><a href="/constitution/correlation?country=${right}">${T("Inspect the evidence", "Ver evidências")} →</a><button class="action" data-next>${T("Next question", "Próxima pergunta")} →</button>` : ""}</div>${context}`;
+   <div role="status">${guess ? `<h3>${guess === right ? T("Correct", "Correto") : T("The answer is", "A resposta é")} · ${Compare.name(right, T)}</h3><p>${T("Article reference", "Referência")} · ${citation} · ${q.field.toUpperCase()}</p><a href="/constitution/correlation?country=${right}">${T("Inspect the evidence", "Ver evidências")} →</a><button class="action" data-next>${T("Next question", "Próxima pergunta")} →</button>` : ""}</div>`;
   }
   function view(T) {
     return `<div class="law quiz">${controls(T)}
    <div class="battle">${round(T, current || draw())}</div>
-   <p class="method">${T("2023 coding. A negative answer can miss protections in other constitutional texts or laws.", "Dados de 2023. Uma resposta negativa pode omitir proteções de outros textos constitucionais ou leis.")} <a href="https://comparativeconstitutionsproject.org/download-data/">CCP v5 ↗</a></p></div>`;
+   <p class="method">${T("2023 coding with verified texts. Other texts or laws may also provide protection.", "Dados de 2023 com textos verificados. Outros textos ou leis também podem oferecer proteção.")} <a href="https://comparativeconstitutionsproject.org/download-data/">CCP v5 ↗</a> · <a href="/constitution/method#sources">${T("Verified texts", "Textos verificados")}</a></p></div>`;
   }
   function bind(T, links) {
     const root = document.querySelector("main");
