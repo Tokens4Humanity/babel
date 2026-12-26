@@ -42,18 +42,37 @@ fs.mkdirSync("raw/review", { recursive: true });
         .last()
         .locator("summary")
         .click();
-      const country = p.locator(".country-checks button").first();
+      const country = p
+        .locator(".coverage-countries details[open] [data-country]")
+        .first();
       if (await country.count()) {
         const value = await country.getAttribute("data-country");
         await country.click();
         assert.equal(await p.locator("#coverage-country").inputValue(), value);
+        assert(
+          (await p.locator(".coverage-summary").innerText()).includes(value),
+        );
+        assert(
+          Number(
+            await p
+              .locator('.coverage-counts [data-coverage="units"] b')
+              .innerText(),
+          ) < 3206,
+        );
+        await p.locator("#coverage-country").selectOption("Poland");
+        await p.waitForSelector('[data-unit="dpozn"]');
+        assert.equal(
+          (await p
+            .locator('.coverage-counts [data-coverage="named"] b')
+            .innerText()
+            .then((s) => Number(s.replace(/\D/g, "")))) > 1900,
+          true,
+        );
+        await shot("poland");
         await p.locator("#coverage-country").selectOption("");
       }
-      await p
-        .locator(".coverage-countries details")
-        .last()
-        .locator("summary")
-        .click();
+      if (await p.locator(".coverage-countries details[open]").count())
+        await p.locator(".coverage-countries details[open] summary").click();
       console.log(width, await p.locator(".coverage-counts").innerText());
       await p.locator('[data-coverage="failed"]').click();
       await p.waitForSelector(".coverage-failed");

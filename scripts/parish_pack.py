@@ -74,6 +74,14 @@ def role(t):
         "wikariusze": "Parochial Vicar",
         "rezydent": "Priest in Residence",
         "parochialvicar": "Parochial Vicar",
+        "assistantparishpriest": "Parochial Vicar",
+        "cooperatingpriest": "Assisting Priest",
+        "curate": "Curate",
+        "deacon": "Deacon",
+        "parishchaplain": "Parish Chaplain",
+        "moderator": "Moderator",
+        "deaconcoordinatorofparishadministration": "Deacon and Parish Administration Coordinator",
+        "priestinresidence": "Priest in Residence",
         "rector": "Rector",
         "copastor": "Co-Pastor",
         "guestpriest": "Guest Priest",
@@ -408,6 +416,8 @@ def pack():
                 (
                     src in ["it", "na", "br", "extra", "poznan"]
                     or (src == "au" and r["see"] in ("dcair", "dmait", "dmelb"))
+                    or (src == "ie" and r["see"] in ("dderr", "ddubl"))
+                    or (src == "jp" and r["see"] in ("dhiro", "dnaha"))
                     or (src == "ph" and r["see"] in ("dmalo", "dtugu", "dpasi"))
                     or (
                         src in ("pl_a", "pl_c")
