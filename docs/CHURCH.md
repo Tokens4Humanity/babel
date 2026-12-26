@@ -58,7 +58,7 @@ Save the HTML of the linked revision and run `python3 scripts/atlas.py path/to/r
 
 ## Following one person
 
-Select a name on the chart or in search to isolate the paths recorded for that person. Select the highlighted name again for the career record. The chart opens with the pope as its common point of reference. The lines show directory affiliations, including former offices and parallel roles. They do not prove direct supervision. A listing date records when the source was consulted. It does not date a person’s appointment.
+Selecting a person in search isolates that person’s recorded paths. Clicking any name in the chart opens the career record and keeps the current view in place. The chart opens with the pope as its common point of reference. The lines show directory affiliations, including former offices and parallel roles. They do not prove direct supervision. A listing date records when the source was consulted. It does not date a person’s appointment.
 
 For [João Paulo Ferreira Ielo](https://babel.tokens4humanity.com/church/person/local-joao_paulo_ferreira_ielo) the local records include the parish, the diocesan curia, the presbyteral council and the college of consultors. The [diocesan directory](https://diocesesaojoao.org.br/padres-diocesanos/) supplies ordination dates for 88 matching priests. The [extractor](../scripts/ordinations.py) uses a full name match within the diocese, ignoring punctuation and accents. These matches need review if names coincide. No birth dates or personal contact details enter the data.
 

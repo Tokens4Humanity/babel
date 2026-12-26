@@ -491,7 +491,7 @@ const Organization = (() => {
  <select aria-label="${T("People", "Pessoas")}" id="org-filter"><option value="all">${T("All people", "Todas as pessoas")}</option><option value="current">${T("Exclude emeriti", "Excluir eméritos")}</option><option value="old">${T("Emeriti", "Eméritos")}</option></select>
  <div class="org-controls"><button data-zoom="-1" aria-label="Zoom −">−</button><button data-zoom="0" aria-label="${T("Fit width", "Ajustar largura")}">↔</button><button data-zoom="1" aria-label="Zoom +">+</button><button id="enlarge" title="${T("Full screen", "Tela cheia")}" aria-label="${T("Full screen", "Tela cheia")}">⛶</button></div></div>
  <div id="org-trail"></div><div id="org-record"></div><div id="org-window" tabindex="0"><div id="org-sheet"></div></div>
- <div class="org-foot">${T("Select a name to isolate its paths. Select it again for career records.", "Selecione um nome para isolar seus vínculos. Selecione-o de novo para ver a trajetória.")} <a href="/church/world">${T("Browse the geographic index", "Explorar o índice geográfico")} →</a></div>`;
+ <div class="org-foot">${T("Click a name for career records. Select a search result to see the path.", "Clique em um nome para ver a trajetória. Selecione um resultado da busca para ver os vínculos.")} <a href="/church/world">${T("Browse the geographic index", "Explorar o índice geográfico")} →</a></div>`;
     const view = $("#org-window"),
       sheet = $("#org-sheet"),
       trail = $("#org-trail"),
@@ -775,10 +775,7 @@ const Organization = (() => {
     el.addEventListener("click", (e) => {
       const b = e.target.closest("button");
       if (e.target !== field && !e.target.closest("a")) matches.hidden = true;
-      if (
-        b?.dataset.person &&
-        (b.dataset.person !== selected?.key || matches.contains(b))
-      ) {
+      if (b?.dataset.person && matches.contains(b)) {
         e.stopImmediatePropagation();
         selected = m.people.get(b.dataset.person);
         field.value = "";

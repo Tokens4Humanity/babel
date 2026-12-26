@@ -75,11 +75,18 @@ const home =
       );
       await shot("tree");
       await p.locator(".org-pope").click();
-      assert.equal(await p.locator("dialog.org-modal").count(), 0);
-      await p.locator(".path-target").click();
+      await p.locator("dialog.org-modal[open]").waitFor();
+      assert.equal(await p.locator(".path-target").count(), 0);
+      assert.equal(await p.evaluate(() => Site.path()), "/church");
       await p.locator(".org-modal .move-record").first().waitFor();
       await shot("person");
       await p.locator(".org-close").click();
+      const regular = p.locator("#org-sheet .org-card[data-person]").first();
+      await regular.click();
+      await p.locator("dialog.org-modal[open]").waitFor();
+      assert.equal(await p.locator(".org-head").count(), 8);
+      await p.keyboard.press("Escape");
+      await p.locator("dialog.org-modal").waitFor({ state: "detached" });
       await p.locator(".org-search input").fill("João Paulo Ferreira");
       await p.locator("#org-matches [data-person]").first().click();
       await p.locator(".path-target").waitFor();
@@ -95,6 +102,17 @@ const home =
       );
       assert.equal(await p.locator("#org-sheet a").count(), 3);
       await shot("ielo");
+      const personPath = p.url();
+      await p.locator('#org-sheet [data-person="bbarmar"]').click();
+      await p.locator("dialog.org-modal[open]").waitFor();
+      assert.match(
+        await p.locator(".org-modal h2").first().innerText(),
+        /Eugênio Barbosa Martins/,
+      );
+      assert.equal(p.url(), personPath);
+      await p.locator(".org-close").click();
+      await p.locator("dialog.org-modal").waitFor({ state: "detached" });
+      assert.equal(await p.locator(".path-target").count(), 1);
       await p.locator(".path-target").click();
       await p.locator(".org-modal .move-record").first().waitFor();
       assert.match(await p.locator(".org-modal").innerText(), /1987-12-11/);

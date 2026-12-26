@@ -131,7 +131,12 @@ fs.mkdirSync("raw/review", { recursive: true });
         await p.locator("main h1").textContent(),
         lang === "en" ? "The Catholic Church" : "A Igreja Católica",
       );
-      assert.deepEqual(await p.locator(".church-page .reading-tabs a").allTextContents(),lang==="en" ? ["Org Chart","Career changes","History"] : ["Organograma","Mudanças na carreira","História"]);
+      assert.deepEqual(
+        await p.locator(".church-page .reading-tabs a").allTextContents(),
+        lang === "en"
+          ? ["Org Chart", "Career changes", "History"]
+          : ["Organograma", "Mudanças na carreira", "História"],
+      );
       await shot("newchart");
       await go("/#church/person/local-joao_paulo_ferreira_ielo");
       await check("/church/person/local-joao_paulo_ferreira_ielo");
