@@ -35,7 +35,12 @@ def fold(value: str) -> str:
 def canonical_name(value: str) -> str:
     s = re.sub(r"\s+", " ", value).strip()
     s = re.sub(r"^(?:the\s+)?(?:metropolitan\s+)?", "", s, flags=re.I)
-    s = re.sub(r"^(?:archdiocese|archdiocese diocese|diocese|eparchy|archeparchy|arch-eparchy|apostolic vicariate|apostolic prefecture|territorial prelature|prelature|ordinariate|ordinariat)\s+(?:of\s+)?", "", s, flags=re.I)
+    s = re.sub(
+        r"^(?:archdiocese|archdiocese diocese|diocese|eparchy|archeparchy|arch-eparchy|apostolic vicariate|apostolic prefecture|territorial prelature|prelature|ordinariate|ordinariat|arzobispado|obispado|arquidi[oó]cesis|di[oó]cesis|prelatura)\s+(?:of\s+|de\s+)?",
+        "",
+        s,
+        flags=re.I,
+    )
     s = re.sub(r"\s*\([^)]*\)\s*$", "", s)
     return fold(s)
 
@@ -45,7 +50,9 @@ def robots_allowed(base: str, url: str) -> None:
     req = Request(robots_url, headers={"User-Agent": UA})
     with urlopen(req, timeout=15) as response:
         if response.status != 200:
-            raise RuntimeError(f"robots unavailable ({response.status}) for {robots_url}")
+            raise RuntimeError(
+                f"robots unavailable ({response.status}) for {robots_url}"
+            )
         lines = response.read(500_000).decode("utf-8", "replace").splitlines()
     rp = RobotFileParser(robots_url)
     rp.parse(lines)
@@ -56,6 +63,10 @@ def robots_allowed(base: str, url: str) -> None:
 def fetch(url: str, filename: str) -> tuple[bytes, str]:
     base = f"{urlparse(url).scheme}://{urlparse(url).netloc}"
     robots_allowed(base, url)
+    path = OUTDIR / filename
+    if path.exists():
+        data = path.read_bytes()
+        return data, hashlib.sha256(data).hexdigest()
     time.sleep(0.25)
     req = Request(url, headers={"User-Agent": UA})
     with urlopen(req, timeout=30) as response:
@@ -64,7 +75,6 @@ def fetch(url: str, filename: str) -> tuple[bytes, str]:
         data = response.read(20_000_001)
     if len(data) > 20_000_000:
         raise RuntimeError(f"oversized source page: {url}")
-    path = OUTDIR / filename
     path.write_bytes(data)
     return data, hashlib.sha256(data).hexdigest()
 
@@ -90,13 +100,25 @@ def load_inputs():
             prior[r["see"]] = r
         except (ValueError, KeyError):
             continue
-    needs = {k for k in world if prior.get(k, {}).get("state") in ("no_site", "failed", "not_found", "review")}
+    needs = {
+        k
+        for k in world
+        if prior.get(k, {}).get("state") in ("no_site", "failed", "not_found", "review")
+    }
     return world, prior, needs
 
 
-def collect_candidates(world, prior, needs, source_url: str, source_file: str,
-                       candidate_pairs: list[tuple[str, str]], country: str,
-                       sha: str, cache_name: str) -> list[dict]:
+def collect_candidates(
+    world,
+    prior,
+    needs,
+    source_url: str,
+    source_file: str,
+    candidate_pairs: list[tuple[str, str]],
+    country: str,
+    sha: str,
+    cache_name: str,
+) -> list[dict]:
     # candidate_pairs are (circumscription label from the directory, website URL).
     by_name = {}
     for see, rec in world.items():
@@ -110,9 +132,19 @@ def collect_candidates(world, prior, needs, source_url: str, source_file: str,
         if not site or len(hits) != 1:
             continue
         see = hits[0]
-        rows.append({"see": see, "website": site, "source": source_url,
-                     "proof": {"cache": f"raw/enrich/websites/{cache_name}",
-                               "sha256": sha, "label": label, "country": country}})
+        rows.append(
+            {
+                "see": see,
+                "website": site,
+                "source": source_url,
+                "proof": {
+                    "cache": f"raw/enrich/websites/{cache_name}",
+                    "sha256": sha,
+                    "label": label,
+                    "country": country,
+                },
+            }
+        )
     return rows
 
 
@@ -122,17 +154,30 @@ def cbcp(world, prior, needs):
     body, sha = fetch(url, filename)
     soup = BeautifulSoup(body, "lxml")
     candidates = []
-    social = ("facebook.com", "instagram.com", "x.com", "twitter.com", "youtube.com", "tiktok.com")
+    social = (
+        "facebook.com",
+        "instagram.com",
+        "x.com",
+        "twitter.com",
+        "youtube.com",
+        "tiktok.com",
+    )
     for a in soup.select("a[href]"):
         label = " ".join(a.get_text(" ", strip=True).split())
         href = a.get("href", "").strip()
-        if not re.search(r"(?:Archdiocese|Diocese|Apostolic Vicariate|Prelature|Eparchy)", label, re.I):
+        if not re.search(
+            r"(?:Archdiocese|Diocese|Apostolic Vicariate|Prelature|Eparchy)",
+            label,
+            re.I,
+        ):
             continue
         if any(host in urlparse(href).netloc.lower() for host in social):
             continue
         if urlparse(href).scheme in ("http", "https"):
             candidates.append((label, href))
-    return collect_candidates(world, prior, needs, url, filename, candidates, "Philippines", sha, filename)
+    return collect_candidates(
+        world, prior, needs, url, filename, candidates, "Philippines", sha, filename
+    )
 
 
 def usccb(world, prior, needs):
@@ -155,24 +200,87 @@ def usccb(world, prior, needs):
         label = " ".join(name_el.get_text(" ", strip=True).split()) if name_el else ""
         if label:
             candidates.append((label, href))
-    return collect_candidates(world, prior, needs, url, filename, candidates, "USA", sha, filename)
+    return collect_candidates(
+        world, prior, needs, url, filename, candidates, "USA", sha, filename
+    )
+
+
+def argentina(world, prior, needs):
+    url = "https://episcopado.org/diocesis"
+    filename = "argentina-cea-dioceses.html"
+    body, sha = fetch(url, filename)
+    soup = BeautifulSoup(body, "lxml")
+    candidates = []
+    for article in soup.select("article.post"):
+        heading = article.select_one("h3")
+        label = " ".join(heading.get_text(" ", strip=True).split()) if heading else ""
+        if not label:
+            continue
+        for paragraph in article.select("p"):
+            if "Página web" not in paragraph.get_text(" ", strip=True):
+                continue
+            for a in paragraph.select("a[href]"):
+                href = a.get("href", "").strip()
+                if href.startswith(("http://", "https://")):
+                    candidates.append((label, href))
+    return collect_candidates(
+        world, prior, needs, url, filename, candidates, "Argentina", sha, filename
+    )
+
+
+def peru(world, prior, needs):
+    out = []
+    for kind in ("arquidiocesis", "obispados", "vicariatos"):
+        url = f"https://iglesia.org.pe/{kind}/"
+        filename = f"peru-cep-{kind}.html"
+        body, sha = fetch(url, filename)
+        soup = BeautifulSoup(body, "lxml")
+        candidates = []
+        for box in soup.select(".elementor-widget-container"):
+            text = box.get_text(" ", strip=True)
+            m = re.search(r"URL\s+Sitio\s+Web\s*:\s*(https?://[^\s<]+)", text, re.I)
+            if not m:
+                continue
+            titles = box.select("strong")
+            label = (
+                " ".join(titles[0].get_text(" ", strip=True).split()) if titles else ""
+            )
+            if not label:
+                continue
+            candidates.append((label, m.group(1).rstrip(".,;")))
+        out.extend(
+            collect_candidates(
+                world, prior, needs, url, filename, candidates, "Peru", sha, filename
+            )
+        )
+    return out
 
 
 def main():
     OUTDIR.mkdir(parents=True, exist_ok=True)
     world, prior, needs = load_inputs()
-    rows = cbcp(world, prior, needs) + usccb(world, prior, needs)
+    rows = (
+        cbcp(world, prior, needs)
+        + usccb(world, prior, needs)
+        + argentina(world, prior, needs)
+        + peru(world, prior, needs)
+    )
     # Keep one official URL per see; prefer HTTPS and the shortest canonical URL.
     chosen = {}
     for row in rows:
         old = chosen.get(row["see"])
         rank = (row["website"].startswith("https://"), -len(row["website"]))
-        if old is None or rank > (old["website"].startswith("https://"), -len(old["website"])):
+        if old is None or rank > (
+            old["website"].startswith("https://"),
+            -len(old["website"]),
+        ):
             chosen[row["see"]] = row
     with OUT.open("w") as f:
         for row in sorted(chosen.values(), key=lambda r: r["see"]):
             f.write(json.dumps(row, ensure_ascii=False, separators=(",", ":")) + "\n")
-    print(f"matched {len(chosen)} exact name+country website records from CBCP and USCCB; output {OUT}")
+    print(
+        f"matched {len(chosen)} exact name+country website records from official conference directories; output {OUT}"
+    )
 
 
 if __name__ == "__main__":

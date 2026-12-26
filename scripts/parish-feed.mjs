@@ -103,7 +103,7 @@ export async function parishJob(request, env) {
       !data.urls.every((url) => /^https?:\/\/[^\s"<>]+$/.test(url)) ||
       !data.rows.every(
         (r) =>
-          r.length === 8 &&
+          (r.length === 8 || (r.length === 9 && data.urls[r[8]])) &&
           data.urls[r[4]] &&
           /^[a-z0-9_-]+$/i.test(r[1]) &&
           /^\d{4}-\d\d-\d\d$/.test(r[6]),

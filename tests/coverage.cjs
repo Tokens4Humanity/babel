@@ -37,6 +37,23 @@ fs.mkdirSync("raw/review", { recursive: true });
       });
       await p.waitForSelector(".coverage-list article");
       await shot("main");
+      await p
+        .locator(".coverage-countries details")
+        .last()
+        .locator("summary")
+        .click();
+      const country = p.locator(".country-checks button").first();
+      if (await country.count()) {
+        const value = await country.getAttribute("data-country");
+        await country.click();
+        assert.equal(await p.locator("#coverage-country").inputValue(), value);
+        await p.locator("#coverage-country").selectOption("");
+      }
+      await p
+        .locator(".coverage-countries details")
+        .last()
+        .locator("summary")
+        .click();
       console.log(width, await p.locator(".coverage-counts").innerText());
       await p.locator('[data-coverage="failed"]').click();
       await p.waitForSelector(".coverage-failed");
@@ -80,6 +97,18 @@ fs.mkdirSync("raw/review", { recursive: true });
       await shot("path");
       await p.reload({ waitUntil: "domcontentloaded" });
       await p.waitForSelector(".path-target");
+      const poznan = new URL(path(home, "/church/chart/dpozn", lang));
+      poznan.searchParams.set("parish", "46346aa6271a52");
+      await p.goto(poznan.href, { waitUntil: "domcontentloaded" });
+      await p
+        .locator("#org-sheet")
+        .getByText("Krzysztof Frąszczak", { exact: true })
+        .first()
+        .waitFor();
+      assert(
+        (await p.locator("#org-sheet").innerText()).includes("Henryk Nowak"),
+      );
+      await shot("poznan");
       assert.deepEqual(errors, []);
       await p.close();
     }

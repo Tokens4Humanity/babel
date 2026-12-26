@@ -20,6 +20,18 @@ SOURCES = (
     "intl",
     "review",
     "detail",
+    "global",
+    "wikidata",
+    "poznan",
+    "pl_a",
+    "pl_b",
+    "pl_c",
+    "ie",
+    "es",
+    "au",
+    "retried",
+    "linked",
+    "followup",
 )
 
 

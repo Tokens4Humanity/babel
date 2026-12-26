@@ -63,6 +63,28 @@ def role(t):
         "vicarioparoquial": "Parochial Vicar",
         "vicarioparrocchiale": "Parochial Vicar",
         "diacono": "Deacon",
+        "administratorexcurrendo": "Administrator",
+        "pastoraladministrator": "Administrator",
+        "klebonas": "Pastor",
+        "curedelaparoisse": "Pastor",
+        "linhmucquanxu": "Pastor",
+        "proboszcz": "Pastor",
+        "administrator": "Administrator",
+        "wikariusz": "Parochial Vicar",
+        "wikariusze": "Parochial Vicar",
+        "rezydent": "Priest in Residence",
+        "ksiadzwparafii": "Priest",
+        "proboszczparafii": "Pastor",
+        "zupnik": "Pastor",
+        "parochialadministrator": "Administrator",
+        "priestincharge": "Priest in Charge",
+        "coparishpriest": "Co-Parish Priest",
+        "farar": "Pastor",
+        "plebanos": "Pastor",
+        "chanhxu": "Pastor",
+        "quanxu": "Pastor",
+        "parrocoinsolidum": "Pastor in solidum",
+        "parrocos": "Pastor",
         "administratorparohial": "Administrator",
         "cureinsolidum": "Pastor in solidum",
         "priest": "Priest",
@@ -81,6 +103,10 @@ def pack():
     }
     dirs = {r["see"]: r for r in rows("world/details")}
     visited = {r["see"]: r for r in rows("discovery/sources")}
+    for stage in ("followup", "global", "wikidata"):
+        for r in rows(stage + "/sources"):
+            if r.get("state") == "directory":
+                visited[r["see"]] = r
     inventory = []
     for k, j in sorted(index.items()):
         s = visited.get(k, {})
@@ -112,6 +138,8 @@ def pack():
     aliases = collections.defaultdict(list)
     urls = {}
 
+    parish_pages = {}
+
     def add(r, src):
         k = r["see"]
         u = r["url"]
@@ -141,6 +169,8 @@ def pack():
         ):
             return
         if src != "base" and k in ("dsajb", "datla"):
+            return
+        if k == "dpozn" and src != "poznan" and k in structured:
             return
         group_key = (
             k,
@@ -191,6 +221,9 @@ def pack():
             ):
                 continue
             if src in ["review", "detail"] and a not in [
+                "Pastor in solidum",
+                "Priest in Charge",
+                "Co-Parish Priest",
                 "Pastor",
                 "Administrator",
                 "Rector",
@@ -212,6 +245,14 @@ def pack():
             if [a, b] not in staff:
                 staff.append([a, b])
         id = r["id"] if src == "base" else ident(k, normal(title), normal(city))
+        # CEI gives distinct identifiers even when two churches share a
+        # patron name and municipality. Do not merge those appointments.
+        if src == "it" and r.get("source_id"):
+            id = ident(k, "cei", str(r["source_id"]))
+        elif src in ("review", "detail") and k in structured:
+            id = matches[0]
+        if src in ("poznan", "pl_a", "pl_b", "pl_c", "ie", "es", "au"):
+            parish_pages.setdefault((k, u), set()).add(normal(title))
         if (
             id in data
             and len(data[id][5]) >= len(staff)
@@ -231,28 +272,67 @@ def pack():
             r["date"],
             "review" if src in ["extra", "br"] and r.get("source_proof") else src,
         ]
+        if valid(r.get("linkedSource", "")):
+            data[id].append(urls.setdefault(r["linkedSource"], len(urls)))
 
     legacy = read("data/church-parishes.json")
     structured = set()
     for r in legacy:
         k = {"atl": "datla", "sj": "dsajb"}.get(r["see"], r["see"])
         add(dict(r, see=k, date="2026-12-25", url=r["sources"][0]["url"]), "base")
-    for src in ["it", "na", "br", "extra", "review", "detail", "countries"]:
+    for src in [
+        "it",
+        "na",
+        "br",
+        "extra",
+        "poznan",
+        "pl_a",
+        "pl_b",
+        "pl_c",
+        "ie",
+        "es",
+        "au",
+        "review",
+        "detail",
+        "countries",
+        "followup",
+        "retried",
+        "linked",
+        "global",
+        "wikidata",
+    ]:
         for r in rows(src + "/results"):
             if (
-                src not in ["review", "detail", "countries"]
+                src in ["it", "na", "br", "extra", "poznan"]
                 and r["see"]
                 and r.get("status") != "failed"
             ):
                 structured.add(r["see"])
-            add(r, "review" if src == "countries" else src)
+            add(
+                r,
+                (
+                    "review"
+                    if src in ("countries", "followup", "global", "wikidata")
+                    else "detail" if src in ("retried", "linked") else src
+                ),
+            )
     if (
         len(inventory) < 3000
         or len(data) < 189
         or sum(1 for r in data.values() if r[-1] == "base") != 189
     ):
         raise ValueError("incomplete snapshot")
+    url_index = list(urls)
+    recovered = {(r[0], url_index[r[4]]) for r in data.values() if r[5]}
+    failures = [f for f in failures if (f["see"], f["url"]) not in recovered]
     tracker = ROOT / "countries/status.json"
+    passes = [
+        read(f)
+        for f in (ROOT / "global/status.json", ROOT / "wikidata/status.json")
+        if f.exists()
+    ]
+    current = max(passes, key=lambda stage: len(stage["active"]), default=None)
+    linked = ROOT / "linked/status.json"
     audits = {r["see"]: r for r in rows("countries/audit")}
     for u in inventory:
         if u["id"] in audits:
@@ -262,7 +342,13 @@ def pack():
         checkedAt=datetime.datetime.now(datetime.timezone.utc)
         .isoformat(timespec="seconds")
         .replace("+00:00", "Z"),
-        countryPass=read(tracker) if tracker.exists() else None,
+        countryPass=(
+            current
+            if current and current["active"]
+            else (read(tracker) if tracker.exists() else None)
+        ),
+        passes=passes,
+        pagePass=read(linked) if linked.exists() else None,
         units=inventory,
         urls=list(urls),
         rows=list(data.values()),

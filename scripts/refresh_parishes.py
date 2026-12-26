@@ -5,7 +5,7 @@ Collect without credentials. Reconcile only the new local files, then conditiona
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from collections import defaultdict
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 import gzip, hashlib, json, os, re, sys, subprocess
 from parish_pack import ROOT, pack, rows, valid, read, normal
 from parish_archive import archive
@@ -67,7 +67,7 @@ def collect():
             "2",
             "-D",
             str(JOB / "headers"),
-            CURRENT,
+            CURRENT + "?batch=" + NOW,
             "-o",
             str(JOB / "prior.json"),
         ],
@@ -95,23 +95,42 @@ def collect():
             u["id"],
         ),
     )
-    slots = defaultdict(int)
-    selected = []
+    # Continue unfinished countries first. A country hands off its slot once
+    # every eligible jurisdiction in that country has an attempt in this round.
+    cutoff = (
+        (datetime.now(timezone.utc) - timedelta(days=1))
+        .isoformat(timespec="seconds")
+        .replace("+00:00", "Z")
+    )
+    groups = defaultdict(list)
+    partial = set()
     for u in us:
-        c = u["country"]
-        if slots[c] >= 8:
-            continue
-        slots[c] += 1
-        selected.append(index[u["id"]])
-        if len(selected) == 48:
+        if u.get("attempted", "") >= cutoff:
+            partial.add(u["country"])
+        else:
+            groups[u["country"]].append(u)
+    if not groups:
+        (JOB / "caught-up").touch()
+        return
+    selected = []
+    for country in sorted(groups, key=lambda c: (c not in partial, -len(groups[c]), c)):
+        selected.extend(
+            index[u["id"]] for u in groups[country][: min(8, 48 - len(selected))]
+        )
+        if len(selected) >= 48:
             break
+    print("Selected", list(dict.fromkeys(u["country"] for u in selected)), flush=True)
     pairs = by_country(selected, lambda u: u["country"], read_site)
     write("world", "details", [p for p, s in pairs])
     write("discovery", "sources", [s for p, s in pairs])
     # Retry a rotating sample of individual parish failures. Require the parish
     # name on the fetched page and a current role next to the named person.
     failures = sorted(
-        (r for r in prior["failures"] if r["name"] and r["see"] in index),
+        (
+            r
+            for r in prior["failures"]
+            if r["name"] and r["see"] in index and r.get("attempted", "") < cutoff
+        ),
         key=lambda r: r.get("attempted", ""),
     )
     attempts = []
@@ -158,9 +177,7 @@ def readers(prior):
     extract.token = review.token = detail.token = os.environ.get(
         "OPENROUTER_API_KEY", ""
     )
-    protected = {
-        r[0] for r in prior["rows"] if r[7] in ("it", "na", "br", "extra", "base")
-    }
+    protected = {r[0] for r in prior["rows"] if r[7] not in ("review", "detail")}
     sources = {
         s["see"]: s
         for s in rows("discovery/sources")
@@ -210,7 +227,11 @@ def merge(prior, incoming, attempts):
         current["attempted"] = NOW
         if u["stage"] == "directory":
             successes += 1
-        if current["stage"] == "directory" and u["stage"] == "not_found":
+        if current["stage"] == "directory" and u["stage"] in (
+            "not_found",
+            "no_site",
+            "review",
+        ):
             continue
         for key in ["stage", "reason", "url", "year", "reported"]:
             if u[key] is not None and (key != "url" or u[key]):
@@ -229,12 +250,18 @@ def merge(prior, incoming, attempts):
                 old = options[0]
                 r[1], r[3] = old[1], old[3]
         if old:
-            if old[-1] == "base" or (old[5] and not r[5]):
+            if len(old) > 8:
                 continue
+            if old[7] == "base" or (old[5] and not r[5]):
+                continue
+            if old[7] == "it" and old[2] == r[2] and old[3].endswith(", " + r[3]):
+                r[3] = old[3]
             if old[5] and r[7] != old[7]:
                 continue
         if r[5] and r[7] == "detail":
             solved.add((r[0], url))
+        if len(r) > 8:
+            r[8] = urls.setdefault(incoming["urls"][r[8]], len(urls))
         r[4] = urls.setdefault(url, len(urls))
         entries[r[1]] = r
     updates = {(f["see"], f["url"]): f for f in attempts}
@@ -259,6 +286,13 @@ def merge(prior, incoming, attempts):
     return dict(
         checkedAt=NOW,
         countryPass=prior.get("countryPass"),
+        pagePass=prior.get("pagePass"),
+        passes=prior.get("passes", []),
+        latestBatch=list(
+            dict.fromkeys(
+                u["country"] for u in units.values() if u.get("attempted") == NOW
+            )
+        ),
         urls=list(urls),
         rows=list(entries.values()),
         units=list(units.values()),

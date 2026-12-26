@@ -50,18 +50,33 @@ const Coverage = (() => {
     })());
   }
   function countryPass(data) {
-    const run = data.countryPass;
+    const paging =
+      data.pagePass?.active?.length && !data.countryPass?.active?.length;
+    const run = paging ? data.pagePass : data.countryPass;
     if (!run) return "";
     const active = run.active || [],
-      finished = run.finished || [];
+      finished = (run.finished || []).map((c) => c || "Other jurisdictions");
     const stale = Date.now() - Date.parse(run.updated) > 180000;
     const label = active.length
       ? stale
         ? T("Last reported countries", "Últimos países informados")
-        : T("Checking now", "Em análise")
+        : paging
+          ? T("Checking parish pages", "Verificando páginas paroquiais")
+          : T("Checking directories", "Verificando diretórios")
       : T("Country pass finished", "Rodada concluída");
-    return `<div class="coverage-countries"><div><b>${label}</b> <span>${num(finished.length)} / ${num(run.total)} ${T("country groups checked", "grupos verificados")}</span></div>
+    const heading =
+      active.length && !stale && run.passType === "conference"
+        ? T(
+            "Checking bishops’ conferences",
+            "Verificando conferências episcopais",
+          )
+        : active.length && !stale && run.passType === "websites"
+          ? T("Checking diocesan websites", "Verificando sites diocesanos")
+          : label;
+    const batches = data.latestBatch || [];
+    return `<div class="coverage-countries"><div><b>${heading}</b> <span>${num(finished.length)} / ${num(run.total)} ${paging ? T("country groups in this pass", "grupos nesta rodada") : T("country groups checked", "grupos verificados")}</span></div>
     ${active.length ? `<div class="country-checks">${active.map(({ country, done, total }) => `<button data-country="${esc(country)}"><strong>${esc(country)}</strong><small>${num(done)} / ${num(total)}</small></button>`).join("")}</div>` : ""}
+    ${!active.length && batches.length ? `<details><summary>${T("Latest checks", "Últimas consultas")}</summary><div class="country-checks">${batches.map((c) => `<button data-country="${esc(c)}">${esc(c)}</button>`).join("")}</div></details>` : ""}
     <details><summary>${T("Country results", "Resultados por país")}</summary><p>${T("A pass checks each jurisdiction for another public source. A finished pass can still have missing parishes and unknown clergy.", "A busca verifica outras fontes para cada jurisdição. Uma rodada concluída ainda pode ter paróquias e padres sem identificação.")}</p><div class="country-checks">${finished
       .slice()
       .sort((a, b) => a.localeCompare(b))
@@ -100,6 +115,10 @@ const Coverage = (() => {
         "Redirect to another domain",
         "Redirecionamento para outro domínio",
       );
+    if (why === "No named appointment confirmed")
+      return T("No appointment confirmed", "Nomeação não confirmada");
+    if (why.includes("blocked") || why.includes("anti-bot"))
+      return T("Automated access restricted", "Acesso automático restrito");
     if (why.includes("robots"))
       return T("Automated access restricted", "Acesso automático restrito");
     if (why.includes("Index detail"))
@@ -259,12 +278,12 @@ const Coverage = (() => {
         );
         rows.sort((a, b) => a[2].localeCompare(b[2]));
         render = (r) => {
-          const [k, id, name, city, uid, staff, date, provider] = r,
+          const [k, id, name, city, uid, staff, date, provider, other] = r,
             u = units.get(k);
           const path =
             provider === "base" ? "/church/chart/local-" + id : chart(u, id);
           return `<article><div><b><a href="${path}">${esc(name)}</a></b><small>${esc([...new Set([city, u.name, u.country].filter(Boolean))].join(" · "))}</small></div>
-      <div>${staff.length ? staff.map(([role, name]) => `<div>${esc(name)} <small>${esc(Church.ministryName(role))}</small></div>`).join("") : `<span>${T("No named clergy found", "Nenhum nome encontrado")}</span>`}</div><div>${source(data.urls[uid])}<small>${esc(date)}</small>${assisted(provider) ? `<small>${assisted(provider)}</small>` : ""}</div></article>`;
+      <div>${staff.length ? staff.map(([role, name]) => `<div>${esc(name)} <small>${esc(Church.ministryName(role))}</small></div>`).join("") : `<span>${T("No named clergy found", "Nenhum nome encontrado")}</span>`}</div><div>${source(data.urls[uid])}${other == null ? "" : " · " + source(data.urls[other], T("Appointment", "Nomeação"))}<small>${esc(date)}</small>${assisted(provider) ? `<small>${assisted(provider)}</small>` : ""}</div></article>`;
         };
       }
       const title = selection
@@ -336,7 +355,10 @@ const Coverage = (() => {
     };
     draw();
     // Refresh on the coverage page only. Keep the current search and filters.
-    if (data.countryPass?.active?.length && !Site.local) {
+    if (
+      (data.countryPass?.active?.length || data.pagePass?.active?.length) &&
+      !Site.local
+    ) {
       const refresh = async () => {
         if (!holder.isConnected) return;
         if (

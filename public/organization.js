@@ -333,6 +333,7 @@ const Organization = (() => {
         staff,
         date,
         provider,
+        other,
       ] of extra.rows) {
         if (provider === "base") continue;
         const u = units.get(k);
@@ -354,7 +355,10 @@ const Organization = (() => {
           see: k,
           unit: u,
           provider,
-          sources: [{ url: extra.urls[uid] }],
+          sources: [
+            { url: extra.urls[uid] },
+            ...(other == null ? [] : [{ url: extra.urls[other] }]),
+          ],
         };
         for (const [role, full] of staff) {
           const key =
@@ -534,13 +538,13 @@ const Organization = (() => {
     return `<div class="person-detail"><div class="person-intro">${portrait(p)}<div><h2>${esc(p.name)}</h2>${p.card ? `<span>${T("Cardinal", "Cardeal")} · ${p.card.elector ? T("Elector", "Eleitor") : T("Non-elector", "Não eleitor")}</span>` : ""}<p>${esc(p.role)}</p></div></div>
  ${p.missing ? `<p>${T("Absent from the directory since", "Ausente do diretório desde")} ${esc(p.missing)}. ${T("Reason unknown.", "Motivo desconhecido.")}</p>` : ""}
  <div class="role-paths">${p.groups.map((g) => `<a href="${g.parish && !g.parish.unit ? "/church/parish/" + g.parish.id : chartUrl(g)}">${esc(g.name)} →</a>`).join("")}</div>
- <div class="refs">${p.local ? direct.map((g) => out(esc(g.parish.sources[0].url), esc(g.parish.city || g.parish.name))).join("") : out(ch + "bishop/" + p.key + ".html", "Catholic-Hierarchy") + out(ch + "bishop/" + p.page + ".html", T("Roster", "Diretório"))}
+ <div class="refs">${p.local ? "" : out(ch + "bishop/" + p.key + ".html", "Catholic-Hierarchy") + out(ch + "bishop/" + p.page + ".html", T("Roster", "Diretório"))}
  ${p.card ? out(p.card.url, T("Vatican biography & portrait", "Biografia e foto do Vaticano")) : photoSource ? out(photoSource, T("Photo", "Foto")) : ""}</div>
  ${p.offices?.length ? `<div class="role-paths">${p.offices.map((o) => out(o.url, tr(o.name))).join("")}</div>` : ""}
  ${
    p.local
      ? `<h3>${T("Career records", "Trajetória")}</h3>
- ${direct.map((g) => `<article class="move-record"><time>${esc(g.parish.date || "2026-12-25")}</time><div>${[T("Directory snapshot", "Registro no diretório"), Coverage.assisted(g.parish.provider)].filter(Boolean).join(" · ")} · ${esc(Church.ministryName(g.parish.staff.find((row) => row[1] === p.name)?.[0] || p.role))}<div>${out(esc(g.parish.sources[0].url), esc(g.parish.name))}</div></div></article>`).join("")}
+ ${direct.map((g) => `<article class="move-record"><time>${esc(g.parish.date || "2026-12-25")}</time><div>${[T("Directory snapshot", "Registro no diretório"), Coverage.assisted(g.parish.provider)].filter(Boolean).join(" · ")} · ${esc(Church.ministryName(g.parish.staff.find((row) => row[1] === p.name)?.[0] || p.role))}<div>${g.parish.sources.map((s, i) => out(esc(s.url), i ? T("Related appointment", "Nomeação relacionada") : direct.length === 1 ? T("Directory source", "Fonte do diretório") : esc(g.parish.name))).join(" · ")}</div></div></article>`).join("")}
  ${p.ordination ? `<article class="move-record"><time>${p.ordination}</time><div>${out(db["church-ordinations"].url, T("Priestly ordination", "Ordenação presbiteral"))}</div></article>` : ""}`
      : ""
  }

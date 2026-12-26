@@ -20,10 +20,10 @@ TASK = """Extract the named CURRENT parish priest from the single named parish's
 def extract(r, body):
     lines = clean(body)
     lines = [x for x in lines if 2 < len(x) < 150]
-    if not any(a in normal(" ".join(lines)) for a in [normal(r["name"])]):
+    if not normal(r["name"]) or normal(r["name"]) not in normal(" ".join(lines)):
         return []
     role = re.compile(
-        r"\b(?:parroco|párroco|priest|pastor|administrator|administrador|amministratore|vicario|pfarrer|curé|paroh|pároco|pastoor|proboszcz|zupnik|župnik|rector|parochus|sacerdote|vikar|farář|pastoraal|vicar|parochiepriester|plébános|fara[rř]|parish administrator|cura|pastoor|farský administrátor|parohul|парох|προϊστάμενος)\b",
+        r"\b(?:klebonas|administrátor|správce|quản xứ|chánh xứ|župnik|parroco|párroco|priest|pastor|administrator|administrador|amministratore|vicario|pfarrer|curé|paroh|pároco|pastoor|proboszcz|zupnik|župnik|rector|parochus|sacerdote|vikar|farář|pastoraal|vicar|parochiepriester|plébános|fara[rř]|parish administrator|cura|pastoor|farský administrátor|parohul|парох|προϊστάμενος)\b",
         re.I,
     )
     relevant = set()
@@ -36,7 +36,7 @@ def extract(r, body):
     payload = dict(
         model="google/gemini-2.5-flash-lite",
         temperature=0,
-        max_tokens=140,
+        max_tokens=250,
         response_format={"type": "json_object"},
         messages=[
             dict(role="system", content=TASK),
@@ -45,6 +45,8 @@ def extract(r, body):
     )
     result = complete(payload, token, 45)
     response = json.loads(result["choices"][0]["message"]["content"])
+    if isinstance(response, list) and len(response) == 1:
+        response = response[0]
     if not isinstance(response, dict):
         return []
     name = response.get("name") or ""
