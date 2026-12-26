@@ -98,7 +98,7 @@ const home =
       await p.locator(".org-modal .move-record").first().waitFor();
       await shot("person");
       await p.locator(".org-close").click();
-      await p.locator("#org-trail [data-branch=world]").click();
+      await p.locator("#org-trail").click();
       const regular = p
         .locator("#org-sheet .org-card[aria-haspopup=dialog]")
         .first();
@@ -153,7 +153,7 @@ const home =
       await p.locator(".org-close").click();
       await p.reload({ waitUntil: "domcontentloaded" });
       await p.locator(".path-target").waitFor();
-      await p.locator("#org-trail [data-branch=world]").click();
+      await p.locator("#org-trail").click();
       await p.locator("[data-branch=r4]").first().click();
       await shot("region");
       await p.locator(".org-search input").fill("Immaculate Heart of Mary");
@@ -195,11 +195,20 @@ const home =
         .locator('#org-sheet [data-branch="east-ukrainian"]')
         .first()
         .click();
-      await p.locator("#org-record summary").first().click();
-      await shot("easternrecord");
+      const showSources = async (label) => {
+        await p.locator(".org-about").click();
+        const dialog = p.locator("dialog.org-modal[open]");
+        await dialog.locator(".branch-record summary").click();
+        assert(await dialog.locator(".branch-record a").first().isVisible());
+        await shot(label);
+        await dialog.locator(".org-close").click();
+        await p.locator("dialog.org-modal").waitFor({ state: "detached" });
+      };
+      await showSources("easternrecord");
       await go("church/chart/counsel");
-      await p.locator("#org-record summary").waitFor();
-      assert.equal(await p.locator("#org-record p").count(), 3);
+      await p.locator(".org-about").click();
+      assert.equal(await p.locator("dialog .branch-record p").count(), 3);
+      await p.keyboard.press("Escape");
       await shot("advisory");
       await go("church/chart/curia");
       assert.equal(
@@ -210,8 +219,7 @@ const home =
         .locator('#org-sheet button[data-branch="office0"]')
         .first()
         .click();
-      await p.locator("#org-record summary").first().click();
-      await shot("curiarecord");
+      await showSources("curiarecord");
       await click("church/world");
       await p.selectOption("#region", "South America");
       await p.fill("#directory", "sao joao da boa vista");

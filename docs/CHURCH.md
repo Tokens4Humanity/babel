@@ -8,7 +8,7 @@ The chart groups people by location and ministry to help readers find them. A re
 
 The [Curia selection](../data/curia.json) covers the Secretariat of State, 16 dicasteries, three bodies for justice, four economic bodies and two other offices. The named person holds the role printed beside the name. The [Eastern Churches](../data/east.json) have distinct traditions and arrangements for self-government. The conventional 23 entries include complicated cases, especially the Ruthenian jurisdictions and Croatia and Serbia. Latin rules cannot simply be projected onto them. The [historical timeline](../data/church-history.json) selects examples of institutional change. A later legal text cannot by itself establish practice in an earlier century.
 
-The chart search includes geographic index entries alongside named officeholders. A result in the geographic index links to its own record. Eastern Catholic Churches form a separate branch by liturgical tradition, without assigning people by country. Open the Curia and its offices or the advisory bodies for responsibilities and sources. The previous directory, Curia, advisory and Eastern Church links remain available.
+The chart search includes geographic index entries alongside named officeholders. A result in the geographic index links to its own record. Eastern Catholic Churches form a separate branch by liturgical tradition, without assigning people by country. Select a branch to see its people. Where a branch title has an information icon, select the title to read about responsibilities and sources. Close the dialog to return to the same place in the chart. The previous directory, Curia, advisory and Eastern Church links remain available.
 
 ## Eastern Catholic Churches
 

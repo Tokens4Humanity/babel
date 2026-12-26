@@ -21,6 +21,7 @@ fs.mkdirSync("raw/review", { recursive: true });
       ["/religions", "Qafzeh"],
       ["/religions/orthodox", "Constantinople"],
       ["/religions/restoration", "Joseph Smith"],
+      ["/church/chart/central", "Pope Leo XIV"],
       ["/church/chart/east-ukrainian", "Saint Josaphat"],
       ["/church/person/bbarmar", "Paróquia Imaculada Conceição"],
       ["/church/history/pope", "pope"],
@@ -73,6 +74,13 @@ fs.mkdirSync("raw/review", { recursive: true });
         path,
       );
       assert.equal(await page.locator('a[href^="/#"]').count(), 0);
+      if (path === "/church/chart/central") {
+        const note = page.locator("#organization .branch-record");
+        assert.equal(await note.isVisible(), false);
+        await page.locator("#organization > details > summary").click();
+        await note.locator("summary").click();
+        assert(await note.locator("a").first().isVisible());
+      }
       titles.add(title);
       descriptions.add(description);
     }

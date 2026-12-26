@@ -49,6 +49,9 @@ main:has(.org-page) {
   padding-block: 12px;
 }
 .org-search {
+  display: flex;
+  align-items: center;
+  min-width: 0;
   position: relative;
   flex: 1;
 }
@@ -115,15 +118,28 @@ main:has(.org-page) {
   font-size: 14px;
 }
 #org-trail {
+  flex: none;
+  height: 40px;
+  padding-right: 12px;
   font-size: 14px;
   color: var(--blue);
-  margin-bottom: 10px;
 }
-#org-trail:empty {
-  display: none;
+#org-trail:hover span {
+  text-decoration: underline;
 }
-#org-trail button {
-  margin: 0 6px;
+#org-filter:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+.org-about {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  max-width: 100%;
+}
+.org-about svg {
+  color: var(--blue);
+  flex: none;
 }
 #org-window {
   overflow: auto;
@@ -432,6 +448,17 @@ main:has(.org-page) {
 .move-record p {
   margin: 4px 0;
 }
+@media (max-width: 900px) {
+  #org-trail {
+    width: 40px;
+    font-size: 21px;
+    padding: 0;
+    text-align: left;
+  }
+  #org-trail span {
+    display: none;
+  }
+}
 @media (max-width: 740px) {
   .org-page .reading-tabs {
     gap: 3px 14px;
@@ -541,13 +568,12 @@ main:has(.org-page) {
   padding: 0;
   font-size: 13px;
 }
-.org-page:has(#org-window[hidden]) :is(.org-controls, .org-foot) {
-  display: none;
+.org-modal > h2 {
+  margin: 0 40px 12px 0;
+  font: 28px/1.15 var(--serif);
 }
-.org-full #org-record {
-  overflow: auto;
-  max-height: 50vh;
-  flex-shrink: 0;
+.org-modal .branch-record {
+  margin: 0;
 }
 
 .person-path,

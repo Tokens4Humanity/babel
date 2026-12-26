@@ -182,7 +182,12 @@ function organization(view, id) {
       .map((e) => `<h2>${esc(e.person)}</h2>` + Organization.movement(e))
       .join("");
   const g = model.groups.get(id) || model.root;
-  return `<h2>${esc(g.name)}</h2>${Organization.context(g)}
+  const note = Organization.context(g);
+  const details =
+    note && !g.eastern
+      ? `<details><summary>About ${esc(g.name)}</summary>${note}</details>`
+      : note;
+  return `<h2>${esc(g.name)}</h2>${details}
  <p>${g.parent ? groupLink(g.parent) : personLink(model.people.get("bprevost"))}</p>
  <div class="refs">${(g.units || g.children).map(groupLink).join("")}${g.people.map(personLink).join("")}</div>`;
 }

@@ -58,14 +58,52 @@ fs.mkdirSync("raw/review", { recursive: true });
         /24/,
       );
       await shot("onepope");
-      await go("chart/curia");
+      const chartFrame = () =>
+        p.locator("#org-window").evaluate((el) => {
+          const { x, y, width, height } = el.getBoundingClientRect();
+          return [x, y + scrollY, width, height];
+        });
+      const frame = await chartFrame();
+      const about = p.locator(".org-about");
+      const dialog = p.locator("dialog.org-modal[open]");
+      await p.locator('[data-branch="central"]').first().click();
+      assert.deepEqual(await chartFrame(), frame);
+      assert.equal(
+        await p.locator(".branch-record, dialog.org-modal").count(),
+        0,
+      );
+      await shot("holysee");
+      await about.click();
+      await dialog.locator("summary").click();
+      assert(await dialog.locator("a").first().isVisible());
+      assert.deepEqual(await chartFrame(), frame);
+      await p.keyboard.press("Escape");
+      await p.locator("dialog.org-modal").waitFor({ state: "detached" });
+      assert(await about.evaluate((el) => document.activeElement === el));
+      await p.locator("#org-sheet [data-branch=curia]").first().click();
+      assert.deepEqual(await chartFrame(), frame);
       await onePope();
       await shot("curiateam");
       await p.selectOption("#org-filter", "current");
       await p.locator('[data-branch="office1"]').first().click();
       await onePope();
-      assert.match(await p.locator("#org-record").innerText(), /Prevost/);
+      assert.deepEqual(await chartFrame(), frame);
+      await about.click();
+      assert.match(await dialog.innerText(), /Prevost/);
       await shot("papaloffice");
+      await dialog.locator(".org-close").click();
+      await p.locator("#org-trail").click();
+      assert.deepEqual(await chartFrame(), frame);
+      await p.locator("#enlarge").click();
+      const full = await chartFrame();
+      await p.locator("#org-sheet [data-branch=east]").first().click();
+      assert.deepEqual(await chartFrame(), full);
+      await about.click();
+      await p.keyboard.press("Escape");
+      await p.locator("dialog.org-modal").waitFor({ state: "detached" });
+      assert.deepEqual(await chartFrame(), full);
+      await p.locator("#enlarge").click();
+      assert.deepEqual(await chartFrame(), frame);
       await go("chart/droma");
       await onePope();
       await go("chart/dtoro");
