@@ -204,7 +204,7 @@ main:has(.lineages) {
   align-items: baseline;
   flex-wrap: wrap;
   gap: 6px 18px;
-  margin: 4px 0 23px;
+  margin: 4px 0 12px;
 }
 .line-tools a,
 .line-tools button {
@@ -220,18 +220,13 @@ main:has(.lineages) {
 .back-tree {
   display: none;
 }
-.line-return {
-  margin: 16px 0;
-}
 .line-steps {
+  --marker: 26px;
   list-style: none;
-  margin: 0;
+  margin: 0 0 14px;
   padding: 0;
 }
 .line-steps > li {
-  --marker: 28px;
-  margin: 0;
-  padding: 0 0 0 calc(var(--marker) + 13px);
   position: relative;
   scroll-margin-block: 22px;
 }
@@ -239,51 +234,54 @@ main:has(.lineages) {
   content: "";
   position: absolute;
   left: calc(var(--marker) / 2 - 1px);
-  top: var(--marker);
-  bottom: -1px;
+  top: calc(23px + var(--marker) / 2);
+  bottom: calc(var(--marker) / 2 - 23px);
   border-left: 2px solid var(--outline);
+  pointer-events: none;
 }
 .line-steps > li:has(+ .shared-setting):after {
   border-left-style: dashed;
 }
 .line-index {
   position: absolute;
+  top: calc(23px - var(--marker) / 2);
+  left: 0;
   display: grid;
   place-items: center;
-  top: 1px;
-  left: 0;
   width: var(--marker);
   height: var(--marker);
   z-index: 1;
   background: var(--paper);
   border: 1.5px solid var(--step-ink);
   color: var(--step-ink);
-  font: 600 14px/1 Inter;
+  font: 600 13px/1 Inter;
   border-radius: 50%;
 }
 .line-pivot .line-index,
-#line-today .line-index {
+.stage-evidence[open] .line-index,
+.line-steps .tracing .line-index {
   background: var(--step-ink);
   color: var(--paper);
 }
 .stage-evidence {
-  padding: 0 0 21px;
+  padding: 0;
   margin: 0;
   border: 0;
 }
-.stage-evidence[open] summary {
-  margin: 0;
-}
-#line-today .stage-evidence {
-  padding-bottom: 0;
-}
 .stage-evidence summary {
-  display: block;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) fit-content(43%);
+  align-items: center;
+  gap: 12px;
+  min-height: 46px;
   position: relative;
   cursor: pointer;
-  font-weight: 400;
   list-style: none;
-  padding: 0 18px 0 0;
+  padding: 7px 22px 7px calc(var(--marker) + 12px);
+  line-height: 1.28;
+}
+.stage-evidence[open] summary {
+  margin: 0;
 }
 .stage-evidence summary::-webkit-details-marker {
   display: none;
@@ -293,49 +291,40 @@ main:has(.lineages) {
   position: absolute;
   width: 7px;
   height: 7px;
-  top: 5px;
-  right: 3px;
+  top: calc(50% - 6px);
+  right: 4px;
   border: solid var(--secondary);
   border-width: 0 1.5px 1.5px 0;
   transform: rotate(45deg);
 }
 .stage-evidence[open] summary:after {
   transform: rotate(225deg);
-  top: 9px;
+  top: calc(50% - 2px);
 }
-.step-heading {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 2px 9px;
-  align-items: baseline;
-  line-height: 1.35;
-}
-.step-heading b {
-  font-weight: 620;
-  font-size: 16px;
+.stage-evidence summary b {
+  font-weight: 550;
+  font-size: 15px;
 }
 .step-date {
+  text-align: right;
+  font: 500 13px/1.35 Inter;
+  font-variant-numeric: tabular-nums;
+  text-wrap: balance;
   color: var(--step-ink);
-  font: 600 13px/1.5 Inter;
 }
-#line-today .step-date {
-  font-size: 17px;
-}
-.step-description {
-  display: block;
-  margin-top: 3px;
-  font-size: 14.5px;
-  line-height: 1.5;
-  color: var(--secondary);
-}
-.stage-evidence summary:hover .step-heading b,
-.stage-evidence[open] .step-heading b {
+.stage-evidence summary:hover b,
+.stage-evidence[open] summary b,
+.line-pivot summary b,
+.line-steps .tracing summary b {
   color: var(--step-ink);
+}
+.line-pivot summary b {
+  font-weight: 650;
 }
 .step-text {
   font-size: 14px;
   line-height: 1.55;
-  margin-top: 10px;
+  margin: 0 0 8px calc(var(--marker) + 12px);
   padding: 12px 15px;
   background: var(--soft);
   border-radius: 6px;
@@ -347,17 +336,43 @@ main:has(.lineages) {
   margin: 10px 0 0;
   font: 600 13px/1.5 Inter;
 }
-.step-text h4:first-child {
-  margin: 0;
-}
 .step-text .refs {
   margin-top: 5px;
 }
 .step-text .refs a {
   font-size: 13px;
 }
-.line-steps {
-  margin-bottom: 18px;
+.matched-source {
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid var(--outline);
+}
+.line-extras {
+  margin-top: 14px;
+  padding-block: 12px;
+}
+.line-extras > summary {
+  font-size: 14px;
+  color: var(--blue);
+}
+.line-extras .line-rel:first-of-type {
+  border: 0;
+  padding-top: 0;
+}
+.line-list a[data-step] b {
+  color: var(--line);
+}
+.wheel-name.tracing rect {
+  fill: var(--selected);
+}
+.wheel [data-dot].tracing {
+  stroke: var(--ink);
+  stroke-width: 3px;
+  r: 8px;
+}
+.branch-list a.tracing:after,
+.line-list a.tracing {
+  background: var(--selected);
 }
 .line-rel {
   border-top: 1px solid var(--hair);
@@ -711,15 +726,24 @@ main:has(.lineages) {
     margin: 15px 0 0;
     font: 550 14px/1.45 Inter;
   }
-  .line-steps > li {
-    --marker: 25px;
-    padding-left: 34px;
+  .line-steps {
+    --marker: 23px;
   }
-  .step-description {
+  .stage-evidence summary {
+    font-size: 14px;
+    gap: 8px;
+    padding-left: 32px;
+    padding-right: 17px;
+  }
+  .stage-evidence summary b {
     font-size: 14px;
   }
-  .line-index {
-    font-size: 13px;
+  .line-index,
+  .step-date {
+    font-size: 12px;
+  }
+  .step-text {
+    margin-left: 32px;
   }
   .line-tools {
     gap: 6px 14px;

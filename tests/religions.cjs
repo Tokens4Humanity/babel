@@ -37,42 +37,70 @@ require("node:fs").mkdirSync("raw/review", { recursive: true });
       await shot("roots");
       const length = await p.evaluate(() => db.lineages.length);
       const checkPath = async (id) => {
-        const path = await p.evaluate((id) => {
+        const { expected, sidebar, chart } = await p.evaluate((id) => {
           const records = new Map(db.lineages.map((r) => [r.id, r]));
-          const end = records.get(id);
-          let events = [];
-          for (
-            let r = end, year = Infinity;
-            r;
-            year = r.year, r = records.get(r.parent)
-          ) {
-            events.unshift(
-              r,
-              ...(r.milestones || []).filter((m) => m.year < year),
-            );
+          const expected = [];
+          for (let r = records.get(id); r; r = records.get(r.parent)) {
+            expected.unshift([r.id, tr(r.name), tr(r.date)]);
           }
-          return [...events.map((s) => tr(s.stage)), tr(end.today)];
+          const sidebar = [
+            ...document.querySelectorAll(".line-steps > li"),
+          ].map((el) => [
+            el.dataset.origin,
+            el.querySelector("summary b").textContent,
+            el.querySelector(".step-date").textContent,
+          ]);
+          const chart = [
+            ...document.querySelectorAll("#line-drawing a[data-step]"),
+          ]
+            .sort((a, b) => a.dataset.step - b.dataset.step)
+            .map((el) => [el.dataset.line, Number(el.dataset.step)]);
+          return { expected, sidebar, chart };
         }, id);
+        assert.deepEqual(sidebar, expected, id);
         assert.deepEqual(
-          await p.locator(".step-description").allTextContents(),
-          path,
+          chart,
+          expected.map(([key], i) => [key, i + 1]),
+          id,
         );
         assert.deepEqual(
           await p.locator(".line-index").allTextContents(),
-          path.map((_, i) => String(i + 1)),
+          expected.map((_, i) => String(i + 1)),
         );
         assert.equal(
-          await p.locator(".line-steps li:has(.refs a)").count(),
-          path.length,
+          await p.locator(".line-steps > li:has(.refs a)").count(),
+          expected.length,
         );
-        assert.equal(await p.locator(".line-compare, .line-path").count(), 0);
+        assert.equal(
+          await p.locator(".line-compare, .line-path, #line-today").count(),
+          0,
+        );
       };
       await checkPath("catholic");
-      await p.locator(".line-tools a[href='#line-today']").click();
-      await p.locator("#line-today summary").click();
-      await shot("today");
-      assert(await p.locator("#line-today .refs a").first().isVisible());
-      await p.locator(".line-return a[href='#lineage-record']").click();
+      await p.locator(".wheel-name[data-line=latter-day-saints] text").click();
+      await checkPath("latter-day-saints");
+      assert.equal(await p.locator(".line-steps > li").count(), 12);
+      assert.equal(await p.locator(".wheel [data-dot]").count(), length);
+      assert.equal(
+        await p.locator(".line-pivot .step-date").innerText(),
+        "1844–1847",
+      );
+      await shot("ldspath");
+      await p.locator("[data-origin=latin-catholic] summary").hover();
+      assert.equal(
+        await p.locator(".wheel [data-dot=latin-catholic].tracing").count(),
+        1,
+      );
+      await p.locator(".line-pivot summary").click();
+      assert(await p.locator(".line-pivot .refs a").first().isVisible());
+      await shot("ldssources");
+      await p.locator(".line-family-link").click();
+      await checkPath("latter-day-saints");
+      await shot("ldsfamily");
+      await p.locator("[data-view=dates]").click();
+      await checkPath("latter-day-saints");
+      await p.locator("[data-view=tree]").click();
+      await p.selectOption("#line-family", "all");
       assert.equal(await p.locator(".wheel-name").count(), length);
       await p.locator("#enlarge-tree").click();
       assert.equal(await p.locator(".magnified").count(), 1);
@@ -93,8 +121,9 @@ require("node:fs").mkdirSync("raw/review", { recursive: true });
       await p
         .locator('#line-matches a[data-position][href="/religions/catholic"]')
         .click();
+      await checkPath("catholic");
       assert.match(
-        await p.locator(".line-steps summary:focus").innerText(),
+        await p.locator(".line-pivot .matched-source").innerText(),
         /325/,
       );
       await p.fill("#line-search", "Qafzeh");
@@ -108,6 +137,7 @@ require("node:fs").mkdirSync("raw/review", { recursive: true });
       await p.locator(".line-pivot summary").click();
       assert(await p.locator(".line-pivot .refs a").first().isVisible());
       await shot("orthodoxsources");
+      await p.locator(".line-extras > summary").click();
       await p
         .locator(".line-rel a[href='/religions/ukrainian-catholic']")
         .first()
@@ -167,6 +197,39 @@ require("node:fs").mkdirSync("raw/review", { recursive: true });
           await p.locator("#line-drawing [data-line][aria-current]").count(),
           k,
         );
+      }
+      if (width === 1440 || width === 390) {
+        const failures = await p.evaluate(() => {
+          const records = new Map(db.lineages.map((r) => [r.id, r]));
+          const failures = [];
+          for (const id of records.keys()) {
+            const expected = [];
+            for (let r = records.get(id); r; r = records.get(r.parent))
+              expected.unshift(r.id);
+            Site.visit("/religions/" + id + "?family=all");
+            const sidebar = [...document.querySelectorAll(".line-steps > li")];
+            const active = [
+              ...document.querySelectorAll(".wheel-name.related"),
+            ];
+            if (
+              sidebar.length !== expected.length ||
+              active.length !== expected.length ||
+              expected.some(
+                (key, i) =>
+                  sidebar[i].dataset.origin !== key ||
+                  sidebar[i].querySelector(".step-date").textContent !==
+                    tr(records.get(key).date) ||
+                  active[i].dataset.line !== key ||
+                  Number(active[i].dataset.step) !== i + 1 ||
+                  document.querySelectorAll(`.wheel [data-dot="${key}"]`)
+                    .length !== 1,
+              )
+            )
+              failures.push(id);
+          }
+          return failures;
+        });
+        assert.deepEqual(failures, []);
       }
       assert.deepEqual(errors, []);
       console.log(

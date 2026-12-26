@@ -1355,7 +1355,7 @@ This work is absent from the Westminster Confession’s list. The next paragraph
 
   - 1863 · Battle Creek · [Adventist General Conference · Organizing in Battle Creek, 1863](https://executivecommittee.adventist.org/newsletter/wp-content/uploads/2023/05/ECN-April-June-2023.pdf?searchsite=adventist.news&searchterm=Planned+Giving+and+Trust+Services#page=29) · [A. Mustard · Seventh-day Adventist Polity, p. 1](https://bri.adventist.org/wp-content/uploads/2020/05/AMustard-SDA-polity.pdf#page=1)
 
-**[Latter-day Saints (LDS)](https://babel.tokens4humanity.com/religions/latter-day-saints)** · 1844–1847 · [The Church of Jesus Christ of Latter-day Saints · First Presidency](https://www.churchofjesuschrist.org/study/history/topics/first-presidency?lang=eng) · [Community of Christ · History](https://cofchrist.org/history/) · [Congregation for the Doctrine of the Faith · Response on baptism, 5 June 2001](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20010605_battesimo_mormoni_en.html) · [The Church of Jesus Christ of Latter-day Saints · First Presidency](https://www.churchofjesuschrist.org/learn/first-presidency?lang=eng)
+**[Latter-day Saints (LDS)](https://babel.tokens4humanity.com/religions/latter-day-saints)** · 1844–1847 · [The Church of Jesus Christ of Latter-day Saints · History of the First Presidency](https://www.churchofjesuschrist.org/study/history/topics/first-presidency?lang=eng) · [Community of Christ · History](https://cofchrist.org/history/) · [Congregation for the Doctrine of the Faith · Response on baptism, 5 June 2001](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20010605_battesimo_mormoni_en.html) · [The Church of Jesus Christ of Latter-day Saints · Role of the First Presidency](https://www.churchofjesuschrist.org/learn/first-presidency?lang=eng)
 
   - 1978 · Priesthood eligibility · [The Church of Jesus Christ of Latter-day Saints · Official Declaration 2](https://www.churchofjesuschrist.org/study/scriptures/dc-testament/od/2?lang=eng)
 
@@ -3861,6 +3861,7 @@ Read [the method](docs/METHOD.md) and [rebuild instructions](README.md#reproduce
 
 [docs/RELIGIONS.md](docs/RELIGIONS.md)
 
+- [Latter-day Saints path](https://babel.tokens4humanity.com/religions/latter-day-saints?family=all)
 - [Eastern Catholic directory](https://babel.tokens4humanity.com/church/chart/east)
 
 [film/README.md](film/README.md)

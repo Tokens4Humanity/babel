@@ -80,65 +80,57 @@ const Religions = (() => {
         if (l.id === r.id && !pairs.has(x.id)) pairs.set(x.id, l.type);
     return [...pairs].map(([id, type]) => [nodes.get(id), type]);
   }
-  // Earlier context belongs only up to the point where this path branches.
-  // Never append the parent's later history or a different child's present.
-  function stages(record) {
-    const trail = model().path(record);
-    const result = [];
-    for (const [i, node] of trail.entries()) {
-      result.push(node);
-      const boundary = trail[i + 1]?.year ?? Infinity;
-      for (const event of node.milestones || [])
-        if (event.year < boundary) result.push({ ...event, owner: node });
-    }
-    result.push({
-      present: true,
-      stage: record.today,
-      sources: record.sources,
-    });
-    return result;
+  // Only named nodes on the highlighted path have a number. The dates on
+  // the chart and in the sidebar come from the same historical records.
+  function pathIndex(record) {
+    return new Map(
+      model()
+        .path(record)
+        .map((node, i) => [node.id, i + 1]),
+    );
   }
-
-  function chronology(record) {
-    const items = stages(record);
-    const today = T("Today", "Hoje");
-    return `<ol class="line-steps" aria-label="${T("Historical stages", "Etapas históricas")}">${items
+  function stageAttr(positions, id) {
+    return positions.has(id) ? `data-step="${positions.get(id)}"` : "";
+  }
+  const sourcesFor = (r) =>
+    refs(
+      r.sources.map(({ url, title }) => ({ url: esc(url), title: esc(title) })),
+    );
+  function chronology(record, match) {
+    const path = model().path(record);
+    return `<ol class="line-steps" aria-label="${T("Historical stages", "Etapas históricas")}">${path
       .map((s, i) => {
         const current = s === record;
-        const date = s.present ? today : label(s.date);
         const kind = s.setting
           ? T("Shared setting", "Contexto comum")
-          : ["split", "union"].includes(s.kind)
-            ? types()[s.kind]
+          : types()[s.kind];
+        const action = current
+          ? `<p>${label(s.today)}</p>`
+          : link(
+              s.id,
+              T("Follow this history", "Explorar esta história") + " →",
+            );
+        // A search for a smaller event reveals the matching evidence inside
+        // its owning record. It never adds an extra stop to the path.
+        const result =
+          current && match
+            ? `<div class="matched-source"><b>${label(match.date)} · ${label(match.name)}</b><p>${label(match.stage)}</p>${sourcesFor(match)}</div>`
             : "";
-        const action =
-          s.id && !current
-            ? link(
-                s.id,
-                T("Follow this history", "Explorar esta história") + " →",
-              )
-            : "";
-        const note = s.id ? `<p>${label(s.before)} ${label(s.after)}</p>` : "";
-        const sources = refs(
-          s.sources.map(({ url, title }) => ({
-            url: esc(url),
-            title: esc(title),
-          })),
-        );
-        return `<li ${s.id ? `data-origin="${s.id}"` : ""} ${s.present ? 'id="line-today" tabindex="-1"' : ""} class="${s.setting ? "shared-setting" : ""}${current ? " line-pivot" : ""}" style="--step-ink:${color(s.owner || (s.id ? s : record))}">
-        <span class="line-index" aria-hidden="true">${i + 1}</span>
-        <details class="stage-evidence">
+        return `<li data-origin="${s.id}" class="${s.setting ? "shared-setting" : ""}${current ? " line-pivot" : ""}" style="--step-ink:${color(s)}">
+        <details class="stage-evidence"${result ? " open" : ""}>
           <summary>
-            <span class="step-heading"><span class="step-date">${date}${kind ? " · " + kind : ""}</span>${s.name ? `<b>${label(s.name)}</b>` : ""}</span>
-            <span class="step-description">${label(s.stage)}</span>
+            <span class="line-index" aria-hidden="true">${i + 1}</span>
+            <b>${label(s.name)}</b>
+            <span class="step-date">${label(s.date)}</span>
           </summary>
-          <div class="step-text">${note}${action}<h4>${T("Sources", "Fontes")}</h4>${sources}</div>
+          <div class="step-text">${result}<p><b>${kind}</b> · ${label(s.stage)}</p>
+           ${action}<h4>${T("Sources", "Fontes")}</h4>${sourcesFor(s)}</div>
         </details>
       </li>`;
       })
       .join("")}</ol>`;
   }
-  function detail(r) {
+  function detail(r, match) {
     const { children } = model(),
       relations = connections(r);
     const rome = {
@@ -165,17 +157,19 @@ const Religions = (() => {
     return `<article id="lineage-record" tabindex="-1" aria-live="polite">
    <h2>${label(r.name)}</h2>
    <div class="line-tools">
-    <a href="#line-today">${T("Jump to today", "Ir para hoje")} ↓</a>
     ${groupNames()[model().groups.get(r.id)] ? `<button class="line-family-link" data-scope="${model().groups.get(r.id)}">${groupNames()[model().groups.get(r.id)]} →</button>` : ""}
-    ${branches.length ? `<a href="#line-branches">${T("Branches", "Ramos")} ↓</a>` : ""}
     <a class="back-tree" href="#line-tree">${T("Back to tree", "Voltar à árvore")} ↑</a>
    </div>
-   ${chronology(r)}
+   ${chronology(r, match)}
    ${rome ? `<p class="rome-status">${rome}${Object.hasOwn(live, r.id) ? ` · <a href="/church${live[r.id] ? "/" + live[r.id] : ""}">${T("Org Chart", "Organograma")} →</a>` : ""}</p>` : ""}
-   <div class="line-tools line-return"><a href="#lineage-record">${T("First stage", "Primeira etapa")} ↑</a><a href="#line-tree">${T("Back to tree", "Voltar à árvore")} ↑</a></div>
+   ${
+     branches.length || relations.length || examples
+       ? `<details class="line-extras"><summary>${T("Related traditions", "Tradições relacionadas")}</summary>
    ${branches.length ? `<div class="line-rel" id="line-branches"><h3>${T("Follow a branch", "Seguir um ramo")}</h3>${branches.map((x) => link(x.id, `${label(x.name)} <span>${label(x.date)} →</span>`)).join("")}</div>` : ""}
    ${relations.length ? `<div class="line-rel"><h3>${T("Other connections", "Outras ligações")}</h3>${relations.map(([x, type]) => link(x.id, `${label(x.name)} <span>${types()[type]} ↗</span>`)).join("")}</div>` : ""}
-   ${examples}</article>`;
+   ${examples}</details>`
+       : ""
+   }</article>`;
   }
   const point = (angle, r) =>
     [Math.cos(angle) * r, Math.sin(angle) * r].map((n) => Number(n.toFixed(2)));
@@ -217,10 +211,9 @@ const Religions = (() => {
   // Each record has a labelled tip. Independent starting points never share
   // a central stem. Radius represents depth, not elapsed time or population.
   function radial(rows, selected) {
-    const { path } = model(),
-      ids = new Set(rows.map((r) => r.id)),
+    const ids = new Set(rows.map((r) => r.id)),
       nodes = new Map();
-    const ancestors = new Set(path(selected).map((x) => x.id));
+    const ancestors = pathIndex(selected);
     const roots = [],
       leaves = [];
     for (const r of rows) nodes.set(r.id, { r, children: [] });
@@ -270,7 +263,9 @@ const Religions = (() => {
         edges += `<path d="${curve(parent, n, step)}" stroke="${ink}" ${r.setting ? 'stroke-dasharray="4 5"' : ""} stroke-width="${active ? 4 : Math.min(7, 1.8 + Math.sqrt(n.size) * 0.65)}" opacity="${active ? 1 : 0.66}"/>`;
       edges += `<path d="${curve(n, tip, step)}" stroke="${ink}" stroke-width="${active ? 3 : 1.55}" opacity="${active ? 1 : 0.58}"/>`;
       const [x, y] = point(n.angle, n.radius);
-      points += `<circle cx="${x}" cy="${y}" r="${parent && !n.children.length ? 0 : active ? 6 : 4.5}" stroke="${ink}" stroke-width="2.4" fill="${active ? ink : "var(--paper)"}"/>`;
+      const atTip = parent && !n.children.length;
+      if (!atTip)
+        points += `<circle data-dot="${r.id}" cx="${x}" cy="${y}" r="${active ? 6 : 4.5}" stroke="${ink}" stroke-width="2.4" fill="${active ? ink : "var(--paper)"}"/>`;
       const name = tr(r.name);
       const size = Math.min(
         font,
@@ -289,10 +284,10 @@ const Religions = (() => {
             ),
           ),
       );
-      labels += `<a href="/religions/${r.id}" data-line="${r.id}" transform="rotate(${deg}) translate(${end} 0)" class="wheel-name${sel ? " selected" : ""}${active ? " related" : ""}" style="color:${ink}" aria-label="${esc(name + " · " + tr(r.date))}" ${sel ? 'aria-current="page"' : ""}>
+      labels += `<a href="/religions/${r.id}" data-line="${r.id}" ${stageAttr(ancestors, r.id)} transform="rotate(${deg}) translate(${end} 0)" class="wheel-name${sel ? " selected" : ""}${active ? " related" : ""}" style="color:${ink}" aria-label="${esc(name + " · " + tr(r.date))}" ${sel ? 'aria-current="page"' : ""}>
      <title>${label(r.name)} · ${label(r.date)}</title>
      <rect x="-6" y="${many ? -8.2 : -14}" width="${498 - end}" height="${many ? 16.4 : 28}" rx="5"/>
-     <circle cx="0" cy="0" r="${sel ? 6 : 3.6}"/>
+     <circle ${atTip ? `data-dot="${r.id}"` : ""} cx="0" cy="0" r="${sel && atTip ? 6 : 3.6}"/>
      <text transform="translate(9 0) rotate(${flip ? 180 : 0})" text-anchor="${flip ? "end" : "start"}" dy=".34em" font-size="${size}">${label(r.name)}</text></a>`;
     }
     for (const [x] of connections(selected))
@@ -304,9 +299,9 @@ const Religions = (() => {
     return `<svg class="wheel" role="group" aria-label="${T("Branches of religious traditions", "Ramos das tradições religiosas")}" viewBox="-500 -500 1000 1000"><g fill="none" stroke-linecap="round">${edges}</g>${points}${labels}</svg>`;
   }
   function tree(rows, selected) {
-    const { children, path } = model(),
+    const { children } = model(),
       included = new Set(rows.map((r) => r.id));
-    const chain = new Map(stages(selected).map((s, i) => [s.id, i + 1]));
+    const chain = pathIndex(selected);
     const items = [];
     function visit(r, depth, parentIndex) {
       const i = items.length;
@@ -328,17 +323,13 @@ const Religions = (() => {
       .map(({ r, depth }, i) => {
         const x = (10 + 25 * depth) / (max * 25 + 20);
         const kind = ["split", "union"].includes(r.kind) ? types()[r.kind] : "";
-        return `<a href="/religions/${r.id}" data-line="${r.id}" ${chain.has(r.id) ? `data-step="${chain.get(r.id)}"` : ""} style="--line:${color(r)};--indent:${x}" ${r === selected ? 'aria-current="page"' : ""}><b>${label(r.name)}</b><span>${label(r.date)}${kind ? ` <small>${kind}</small>` : ""}</span></a>`;
+        return `<a href="/religions/${r.id}" data-line="${r.id}" ${stageAttr(chain, r.id)} style="--line:${color(r)};--indent:${x}" ${r === selected ? 'aria-current="page"' : ""}><b>${label(r.name)}</b><span>${label(r.date)}${kind ? ` <small>${kind}</small>` : ""}</span></a>`;
       })
       .join("")}</div>`;
   }
   function dates(rows, selected) {
     const pos = new Map(rows.map((r, i) => [r.id, i]));
-    const path = new Set(
-      model()
-        .path(selected)
-        .map((x) => x.id),
-    );
+    const path = pathIndex(selected);
     const links = rows
       .filter((r) => pos.has(r.parent))
       .map((r) => [pos.get(r.parent), pos.get(r.id), r]);
@@ -351,7 +342,7 @@ const Religions = (() => {
         return `<path d="M119 ${y} C${119 - dx} ${y}, ${119 - dx} ${b}, 119 ${b}" stroke="${color(r)}" ${r.setting ? 'stroke-dasharray="4 5"' : ""} opacity="${path.has(r.id) ? 1 : 0.5}" stroke-width="${path.has(r.id) ? 3 : 2}" vector-effect="non-scaling-stroke"/>`;
       })
       .join("");
-    return `<div class="line-list"><svg viewBox="0 0 120 ${rows.length * 60}" preserveAspectRatio="none" aria-hidden="true" fill="none">${curves}</svg>${rows.map((r) => `<a href="/religions/${r.id}" data-line="${r.id}" style="--line:${color(r)}" ${r === selected ? 'aria-current="page"' : ""}><span>${label(r.date)}</span><b>${label(r.name)}</b></a>`).join("")}</div>`;
+    return `<div class="line-list"><svg viewBox="0 0 120 ${rows.length * 60}" preserveAspectRatio="none" aria-hidden="true" fill="none">${curves}</svg>${rows.map((r) => `<a href="/religions/${r.id}" data-line="${r.id}" ${stageAttr(path, r.id)} style="--line:${color(r)}" ${r === selected ? 'aria-current="page"' : ""}><span>${label(r.date)}</span><b>${label(r.name)}</b></a>`).join("")}</div>`;
   }
   function controls() {
     const prompt = T("Search traditions or dates", "Buscar tradições ou datas");
@@ -366,13 +357,19 @@ const Religions = (() => {
    </div>`;
   }
   function jumpLabel(r) {
-    return tr(r.name) + " · " + stages(r).length + T(" stages ↓", " etapas ↓");
+    const n = model().path(r).length;
+    return (
+      tr(r.name) +
+      " · " +
+      n +
+      (n === 1 ? T(" stage ↓", " etapa ↓") : T(" stages ↓", " etapas ↓"))
+    );
   }
   function html() {
     const { nodes, rows } = model(),
       selected = nodes.get(Site.parts()[1]) || nodes.get("catholic");
     return `<section class="lineages"><h1>${T("A family tree of religions", "Árvore das religiões")}</h1>
-   <p class="line-intro">${T("Choose a tradition to trace its earliest evidence through to today. No single origin is known for all religions.", "Escolha uma tradição e siga seus primeiros registros até hoje. Não se conhece uma origem única para todas as religiões.")}</p>
+   <p class="line-intro">${T("Choose a tradition to trace its path. Dates mark evidence or changes, sometimes over centuries.", "Escolha uma tradição para seguir seu percurso. As datas indicam registros ou mudanças que podem levar séculos.")}</p>
    <div class="line-layout"><div class="line-plot" id="line-tree">${controls()}
     <a class="line-jump" href="#lineage-record">${esc(jumpLabel(selected))}</a>
     <div id="line-drawing">${dates(rows, selected)}</div>
@@ -472,7 +469,7 @@ const Religions = (() => {
         plot.innerHTML =
           view === "tree"
             ? tree(branchRows(), selected)
-            : dates(list(), selected);
+            : dates(branchRows(), selected);
         const a = plot.querySelector("[aria-current]");
         plot.scrollLeft = x;
         plot.scrollTop = keep
@@ -548,9 +545,7 @@ const Religions = (() => {
                 r.id,
                 `${label(r.name)} <small>${label(r.date)}</small>`,
               );
-            const index = stages(r).findIndex(
-              (m) => m.owner === r && m.year === match.year,
-            );
+            const index = r.milestones.indexOf(match);
             return `<a href="/religions/${r.id}" data-position="${index}">${label(r.name)} <small>${label(match.date)} · ${label(match.name)}</small></a>`;
           })
           .join("") || `<p>${T("No results", "Sem resultados")}</p>`;
@@ -568,7 +563,7 @@ const Religions = (() => {
     root.querySelector(".line-find").onfocusout = (e) => {
       if (!e.currentTarget.contains(e.relatedTarget)) matches.hidden = true;
     };
-    function pick(r, keep) {
+    function pick(r, keep, match) {
       const previous = family,
         panel = plot.querySelector(".wheel-scroll");
       const coords = panel && [panel.scrollLeft, panel.scrollTop];
@@ -578,7 +573,7 @@ const Religions = (() => {
       field.value = "";
       matches.hidden = true;
       address(true);
-      $("#line-detail").innerHTML = detail(r);
+      $("#line-detail").innerHTML = detail(r, match);
       draw(keep && previous === family);
       if (keep && coords && previous === family)
         plot.querySelector(".wheel-scroll")?.scrollTo(...coords);
@@ -588,6 +583,24 @@ const Religions = (() => {
         rec.scrollIntoView({ block: "start" });
       rec.focus({ preventScroll: true });
     }
+    // Tie a row to the same named dot in every chart view.
+    function trace(target) {
+      root
+        .querySelectorAll(".tracing")
+        .forEach((el) => el.classList.remove("tracing"));
+      const item = target?.closest?.("[data-origin],[data-line][data-step]");
+      if (!item || !root.contains(item)) return;
+      const id = item.dataset.origin || item.dataset.line;
+      root
+        .querySelectorAll(
+          `[data-line="${id}"],[data-dot="${id}"],[data-origin="${id}"]`,
+        )
+        .forEach((el) => el.classList.add("tracing"));
+    }
+    for (const type of ["pointerover", "focusin"])
+      root.addEventListener(type, (e) => trace(e.target));
+    for (const type of ["pointerleave", "focusout"])
+      root.addEventListener(type, () => trace(null));
     root.addEventListener("click", (e) => {
       const area = e.target.closest("[data-scope]");
       if (area) {
@@ -611,9 +624,10 @@ const Religions = (() => {
       const r = nodes.get(a.getAttribute("href").split("/")[2]);
       if (!r) return;
       e.preventDefault();
-      pick(r, plot.contains(a));
-      if (a.dataset.position) {
-        const step = $(".line-steps").children[Number(a.dataset.position)];
+      const match = r.milestones?.[a.dataset.position];
+      pick(r, plot.contains(a), match);
+      if (match) {
+        const step = $(".line-pivot");
         step.scrollIntoView({ block: "center" });
         step.querySelector("summary").focus({ preventScroll: true });
       }

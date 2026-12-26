@@ -64,7 +64,7 @@ const sections = {
   ],
   "/religions": [
     "A family tree of world religions",
-    "Follow a tradition from its earliest evidence to the present. Trace dated stages, splits and unions and open the sources for each change.",
+    "Trace the branches of world religions. Each dot on a selected path links a tradition or event with a date, historical context and sources.",
   ],
   "/church": [
     "The Catholic Church · Org Chart",
