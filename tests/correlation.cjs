@@ -73,7 +73,18 @@ const local = pathToFileURL(process.cwd() + "/public/index.html").href;
           !!document.querySelector("main")?.onclick &&
           !!document.querySelector(".answers"),
       );
+      const cards = page.locator("[data-guess]");
+      const countries = () =>
+        cards.evaluateAll((buttons) => buttons.map((b) => b.dataset.guess));
+      const sizes = () =>
+        cards.evaluateAll((buttons) =>
+          buttons.map((b) => [b.offsetWidth, b.offsetHeight]),
+        );
       for (let n = 0; n < 3; n++) {
+        assert.equal(await cards.count(), 2);
+        assert.equal(new Set(await countries()).size, 2);
+        const before = await sizes();
+        assert(Math.abs(before[0][0] - before[1][0]) <= 1);
         const expected = await page.evaluate(() => {
           const label = document.querySelector(".quiz h2").textContent;
           const labels = Correlation.concepts((en, pt) =>
@@ -107,15 +118,36 @@ const local = pathToFileURL(process.cwd() + "/public/index.html").href;
           .first()
           .click();
         assert.equal(
-          await page.getAttribute(".answers .right", "data-guess"),
+          await page.getAttribute('[data-result="correct"]', "data-guess"),
           expected[0],
         );
         assert.equal(
-          await page.locator(".answers .wrong").count(),
+          await page.locator('[data-result="incorrect"]').count(),
           n === 1 ? 1 : 0,
         );
+        assert.deepEqual(await sizes(), before);
+        assert.equal(await page.locator("[data-guess]:disabled").count(), 2);
         await page.click("[data-next]");
       }
+      await page.click('[data-mode="fixed"]');
+      await pick("quiz-a", "USA");
+      await pick("quiz-b", "BRA");
+      const topics = new Set();
+      for (let n = 0; n < 4; n++) {
+        assert.deepEqual(await countries(), ["united-states", "brazil"]);
+        topics.add(await page.innerText(".quiz h2"));
+        await cards.nth(n % 2).click();
+        await page.click("[data-next]");
+      }
+      assert.equal(topics.size, 4);
+      if (url !== local) {
+        await page.reload();
+        await page.waitForSelector("#quiz-a");
+        assert.deepEqual(await countries(), ["united-states", "brazil"]);
+      }
+      await page.click('[data-mode="random"]');
+      assert.equal(await page.locator("#quiz-a").count(), 0);
+      assert.equal(await cards.count(), 2);
       await page.locator("nav a").first().click();
       await page.fill("#country-search", "Brazil");
       await page.locator(".country-list li:visible a").first().click();

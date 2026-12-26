@@ -20,7 +20,7 @@ const sections = {
   ],
   "/constitution/quiz": [
     "Which constitution is it?",
-    "Identify a country from a constitutional provision, choose from three flags and check the article evidence behind each answer.",
+    "Match each constitutional provision to a country and check the article reference. Play with random pairs or choose two countries.",
   ],
   "/constitution/correlation": [
     "Correlation between constitutional features",
