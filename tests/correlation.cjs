@@ -46,6 +46,8 @@ const local = pathToFileURL(process.cwd() + "/public/index.html").href;
         await page.press("#" + id, "Enter");
       };
       const selection = (id) => page.getAttribute("#" + id, "data-picked");
+      assert.equal(await selection("side-a"), "brazil");
+      assert.equal(await selection("side-b"), "united-states");
       await pick("side-b", "FRA");
       assert.equal(await selection("side-b"), "france");
       await page.click(".match-hero .action");
@@ -53,6 +55,20 @@ const local = pathToFileURL(process.cwd() + "/public/index.html").href;
         () => !!document.querySelector(".match-view #side-b")?.oninput,
       );
       assert.equal(await selection("side-b"), "france");
+      assert.equal(await page.innerText(".agreement strong"), "24%");
+      const scope = async (i) => {
+        await page.click("#scope");
+        await page.locator("#scope-options [role=option]").nth(i).click();
+      };
+      await scope(1);
+      assert.equal(await page.innerText(".agreement strong"), "53%");
+      assert.match(await page.innerText(".shared-count"), /37\/40.*18\/40/);
+      await page.click('[data-step="1"]');
+      assert.match(await page.innerText(".shared-count"), /5\/5.*4\/5/);
+      await page.click("[data-flip]");
+      assert.match(await page.innerText(".battle"), /1946 ¶11/);
+      await page.click('[data-step="0"]');
+      await scope(0);
       await pick("side-b", "USA");
       assert.equal(await page.innerText(".agreement strong"), "34%");
       assert.equal(await page.locator(".battle .match-row").count(), 7);
@@ -65,6 +81,14 @@ const local = pathToFileURL(process.cwd() + "/public/index.html").href;
       await page.waitForFunction(
         () => !!document.querySelector("#scenario-country")?.oninput,
       );
+      assert.equal(await page.locator(".future-line").count(), 2);
+      assert.match(await page.innerText(".future-line.rights"), /6 \/ 6/);
+      await page.click('[data-window="20"]');
+      assert.doesNotMatch(
+        await page.innerText(".future-line.rights"),
+        /6 \/ 6/,
+      );
+      await page.click('[data-window="50"]');
       await pick("scenario-country", "USA");
       assert.equal(await selection("scenario-country"), "united-states");
       await page.locator("nav a").nth(4).click();
@@ -170,6 +194,21 @@ const local = pathToFileURL(process.cwd() + "/public/index.html").href;
       const country = () => selection("focus-country");
       assert.equal(await page.locator(".balance tbody tr").count(), 168);
       assert.match(await page.innerText(".to-rank"), /#141/);
+      assert.equal(
+        await page.getAttribute(".dot.current", "data-lead"),
+        "brazil",
+      );
+      assert.equal(await page.locator(".dot.current img").count(), 1);
+      assert.match(await page.innerText('.same a[href*="b=nicaragua"]'), /86%/);
+      assert.match(await page.innerText('.same a[href*="b=zimbabwe"]'), /78%/);
+      await scope(1);
+      await pick("focus-country", "France");
+      assert.equal(await page.innerText(".feature:first-child b"), "67");
+      await scope(2);
+      await pick("focus-country", "Cameroon");
+      assert.equal(await page.innerText(".feature:first-child b"), "—");
+      await scope(0);
+      await pick("focus-country", "Brazil");
       await page.click('[data-band="4"]');
       const subset = await page.locator(".balance tbody tr").count();
       assert(subset > 0 && subset < 168);
@@ -273,6 +312,7 @@ const local = pathToFileURL(process.cwd() + "/public/index.html").href;
       await page.locator("nav a").last().click();
       await page.waitForSelector(".methodology");
       assert.equal(await page.locator(".methodology details").count(), 7);
+      assert.equal(await page.locator("#sources tbody tr").count(), 199);
       assert.deepEqual(errors, []);
       await page.close();
       console.log(

@@ -26,6 +26,7 @@ const constitutionTemplate = sharedTemplate.replace(
 // Offline navigation uses one HTML entry. Online pages only need their own data.
 const scoreScripts = [
   "characteristics",
+  "scope",
   "correlation",
   "indicators",
   "comparison",
@@ -37,7 +38,7 @@ function lawTemplate(path) {
   if (!part || Object.hasOwn(env.window.Constitutions, part))
     files.push(...trackerScripts);
   if (!part || part === "quiz") files.push("quiz");
-  if (!part || part === "scenarios") files.push("scenarios");
+  if (!part || part === "scenarios") files.push("trajectories", "scenarios");
   return constitutionTemplate.replace(
     '<script defer src="/portal.js"></script>',
     [...files, "portal"]
@@ -75,6 +76,7 @@ for (const file of [
   "chronology.js",
   "constitution.js",
   ...[...scoreScripts, ...trackerScripts].map((key) => key + ".js"),
+  "trajectories.js",
   "scenarios.js",
   "quiz.js",
   "personnel.js",

@@ -93,7 +93,14 @@ const Correlation = (() => {
   function calculate(rec, axis) {
     const items = axes[axis].map((field) => {
       const n = rec.answers[fields.indexOf(field)];
-      return { field, n, val: value(field, n), ref: rec.refs[field] };
+      const edit = rec.edits?.[field];
+      return {
+        field,
+        n,
+        val: edit ? edit.val : value(field, n),
+        ref: rec.refs[field],
+        edit,
+      };
     });
     const known = items.filter((x) => x.val !== null);
     const yes = known.filter((x) => x.val === 1).length;
@@ -211,18 +218,17 @@ const Correlation = (() => {
     const rows = Object.entries(window.Constitutions)
       .filter(([, c]) => !c.historical)
       .map(([key, c]) => {
-        const rec = years[year][key];
+        const rec = Scope.record(key, year, state.scope);
+        const statsByAxis = ids.map((id) => (rec ? calculate(rec, id) : null));
         const scores = Object.fromEntries(
-          ids.map((id) => [id, rec ? calculate(rec, id).score : null]),
+          ids.map((id, i) => [id, statsByAxis[i]?.score ?? null]),
         );
         const stats = window.Indicators[key][year];
-        const answers = rec
-          ? fields
-              .map((f, i) => value(f, rec.answers[i]))
-              .filter((v) => v != null)
-          : [];
-        const known = answers.length,
-          yes = answers.reduce((v, n) => v + n, 0);
+        const known = statsByAxis.reduce(
+          (total, x) => total + (x?.total || 0),
+          0,
+        );
+        const yes = statsByAxis.reduce((total, x) => total + (x?.yes || 0), 0);
         const eligible = !!rec && (include || !rec.borrowed);
         return {
           key,
@@ -293,6 +299,7 @@ const Correlation = (() => {
       weight: /^(100|[1-9]?[05])$/.test(q.get("weight"))
         ? Number(q.get("weight"))
         : 50,
+      scope: Scope.read(q),
       include: q.get("direct") !== "1",
       year: Object.hasOwn(years, q.get("year")) ? q.get("year") : "2023",
       country:
@@ -315,6 +322,7 @@ const Correlation = (() => {
    <p>${T("The match is the share of identical yes or no answers among questions both countries can answer. Shared absences count. Thirty common responses are required. The cards use the seven dimensions above.", "A afinidade é a proporção de respostas iguais entre as perguntas com respostas claras nos dois países. Ausências em comum contam. Exigimos 30 respostas em comum. As cartas usam as sete dimensões acima.")}</p>
    <p>${T("HDI measures health, education and living standards. Tax revenue as a share of GDP includes social contributions. We prefer OECD general government figures and use UNU-WIDER via OWID for gaps. Coverage of government levels and contributions can differ. The year must match exactly. Missing values drop out of the three-variable chart.", "O IDH mede saúde, educação e padrão de vida. A arrecadação em relação ao PIB inclui contribuições sociais. Usamos a OCDE para governo geral e o UNU-WIDER via OWID nas lacunas. A cobertura dos níveis de governo e das contribuições pode variar. Exigimos o mesmo ano e excluímos dados ausentes do gráfico com três variáveis.")} ${Compare.sources(T)}</p>
    <p>${T("Coverage counts yes answers across all 45 questions divided by clear answers, with a minimum of 30. It measures selected content, not word count or regulatory burden. Each country earns a percentile for lower coverage and another for higher HDI or lower taxes. Each percentile is the percentage of other ranked countries it outranks, counting ties as half. The slider weights their average, initially 50% each. These are preferences, not findings about what a country should do.", "Cobertura é a proporção de respostas positivas entre as claras nas 45 perguntas, com mínimo de 30. Mede o conteúdo selecionado, sem medir extensão ou ônus regulatório. Cada país recebe um percentil por menor cobertura e outro por maior IDH ou menores tributos. Cada percentil mede a porcentagem de outros países superados, com meio ponto para empates. O controle pondera a média, inicialmente 50% para cada. Os pesos expressam preferências.")}</p></section>
+   ${Scope.review(T)}
    <section><h2>${T("What a correlation can tell us", "O que uma correlação revela")}</h2>
    <p>${T("Pearson’s r measures linear association from −1 to +1 across the countries with both scores. A positive value means the two scores tend to rise together. Text length, drafting conventions and shared legal origins can affect both scores. Correlation cannot identify a causal effect.", "O r de Pearson mede a associação linear de −1 a +1 entre os países com as duas pontuações. Um valor positivo indica que elas tendem a aumentar juntas. Extensão do texto, estilo de redação e origem jurídica comum podem afetar ambas. A correlação não identifica causas.")}</p>
    <p>${T("The CCP sometimes carries coding forward from an earlier event. Turn those observations off to check sensitivity. Each chart uses one year and excludes cases with missing scores. Differences between snapshots may reflect changes in sample composition.", "Às vezes o CCP reutiliza a codificação de um evento anterior. Desative esses registros para verificar a sensibilidade. Cada gráfico usa um ano e exclui casos sem as duas pontuações. Diferenças entre anos podem refletir mudanças na amostra.")}</p>
@@ -338,26 +346,42 @@ const Correlation = (() => {
           active = g.some((c) => c.key === country);
         const tip = g.map((c) => c.name).join(", ");
         const size =
-          g.length === 1 ? 12 : Math.round(14 + 3.1 * Math.sqrt(g.length));
-        return `<button type="button" class="dot ${active ? "current" : ""}" data-group="${i}" style="left:${d.x}%;bottom:${d.y}%;--diam:${size}px;${data.outcome ? "background:" + band(g, state) : ""}" aria-pressed="${active}" aria-label="${esc(tip)} · ${fmt(d.x)}, ${fmt(d.y)}">${g.length > 1 ? g.length : ""}</button>`;
+          g.length === 1 ? 18 : Math.round(18 + 5.3 * Math.sqrt(g.length));
+        const lead = g.reduce((a, b) =>
+          (a.stats.population || 0) >= (b.stats.population || 0) ? a : b,
+        );
+        return `<button type="button" class="dot ${active ? "current" : ""}" data-group="${i}" data-lead="${lead.key}" style="left:${d.x}%;bottom:${d.y}%;--diam:${size}px;${data.outcome ? "background:" + band(g, state) : ""}" aria-pressed="${active}" aria-label="${esc(tip)} · ${fmt(d.x)}, ${fmt(d.y)}">${Compare.flag(lead.key)}</button>`;
       })
       .join("");
     const chosen = plotted.find((d) => d.key === country);
     const borrowed = plotted.filter((d) => d.rec.borrowed).length;
     return `<div class="plot-meta"><span>${plotted.length} ${T("countries", "países")} · ${borrowed} ${T("imputed", "imputados")}</span><b>${T("Pearson’s r", "r de Pearson")} ${r === null ? "—" : r.toLocaleString(T("en", "pt-BR"), { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</b></div>
     ${data.outcome ? legend(state, T) : ""}<div class="plane"><div class="y-title">${labels[y]}</div><div class="field">${grid}<svg aria-hidden="true" class="stems" width="100%" height="100%"></svg>${dots}<div class="plot-tip" hidden></div></div><div class="x-title">${labels[x]}</div></div>
-    <div class="plot-caption">${chosen ? `<strong>${chosen.name} · ${fmt(chosen.x)}, ${fmt(chosen.y)}</strong> ` : ""}${data.outcome ? T("Choose a color to filter by individual values. Each dot shows the group mean. ", "Escolha uma cor para filtrar valores individuais. Cada ponto mostra a média do grupo. ") : ""}${T("Numbers count countries with the same scores. Fine lines mark exact positions.", "Os números indicam países com notas iguais. Traços finos marcam as posições exatas.")}</div>`;
+    <div class="plot-caption">${chosen ? `<strong>${chosen.name} · ${fmt(chosen.x)}, ${fmt(chosen.y)}</strong> ` : ""}${data.outcome ? T("Choose a color to filter by individual values. Rim colors show group means. ", "Escolha uma cor para filtrar valores individuais. A cor da borda indica a média do grupo. ") : ""}${T("Larger circles group more countries. Each flag represents the most populous member.", "Círculos maiores agrupam mais países. A bandeira representa o país mais populoso.")}</div>`;
   }
   function profile(state, data, T) {
     const d = data.rows.find((r) => r.key === state.country);
     const labels = titles(T),
       text = concepts(T);
     const ties = data.groups.find((g) => g.includes(d));
+    const peers = (ties || [])
+      .filter((c) => c !== d)
+      .map((c) => {
+        const { pct, same, n } = Compare.match({
+          a: d.key,
+          b: c.key,
+          year: state.year,
+          scope: state.scope,
+        });
+        return { ...c, pct, same, n };
+      })
+      .sort((a, b) => (b.pct ?? -1) - (a.pct ?? -1) || b.n - a.n);
+
     const score = (id) => {
       const stat = calculate(d.rec, id);
       return `<details class="feature"><summary><span>${labels[id]}</span><b>${stat.score === null ? "—" : Math.round(stat.score)}</b></summary>
      <small>${stat.yes} / ${stat.total} ${T("clear answers are positive", "respostas claras são positivas")}</small>
-     ${stat.items.map(({ field, n, val, ref }) => `<div class="answer"><span>${text[field]}<small>${field.toUpperCase()} · ${n}${ref ? " · " + esc(ref) : ""}</small></span><strong>${val === null ? "—" : val ? T("Yes", "Sim") : T("No", "Não")}</strong></div>`).join("")}</details>`;
+     ${stat.items.map(({ field, n, val, ref, edit }) => `<div class="answer"><span>${text[field]}<small>${field.toUpperCase()} · ${n}${ref ? " · " + esc(ref) : ""}${edit ? "<br>" + Scope.evidence({ edit }, T) : ""}</small></span><strong>${val === null ? "—" : val ? T("Yes", "Sim") : T("No", "Não")}</strong></div>`).join("")}</details>`;
     };
     const note = !d.rec
       ? T("No coded text for this year.", "Sem texto codificado neste ano.")
@@ -387,7 +411,14 @@ const Correlation = (() => {
    ${d.rec ? `<div class="scores">${[state.x, state.y, ...ids.filter((k) => ![state.x, state.y].includes(k))].map(score).join("")}</div>` : ""}
    ${d.key === "france" ? `<p>${T("Other constitutional texts also protect rights in France.", "Na França, outros textos constitucionais também protegem direitos.")} ${france}</p>` : ""}
    <a class="country-link" href="/constitution/${d.key}">${T("Constitutional history", "História constitucional")} →</a>
-   ${ties?.length > 1 ? `<div class="same"><p>${T("At this point", "Neste ponto")}</p>${ties.map((c) => `<button data-key="${c.key}" aria-pressed="${d.key === c.key}">${c.name}</button>`).join("")}</div>` : ""}`;
+   ${
+     peers.length
+       ? `<div class="same"><h3>${T("Match with", "Afinidade com")} ${d.name}</h3>
+   <p>${T("Same chart position. Matches use all comparable answers, including shared absences.", "Mesma posição no gráfico. O cálculo usa todas as respostas comparáveis, inclusive ausências em comum.")}</p>
+   ${peers.map((c) => `<div><button data-key="${c.key}">${c.name}</button><small>${c.same}/${c.n}</small><a aria-label="${T("Compare", "Comparar")} ${d.name} × ${c.name} · ${c.pct == null ? "—" : Math.round(c.pct) + "%"}" href="/constitution/compare?a=${d.key}&b=${c.key}&year=${state.year}&scope=${state.scope}">${c.pct == null ? "—" : Math.round(c.pct) + "%"} →</a></div>`).join("")}
+   ${peers.some((c) => c.pct == null) ? `<p>${T("A match requires 30 comparable answers.", "A afinidade exige 30 respostas comparáveis.")}</p>` : ""}</div>`
+       : ""
+   }`;
   }
 
   function view(T, state = defaults()) {
@@ -404,10 +435,11 @@ const Correlation = (() => {
      ${select("year", T("Year", "Ano"), Object.fromEntries(Object.keys(years).map((y) => [y, y])))}
      <label class="allow-borrow"><input id="imputed" type="checkbox" ${state.include ? "checked" : ""}><span>${T("Include imputed records", "Incluir dados imputados")}<small>${T("Uses coding from an earlier text", "Usa dados de um texto anterior")}</small></span></label>
    </div>
+   ${Scope.control(state, T)}
    <div class="chart-body"><div class="scatter">${chart(state, data, T)}</div>
    <aside class="score-profile">${profile(state, data, T)}</aside></div>
    ${data.outcome ? `<div class="r-outcomes"><span>${Compare.label(state.third, T)} × ${labels[state.x]} <b>r ${Compare.value(data.outcome.rx, T, 2)}</b></span><span>${Compare.label(state.third, T)} × ${labels[state.y]} <b>r ${Compare.value(data.outcome.ry, T, 2)}</b></span></div>` : ""}
-   <p class="chart-source">${source} · ${Compare.sources(T)} · <a href="/constitution/method">${T("Scoring and limitations", "Método e limitações")}</a> · <button id="export-data" hidden>${T("Download CSV", "Baixar CSV")}</button></p>
+   <p class="chart-source">${source} · ${Compare.sources(T)} · <a href="https://ourworldindata.org/grapher/population">${T("Population", "População")} ↗</a> · <a href="/constitution/method">${T("Scoring and limitations", "Método e limitações")}</a> · <button id="export-data" hidden>${T("Download CSV", "Baixar CSV")}</button></p>
    <div id="ranking">${ranking(state, data, T)}</div>
    <details class="score-list"><summary>${T("All countries and missing scores", "Todos os países e dados ausentes")}</summary><div class="table-wrap">
    <table><thead><tr><th>${T("Country", "País")}</th><th>${labels[state.x]}</th><th>${labels[state.y]}</th><th>${Compare.label("hdi", T)}</th><th>${Compare.label("tax", T)}</th><th>${T("Source event", "Evento de origem")}</th></tr></thead>
@@ -437,6 +469,17 @@ const Correlation = (() => {
         "indicator_weight_pct",
         "weighted_score",
         "rank",
+        "population",
+        "source_scope",
+        "adjusted_fields",
+        "preamble_ccp",
+        "documents_ccp",
+        "rights_form_ccp",
+        "instrument_codes",
+        "instrument_ref",
+        "edition",
+        "review",
+        "provision",
       ],
     ];
     for (const d of data.rows)
@@ -462,6 +505,15 @@ const Correlation = (() => {
         data.outcome ? state.weight : null,
         d.balance,
         d.rank,
+        d.stats.population,
+        state.scope,
+        Object.keys(d.rec?.edits || {}).join(" "),
+        d.rec?.preamble,
+        d.rec?.documents,
+        d.rec?.rights,
+        d.rec?.instruments.join(" "),
+        d.rec?.instrumentRef,
+        ...window.Characteristics.sources[d.key],
       ]);
     const csv = lines
       .map((r) =>
@@ -556,7 +608,10 @@ const Correlation = (() => {
         }
         const group = data.groups[Number(dot.dataset.group)],
           d = group[0];
-        const names = group
+        const names = [
+          group.find((c) => c.key === dot.dataset.lead),
+          ...group.filter((c) => c.key !== dot.dataset.lead),
+        ]
           .slice(0, 4)
           .map((x) => x.name)
           .join(", ");
@@ -617,6 +672,7 @@ const Correlation = (() => {
         state.country = key;
         draw();
       });
+      Scope.attach(state, T, () => draw());
       root.querySelector("#imputed").onchange = (e) => {
         state.include = e.target.checked;
         draw("imputed");
@@ -666,12 +722,14 @@ const Correlation = (() => {
         const button = e.target.closest("[data-key]");
         if (!dot && !button) return;
         const group = dot ? data.groups[Number(dot.dataset.group)] : null;
-        state.country = button
-          ? button.dataset.key
-          : group[
-              (group.findIndex((d) => d.key === state.country) + 1) %
-                group.length
-            ].key;
+        if (button) state.country = button.dataset.key;
+        else {
+          const index = group.findIndex((d) => d.key === state.country);
+          state.country =
+            index === -1
+              ? dot.dataset.lead
+              : group[(index + 1) % group.length].key;
+        }
         const scroll = e.target.closest("table") || (dot && innerWidth <= 900);
         draw(dot ? "dot" : "focus-country");
         if (scroll)
@@ -683,7 +741,15 @@ const Correlation = (() => {
     function save() {
       if (location.protocol !== "file:") {
         const url = new URL(location.href);
-        for (const key of ["x", "y", "country", "year", "third", "weight"])
+        for (const key of [
+          "x",
+          "y",
+          "country",
+          "year",
+          "third",
+          "weight",
+          "scope",
+        ])
           url.searchParams.set(key, state[key]);
         if (state.band >= 0) url.searchParams.set("band", state.band);
         else url.searchParams.delete("band");

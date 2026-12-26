@@ -169,6 +169,7 @@ const Compare = (() => {
       b = valid("b");
     return {
       a,
+      scope: Scope.read(q),
       b: b && b !== a ? b : a === "united-states" ? "france" : "united-states",
       year: Object.hasOwn(window.Characteristics.years, q.get("year"))
         ? q.get("year")
@@ -195,7 +196,9 @@ const Compare = (() => {
       Object.keys(window.Characteristics.years).map((k) => [k, k]),
     );
   function match(s) {
-    const rows = window.Characteristics.years[s.year],
+    const rows = Object.fromEntries(
+        [s.a, s.b].map((k) => [k, Scope.record(k, s.year, s.scope)]),
+      ),
       labels = Object.keys(window.Characteristics.axes);
     const pairs = labels.map((id) =>
       [s.a, s.b].map((k) =>
@@ -204,21 +207,41 @@ const Compare = (() => {
     );
     let n = 0,
       same = 0;
-    for (const [a, b] of pairs)
+    const counts = pairs.map(([a, b]) => {
+      const tally = [0, 0, 0];
       if (a && b)
         a.items.forEach((v, i) => {
           const w = b.items[i];
-          if (v.val != null && w.val != null) {
-            n++;
-            same += Number(v.val === w.val);
-          }
+          if (v.val == null || w.val == null) return;
+          tally[0] += v.val;
+          tally[1] += w.val;
+          tally[2]++;
+          same += Number(v.val === w.val);
+          n++;
         });
-    return { labels, pairs, n, same, pct: n >= 30 ? (100 * same) / n : null };
+      return tally;
+    });
+    const total = counts.reduce(
+      (sum, c) => sum.map((x, i) => x + c[i]),
+      [0, 0, 0],
+    );
+    return {
+      labels,
+      pairs,
+      n,
+      same,
+      counts,
+      total,
+      pct: n >= 30 ? (100 * same) / n : null,
+    };
   }
   function view(T, s = state()) {
-    const { labels, pairs, n, same, pct } = match(s),
+    const { labels, pairs, n, same, pct, counts, total } = match(s),
       titles = Correlation.titles(T),
       concepts = Correlation.concepts(T);
+    const [left, right, common] = s.step ? counts[s.step - 1] : total;
+    const original =
+      s.scope !== "original" ? match({ ...s, scope: "original" }) : null;
     const title = s.step
       ? titles[labels[s.step - 1]]
       : T("Overview", "Visão geral");
@@ -234,17 +257,19 @@ const Compare = (() => {
             .map((item, i) => {
               const cells = [a?.items[i], b?.items[i]];
               const side = (x) =>
-                `<span>${x?.val == null ? "—" : x.val ? T("Yes", "Sim") : T("No", "Não")}${s.back ? `<small>${x ? x.n + (x.ref ? " · " + Correlation.esc(x.ref) : "") : ""}</small>` : ""}</span>`;
+                `<span>${x?.val == null ? "—" : x.val ? T("Yes", "Sim") : T("No", "Não")}${s.back ? `<small>${x ? "CCP " + x.n + (x.ref ? " · " + Correlation.esc(x.ref) : "") + (x.edit ? "<br>" + Scope.evidence(x, T) : "") : ""}</small>` : ""}</span>`;
               return `<div class="match-row question ${cells.every((c) => c?.val != null) && cells[0].val !== cells[1].val ? "diff" : ""}">${side(cells[0])}<div>${concepts[item.field]}${s.back ? `<small>${item.field.toUpperCase()}</small>` : ""}</div>${side(cells[1])}</div>`;
             })
             .join("") || "",
       )
       .join("");
-    return `<div class="law match-view"><h1>${T("Compare constitutions", "Comparar constituições")}</h1>${controls(s, T, true)}
+    return `<div class="law match-view"><h1>${T("Compare constitutions", "Comparar constituições")}</h1>${controls(s, T, true)}${Scope.control(s, T)}
   <div class="battle"><div class="duel">${face(s.a, T, s.year)}<div class="agreement"><strong>${pct == null ? "—" : value(pct, T) + "%"}</strong>${T("match", "afinidade")}</div>${face(s.b, T, s.year)}</div>
   <p>${pct == null ? T("At least 30 shared answers required.", "São necessárias 30 respostas em comum.") : T(`${same} of ${n} comparable answers agree, including shared absences.`, `${same} de ${n} respostas coincidem, incluindo ausências em comum.`)}</p>
-  ${[s.a, s.b].includes("france") ? `<p class="method">${T("France also protects rights through other constitutional texts.", "A França também protege direitos em outros textos constitucionais.")} <a href="https://qpc360.conseil-constitutionnel.fr/bloc-constitutionnalite">Conseil constitutionnel ↗</a></p>` : ""}
+  ${original && original.pct != null ? `<p class="method">${T("Original CCP", "CCP original")} · ${value(original.pct, T)}% (${original.same}/${original.n}) · ${[s.a, s.b].map((k) => name(k, T) + " " + Scope.link(k)).join(" · ")}</p>` : ""}
+  ${[s.a, s.b].includes("france") ? `<p class="method">${T("The 1958 Preamble refers to the 1789 Declaration and the 1946 Preamble.", "O preâmbulo de 1958 remete à Declaração de 1789 e ao Preâmbulo de 1946.")} <a href="https://qpc360.conseil-constitutionnel.fr/bloc-constitutionnalite">Conseil constitutionnel ↗</a></p>` : ""}
   <div class="deal"><button data-move="-1" aria-label="${T("Previous card", "Carta anterior")}">←</button><h2>${title}</h2><button data-move="1" aria-label="${T("Next card", "Próxima carta")}">→</button></div>
+  ${common ? `<p class="shared-count">${T("Affirmative answers", "Respostas positivas")} · ${name(s.a, T)} <b>${left}/${common}</b> · ${name(s.b, T)} <b>${right}/${common}</b></p>` : ""}
   ${!s.step && !s.back ? pairs.map(([a, b], i) => row(a?.score, b?.score, titles[labels[i]], i + 1)).join("") : questions || T("Neither text is coded.", "Nenhum dos textos foi codificado.")}
   <div class="flipbar"><button data-flip>${s.back ? T("Flip back", "Voltar") : T("Flip for evidence", "Virar para ver fontes")}</button>${s.step ? `<button data-step="0">${T("Overview", "Visão geral")}</button>` : ""}</div></div>
   <p class="method">${T("Select a dimension to compare its provisions. Highlighted answers differ. On the reverse, each answer shows its source code and any article references. A dash means insufficient evidence.", "Escolha uma dimensão para comparar dispositivos. Os destaques indicam divergências. O verso exibe o código e os artigos disponíveis. Traços indicam dados insuficientes.")} <a href="/constitution/method">${T("Scoring method", "Método")}</a></p>
@@ -257,7 +282,8 @@ const Compare = (() => {
       memory = { ...s };
       if (full && location.protocol !== "file:") {
         const url = new URL(location.href);
-        for (const key of ["a", "b", "year"]) url.searchParams.set(key, s[key]);
+        for (const key of ["a", "b", "year", "scope"])
+          url.searchParams.set(key, s[key]);
         history.replaceState(null, "", url);
       }
       if (full) root.innerHTML = view(T, s);
@@ -280,6 +306,7 @@ const Compare = (() => {
           paint();
         });
       if (!full) return;
+      Scope.attach(s, T, () => paint());
       bindPicker(
         "pair-year",
         T,

@@ -109,15 +109,17 @@ const Portal = (() => {
         for (const img of document.querySelectorAll('img[src^="/assets/"]'))
           img.src = img.getAttribute("src").slice(1);
         for (const a of document.querySelectorAll('a[href^="/"]')) {
-          const to = a.getAttribute("href");
-          a.href =
-            to === "/"
+          const [to, anchor] = a.getAttribute("href").split("#");
+          a.href = to.startsWith("/assets/")
+            ? to.slice(1)
+            : to === "/"
               ? "index.html"
               : to === "/bible"
                 ? "bible.html"
                 : "constitution.html?page=" +
                   encodeURIComponent(to.split("?")[0]) +
                   (to.includes("?") ? "&" + to.split("?")[1] : "");
+          if (anchor) a.hash = anchor;
         }
       }
       if (q.has("lang") && path !== "/pages")

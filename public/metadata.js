@@ -16,7 +16,7 @@ const sections = {
   ],
   "/constitution/scenarios": [
     "Fifty years of constitutional change",
-    "Explore scenarios for amendment frequency in the next 50 years by country and test historical rates against subsequent observations.",
+    "Chart social protections and constitutional word counts from 2026 to 2076 under historical trends. Test past amendment rates against observed changes.",
   ],
   "/constitution/quiz": [
     "Which constitution is it?",

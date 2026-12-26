@@ -4,6 +4,10 @@ const Quiz = (() => {
   const eligible = Object.keys(records).filter(
     (k) => records[k] && !records[k].borrowed && window.Indicators[k]?.flag,
   );
+  // Avoid false distractors where a reviewed instrument explicitly guarantees the right.
+  const expanded = Object.fromEntries(
+    eligible.map((k) => [k, Scope.record(k, 2023, "expanded")]),
+  );
   const questions = Object.keys(window.Characteristics.axes)
     .flatMap((axis) =>
       window.Characteristics.axes[axis].map((field, index) => {
@@ -12,7 +16,7 @@ const Quiz = (() => {
         for (const k of eligible) {
           const item = Correlation.calculate(records[k], axis).items[index];
           if (item.val === 1 && item.ref) yes.push(k);
-          if (item.val === 0) no.push(k);
+          if (item.val === 0 && !expanded[k].edits?.[field]) no.push(k);
         }
         return { field, yes, no };
       }),
