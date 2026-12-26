@@ -205,15 +205,16 @@ const Organization = (() => {
         card,
         groups: [],
         changes: [],
-        pic: {
-          bhartma: "atl",
-          bbarmar: "sj",
-          bprevost: "leo",
-          bkonzen: "BJK",
-          bshles: "BNS",
-          btranj: "BJT",
-          bgrechm: "synod",
-        }[key],
+        pic:
+          {
+            bhartma: "atl",
+            bbarmar: "sj",
+            bprevost: "leo",
+            bkonzen: "BJK",
+            bshles: "BNS",
+            btranj: "BJT",
+            bgrechm: "synod",
+          }[key] ?? (db["church-photos"][key] ? key : undefined),
       };
       people.set(key, p);
       byName.set(fold(name), p);
@@ -643,7 +644,8 @@ const Organization = (() => {
                   : g.people.length && g.name === p.place
                     ? compactRole(p)
                     : p.place || compactRole(p);
-      const body = `<button class="org-card" data-person="${p.key}" title="${esc(p.name + " · " + p.role)}">${portrait(p)}<span><b>${esc(personName(p))}</b><small>${esc(context)}${p.old ? " · " + T("emeritus", "emérito") : ""}</small></span></button>`;
+      const retired = p.old && !/\bemeritus\b|emérito/i.test(context);
+      const body = `<button class="org-card" data-person="${p.key}" title="${esc(p.name + " · " + p.role)}">${portrait(p)}<span><b>${esc(personName(p))}</b><small>${esc(context)}${retired ? " · " + T("emeritus", "emérito") : ""}</small></span></button>`;
       return result ? body : entry(p, body);
     }
     function sample(g, n) {

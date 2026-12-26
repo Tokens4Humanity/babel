@@ -2617,6 +2617,18 @@ October 2018 · A month of prayer for the Church · [Holy See Press Office · Co
 
 [martin](https://ihmatlanta.org/parish-clergy) · [Image](https://files.ecatholic.com/5644/pictures-people-thumb/2026/10/Martin%201.png?t=1792523388000)
 
+[bshevchuk](https://ugcc.ua/en/head/) · [Image](https://ugcc.ua/pub/images/a56527cedf8dd340.jpg)
+
+[bdanylo](https://stjosaphateparchy.com/leadership/) · [Image](https://stjosaphateparchy.com/wp-content/uploads/2015/09/bishop-danylo.jpg)
+
+[bthattil](https://syromalabarchurch.in/major-archbishop) · [Image](https://console.syromalabarchurch.in/uploads/bishops/mar-raphael-thattil-1764660247.jpeg)
+
+[bpop](https://bisericaromanaunita.ro/intru-multi-si-binecuvantati-ani-preafericite-parinte-claudiu/) · [Image](https://bisericaromanaunita.ro/wp-content/uploads/2026/07/Intru-multi-si-binecuvantati-ani-Preafericite-Parinte-Claudiu.jpg)
+
+[babsi](https://melkite.org/patriarchate) · [Image](https://melkite.org/wp-content/uploads/2023/04/Archbishop-Joseph-Absi-e1682506874668.jpeg)
+
+[bbeyrouti](https://melkite.org/chancery/father-francois-beyrouti-named-6th-eparchial-bishop-of-newton) · [Image](https://melkite.org/wp-content/uploads/2022/08/fr-francois-beyrouti.jpg)
+
 ## Homily and Mass
 
 [Method and scope](docs/RECEPTION.md#homily-and-mass) · [1844 server dialogue](public/gahan.txt) · [1844 Ordinary](public/gahan-ordinary.txt) · [Electronic source](https://www.gutenberg.org/files/62988/old/62988-h/62988-h.htm#Page_330)

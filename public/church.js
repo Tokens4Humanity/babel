@@ -31,8 +31,9 @@ const Church = (() => {
     const url = photos()[key]?.image;
     return `<span class="likeness${wide ? " facade" : ""}" aria-hidden="true">${safe(
       name
-        .split(" ")
-        .map((s) => s[0])
+        .replace(/\([^)]*\)/g, " ")
+        .split(/\s+/)
+        .map((s) => s.match(/\p{L}/u)?.[0])
         .filter(Boolean)
         .slice(0, 2)
         .join(""),

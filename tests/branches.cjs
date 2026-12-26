@@ -115,6 +115,12 @@ fs.mkdirSync("raw/review", { recursive: true });
       await go("chart/east");
       assert((await count(".org-card[data-person]")) > 30);
       assert.equal(await count('[data-person="bshevchuk"]'), 1);
+      assert.equal(
+        await count(
+          '[data-person="bshevchuk"] img[src^="https://ugcc.ua/"][referrerpolicy="no-referrer"]',
+        ),
+        1,
+      );
       await shot("eastteams");
       await p.selectOption("#org-filter", "old");
       assert((await count(".org-card[data-person]")) > 0);

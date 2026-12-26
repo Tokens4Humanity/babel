@@ -426,5 +426,29 @@
   "martin": {
     "image": "https://files.ecatholic.com/5644/pictures-people-thumb/2026/10/Martin%201.png?t=1792523388000",
     "source": "https://ihmatlanta.org/parish-clergy"
+  },
+  "bshevchuk": {
+    "image": "https://ugcc.ua/pub/images/a56527cedf8dd340.jpg",
+    "source": "https://ugcc.ua/en/head/"
+  },
+  "bdanylo": {
+    "image": "https://stjosaphateparchy.com/wp-content/uploads/2015/09/bishop-danylo.jpg",
+    "source": "https://stjosaphateparchy.com/leadership/"
+  },
+  "bthattil": {
+    "image": "https://console.syromalabarchurch.in/uploads/bishops/mar-raphael-thattil-1764660247.jpeg",
+    "source": "https://syromalabarchurch.in/major-archbishop"
+  },
+  "bpop": {
+    "image": "https://bisericaromanaunita.ro/wp-content/uploads/2026/07/Intru-multi-si-binecuvantati-ani-Preafericite-Parinte-Claudiu.jpg",
+    "source": "https://bisericaromanaunita.ro/intru-multi-si-binecuvantati-ani-preafericite-parinte-claudiu/"
+  },
+  "babsi": {
+    "image": "https://melkite.org/wp-content/uploads/2023/04/Archbishop-Joseph-Absi-e1682506874668.jpeg",
+    "source": "https://melkite.org/patriarchate"
+  },
+  "bbeyrouti": {
+    "image": "https://melkite.org/wp-content/uploads/2022/08/fr-francois-beyrouti.jpg",
+    "source": "https://melkite.org/chancery/father-francois-beyrouti-named-6th-eparchial-bishop-of-newton"
   }
 }
