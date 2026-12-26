@@ -329,6 +329,9 @@ const Correlation = (() => {
    <p>${T("France illustrates the limits. Its constitutional framework includes the 1789 Declaration and the 1946 Preamble. A low count in the coded text can miss rights protected elsewhere. The axes do not represent left and right or a ranking of freedom.", "A França ilustra os limites. Seu bloco de constitucionalidade inclui a Declaração de 1789 e o Preâmbulo de 1946. Uma contagem baixa pode omitir direitos protegidos em outros textos. Os eixos não representam esquerda e direita nem um ranking de liberdade.")} ${france}</p>
    <p><a href="/constitution/correlation">${T("Explore the chart", "Explorar o gráfico")} →</a></p></section></div>`;
   }
+  function groupNames(group, lead) {
+    return [lead.name, ...group.filter((c) => c !== lead).map((c) => c.name)];
+  }
   function chart(state, data, T) {
     const { x, y, country } = state,
       { groups, plotted, r } = data;
@@ -342,22 +345,23 @@ const Correlation = (() => {
       .join("");
     const dots = groups
       .map((g, i) => {
-        const d = g[0],
-          active = g.some((c) => c.key === country);
-        const tip = g.map((c) => c.name).join(", ");
+        const lead =
+          g.find((c) => c.key === country) ||
+          g.reduce((a, b) =>
+            (a.stats.population || 0) >= (b.stats.population || 0) ? a : b,
+          );
+        const active = lead.key === country;
+        const tip = groupNames(g, lead).join(", ");
         const size =
           g.length === 1 ? 18 : Math.round(18 + 5.3 * Math.sqrt(g.length));
-        const lead = g.reduce((a, b) =>
-          (a.stats.population || 0) >= (b.stats.population || 0) ? a : b,
-        );
-        return `<button type="button" class="dot ${active ? "current" : ""}" data-group="${i}" data-lead="${lead.key}" style="left:${d.x}%;bottom:${d.y}%;--diam:${size}px;${data.outcome ? "background:" + band(g, state) : ""}" aria-pressed="${active}" aria-label="${esc(tip)} · ${fmt(d.x)}, ${fmt(d.y)}">${Compare.flag(lead.key)}</button>`;
+        return `<button type="button" class="dot ${active ? "current" : ""}" data-group="${i}" data-lead="${lead.key}" style="left:${lead.x}%;bottom:${lead.y}%;--diam:${size}px;${data.outcome ? "background:" + band(g, state) : ""}" aria-pressed="${active}" aria-label="${esc(tip)} · ${fmt(lead.x)}, ${fmt(lead.y)}">${Compare.flag(lead.key)}</button>`;
       })
       .join("");
     const chosen = plotted.find((d) => d.key === country);
     const borrowed = plotted.filter((d) => d.rec.borrowed).length;
     return `<div class="plot-meta"><span>${plotted.length} ${T("countries", "países")} · ${borrowed} ${T("imputed", "imputados")}</span><b>${T("Pearson’s r", "r de Pearson")} ${r === null ? "—" : r.toLocaleString(T("en", "pt-BR"), { minimumFractionDigits: 2, maximumFractionDigits: 2 })}</b></div>
     ${data.outcome ? legend(state, T) : ""}<div class="plane"><div class="y-title">${labels[y]}</div><div class="field">${grid}<svg aria-hidden="true" class="stems" width="100%" height="100%"></svg>${dots}<div class="plot-tip" hidden></div></div><div class="x-title">${labels[x]}</div></div>
-    <div class="plot-caption">${chosen ? `<strong>${chosen.name} · ${fmt(chosen.x)}, ${fmt(chosen.y)}</strong> ` : ""}${data.outcome ? T("Choose a color to filter by individual values. Rim colors show group means. ", "Escolha uma cor para filtrar valores individuais. A cor da borda indica a média do grupo. ") : ""}${T("Larger circles group more countries. Each flag represents the most populous member.", "Círculos maiores agrupam mais países. A bandeira representa o país mais populoso.")}</div>`;
+    <div class="plot-caption">${chosen ? `<strong>${chosen.name} · ${fmt(chosen.x)}, ${fmt(chosen.y)}</strong> ` : ""}${data.outcome ? T("Choose a color to filter by individual values. Rim colors show group means. ", "Escolha uma cor para filtrar valores individuais. A cor da borda indica a média do grupo. ") : ""}${T("Larger circles group more countries. The highlighted circle shows your selection. Other circles show the most populous country in each group.", "Círculos maiores agrupam mais países. O círculo destacado mostra o país selecionado. Os demais mostram o país mais populoso de cada grupo.")}</div>`;
   }
   function profile(state, data, T) {
     const d = data.rows.find((r) => r.key === state.country);
@@ -607,14 +611,8 @@ const Correlation = (() => {
           return;
         }
         const group = data.groups[Number(dot.dataset.group)],
-          d = group[0];
-        const names = [
-          group.find((c) => c.key === dot.dataset.lead),
-          ...group.filter((c) => c.key !== dot.dataset.lead),
-        ]
-          .slice(0, 4)
-          .map((x) => x.name)
-          .join(", ");
+          d = group.find((c) => c.key === dot.dataset.lead);
+        const names = groupNames(group, d).slice(0, 4).join(", ");
         tip.textContent =
           names +
           (group.length > 4 ? " +" + (group.length - 4) : "") +

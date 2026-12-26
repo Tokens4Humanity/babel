@@ -213,7 +213,19 @@ const local = pathToFileURL(process.cwd() + "/public/index.html").href;
         await page.getAttribute('.same a[href*="b=nicaragua"]', "href"),
         /scope=expanded/,
       );
+      const activeFlag = () => page.getAttribute(".dot.current img", "src");
+      await pick("focus-country", "Poland");
+      assert.equal(await country(), "poland");
+      assert.match(await activeFlag(), /flags\/pl\.svg$/);
+      const group = await page.getAttribute(".dot.current", "data-group");
+      await page.locator(".dot.current").hover();
+      assert.match(await page.innerText(".plot-tip"), /^(Poland|Polônia),/);
       await pick("focus-country", "France");
+      assert.match(await activeFlag(), /flags\/fr\.svg$/);
+      assert.match(
+        await page.getAttribute(`.dot[data-group="${group}"] img`, "src"),
+        /flags\/ru\.svg$/,
+      );
       assert.equal(await page.innerText(".feature:first-child b"), "67");
       await scope(2);
       await pick("focus-country", "Cameroon");
@@ -286,6 +298,7 @@ const local = pathToFileURL(process.cwd() + "/public/index.html").href;
       );
       await page.locator(".dot.current").click();
       assert.notEqual(await country(), "brazil");
+      assert.equal(await page.getAttribute(".dot.current", "data-lead"), await country());
       await page.click('.same button[data-key="brazil"]');
       assert.equal(await country(), "brazil");
       await pick("focus-country", "albania");
